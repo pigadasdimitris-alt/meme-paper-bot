@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-28T15:30:19Z",
  "start_balance": 100.0,
- "balance": 86.78377815439757,
+ "balance": 79.41752149935809,
  "positions": [
   {
    "id": 1,
@@ -16,9 +16,9 @@
    "entry_ts": 1795880082,
    "peak_pct": 4.9,
    "low_pct": -13.4,
-   "value": -0.8841,
+   "value": -1.3869,
    "missing": 0,
-   "last_pct": -1.24
+   "last_pct": -6.69
   },
   {
    "id": 5,
@@ -35,22 +35,6 @@
    "value": 1.4194,
    "missing": 0,
    "last_pct": 23.71
-  },
-  {
-   "id": 7,
-   "mint": "CzG2i96mBNQxb8RpayfcuhPAXnaNy5dEtiemJaeKpump",
-   "name": "P=NP",
-   "channel": "SpyDefiLive",
-   "entry_market": 8.38e-05,
-   "entry": 8.715200000000001e-05,
-   "notional": 10.0,
-   "entry_time": "2026-11-28T16:49:04Z",
-   "entry_ts": 1795884544,
-   "peak_pct": 11.1,
-   "low_pct": -28.1,
-   "value": -2.1715,
-   "missing": 0,
-   "last_pct": -15.19
   },
   {
    "id": 8,
@@ -133,6 +117,22 @@
    "low_pct": -50.6,
    "reason": "SL -40%",
    "hold_min": 12.0
+  },
+  {
+   "id": 7,
+   "name": "P=NP",
+   "mint": "CzG2i96mBNQxb8RpayfcuhPAXnaNy5dEtiemJaeKpump",
+   "channel": "SpyDefiLive",
+   "entry_time": "2026-11-28T16:49:04Z",
+   "exit_time": "2026-11-28T17:08:41Z",
+   "entry_market": 8.38e-05,
+   "exit_market": 2.391e-05,
+   "pnl": -7.3663,
+   "pnl_pct": -73.66,
+   "peak_pct": 11.1,
+   "low_pct": -71.5,
+   "reason": "SL -40%",
+   "hold_min": 19.6
   }
  ],
  "seen": {},
@@ -142,7 +142,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 98,
+  "scans": 100,
   "pools_checked": 0,
   "rejects": {}
  },
@@ -538,6 +538,14 @@
   [
    "2026-11-28T17:07:22Z",
    85.226
+  ],
+  [
+   "2026-11-28T17:08:41Z",
+   79.8326
+  ],
+  [
+   "2026-11-28T17:09:22Z",
+   79.5284
   ]
  ],
  "log": [
@@ -592,9 +600,13 @@
   {
    "t": "2026-11-28T16:54:41Z",
    "msg": "ΚΛΕΙΣΙΜΟ ATTN — SL -40% — -5.44$"
+  },
+  {
+   "t": "2026-11-28T17:08:41Z",
+   "msg": "ΚΛΕΙΣΙΜΟ P=NP — SL -40% — -7.37$"
   }
  ],
- "last_run": "2026-11-28T17:07:22Z",
+ "last_run": "2026-11-28T17:09:22Z",
  "next_id": 9,
  "epoch": "2026-11-28-calls-exit",
  "mode": "calls_half",
