@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-28T15:30:19Z",
  "start_balance": 100.0,
- "balance": 92.63688364498076,
+ "balance": 92.22371382847959,
  "positions": [
   {
    "id": 1,
@@ -16,27 +16,9 @@
    "entry_ts": 1795880082,
    "peak_pct": 4.9,
    "low_pct": -13.4,
-   "value": -1.2907,
+   "value": -1.3341,
    "missing": 0,
-   "last_pct": -5.65
-  },
-  {
-   "id": 4,
-   "mint": "B6JwxRFd5Nomou9v2CELN3rjgwVxCzoAZbZqLHszpump",
-   "name": "TIMMY",
-   "channel": "SpyDefiLive",
-   "entry_market": 8.405e-05,
-   "entry": 8.7412e-05,
-   "notional": 5.0,
-   "entry_time": "2026-11-28T15:56:42Z",
-   "entry_ts": 1795881402,
-   "peak_pct": 52.9,
-   "low_pct": -6.5,
-   "value": 1.9752,
-   "missing": 0,
-   "last_pct": 8.01,
-   "halved": true,
-   "realized": 1.9903
+   "last_pct": -6.12
   }
  ],
  "closed": [
@@ -71,6 +53,22 @@
    "low_pct": -41.9,
    "reason": "SL -40%",
    "hold_min": 23.9
+  },
+  {
+   "id": 4,
+   "name": "TIMMY",
+   "mint": "B6JwxRFd5Nomou9v2CELN3rjgwVxCzoAZbZqLHszpump",
+   "channel": "SpyDefiLive",
+   "entry_time": "2026-11-28T15:56:42Z",
+   "exit_time": "2026-11-28T16:36:41Z",
+   "entry_market": 8.405e-05,
+   "exit_market": 8.353e-05,
+   "pnl": 1.5771,
+   "pnl_pct": 15.77,
+   "peak_pct": 52.9,
+   "low_pct": -6.5,
+   "reason": "stop στην είσοδο (μετά τα μισά)",
+   "hold_min": 40.0
   }
  ],
  "seen": {},
@@ -80,7 +78,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 66,
+  "scans": 68,
   "pools_checked": 0,
   "rejects": {}
  },
@@ -348,6 +346,14 @@
   [
    "2026-11-28T16:35:21Z",
    93.3214
+  ],
+  [
+   "2026-11-28T16:36:41Z",
+   90.8896
+  ],
+  [
+   "2026-11-28T16:37:20Z",
+   90.8896
   ]
  ],
  "log": [
@@ -378,9 +384,13 @@
   {
    "t": "2026-11-28T16:22:41Z",
    "msg": "ΠΩΛΗΣΗ ΜΙΣΩΝ TIMMY — μισά στο +50% — +1.99$"
+  },
+  {
+   "t": "2026-11-28T16:36:41Z",
+   "msg": "ΚΛΕΙΣΙΜΟ TIMMY — stop στην είσοδο (μετά τα μισά) — -0.41$"
   }
  ],
- "last_run": "2026-11-28T16:35:21Z",
+ "last_run": "2026-11-28T16:37:20Z",
  "next_id": 5,
  "epoch": "2026-11-28-calls-exit",
  "mode": "calls_half",
