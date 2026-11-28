@@ -1,0 +1,42 @@
+name: fetch-nq
+
+# Κατεβάζει ιστορικά κεριά 5 λεπτών του δείκτη Nasdaq-100 (Dukascopy USATECHIDXUSD) στο branch "data-nq"
+# για το backtest της προσομοίωσης prop firm.
+on:
+  workflow_dispatch:
+    inputs:
+      from:
+        default: "2018"
+
+permissions:
+  contents: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Download (ανά έτος)
+        run: |
+          mkdir -p /tmp/nq && cd /tmp/nq
+          for y in $(seq ${{ inputs.from }} $(date -u +%Y)); do
+            to="$((y+1))-01-01"; [ "$y" = "$(date -u +%Y)" ] && to="$(date -u +%F)"
+            for try in 1 2 3; do
+              npx -y dukascopy-node@1 -i usatechidxusd -from "$y-01-01" -to "$to" -t m5 -f csv -v true -dir . -fn "nq_m5_$y" && break
+              sleep 20
+            done
+          done
+          ls -la
+          gzip -9 *.csv
+      - name: Push to data-nq branch
+        run: |
+          cd /tmp/nq
+          git init -q -b data-nq
+          git config user.name "paper-bot"
+          git config user.email "paper-bot@users.noreply.github.com"
+          git add -A && git commit -q -m "nasdaq m5 $(date -u +%F)"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" data-nq:data-nq
+          ls -la
