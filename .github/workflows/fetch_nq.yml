@@ -1,12 +1,12 @@
 name: fetch-nq
 
-# Κατεβάζει ιστορικά κεριά 5 λεπτών του δείκτη Nasdaq-100 (Dukascopy USATECHIDXUSD) στο branch "data-nq"
+# Κατεβάζει ιστορικά κεριά Nasdaq-100 (HistData.com, NSXUSD 1′ → 5′) στο branch "data-nq"
 # για το backtest της προσομοίωσης prop firm.
 on:
   workflow_dispatch:
     inputs:
       from:
-        default: "2018"
+        default: "2012"
 
 permissions:
   contents: write
@@ -16,21 +16,15 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 120
     steps:
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
         with:
-          node-version: "20"
-      - name: Download (ανά έτος)
+          python-version: "3.12"
+      - name: Download
         run: |
-          mkdir -p /tmp/nq && cd /tmp/nq
-          for y in $(seq ${{ inputs.from }} $(date -u +%Y)); do
-            to="$((y+1))-01-01"; [ "$y" = "$(date -u +%Y)" ] && to="$(date -u +%F)"
-            for try in 1 2 3; do
-              npx -y dukascopy-node@1 -i usatechidxusd -from "$y-01-01" -to "$to" -t m5 -f csv -v true -dir . -fn "nq_m5_$y" && break
-              sleep 20
-            done
-          done
-          ls -la
-          gzip -9 *.csv
+          pip install -q histdata pandas
+          python research/fetch_nq.py /tmp/nq ${{ inputs.from }}
+          cd /tmp/nq && ls -la && gzip -9 *.csv
       - name: Push to data-nq branch
         run: |
           cd /tmp/nq
