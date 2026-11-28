@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 48.24701793256673,
+ "balance": 60.437376465010075,
  "positions": [
   {
    "id": 83,
@@ -26,9 +26,9 @@
    },
    "peak_pct": 21.6,
    "low_pct": -22.9,
-   "value": -2.5875,
+   "value": -2.3995,
    "missing": 0,
-   "last_pct": -19.7
+   "last_pct": -17.66
   },
   {
    "id": 88,
@@ -54,9 +54,9 @@
    },
    "peak_pct": 16.8,
    "low_pct": -14.0,
-   "value": 0.0392,
+   "value": -0.9976,
    "missing": 0,
-   "last_pct": 8.76
+   "last_pct": -2.47
   },
   {
    "id": 92,
@@ -110,9 +110,9 @@
    },
    "peak_pct": 7.0,
    "low_pct": 0.0,
-   "value": -0.4503,
+   "value": -0.4286,
    "missing": 0,
-   "last_pct": 3.46
+   "last_pct": 3.69
   }
  ],
  "closed": [
@@ -783,6 +783,26 @@
    "pnl_pct": 43.78,
    "reason": "dump: οι insiders πούλησαν 51%",
    "hold_min": 8.7
+  },
+  {
+   "id": 110,
+   "kind": "call",
+   "mint": "HkRQ6Qcadi5yuoNpZdA1Q7yVF3r7LdEmAw1aKkSxpump",
+   "name": "Marvin",
+   "channel": "SpyDefiLive",
+   "entry_time": "2026-11-28T18:54:41Z",
+   "entry_market": 0.0001201353349,
+   "flags": [],
+   "peak_pct": 140.4,
+   "low_pct": 0.0,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-11-28T18:54:41Z",
+   "exit_market": 0.0002888,
+   "pnl": 12.1904,
+   "pnl_pct": 121.9,
+   "reason": "TP +100%",
+   "hold_min": 0.0
   }
  ],
  "seen": {},
@@ -792,7 +812,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 1184,
+  "scans": 1186,
   "pools_checked": 0,
   "rejects": {}
  },
@@ -5532,6 +5552,14 @@
   [
    "2026-11-28T18:53:20Z",
    45.8353
+  ],
+  [
+   "2026-11-28T18:54:41Z",
+   57.3416
+  ],
+  [
+   "2026-11-28T18:55:20Z",
+   57.1986
   ]
  ],
  "log": [
@@ -6094,10 +6122,18 @@
   {
    "t": "2026-11-28T18:48:41Z",
    "msg": "ΑΓΟΡΑ duh [SpyDefiLive] — call @ 0.000424726 · σημάδια: λίγα πορτοφόλια μάζεψαν πριν το call"
+  },
+  {
+   "t": "2026-11-28T18:54:41Z",
+   "msg": "ΑΓΟΡΑ Marvin [SpyDefiLive] — call @ 0.000120135 · καθαρό"
+  },
+  {
+   "t": "2026-11-28T18:54:41Z",
+   "msg": "ΚΛΕΙΣΙΜΟ Marvin — TP +100% — +12.19$ (κορυφή +140%)"
   }
  ],
- "last_run": "2026-11-28T18:53:20Z",
- "next_id": 110,
+ "last_run": "2026-11-28T18:55:20Z",
+ "next_id": 111,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
  "shadow": [
@@ -6155,10 +6191,10 @@
     "Ed4VjdRQwQrcUac8NVWcaJF4pAPiSuUiFNtWj7rJdaQY": 52.22
    },
    "peak_pct": 22.0,
-   "low_pct": -13.9,
-   "value": -1.9875,
+   "low_pct": -23.7,
+   "value": -2.956,
    "missing": 0,
-   "last_pct": -13.2
+   "last_pct": -23.69
   }
  ],
  "events": [],
@@ -6271,12 +6307,13 @@
   "CQpb2WSz3GiS3geRyxukRrE1DyxxV8XBFwCaWuNwpump": 1795889801,
   "8Xdo9sshdudeALCf2ebdm4FdfAYk5xZRxQp8VH7CT9QK": 1795889801,
   "E3271Le2YAzDK5ZyHwSwhg7gsrsGBL9LoUmZH7Cipump": 1795890401,
-  "ngwxpGYdkauMcxLFrNTKp8qBgK7JV53zVvd7F2spump": 1795891721
+  "ngwxpGYdkauMcxLFrNTKp8qBgK7JV53zVvd7F2spump": 1795891721,
+  "HkRQ6Qcadi5yuoNpZdA1Q7yVF3r7LdEmAw1aKkSxpump": 1795892081
  },
- "last_dump_check": 1795892000,
+ "last_dump_check": 1795892120,
  "shield": {
-  "taken": 31,
-  "taken_pnl": -51.753,
+  "taken": 32,
+  "taken_pnl": -39.5626,
   "blocked": 72,
   "blocked_pnl": -235.587
  },
@@ -8159,22 +8196,23 @@
    "last": "2026-11-28T16:08:41Z"
   },
   "FHpcNSe6tb2n15bAdq4BkeYWGyZKFD7yLYrH92ng7wCT": {
-   "n": 6,
-   "usd": 3683.52,
+   "n": 7,
+   "usd": 4300.54,
    "mints": [
     "33nQLZqSCeGgVgndj2z6vj1yhHzsH3iQNA9gxZU9pump",
     "D3g7TDE64JvXDQkoVnswXPEv1i28kovsDYCvBs89pump",
     "9kojWFZEvFyjZr5EzCtoSYjByh1HWCg5uDTUynDfg8q3",
     "9An9c2vBiJyRD6p2rpZhuHKC42GE5yRQ342Md7wCpump",
     "8Xdo9sshdudeALCf2ebdm4FdfAYk5xZRxQp8VH7CT9QK",
-    "ngwxpGYdkauMcxLFrNTKp8qBgK7JV53zVvd7F2spump"
+    "ngwxpGYdkauMcxLFrNTKp8qBgK7JV53zVvd7F2spump",
+    "HkRQ6Qcadi5yuoNpZdA1Q7yVF3r7LdEmAw1aKkSxpump"
    ],
    "channels": [
     "SpyDefiLiveSol",
     "SpyDefiLive"
    ],
    "first": "2026-11-28T16:08:41Z",
-   "last": "2026-11-28T18:48:41Z"
+   "last": "2026-11-28T18:54:41Z"
   },
   "GqQN1Kf336pugpeieqgSUkhKhh77upny6eow7FaBoL9y": {
    "n": 1,
@@ -9178,6 +9216,54 @@
    ],
    "first": "2026-11-28T18:48:41Z",
    "last": "2026-11-28T18:48:41Z"
+  },
+  "EWoe8MJYufozAzA9iYiSS3bbXuYL2W1jV4sdmFHZT4Qq": {
+   "n": 1,
+   "usd": 1884.87,
+   "mints": [
+    "HkRQ6Qcadi5yuoNpZdA1Q7yVF3r7LdEmAw1aKkSxpump"
+   ],
+   "channels": [
+    "SpyDefiLive"
+   ],
+   "first": "2026-11-28T18:54:41Z",
+   "last": "2026-11-28T18:54:41Z"
+  },
+  "33jkETCqbKQvPer4RU2s9bDRyc2ZACDa7uNUj6Y3EPh9": {
+   "n": 1,
+   "usd": 981.08,
+   "mints": [
+    "HkRQ6Qcadi5yuoNpZdA1Q7yVF3r7LdEmAw1aKkSxpump"
+   ],
+   "channels": [
+    "SpyDefiLive"
+   ],
+   "first": "2026-11-28T18:54:41Z",
+   "last": "2026-11-28T18:54:41Z"
+  },
+  "HN5XYRCU1fQni1pGkrZBBuVTgCbL11FpJar1zcuEU9fm": {
+   "n": 1,
+   "usd": 353.94,
+   "mints": [
+    "HkRQ6Qcadi5yuoNpZdA1Q7yVF3r7LdEmAw1aKkSxpump"
+   ],
+   "channels": [
+    "SpyDefiLive"
+   ],
+   "first": "2026-11-28T18:54:41Z",
+   "last": "2026-11-28T18:54:41Z"
+  },
+  "59zbXqHomeLYvhYCbgT5mYcX2oE4Zs5GumL6Hz5Euqqv": {
+   "n": 1,
+   "usd": 349.15,
+   "mints": [
+    "HkRQ6Qcadi5yuoNpZdA1Q7yVF3r7LdEmAw1aKkSxpump"
+   ],
+   "channels": [
+    "SpyDefiLive"
+   ],
+   "first": "2026-11-28T18:54:41Z",
+   "last": "2026-11-28T18:54:41Z"
   }
  },
  "repeat_wallets": 1
