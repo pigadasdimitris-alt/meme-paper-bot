@@ -2,37 +2,8 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 53.256653977638294,
- "positions": [
-  {
-   "id": 69,
-   "kind": "call",
-   "mint": "3V8dPY9yH4TSHm11fx6Po7XJ8xPzSjcf8W9Q3QhXpump",
-   "name": "BNB",
-   "channel": "GemsmineEth",
-   "entry_market": 2.424278341e-05,
-   "entry": 2.5212494746400002e-05,
-   "notional": 10.0,
-   "entry_time": "2026-11-28T12:59:10Z",
-   "entry_ts": 1795870750,
-   "pool": "6rADvBfeKLqHZuJdWYSmSPdBVyzkAj6h7qSfbhzuiJVk",
-   "flags": [
-    "ολοκαίνουριο pool"
-   ],
-   "insiders": {
-    "ED8kPuzYHxEfaj18aS7VFaeFSwxAkH7NHwagUJzdHBSK": 513.53,
-    "GQMsUYVesXeGjcRXA3BoXSJdUwGQsUDftesHTFY3kqNe": 347.14,
-    "4FX2QGGuCBmsCenymgkjMBfy7JYoWX6TVFPtEZNRz3yC": 346.96,
-    "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51": 246.06,
-    "4uEuiWR22L91aqLSEqavk8MWUjy3Fgq5CkJj6AkEQF3s": 208.3
-   },
-   "peak_pct": 53.3,
-   "low_pct": 0.0,
-   "value": 4.1492,
-   "missing": 0,
-   "last_pct": 53.28
-  }
- ],
+ "balance": 53.221237114968346,
+ "positions": [],
  "closed": [
   {
    "id": 3,
@@ -505,6 +476,28 @@
    "pnl_pct": -96.47,
    "reason": "SL -40%",
    "hold_min": 20.0
+  },
+  {
+   "id": 69,
+   "kind": "call",
+   "mint": "3V8dPY9yH4TSHm11fx6Po7XJ8xPzSjcf8W9Q3QhXpump",
+   "name": "BNB",
+   "channel": "GemsmineEth",
+   "entry_time": "2026-11-28T12:59:10Z",
+   "entry_market": 2.424278341e-05,
+   "flags": [
+    "ολοκαίνουριο pool"
+   ],
+   "peak_pct": 53.3,
+   "low_pct": 0.0,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-11-28T13:03:44Z",
+   "exit_market": 2.617e-05,
+   "pnl": -0.0354,
+   "pnl_pct": -0.35,
+   "reason": "κλείδωμα κέρδους (κορυφή +53%)",
+   "hold_min": 4.6
   }
  ],
  "seen": {},
@@ -514,7 +507,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 834,
+  "scans": 836,
   "pools_checked": 0,
   "rejects": {}
  },
@@ -3854,6 +3847,14 @@
   [
    "2026-11-28T13:03:11Z",
    57.4059
+  ],
+  [
+   "2026-11-28T13:03:44Z",
+   53.2212
+  ],
+  [
+   "2026-11-28T13:05:10Z",
+   53.2212
   ]
  ],
  "log": [
@@ -4220,9 +4221,13 @@
   {
    "t": "2026-11-28T12:59:10Z",
    "msg": "ΑΓΟΡΑ BNB [GemsmineEth] — call @ 2.42428e-05 · σημάδια: ολοκαίνουριο pool"
+  },
+  {
+   "t": "2026-11-28T13:03:44Z",
+   "msg": "ΚΛΕΙΣΙΜΟ BNB — κλείδωμα κέρδους (κορυφή +53%) — -0.04$ (κορυφή +53%)"
   }
  ],
- "last_run": "2026-11-28T13:03:11Z",
+ "last_run": "2026-11-28T13:05:10Z",
  "next_id": 70,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -4329,8 +4334,8 @@
  },
  "last_dump_check": 1795870991,
  "shield": {
-  "taken": 22,
-  "taken_pnl": -46.7434,
+  "taken": 23,
+  "taken_pnl": -46.7788,
   "blocked": 45,
   "blocked_pnl": -126.2145
  },
