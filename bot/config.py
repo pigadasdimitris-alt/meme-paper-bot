@@ -77,7 +77,12 @@ COPY_BOT = False  # 28/11: σταμάτησε — 3 trades σε 4 μέρες, 0 
 # ---------------- ΕΡΓΑΣΤΗΡΙΟ: στρατηγικές που τρέχουν παράλληλα (paper, 100$ η καθεμία) ----------------
 # Η "momentum" είναι το κύριο paper (docs/state.json). Οι υπόλοιπες αλλάζουν μόνο όσα γράφονται εδώ.
 LAB_EPOCH = "2026-11-24-lab"
-LAB = {
+LAB = {}   # 28/11: το trench σταμάτησε (−32$ σε 24 trades)· βλ. LAB_RETIRED
+
+# 26/11: scalp & spike σταμάτησαν — στο backtest (87 meme coins, 10 μέρες, ~1.150 trades) δεν ήταν καλύτερα
+# από τυχαίες αγορές (−2,6% έως −2,8% ανά trade με 1% κόστος). Κρατιούνται εδώ μόνο για αναφορά/backtest.
+LAB_RETIRED = {
+    # 28/11: −32$ σε 24 trades (7 κερδισμένα) — τα meme coins χάνουν με κάθε τρόπο που δοκιμάσαμε.
     # 26/11: «trench» από βίντεο TikTok (@nabiltalks). ΜΟΝΟ paper — εξαιρείται ο κανόνας της 1 μέρας.
     # Coins που μόλις «αποφοίτησαν» από pump.fun → PumpSwap, με τα φίλτρα του: top-10 <30%, όγκος > market cap,
     # 100+ κάτοχοι, ενδιαφέρον (αγοραστές). Γρήγορη έξοδος +50% / −25% / 1 ώρα. Κόστη 4% ανά πλευρά (μικρά pools).
@@ -91,11 +96,6 @@ LAB = {
                "MAX_TOP10_PCT": 30.0, "MIN_HOLDERS": 100,
                "TAKE_PROFIT_PCT": 50.0, "STOP_LOSS_PCT": -25.0, "BREAKEVEN_TRIGGER_PCT": 1e9, "MAX_HOLD_MIN": 60,
                "SLIPPAGE_PER_SIDE": 0.04},
-}
-
-# 26/11: scalp & spike σταμάτησαν — στο backtest (87 meme coins, 10 μέρες, ~1.150 trades) δεν ήταν καλύτερα
-# από τυχαίες αγορές (−2,6% έως −2,8% ανά trade με 1% κόστος). Κρατιούνται εδώ μόνο για αναφορά/backtest.
-LAB_RETIRED = {
     # 26/11 βράδυ: trail & dip σταμάτησαν — στο backtest (87 coins, 10 μέρες) trail = ίδιο με τυχαίες αγορές
     # (−2,9%/trade), dip αρνητικό σε μεγαλύτερο δείγμα και καμία από 300 παραλλαγές δεν πέρασε τον τελικό έλεγχο.
     "trail": {"label": "Trailing", "TAKE_PROFIT_PCT": 1e9, "STOP_LOSS_PCT": -10.0, "TRAIL_PCT": 8.0,

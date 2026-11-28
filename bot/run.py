@@ -10,7 +10,7 @@ from pathlib import Path
 import contextlib
 import urllib.request
 
-from . import attention, calls, calls_exit, compress, orb, pump, config as C
+from . import attention, calls, compress, hlp, orb, pump, tsmom, config as C
 from . import copybot, data, engine, live, majors
 from .report import write_readme
 
@@ -235,10 +235,13 @@ _CSH = {}   # κοινά κεριά/τιμές για όλες τις παραλ
 #   compress baseline (αρνητικό 2024–2026 στο backtest) και compress_vol2_t2 (ίδια σήματα με το vol2).
 MAJORS = {"orb": ("ORB Nasdaq (QQQ)", orb.EPOCH, orb.cycle),
           "attention": ("Attention (CoinGecko trending)", attention.EPOCH, attention.cycle),
+          "tsmom": ("Τάση ανά coin", tsmom.EPOCH, tsmom.cycle),
+          "hlp": ("HLP vault", hlp.EPOCH, hlp.cycle),
           "calls": ("Telegram calls", calls.EPOCH, calls.cycle),
-          "pump": ("Pump & Dump", pump.EPOCH, pump.cycle),
-          "calls_half": ("Calls · μισά στο +50%", calls_exit.EPOCH, lambda st: calls_exit.cycle(st, "calls_half")),
-          "calls_tp50": ("Calls · στόχος +50%", calls_exit.EPOCH, lambda st: calls_exit.cycle(st, "calls_tp50"))}
+          "pump": ("Pump & Dump", pump.EPOCH, pump.cycle)}
+# 28/11 βράδυ: τα meme bots σταμάτησαν να «μετράνε» — calls και pump τρέχουν κρυφά μόνο για δεδομένα
+# (στατιστικά καναλιών, ασπίδα, πορτοφόλια insiders)· calls_half/calls_tp50 και trench σταμάτησαν τελείως.
+HIDDEN = {"calls", "pump"}
 for _k, _lbl in (("compress_vol2", "Compression · όγκος 2×"), ("compress_calm_t2", "Compression · ήρεμη αγορά + trail 2")):
     MAJORS[_k] = (_lbl, "2026-11-27-" + _k,
                   (lambda P: (lambda st: compress.cycle(st, P=P, shared=_CSH)))(compress.VARIANTS[_k]))
@@ -263,7 +266,7 @@ def save_lab(lab, state, cst, mj=None):
     rows = ([lab_row("paper", "Momentum", state)] if getattr(C, "MOMENTUM_ON", True) else []) + \
            [lab_row(n, C.LAB[n]["label"], st) for n, st in lab.items()] + sep + \
            ([lab_row("copy", "Copy πορτοφολιών", cst)] if getattr(C, "COPY_BOT", False) else []) + \
-           [lab_row(k, MAJORS[k][0], st) for k, st in (mj or {}).items()]
+           [lab_row(k, MAJORS[k][0], st) for k, st in (mj or {}).items() if k not in HIDDEN]
     rows.sort(key=lambda r: r["equity"], reverse=True)
     LAB_SUMMARY.write_text(json.dumps({"updated": engine.iso(engine.now_utc()), "since": "2026-11-24",
                                        "seconds": {k: round(v, 1) for k, v in TIMES.items()}, "rows": rows}, ensure_ascii=False, indent=1))

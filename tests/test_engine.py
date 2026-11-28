@@ -468,7 +468,7 @@ def test_volume_spike_filter():
 def test_trench_filters():
     from bot import run
     now = engine.now_utc()
-    with run.overrides(C.LAB["trench"]):
+    with run.overrides(C.LAB_RETIRED["trench"]):
         young = (now - timedelta(minutes=40)).isoformat()
         ok = pool(now, created_at=young, liquidity=20_000, fdv=200_000, vol_h24=300_000, buyers_m5=30,
                   pc_m5=3, pc_h1=50, buys_m5=60, sells_m5=30, buys_h1=200, sells_h1=150)
@@ -489,7 +489,7 @@ def test_trench_pools_watchlist(monkeypatch):
     monkeypatch.setattr(data, "fresh_migrations", lambda **k: [mk("A", 10), mk("OLD", 500)])
     monkeypatch.setattr(data, "fetch_pools", lambda addrs: [mk(a, 60) for a in addrs])
     st = {}
-    with run.overrides(C.LAB["trench"]):
+    with run.overrides(C.LAB_RETIRED["trench"]):
         got = run.trench_pools(st, now)
         assert [p["pool"] for p in got] == ["A", "OLD"] and set(st["twatch"]) == {"A"}
         monkeypatch.setattr(data, "fresh_migrations", lambda **k: [])
@@ -511,7 +511,7 @@ def test_trench_runner_waits_for_old_bot(monkeypatch, tmp_path):
 
 
 def test_main_bot_skips_separate_strategies():
-    assert C.LAB["trench"].get("SEPARATE")
+    assert C.LAB_RETIRED["trench"].get("SEPARATE")
 
 
 # ---------------- ORB Nasdaq ----------------
@@ -829,3 +829,43 @@ def test_calls_exit_variants_and_wallets():
         pump.record_wallets(st, {"W1": 50.0, "W2": 10.0}, f"mint{i}", "c", t)
     pump.record_wallets(st, {"W1": 50.0}, "mint0", "c", t)               # ίδιο mint δεν μετράει ξανά
     assert st["wallets"]["W1"]["n"] == 3 and st["repeat_wallets"] == 2
+
+
+def test_tsmom_rebalance_and_funding():
+    from datetime import datetime, timezone, timedelta
+    from bot import majors, tsmom
+    t = datetime(2026, 11, 29, 0, 10, tzinfo=timezone.utc)
+    up = [100 * (1.01 ** i) * (1 + 0.02 * ((-1) ** i)) for i in range(150)]
+    down = list(reversed(up))
+    daily = lambda c, now_s: [(i, x) for i, x in enumerate(up if c in ("BTC", "ETH") else down)]
+    ctx = lambda: {c: ((up if c in ("BTC", "ETH") else down)[-1], 0.00001) for c in tsmom.COINS}
+    st = majors.new_state(t, tsmom.EPOCH, "tsmom")
+    tsmom.cycle(st, t, daily_fn=daily, ctx_fn=ctx)
+    assert {p["coin"] for p in st["positions"]} == {"BTC", "ETH"}
+    assert 0 < sum(p["value"] for p in st["positions"]) <= 100 * 2 / 11 + 1e-6
+    eq0 = majors.equity(st)
+    tsmom.cycle(st, t + timedelta(hours=3), daily_fn=daily, ctx_fn=ctx)      # ίδια μέρα: όχι νέο rebalance, μόνο funding
+    assert len(st["closed"]) == 0 and majors.equity(st) < eq0
+    # η τάση του BTC σπάει την επόμενη μέρα → πουλάει
+    daily2 = lambda c, now_s: [(i, x) for i, x in enumerate(down if c != "ETH" else up)]
+    tsmom.cycle(st, t + timedelta(days=1), daily_fn=daily2, ctx_fn=ctx)
+    assert {p["coin"] for p in st["positions"]} == {"ETH"} and st["closed"][-1]["reason"] == "τέλος τάσης"
+
+
+def test_hlp_tracks_vault_return():
+    from datetime import timedelta
+    from bot import hlp, majors
+    t = engine.now_utc()
+    st = majors.new_state(t, hlp.EPOCH, "hlp")
+    v = {"x": (1000.0, 100000.0, 0.15)}
+    hlp.cycle(st, t, vault_fn=lambda: v["x"])
+    assert st["balance"] == 100
+    v["x"] = (1100.0, 100100.0, 0.15)                    # +100$ σε vault 100.000$ → +0,1%
+    hlp.cycle(st, t + timedelta(hours=1), vault_fn=lambda: v["x"])
+    assert abs(st["balance"] - 100.1) < 1e-9
+
+
+def test_hidden_and_retired_strategies_not_in_lab_rows():
+    from bot import run
+    assert "trench" not in C.LAB and run.HIDDEN == {"calls", "pump"}
+    assert "calls_half" not in run.MAJORS and "tsmom" in run.MAJORS and "hlp" in run.MAJORS

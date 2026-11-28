@@ -35,6 +35,10 @@ def main():
     run_minutes = float(os.environ.get("RUN_MINUTES", "55"))
     commit_seconds = float(os.environ.get("COMMIT_SECONDS", "120"))
     deadline = time.time() + run_minutes * 60
+    if NAME not in C.LAB:            # αποσύρθηκε: δεν τρέχει και δεν ξεκινά νέο γύρο
+        open(".trench_skipped", "w").write("retired")
+        print("trench: αποσυρμένο")
+        return
     st = run.load_lab(engine.now_utc())[NAME]
     # Μετάβαση: όσο το κοινό bot (παλιός κώδικας) γράφει ακόμα το trench.json, δεν ξεκινάμε — αλλιώς δύο
     # προγράμματα θα έγραφαν το ίδιο αρχείο. Το cron ξαναδοκιμάζει κάθε 30'.
