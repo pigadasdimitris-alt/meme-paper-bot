@@ -26,9 +26,9 @@
    },
    "peak_pct": 21.2,
    "low_pct": -12.2,
-   "value": 0.4974,
+   "value": 0.2522,
    "missing": 0,
-   "last_pct": 13.72
+   "last_pct": 11.07
   },
   {
    "id": 84,
@@ -54,9 +54,9 @@
    },
    "peak_pct": 8.9,
    "low_pct": -6.9,
-   "value": -0.5734,
+   "value": -1.0248,
    "missing": 0,
-   "last_pct": 2.12
+   "last_pct": -2.77
   },
   {
    "id": 88,
@@ -82,9 +82,9 @@
    },
    "peak_pct": 5.3,
    "low_pct": -7.1,
-   "value": -0.9262,
+   "value": -0.8114,
    "missing": 0,
-   "last_pct": -1.7
+   "last_pct": -0.46
   }
  ],
  "closed": [
@@ -676,7 +676,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 1004,
+  "scans": 1006,
   "pools_checked": 0,
   "rejects": {}
  },
@@ -4696,6 +4696,14 @@
   [
    "2026-11-28T15:53:20Z",
    57.7212
+  ],
+  [
+   "2026-11-28T15:54:40Z",
+   56.9458
+  ],
+  [
+   "2026-11-28T15:55:20Z",
+   57.1394
   ]
  ],
  "log": [
@@ -5158,10 +5166,14 @@
   {
    "t": "2026-11-28T15:34:41Z",
    "msg": "ΑΓΟΡΑ DEXDATA [SpyDefiLiveSol] — call @ 0.000297357 · σημάδια: λίγα πορτοφόλια μάζεψαν πριν το call"
+  },
+  {
+   "t": "2026-11-28T15:54:40Z",
+   "msg": "ΑΣΠΙΔΑ: δεν αγόρασα SANTA [SpyDefiLive] — οι πρώτοι αγοραστές πουλάνε ήδη, ρηχό pool, ολοκαίνουριο pool"
   }
  ],
- "last_run": "2026-11-28T15:53:20Z",
- "next_id": 89,
+ "last_run": "2026-11-28T15:55:20Z",
+ "next_id": 90,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
  "shadow": [
@@ -5188,11 +5200,11 @@
     "6cpZ4cD94ffrxJ89v88ZgYZRV6ddKRWrUS15ivDWCCTb": 250.42,
     "5N2QJhbb6itmFjJkd6Kdh6K9Vbi7i2YmaypYXSjBVpQk": 242.67
    },
-   "peak_pct": 68.2,
+   "peak_pct": 72.8,
    "low_pct": -1.9,
-   "value": 5.5306,
+   "value": 5.9316,
    "missing": 0,
-   "last_pct": 68.25
+   "last_pct": 72.59
   }
  ],
  "events": [],
@@ -5284,14 +5296,15 @@
   "HHF3AJ8oriKDhPESdx2yZZkyLz9F5VoQDu6ghDXsthfQ": 1795879559,
   "H7GA3US42AcyidEWsRHDbxkHpJQ76cSpBmKHowcNpump": 1795879559,
   "H621M23WUzZAEz9PpkTt3NTLTF87FjxDXK3SoDYjqn4A": 1795879800,
-  "63jDWWFwp25ChLvsofbVRMprRbhiXuWoWVxrwFfypump": 1795880081
+  "63jDWWFwp25ChLvsofbVRMprRbhiXuWoWVxrwFfypump": 1795880081,
+  "santCwrMkr8b8Zaqy41bKpYkX5CSfXSAK8ACz42r32f": 1795881280
  },
- "last_dump_check": 1795881200,
+ "last_dump_check": 1795881320,
  "shield": {
   "taken": 27,
   "taken_pnl": -41.2766,
-  "blocked": 57,
-  "blocked_pnl": -171.9207
+  "blocked": 58,
+  "blocked_pnl": -176.8374
  },
  "shadow_closed": [
   {
@@ -6626,6 +6639,30 @@
    "pnl_pct": -3.18,
    "reason": "κλείδωμα κέρδους (κορυφή +82%)",
    "hold_min": 69.0
+  },
+  {
+   "id": 89,
+   "kind": "call",
+   "mint": "santCwrMkr8b8Zaqy41bKpYkX5CSfXSAK8ACz42r32f",
+   "name": "SANTA",
+   "channel": "SpyDefiLive",
+   "entry_time": "2026-11-28T15:54:40Z",
+   "entry_market": 5.837264417e-06,
+   "flags": [
+    "οι πρώτοι αγοραστές πουλάνε ήδη",
+    "ρηχό pool",
+    "ολοκαίνουριο pool"
+   ],
+   "peak_pct": 10.1,
+   "low_pct": 0.0,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-11-28T15:54:40Z",
+   "exit_market": 3.2145e-06,
+   "pnl": -4.9167,
+   "pnl_pct": -49.17,
+   "reason": "rug (έφυγε η ρευστότητα)",
+   "hold_min": 0.0
   }
  ],
  "wallets": {
@@ -6688,6 +6725,66 @@
    ],
    "first": "2026-11-28T15:34:41Z",
    "last": "2026-11-28T15:34:41Z"
+  },
+  "Rp1WEz3JJXLYVQuSrFnBjSd4175mQNVYryZk8f1qUVL": {
+   "n": 1,
+   "usd": 161.16,
+   "mints": [
+    "santCwrMkr8b8Zaqy41bKpYkX5CSfXSAK8ACz42r32f"
+   ],
+   "channels": [
+    "SpyDefiLive"
+   ],
+   "first": "2026-11-28T15:54:40Z",
+   "last": "2026-11-28T15:54:40Z"
+  },
+  "33iCUzTXDkGT7tsYe8Eb4ptGdbaqRfRgf7z4DBWQjSYh": {
+   "n": 1,
+   "usd": 160.64,
+   "mints": [
+    "santCwrMkr8b8Zaqy41bKpYkX5CSfXSAK8ACz42r32f"
+   ],
+   "channels": [
+    "SpyDefiLive"
+   ],
+   "first": "2026-11-28T15:54:40Z",
+   "last": "2026-11-28T15:54:40Z"
+  },
+  "nnnFV4D5oHRRNjntDpyjrCp27ytxiEDWZGMySEFrKti": {
+   "n": 1,
+   "usd": 141.58,
+   "mints": [
+    "santCwrMkr8b8Zaqy41bKpYkX5CSfXSAK8ACz42r32f"
+   ],
+   "channels": [
+    "SpyDefiLive"
+   ],
+   "first": "2026-11-28T15:54:40Z",
+   "last": "2026-11-28T15:54:40Z"
+  },
+  "6HvkDzkwVkbi2fRUbYEqrGPjXMqkh8z2bYTiERtXxHsc": {
+   "n": 1,
+   "usd": 132.06,
+   "mints": [
+    "santCwrMkr8b8Zaqy41bKpYkX5CSfXSAK8ACz42r32f"
+   ],
+   "channels": [
+    "SpyDefiLive"
+   ],
+   "first": "2026-11-28T15:54:40Z",
+   "last": "2026-11-28T15:54:40Z"
+  },
+  "6hNZF3sZXLur9AqwFjfxjWRkPRb9aEDJ37LAVRhdBqbW": {
+   "n": 1,
+   "usd": 124.51,
+   "mints": [
+    "santCwrMkr8b8Zaqy41bKpYkX5CSfXSAK8ACz42r32f"
+   ],
+   "channels": [
+    "SpyDefiLive"
+   ],
+   "first": "2026-11-28T15:54:40Z",
+   "last": "2026-11-28T15:54:40Z"
   }
  },
  "repeat_wallets": 0
