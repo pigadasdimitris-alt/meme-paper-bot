@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-28T15:30:19Z",
  "start_balance": 100.0,
- "balance": 39.76962433924739,
+ "balance": 29.951535815242394,
  "positions": [
   {
    "id": 1,
@@ -16,9 +16,9 @@
    "entry_ts": 1795880082,
    "peak_pct": 16.8,
    "low_pct": -14.1,
-   "value": -1.5328,
+   "value": -1.7097,
    "missing": 0,
-   "last_pct": -8.27
+   "last_pct": -10.19
   },
   {
    "id": 5,
@@ -64,9 +64,9 @@
    "entry_ts": 1795886683,
    "peak_pct": 9.1,
    "low_pct": -24.2,
-   "value": -1.1966,
+   "value": -1.3018,
    "missing": 0,
-   "last_pct": -4.63
+   "last_pct": -5.77
   },
   {
    "id": 17,
@@ -80,9 +80,9 @@
    "entry_ts": 1795889562,
    "peak_pct": 43.8,
    "low_pct": 0.0,
-   "value": 0.1343,
+   "value": 0.2436,
    "missing": 0,
-   "last_pct": 9.79
+   "last_pct": 10.97
   },
   {
    "id": 20,
@@ -96,9 +96,9 @@
    "entry_ts": 1795891723,
    "peak_pct": 2.5,
    "low_pct": -4.4,
-   "value": -0.7205,
+   "value": -0.753,
    "missing": 0,
-   "last_pct": 0.53
+   "last_pct": 0.18
   },
   {
    "id": 21,
@@ -112,25 +112,9 @@
    "entry_ts": 1795892084,
    "peak_pct": 10.4,
    "low_pct": -6.8,
-   "value": -0.4122,
+   "value": -0.6906,
    "missing": 0,
-   "last_pct": 3.87
-  },
-  {
-   "id": 24,
-   "mint": "GsL7U8YEcFJE2NrQ5mAALjuUm3giPk71WraLAuBCpump",
-   "name": "nelson",
-   "channel": "SpyDefiLive",
-   "entry_market": 6.896e-05,
-   "entry": 7.171840000000001e-05,
-   "notional": 10.0,
-   "entry_time": "2026-11-28T19:16:42Z",
-   "entry_ts": 1795893402,
-   "peak_pct": 0.0,
-   "low_pct": -20.4,
-   "value": -2.413,
-   "missing": 0,
-   "last_pct": -17.81
+   "last_pct": 0.85
   },
   {
    "id": 25,
@@ -405,6 +389,22 @@
    "low_pct": -22.9,
    "reason": "TP +50%",
    "hold_min": 34.7
+  },
+  {
+   "id": 24,
+   "name": "nelson",
+   "mint": "GsL7U8YEcFJE2NrQ5mAALjuUm3giPk71WraLAuBCpump",
+   "channel": "SpyDefiLive",
+   "entry_time": "2026-11-28T19:16:42Z",
+   "exit_time": "2026-11-28T19:40:46Z",
+   "entry_market": 6.896e-05,
+   "exit_market": 1.359e-06,
+   "pnl": -9.8181,
+   "pnl_pct": -98.18,
+   "peak_pct": 0.0,
+   "low_pct": -98.0,
+   "reason": "SL -40%",
+   "hold_min": 24.1
   }
  ],
  "seen": {},
@@ -414,7 +414,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 250,
+  "scans": 252,
   "pools_checked": 0,
   "rejects": {}
  },
@@ -1418,6 +1418,14 @@
   [
    "2026-11-28T19:39:24Z",
    31.752
+  ],
+  [
+   "2026-11-28T19:40:46Z",
+   23.7379
+  ],
+  [
+   "2026-11-28T19:41:24Z",
+   23.8632
   ]
  ],
  "log": [
@@ -1584,9 +1592,13 @@
   {
    "t": "2026-11-28T19:33:22Z",
    "msg": "ΚΛΕΙΣΙΜΟ nelson — TP +50% — +4.09$"
+  },
+  {
+   "t": "2026-11-28T19:40:46Z",
+   "msg": "ΚΛΕΙΣΙΜΟ nelson — SL -40% — -9.82$"
   }
  ],
- "last_run": "2026-11-28T19:39:24Z",
+ "last_run": "2026-11-28T19:41:24Z",
  "next_id": 26,
  "epoch": "2026-11-28-calls-exit",
  "mode": "calls_tp50",
