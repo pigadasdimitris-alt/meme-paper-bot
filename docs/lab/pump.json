@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 28.70632667084248,
+ "balance": 37.70739585496361,
  "positions": [
   {
    "id": 173,
@@ -48,9 +48,9 @@
    },
    "peak_pct": 1.4,
    "low_pct": -17.0,
-   "value": -1.4218,
+   "value": -1.6171,
    "missing": 0,
-   "last_pct": -7.07
+   "last_pct": -9.19
   },
   {
    "id": 188,
@@ -100,37 +100,9 @@
    },
    "peak_pct": 5.1,
    "low_pct": -13.2,
-   "value": -1.0348,
+   "value": -1.059,
    "missing": 0,
-   "last_pct": -2.88
-  },
-  {
-   "id": 191,
-   "kind": "call",
-   "mint": "EB8AoYDjq8FeAYGWWxeoeBCH4R4vq3ZHE2TY2BEQpump",
-   "name": "Joe",
-   "channel": "GemsmineEth",
-   "entry_market": 3.521583207e-05,
-   "entry": 3.66244653528e-05,
-   "notional": 10.0,
-   "entry_time": "2026-11-29T12:48:34Z",
-   "entry_ts": 1795956514,
-   "pool": "FPGU3mPhE243mRB9Q7t45oUh94V8vhAGyxasqnroYKN",
-   "flags": [
-    "ολοκαίνουριο pool"
-   ],
-   "insiders": {
-    "G68LZq6gRBBTHemDyAMognqwvvRQ3ogYDHiGtaeBRrco": 209.14,
-    "6PtXCtFmzoq4aas2K3t6eFHXUAtpEZ9xHCbf5McYeSGJ": 181.94,
-    "CMDERtGhxmMXh4oFQX9o8fNks9v1LtMeRhqnX45obWUU": 181.1,
-    "8xbxxfxd96hwD94S1T7ay6Fn8YQGi1qWMBcB8WW1aeZy": 179.91,
-    "46LwU1Z8E6MxjhrtK9LvN1WytsM29qNvKWDXLu8DvFzC": 179.29
-   },
-   "peak_pct": 71.5,
-   "low_pct": -8.0,
-   "value": 5.3576,
-   "missing": 0,
-   "last_pct": 66.37
+   "last_pct": -3.14
   }
  ],
  "closed": [
@@ -1421,6 +1393,28 @@
    "pnl_pct": 10.87,
    "reason": "dump: οι insiders πούλησαν 64%",
    "hold_min": 66.0
+  },
+  {
+   "id": 191,
+   "kind": "call",
+   "mint": "EB8AoYDjq8FeAYGWWxeoeBCH4R4vq3ZHE2TY2BEQpump",
+   "name": "Joe",
+   "channel": "GemsmineEth",
+   "entry_time": "2026-11-29T12:48:34Z",
+   "entry_market": 3.521583207e-05,
+   "flags": [
+    "ολοκαίνουριο pool"
+   ],
+   "peak_pct": 105.8,
+   "low_pct": -8.0,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-11-29T13:04:46Z",
+   "exit_market": 7.249e-05,
+   "pnl": 9.0011,
+   "pnl_pct": 90.01,
+   "reason": "TP +100%",
+   "hold_min": 16.2
   }
  ],
  "seen": {},
@@ -1430,7 +1424,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 2272,
+  "scans": 2274,
   "pools_checked": 0,
   "rejects": {}
  },
@@ -10522,6 +10516,14 @@
   [
    "2026-11-29T13:03:18Z",
    29.934
+  ],
+  [
+   "2026-11-29T13:04:46Z",
+   33.3649
+  ],
+  [
+   "2026-11-29T13:05:18Z",
+   33.358
   ]
  ],
  "log": [
@@ -11528,13 +11530,51 @@
   {
    "t": "2026-11-29T12:48:34Z",
    "msg": "ΑΓΟΡΑ Joe [GemsmineEth] — call @ 3.52158e-05 · σημάδια: ολοκαίνουριο pool"
+  },
+  {
+   "t": "2026-11-29T13:04:46Z",
+   "msg": "ΑΣΠΙΔΑ: δεν αγόρασα Taurus [SpyDefiLive] — φούσκωσε ήδη πριν το call, ολοκαίνουριο pool"
+  },
+  {
+   "t": "2026-11-29T13:04:46Z",
+   "msg": "ΚΛΕΙΣΙΜΟ Joe — TP +100% — +9.00$ (κορυφή +106%)"
   }
  ],
- "last_run": "2026-11-29T13:03:18Z",
- "next_id": 192,
+ "last_run": "2026-11-29T13:05:18Z",
+ "next_id": 193,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
- "shadow": [],
+ "shadow": [
+  {
+   "id": 192,
+   "kind": "call",
+   "mint": "CkH6e3fUVPyhkPeG1FQb3VSDrvD9g9U54Vo8xzHMpump",
+   "name": "Taurus",
+   "channel": "SpyDefiLive",
+   "entry_market": 9.227114094e-05,
+   "entry": 9.59619865776e-05,
+   "notional": 10.0,
+   "entry_time": "2026-11-29T13:04:46Z",
+   "entry_ts": 1795957486,
+   "pool": "HcvUkUKPTDbieVCjVUbupUFWWhY6tu7BL8SAkjA9jLUJ",
+   "flags": [
+    "φούσκωσε ήδη πριν το call",
+    "ολοκαίνουριο pool"
+   ],
+   "insiders": {
+    "2qfHqpsjgRFfFEn1vbSqwvQAGSCHhXSYrX3njUY9Xk8D": 131.87,
+    "8pgxRNA6gcmdp1hiRXQMr5ZcgSJMMSHx9iFg6VVYZFkk": 74.51,
+    "6mXPP3mcKwVFg2U5C3JPVxb7aLjRdnG7e31tV6xzbZ9T": 65.42,
+    "2mw83tN9bDZk2RgcupeGyFtAcbVdqj4addNMwTYPqA8Q": 65.19,
+    "D7fnSTsLw8aTSmdBNwq9xWySoi3JeGNA1HmGq6UuJoCZ": 64.74
+   },
+   "peak_pct": 0.0,
+   "low_pct": -10.8,
+   "value": -1.7667,
+   "missing": 0,
+   "last_pct": -10.81
+  }
+ ],
  "events": [],
  "seen_mints": {
   "B2HU7PEkoKmhkMhfZa5tFN3YJdwLeLq6Fg85saoo111": 1795938576,
@@ -11725,12 +11765,13 @@
   "zShePAovhZXZ2pkYCgVBeHaVUDMvpsx5SL2watjzero": 1795954710,
   "FNbW2igj9iRAFoSHUNKk8kXgUP7FbiVBEPfn2qQApump": 1795955910,
   "8J69rbLTzWWgUJziFY8jeu5tDwEPBwUz4pKBMr5rpump": 1795956150,
-  "EB8AoYDjq8FeAYGWWxeoeBCH4R4vq3ZHE2TY2BEQpump": 1795956514
+  "EB8AoYDjq8FeAYGWWxeoeBCH4R4vq3ZHE2TY2BEQpump": 1795956514,
+  "CkH6e3fUVPyhkPeG1FQb3VSDrvD9g9U54Vo8xzHMpump": 1795957486
  },
- "last_dump_check": 1795957398,
+ "last_dump_check": 1795957518,
  "shield": {
-  "taken": 60,
-  "taken_pnl": -71.2935,
+  "taken": 61,
+  "taken_pnl": -62.2924,
   "blocked": 126,
   "blocked_pnl": -428.8484
  },
@@ -19551,6 +19592,66 @@
    ],
    "first": "2026-11-29T12:48:34Z",
    "last": "2026-11-29T12:48:34Z"
+  },
+  "2qfHqpsjgRFfFEn1vbSqwvQAGSCHhXSYrX3njUY9Xk8D": {
+   "n": 1,
+   "usd": 131.87,
+   "mints": [
+    "CkH6e3fUVPyhkPeG1FQb3VSDrvD9g9U54Vo8xzHMpump"
+   ],
+   "channels": [
+    "SpyDefiLive"
+   ],
+   "first": "2026-11-29T13:04:46Z",
+   "last": "2026-11-29T13:04:46Z"
+  },
+  "8pgxRNA6gcmdp1hiRXQMr5ZcgSJMMSHx9iFg6VVYZFkk": {
+   "n": 1,
+   "usd": 74.51,
+   "mints": [
+    "CkH6e3fUVPyhkPeG1FQb3VSDrvD9g9U54Vo8xzHMpump"
+   ],
+   "channels": [
+    "SpyDefiLive"
+   ],
+   "first": "2026-11-29T13:04:46Z",
+   "last": "2026-11-29T13:04:46Z"
+  },
+  "6mXPP3mcKwVFg2U5C3JPVxb7aLjRdnG7e31tV6xzbZ9T": {
+   "n": 1,
+   "usd": 65.42,
+   "mints": [
+    "CkH6e3fUVPyhkPeG1FQb3VSDrvD9g9U54Vo8xzHMpump"
+   ],
+   "channels": [
+    "SpyDefiLive"
+   ],
+   "first": "2026-11-29T13:04:46Z",
+   "last": "2026-11-29T13:04:46Z"
+  },
+  "2mw83tN9bDZk2RgcupeGyFtAcbVdqj4addNMwTYPqA8Q": {
+   "n": 1,
+   "usd": 65.19,
+   "mints": [
+    "CkH6e3fUVPyhkPeG1FQb3VSDrvD9g9U54Vo8xzHMpump"
+   ],
+   "channels": [
+    "SpyDefiLive"
+   ],
+   "first": "2026-11-29T13:04:46Z",
+   "last": "2026-11-29T13:04:46Z"
+  },
+  "D7fnSTsLw8aTSmdBNwq9xWySoi3JeGNA1HmGq6UuJoCZ": {
+   "n": 1,
+   "usd": 64.74,
+   "mints": [
+    "CkH6e3fUVPyhkPeG1FQb3VSDrvD9g9U54Vo8xzHMpump"
+   ],
+   "channels": [
+    "SpyDefiLive"
+   ],
+   "first": "2026-11-29T13:04:46Z",
+   "last": "2026-11-29T13:04:46Z"
   }
  },
  "repeat_wallets": 8
