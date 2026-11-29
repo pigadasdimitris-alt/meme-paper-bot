@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": -142.28006544961377,
+ "balance": -148.37046254093764,
  "positions": [
   {
    "id": 110,
@@ -38,9 +38,9 @@
    "entry_liq": 33540,
    "peak_pct": 34.9,
    "low_pct": -15.1,
-   "value": 1.2956,
+   "value": 1.3535,
    "missing": 0,
-   "last_pct": 22.37
+   "last_pct": 23.0
   },
   {
    "id": 121,
@@ -57,9 +57,9 @@
    "entry_liq": 80972,
    "peak_pct": 28.2,
    "low_pct": -9.1,
-   "value": -1.3556,
+   "value": -1.3318,
    "missing": 0,
-   "last_pct": -6.35
+   "last_pct": -6.09
   },
   {
    "id": 124,
@@ -76,9 +76,9 @@
    "entry_liq": 100067,
    "peak_pct": 8.6,
    "low_pct": -17.3,
-   "value": -0.4559,
+   "value": -0.449,
    "missing": 0,
-   "last_pct": 3.39
+   "last_pct": 3.47
   },
   {
    "id": 127,
@@ -114,9 +114,9 @@
    "entry_liq": 289286,
    "peak_pct": 0.0,
    "low_pct": -16.9,
-   "value": -1.8361,
+   "value": -1.8639,
    "missing": 0,
-   "last_pct": -11.56
+   "last_pct": -11.86
   },
   {
    "id": 134,
@@ -133,9 +133,9 @@
    "entry_liq": 32607,
    "peak_pct": 0.9,
    "low_pct": -4.5,
-   "value": -1.183,
+   "value": -0.9808,
    "missing": 0,
-   "last_pct": -4.48
+   "last_pct": -2.29
   },
   {
    "id": 135,
@@ -151,29 +151,10 @@
    "delay_min": 2.0,
    "entry_liq": 13448,
    "peak_pct": 6.8,
-   "low_pct": -28.7,
-   "value": -3.1707,
+   "low_pct": -33.1,
+   "value": -3.8219,
    "missing": 0,
-   "last_pct": -26.02
-  },
-  {
-   "id": 136,
-   "mint": "DCk3qbcPP6oJ9DfGWJzGkraZb66YEg8ZfaFenRZQpump",
-   "name": "SHADOWFAX",
-   "channel": "SpyDefiLive",
-   "msg": 45631,
-   "entry_market": 3.237e-05,
-   "entry": 3.3664799999999997e-05,
-   "notional": 10.0,
-   "entry_time": "2026-11-29T13:56:43Z",
-   "entry_ts": 1795960603,
-   "delay_min": 0.7,
-   "entry_liq": 11948,
-   "peak_pct": 54.9,
-   "low_pct": 0.0,
-   "value": 0.2089,
-   "missing": 0,
-   "last_pct": 10.6
+   "last_pct": -33.07
   },
   {
    "id": 137,
@@ -189,9 +170,10 @@
    "delay_min": 1.8,
    "entry_liq": 12363,
    "peak_pct": 0.0,
-   "low_pct": 0.0,
-   "value": 0.0,
-   "missing": 2
+   "low_pct": -11.1,
+   "value": -1.7926,
+   "missing": 0,
+   "last_pct": -11.09
   }
  ],
  "closed": [
@@ -2480,6 +2462,24 @@
    "peak_pct": 31.8,
    "low_pct": -50.6,
    "reason": "SL -40%"
+  },
+  {
+   "id": 136,
+   "name": "SHADOWFAX",
+   "mint": "DCk3qbcPP6oJ9DfGWJzGkraZb66YEg8ZfaFenRZQpump",
+   "channel": "SpyDefiLive",
+   "msg": 45631,
+   "entry_time": "2026-11-29T13:56:43Z",
+   "exit_time": "2026-11-29T14:01:46Z",
+   "delay_min": 0.7,
+   "entry_market": 3.237e-05,
+   "exit_market": 1.371e-05,
+   "hold_min": 5.1,
+   "pnl": -6.0904,
+   "pnl_pct": -60.9,
+   "peak_pct": 54.9,
+   "low_pct": -57.6,
+   "reason": "κλείδωμα κέρδους (κορυφή +55%)"
   }
  ],
  "seen": {},
@@ -2489,7 +2489,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 2330,
+  "scans": 2332,
   "pools_checked": 0,
   "rejects": {}
  },
@@ -11813,6 +11813,14 @@
   [
    "2026-11-29T14:00:47Z",
    -152.5324
+  ],
+  [
+   "2026-11-29T14:01:46Z",
+   -158.2339
+  ],
+  [
+   "2026-11-29T14:02:46Z",
+   -161.0125
   ]
  ],
  "log": [
@@ -12979,9 +12987,13 @@
   {
    "t": "2026-11-29T13:58:46Z",
    "msg": "ΑΓΟΡΑ CIRG — call από SpyDefiLive (πριν 2′) @ 3.563e-05, ρευστ. 12,363$"
+  },
+  {
+   "t": "2026-11-29T14:01:46Z",
+   "msg": "ΚΛΕΙΣΙΜΟ SHADOWFAX [SpyDefiLive] — κλείδωμα κέρδους (κορυφή +55%) — -6.09$ (κορυφή +55%)"
   }
  ],
- "last_run": "2026-11-29T14:00:47Z",
+ "last_run": "2026-11-29T14:02:46Z",
  "next_id": 138,
  "epoch": "2026-11-28-calls",
  "mode": "calls",
@@ -13014,8 +13026,8 @@
    "last_id": 45632,
    "posts": 356,
    "calls": 292,
-   "pnl": -262.3578,
-   "trades": 108,
+   "pnl": -268.4482,
+   "trades": 109,
    "wins": 25,
    "dupes": 68
   },
