@@ -1,0 +1,334 @@
+{
+ "updated": "2026-11-29T17:02:02Z",
+ "now": {
+  "topic": "Καταγραφή όσων έχουν δοκιμαστεί",
+  "detail": "Η πρώτη νυχτερινή έρευνα ξεκινά απόψε στις 21:13."
+ },
+ "next": "Νέες ιδέες με out-of-sample έλεγχο, χωρίς επανάληψη όσων απέτυχαν.",
+ "criteria": "ΥΠΟΣΧΟΜΕΝΗ: out-of-sample PF ≥ 1,2, ≥ 50 trades, θετική στα περισσότερα έτη, σταθερή σε γειτονικές ρυθμίσεις.",
+ "ideas": [
+  {
+   "id": "compress_vol2",
+   "date": null,
+   "name": "Compression · όγκος 2×",
+   "verdict": "ΥΠΟΣΧΟΜΕΝΗ",
+   "source": "Bollinger squeeze (J. Bollinger) · research/compress_lab.py",
+   "file": "docs/compress_lab_extra.json",
+   "oos": {
+    "period": "walk-forward 2022–2026",
+    "pf": 1.71,
+    "trades": 343,
+    "max_dd_pct": -26.0,
+    "cagr_pct": 35.1
+   },
+   "note": "Θετική 3/5 έτη. Μπήκε ως paper agent.",
+   "agent": "compress_vol2"
+  },
+  {
+   "id": "compress_calm_t2",
+   "date": null,
+   "name": "Compression · ήρεμη αγορά + trail 2",
+   "verdict": "ΥΠΟΣΧΟΜΕΝΗ",
+   "source": "Bollinger squeeze · research/compress_lab_extra.py",
+   "file": "docs/compress_lab_extra.json",
+   "oos": {
+    "period": "walk-forward 2022–2026",
+    "pf": 1.58,
+    "trades": 302,
+    "max_dd_pct": -22.0,
+    "cagr_pct": 22.8
+   },
+   "note": "Θετική 4/5 έτη. Μπήκε ως paper agent.",
+   "agent": "compress_calm_t2"
+  },
+  {
+   "id": "compress_vol2_calm",
+   "date": null,
+   "name": "Compression · όγκος 2× + ήρεμη αγορά",
+   "verdict": "ΟΡΙΑΚΗ",
+   "source": "research/compress_lab_extra.py",
+   "file": "docs/compress_lab_extra.json",
+   "oos": {
+    "period": "walk-forward 2022–2026",
+    "pf": 2.1,
+    "trades": 231,
+    "max_dd_pct": -15.8,
+    "cagr_pct": 38.4
+   },
+   "note": "Καλά νούμερα αλλά θετική μόνο 3/5 έτη και συνδυάζει δύο φίλτρα (κίνδυνος overfitting)."
+  },
+  {
+   "id": "compress_base",
+   "date": null,
+   "name": "Compression baseline",
+   "verdict": "ΑΠΕΤΥΧΕ",
+   "source": "Bollinger squeeze · research/quant_bt.py",
+   "file": "docs/compress_lab.json",
+   "oos": {
+    "period": "walk-forward 2022–2026",
+    "pf": 1.3,
+    "trades": 442,
+    "max_dd_pct": -49.6,
+    "cagr_pct": 15.1
+   },
+   "note": "Θετική μόνο 2/5 έτη, με διπλά κόστη PF 1.12. 2022: +124% · 2023: +56% · 2024: -21% · 2025: -6% · 2026: -29%"
+  },
+  {
+   "id": "compress_weak",
+   "date": null,
+   "name": "Compression · φίλτρα που δεν βοήθησαν",
+   "verdict": "ΑΠΕΤΥΧΕ",
+   "source": "research/compress_lab.py",
+   "file": "docs/compress_lab.json",
+   "oos": {
+    "period": "walk-forward 2022–2026",
+    "pf": null,
+    "trades": null,
+    "max_dd_pct": null,
+    "cagr_pct": null
+   },
+   "note": "PF κάτω από 1,2: B_breadth 1.09, B_all 1.14, C_partial2R 1.16, C_time12 1.17"
+  },
+  {
+   "id": "failed_breakout",
+   "date": "2026-11-26",
+   "name": "Ψεύτικο σπάσιμο (failed breakout)",
+   "verdict": "ΑΠΕΤΥΧΕ",
+   "source": "research/quant_bt.py",
+   "file": "docs/quant_bt.json",
+   "oos": {
+    "period": "walk-forward 2022–2026",
+    "pf": 0.61,
+    "trades": 13898,
+    "max_dd_pct": -100.0,
+    "cagr_pct": null
+   },
+   "note": "Δεν περνά: θετικό μετά από κόστη, ≥0 με διπλά κόστη, profit factor ≥ 1,2, Sharpe ≥ 0,8"
+  },
+  {
+   "id": "funding_oi",
+   "date": "2026-11-26",
+   "name": "Funding + open interest",
+   "verdict": "ΑΠΕΤΥΧΕ",
+   "source": "research/quant_bt.py",
+   "file": "docs/quant_bt.json",
+   "oos": {
+    "period": "walk-forward 2022–2026",
+    "pf": 1.07,
+    "trades": 626,
+    "max_dd_pct": -42.3,
+    "cagr_pct": null
+   },
+   "note": "Δεν περνά: ≥0 με διπλά κόστη, profit factor ≥ 1,2, Sharpe ≥ 0,8"
+  },
+  {
+   "id": "tsmom_long",
+   "date": null,
+   "name": "Τάση ανά coin (μόνο long)",
+   "verdict": "ΟΡΙΑΚΗ",
+   "source": "Moskowitz, Ooi & Pedersen 2012 (time-series momentum) · research/alt_bt.py",
+   "file": "docs/alt_bt.json",
+   "oos": {
+    "period": "2021–2026 (με κόστη)",
+    "pf": null,
+    "trades": null,
+    "max_dd_pct": -26.9,
+    "cagr_pct": 6.6
+   },
+   "note": "Μικρή αλλά θετική απόδοση, μικρότερη πτώση από το BTC. Μπήκε ως paper agent «Τάση». 2021: +12% · 2022: -14% · 2023: +21% · 2024: +30% · 2025: -3% · 2026: -3%",
+   "agent": "tsmom"
+  },
+  {
+   "id": "tsmom_ls",
+   "date": null,
+   "name": "Τάση long/short",
+   "verdict": "ΑΠΕΤΥΧΕ",
+   "source": "research/alt_bt.py",
+   "file": "docs/alt_bt.json",
+   "oos": {
+    "period": "2021–2026 (με κόστη)",
+    "pf": null,
+    "trades": null,
+    "max_dd_pct": -35.5,
+    "cagr_pct": 2.5
+   },
+   "note": "Σχεδόν μηδέν μετά τα κόστη. 2021: -7% · 2022: +17% · 2023: -13% · 2024: +4% · 2025: -3% · 2026: +20%"
+  },
+  {
+   "id": "xs_mom",
+   "date": null,
+   "name": "Εβδομαδιαίο momentum (ανάμεσα σε coins)",
+   "verdict": "ΑΠΕΤΥΧΕ",
+   "source": "Liu, Tsyvinski & Wu 2022 (crypto momentum) · research/alt_bt.py",
+   "file": "docs/alt_bt.json",
+   "oos": {
+    "period": "2021–2026 (με κόστη)",
+    "pf": null,
+    "trades": null,
+    "max_dd_pct": -60.4,
+    "cagr_pct": -12.0
+   },
+   "note": "Αρνητικό τα περισσότερα έτη. 2021: -38% · 2022: +30% · 2023: +26% · 2024: -20% · 2025: -11% · 2026: -35%"
+  },
+  {
+   "id": "xs_rev",
+   "date": null,
+   "name": "Εβδομαδιαίο reversal",
+   "verdict": "ΑΠΕΤΥΧΕ",
+   "source": "research/alt_bt.py",
+   "file": "docs/alt_bt.json",
+   "oos": {
+    "period": "2021–2026 (με κόστη)",
+    "pf": null,
+    "trades": null,
+    "max_dd_pct": -90.6,
+    "cagr_pct": -27.7
+   },
+   "note": "Αρνητικό σχεδόν κάθε έτος. 2021: -34% · 2022: -48% · 2023: -44% · 2024: -18% · 2025: -19% · 2026: +14%"
+  },
+  {
+   "id": "btc_us_hours",
+   "date": null,
+   "name": "BTC μόνο τις ώρες ΗΠΑ",
+   "verdict": "ΑΠΕΤΥΧΕ",
+   "source": "research/alt_bt.py",
+   "file": "docs/alt_bt.json",
+   "oos": {
+    "period": "2021–2026 (με κόστη)",
+    "pf": null,
+    "trades": null,
+    "max_dd_pct": -95.4,
+    "cagr_pct": -37.7
+   },
+   "note": "Αρνητικό ακόμα και χωρίς κόστη (−7,9%/χρόνο). 2021: -37% · 2022: -59% · 2023: -19% · 2024: -23% · 2025: -47% · 2026: -29%"
+  },
+  {
+   "id": "crash_dip",
+   "date": null,
+   "name": "Αγορά μετά από απότομη πτώση (crash-dip)",
+   "verdict": "ΑΠΕΤΥΧΕ",
+   "source": "research/edge_bt.py",
+   "file": "docs/edge_bt.json",
+   "oos": {
+    "period": "walk-forward 2022–2026",
+    "pf": null,
+    "trades": 570,
+    "max_dd_pct": -72.8,
+    "cagr_pct": -14.7
+   },
+   "note": "Μέσο +0.49%/trade, 55.3% κερδ. Τυχαίες είσοδοι: CAGR -0.9%."
+  },
+  {
+   "id": "funding_extreme",
+   "date": null,
+   "name": "Ακραίο funding (αντίθετη θέση)",
+   "verdict": "ΑΠΕΤΥΧΕ",
+   "source": "research/edge_bt.py",
+   "file": "docs/edge_bt.json",
+   "oos": {
+    "period": "walk-forward 2022–2026",
+    "pf": null,
+    "trades": 211,
+    "max_dd_pct": -38.0,
+    "cagr_pct": -7.9
+   },
+   "note": "Μέσο -0.38%/trade, 54.5% κερδ. Τυχαίες είσοδοι: CAGR 3.7%."
+  },
+  {
+   "id": "overnight_qqq",
+   "date": null,
+   "name": "Overnight QQQ (κράτημα μόνο τη νύχτα)",
+   "verdict": "ΑΠΕΤΥΧΕ",
+   "source": "Cooper, Cliff & Gulen 2008 (overnight effect) · research/edge_bt.py",
+   "file": "docs/edge_bt.json",
+   "oos": {
+    "period": "2011-01 → 2026-11",
+    "pf": null,
+    "trades": 4000,
+    "max_dd_pct": -36.0,
+    "cagr_pct": 1.0
+   },
+   "note": "Χωρίς κόστη 11.7%/χρόνο, με 2bp μόλις 1.0%. Απλό κράτημα QQQ: 18.0%."
+  },
+  {
+   "id": "crt",
+   "date": null,
+   "name": "CRT (Candle Range Theory)",
+   "verdict": "ΑΠΕΤΥΧΕ",
+   "source": "Βίντεο @NitroTrades · research/crt_bt.py",
+   "file": "docs/crt_bt.json",
+   "oos": {
+    "period": "QQQ 60′ και crypto 1h",
+    "pf": null,
+    "trades": 96046,
+    "max_dd_pct": null,
+    "cagr_pct": null
+   },
+   "note": "QQQ: 687 trades, 16.6% κερδ., -9.37 bp/trade. Crypto: 95359 trades, -43.82 bp/trade (αρνητικό και χωρίς κόστη)."
+  },
+  {
+   "id": "prop_orb",
+   "date": null,
+   "name": "Prop firm challenge με ORB",
+   "verdict": "ΑΠΕΤΥΧΕ",
+   "source": "Zarattini & Aziz (ORB) · research/prop_bt.py",
+   "file": "docs/prop_bt.json",
+   "oos": {
+    "period": "2012-01-03 → 2026-11-13",
+    "pf": null,
+    "trades": null,
+    "max_dd_pct": null,
+    "cagr_pct": null
+   },
+   "note": "Περνά 9.9% των challenges (τυχαία κατεύθυνση 4.2%). Κόστος ~1012$ σε τέλη ανά επιτυχία. ORB μέσο 0.036R/μέρα."
+  },
+  {
+   "id": "funding_carry",
+   "date": "2026-11-26",
+   "name": "Funding carry (BTC/ETH/SOL)",
+   "verdict": "ΑΠΕΤΥΧΕ",
+   "source": "research/funding_bt.py",
+   "file": "docs/funding_bt.json",
+   "oos": {
+    "period": "173 ημέρες",
+    "pf": null,
+    "trades": null,
+    "max_dd_pct": null,
+    "cagr_pct": 3.25
+   },
+   "note": "Σταθερό αλλά μόνο 3.25%/χρόνο· δεν αξίζει το ρίσκο πλατφόρμας. Έμεινε ως πήχης."
+  },
+  {
+   "id": "meme_bots",
+   "date": "2026-11-25",
+   "name": "Meme bots (scalp, spike, trail, dip)",
+   "verdict": "ΑΠΕΤΥΧΕ",
+   "source": "research/backtest.py",
+   "file": "docs/backtest.json",
+   "oos": {
+    "period": "10 ημέρες, 87 pools",
+    "pf": null,
+    "trades": 1593,
+    "max_dd_pct": null,
+    "cagr_pct": null
+   },
+   "note": "Μέσο ανά trade με 1% κόστος: scalp -2.8%, spike -2.6%, trail -2.9%, dip -0.4%. Όχι καλύτερα από τυχαίες αγορές."
+  },
+  {
+   "id": "meme_dip_grid",
+   "date": null,
+   "name": "Meme dip (πλέγμα 300 ρυθμίσεων)",
+   "verdict": "ΑΠΕΤΥΧΕ",
+   "source": "research/grid_dip.py",
+   "file": "docs/grid_dip.json",
+   "oos": {
+    "period": "holdout 3 ημερών",
+    "pf": null,
+    "trades": 23,
+    "max_dd_pct": null,
+    "cagr_pct": null
+   },
+   "note": "Η καλύτερη ρύθμιση: εκπαίδευση +2.0%/trade, holdout -2.6%/trade. Τυπικό overfitting."
+  }
+ ]
+}

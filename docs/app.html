@@ -128,6 +128,29 @@
   .glow{animation:glow 1.8s ease-in-out infinite}@keyframes glow{50%{opacity:.45}}
   .zz{font:800 4px var(--px);fill:#a898d6;animation:zz 2.4s ease-in-out infinite}
   @keyframes zz{0%{opacity:0;transform:translate(0,0)}40%{opacity:1}100%{opacity:0;transform:translate(2px,-3px)}}
+.rdesk{grid-column:1/-1;display:grid;grid-template-columns:minmax(80px,26%) 1fr;gap:10px;align-items:center;cursor:pointer;
+    margin-top:4px;padding:10px;border-radius:14px;border:1px solid #6a4bc4;background:linear-gradient(160deg,rgba(199,155,255,.16),rgba(16,8,33,.55))}
+  .rdesk:active{transform:scale(.99)}
+  .rdesk .sprite{max-width:96px}
+  .rdesk .plate{color:var(--c);text-align:center}
+  .rnow{font:600 12px/1.35 var(--px);color:#e9dcff;padding:7px 9px;border-radius:8px;background:#0b0617;border:1px solid #43307f;margin-bottom:6px}
+  .rnow b{display:block;font:800 9px/1 var(--px);letter-spacing:1px;color:var(--sub);text-transform:uppercase;margin-bottom:4px}
+  .ridea{display:flex;align-items:center;gap:6px;font:600 11px/1.3 var(--px);padding:3px 0;min-width:0}
+  .ridea span.n{flex:1;min-width:0;line-height:1.2}
+  .vd{flex:none;font:800 9px/1 var(--px);letter-spacing:.5px;padding:3px 5px;border-radius:4px}
+  .vd.ok{background:rgba(62,240,138,.14);color:var(--g)}.vd.mid{background:rgba(255,210,63,.14);color:var(--y)}.vd.bad{background:rgba(255,77,109,.14);color:var(--r)}
+  .rmore{font:700 10px/1 var(--px);color:var(--c);margin-top:5px;letter-spacing:.5px}
+  .icard{padding:11px 12px}.icard+.icard{border-top:1px solid rgba(61,43,112,.7)}
+  .icard .hd{display:flex;align-items:flex-start;gap:8px}.icard .hd .t{flex:1;white-space:normal}
+  .icard .src{font-size:12px;color:var(--sub);margin-top:3px}
+  .icard .nums{display:grid;grid-template-columns:repeat(3,1fr);gap:5px;margin-top:7px}
+  .icard .nums div{background:#140b2a;border:1px solid var(--line);border-radius:7px;padding:5px 6px;min-width:0}
+  .icard .nums b{display:block;font:800 13px/1.2 var(--px);white-space:nowrap}
+  .icard .nums span{font:600 8.5px/1 var(--px);color:var(--sub);letter-spacing:.5px;text-transform:uppercase}
+  .icard .nt{font-size:13px;line-height:1.45;color:#ddd0f7;margin-top:6px}
+  .filt{display:flex;gap:6px;margin:10px 0 8px;flex-wrap:wrap}
+  .filt button{font:700 10px/1 var(--px);letter-spacing:.5px;padding:7px 9px;border-radius:7px;border:1px solid var(--line);background:var(--bg2);color:var(--sub);cursor:pointer}
+  .filt button.on{color:var(--text);border-color:var(--c);background:#2c1a55}
   @media (max-width:360px){ .plate{font-size:9px} .plate i{font-size:9px} .bubble{font-size:10px;padding:4px 5px}
     .nm{font-size:10px;letter-spacing:1px} .scr .v{font-size:16px} .say{font-size:11px} .chip{padding:5px 6px} }
   @media (min-width:560px){ .grid{gap:14px 10px} }
@@ -207,6 +230,8 @@ const INFO={
     desc:"BTC, ETH, SOL: μισό αγορά, μισό short, άρα η τιμή δεν τον επηρεάζει. Εισπράττει το ωριαίο funding. Backtest 6 μηνών ~3,3%/χρόνο, κάθε μήνας θετικός. Ο πήχης για όλους."},
   trend:{job:"Ακολουθεί την τάση",file:"lab/trend.json",nick:"Trend",col:"#4d9bff",hair:"#c9a227",skin:"#e0ac69",
     desc:"BTC, ETH, SOL: κρατάει μόνο όταν ο μέσος 50 ωρών είναι πάνω από τον μέσο 200 ωρών. Αλλιώς μετρητά."},
+  research:{job:"Ψάχνει νέες στρατηγικές",nick:"Ερευνητής",col:"#9b6bff",hair:"#e8e8f0",skin:"#e0ac69",
+    desc:"Δεν κάνει trades. Κάθε βράδυ διαβάζει εργασίες και quant blogs, δοκιμάζει 2–3 ιδέες με backtest (in-sample / out-of-sample, κόστη, έλεγχο παραμέτρων) και δίνει ετυμηγορία."},
   copy:{job:"Αντιγράφει πορτοφόλια",file:"copy.json",nick:"Copy",col:"#a898d6",hair:"#333",skin:"#f1c27d",desc:"Αντιγραφή πορτοφολιών (σταματημένο)."},
 };
 const info=k=>INFO[k]||{file:`lab/${k}.json`,nick:k,col:"#a898d6",hair:"#333",skin:"#f1c27d",desc:""};
@@ -225,7 +250,7 @@ const MAP=[
 "..cccccccccccc..",
 ".cccccccccccccc.",
 ".cccccccccccccc."];
-function sprite(k,{mood=0,busy=false,boss=false,lid="#3e2e6e"}={}){
+function sprite(k,{mood=0,busy=false,boss=false,lid="#3e2e6e",glasses=false}={}){
   const I=info(k), P={h:boss?"#c9c9d6":I.hair,s:boss?"#f1c27d":I.skin,c:boss?"#22264a":I.col,e:"#10121f"};
   let r="";
   MAP.forEach((row,y)=>[...row].forEach((ch,x)=>{
@@ -236,6 +261,7 @@ function sprite(k,{mood=0,busy=false,boss=false,lid="#3e2e6e"}={}){
   r+= mood>0?`<rect x="7" y="7" width="1" height="1" fill="${M}"/><rect x="8" y="8" width="3" height="1" fill="${M}"/><rect x="11" y="7" width="1" height="1" fill="${M}"/>`
      : mood<0?`<rect x="8" y="7" width="3" height="1" fill="${M}"/><rect x="7" y="8" width="1" height="1" fill="${M}"/><rect x="11" y="8" width="1" height="1" fill="${M}"/>`
      :`<rect x="8" y="8" width="3" height="1" fill="${M}"/>`;
+  if(glasses) r+=`<rect x="5" y="4.6" width="3" height="2" fill="none" stroke="#c79bff" stroke-width=".5"/><rect x="12" y="4.6" width="3" height="2" fill="none" stroke="#c79bff" stroke-width=".5"/><rect x="8" y="5.2" width="4" height=".5" fill="#c79bff"/>`;
   if(mood<0) r+=`<rect x="15" y="3" width="1" height="2" fill="#7fd3ff"/>`;
   if(boss) r+=`<rect x="5" y="5" width="3" height="1.4" fill="#05060c"/><rect x="12" y="5" width="3" height="1.4" fill="#05060c"/><rect x="8" y="5" width="4" height="0.6" fill="#05060c"/>
     <rect x="8" y="10" width="4" height="1" fill="#e8ecff"/><rect x="9" y="10" width="2" height="4" fill="#ff4d6d"/>`;
@@ -263,7 +289,7 @@ function ago(iso){ if(!iso) return "—"; const m=Math.round((Date.now()-new Dat
 const hm=iso=>new Date(iso).toLocaleTimeString("el-GR",{hour:"2-digit",minute:"2-digit"});
 const when=iso=>{const d=new Date(iso);return d.toLocaleDateString("el-GR",{day:"numeric",month:"numeric"})+" "+hm(iso);};
 
-let ROWS=[], ST={}, SAY=[], sayI=0, sayTimer=null;
+let ROWS=[], ST={}, RES=null, SAY=[], sayI=0, sayTimer=null;
 
 async function load(){
   const lab=await fetchFile("lab.json");
@@ -274,6 +300,7 @@ async function load(){
     r.open=(st.positions||[]).length; }catch(e){} }));
   rows.sort((a,b)=>b.equity-a.equity);
   ROWS=rows;
+  try{ RES=await fetchFile("research.json"); }catch(e){}
   const age=(Date.now()-new Date(lab.updated))/60000;
   $("led").className="led"+(age>30?" bad":age>12?" warn":"");
   $("ago").textContent=(age>30?"ΣΤΑΜΑΤΗΜΕΝΟ":"ONLINE")+" · ενημέρωση "+ago(lab.updated)+" · "+rows.length+" στρατηγικές";
@@ -283,6 +310,43 @@ async function load(){
       $("live").style.display=on?"":"none"; } }catch(e){}
 }
 
+const VD=v=>v==="ΥΠΟΣΧΟΜΕΝΗ"?"ok":v==="ΟΡΙΑΚΗ"?"mid":"bad";
+const num=(v,d=2)=>v==null?"—":String((+v).toFixed(d)).replace(".",",").replace("-","−");
+function researchDesk(){
+  if(!RES) return "";
+  const ideas=(RES.ideas||[]).slice(0,3), nw=RES.now||{};
+  const fresh=RES.updated&&(Date.now()-new Date(RES.updated))/3600e3<30;
+  return `<div class="rdesk" id="rdesk"><div>${sprite("research",{busy:true,glasses:true,mood:0,lid:"#9b6bff"})}
+      <div class="plate">Ερευνητής<i class="job">Δεν κάνει trades</i><i>${esc(ago(RES.updated))}</i></div></div>
+    <div style="min-width:0"><div class="rnow"><b>Ερευνά τώρα</b>${esc(nw.topic||"—")}</div>
+      ${ideas.map(i=>`<div class="ridea"><span class="vd ${VD(i.verdict)}">${esc(i.verdict)}</span><span class="n">${esc(i.name)}</span><span style="color:var(--sub);flex:none">PF ${num(i.oos&&i.oos.pf)}</span></div>`).join("")}
+      <div class="rmore">ΟΛΕΣ ΟΙ ΙΔΕΕΣ (${(RES.ideas||[]).length}) ›</div></div></div>`;
+}
+function ideaCard(i){ const o=i.oos||{};
+  return `<div class="icard"><div class="hd"><div class="t">${esc(i.name)}</div><span class="vd ${VD(i.verdict)}">${esc(i.verdict)}</span></div>
+    <div class="src">${esc(i.source||"")}${i.date?` · ${esc(i.date)}`:""}</div>
+    <div class="nums"><div><b>${num(o.pf)}</b><span>OOS PF</span></div><div><b>${o.trades==null?"—":Number(o.trades).toLocaleString("el-GR")}</b><span>Trades</span></div>
+      <div><b class="${o.max_dd_pct<0?"r":""}">${o.max_dd_pct==null?"—":num(o.max_dd_pct,1)+"%"}</b><span>Max DD</span></div></div>
+    <div class="src">${esc(o.period||"")}${o.cagr_pct!=null?` · ${num(o.cagr_pct,1)}%/χρόνο`:""}${i.agent?" · ενεργός paper agent":""}</div>
+    ${i.note?`<div class="nt">${esc(i.note)}</div>`:""}</div>`; }
+function openResearch(f="all"){
+  if(!RES) return; const I=info("research"), all=RES.ideas||[], nw=RES.now||{};
+  const list=f==="all"?all:all.filter(i=>VD(i.verdict)===f);
+  const cnt=v=>all.filter(i=>VD(i.verdict)===v).length;
+  $("pane").innerHTML=`<div class="grab"></div>
+    <div class="ph">${sprite("research",{busy:true,glasses:true,lid:"#9b6bff"})}
+      <div style="min-width:0"><h2 style="color:${I.col}">Ερευνητής</h2><div class="s">ενημέρωση ${esc(ago(RES.updated))}</div></div>
+      <button class="close" id="x" aria-label="Κλείσιμο"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+    <div class="desc" style="margin-top:10px">${esc(I.desc)}</div>
+    <div class="sec">Ερευνά τώρα</div><div class="desc"><b>${esc(nw.topic||"—")}</b>${nw.detail?`<br>${esc(nw.detail)}`:""}</div>
+    ${RES.next?`<div class="sec">Επόμενο</div><div class="desc">${esc(RES.next)}</div>`:""}
+    ${RES.criteria?`<div class="s" style="white-space:normal;margin-top:8px">${esc(RES.criteria)}</div>`:""}
+    <div class="sec">Όλες οι ιδέες</div>
+    <div class="filt">${[["all",`ΟΛΕΣ ${all.length}`],["ok",`ΥΠΟΣΧ. ${cnt("ok")}`],["mid",`ΟΡΙΑΚΕΣ ${cnt("mid")}`],["bad",`ΑΠΕΤΥΧΑΝ ${cnt("bad")}`]].map(([k,l])=>`<button data-f="${k}" class="${k===f?"on":""}">${l}</button>`).join("")}</div>
+    <div class="card">${list.length?list.map(ideaCard).join(""):`<div class="empty">Καμία ιδέα εδώ</div>`}</div>`;
+  $("sheet").classList.add("on"); $("x").onclick=closeDetail;
+  $("pane").querySelectorAll(".filt button").forEach(b=>b.onclick=()=>openResearch(b.dataset.f));
+}
 function drawScene(){
   const tot=ROWS.reduce((s,r)=>s+r.equity,0), start=ROWS.reduce((s,r)=>s+r.start,0)||1;
   const open=ROWS.reduce((s,r)=>s+(r.open||0),0), trades=ROWS.reduce((s,r)=>s+(r.trades||0),0);
@@ -301,8 +365,9 @@ function drawScene(){
       <div class="screens"><div class="scr"><div class="k">Ανοιχτές</div><div class="v">${open}</div></div>
         <div class="scr"><div class="k">Trades</div><div class="v">${trades}</div></div><div class="say" id="say"></div></div></div></div>`;
   const ds=ROWS.map(desk);
-  $("grid").innerHTML=ds.slice(0,3).join("")+boss+ds.slice(3).join("");
+  $("grid").innerHTML=ds.slice(0,3).join("")+boss+ds.slice(3).join("")+researchDesk();
   document.querySelectorAll(".desk").forEach(el=>el.onclick=()=>openDetail(el.dataset.k));
+  if($("rdesk")) $("rdesk").onclick=()=>openResearch();
   const best=ROWS[0], worst=ROWS[ROWS.length-1];
   SAY=[];
   if(best) SAY.push(`Boss, πρώτη θέση: ${info(best.key).nick} με ${sgnUsd(best.equity-best.start)}.`);
@@ -310,6 +375,7 @@ function drawScene(){
   SAY.push(open?`Boss, ${open} θέσεις ανοιχτές τώρα.`:"Boss, καμία ανοιχτή θέση. Τα bots περιμένουν σήματα.");
   const reg=(ST.compress||{}).btc_regime; if(reg) SAY.push(`Boss, η αγορά του BTC είναι ${reg}: η Compression ψάχνει μόνο ${reg==="ανοδικό"?"long":"short"}.`);
   const ev=allEvents()[0]; if(ev) SAY.push(`Boss, νέο από ${ev.who}: ${ev.txt}`);
+  if(RES&&RES.now&&RES.now.topic) SAY.push(`Boss, ο Ερευνητής δουλεύει: ${RES.now.topic}.`);
   SAY.push("Boss, ετυμηγορία την Τρίτη 1/12: όποια δεν ξεπερνά το funding, φεύγει.");
   speak();
   requestAnimationFrame(drawFlow);
