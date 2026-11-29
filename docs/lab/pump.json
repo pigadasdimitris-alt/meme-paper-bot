@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 39.67138489076414,
+ "balance": 38.88075426680018,
  "positions": [
   {
    "id": 137,
@@ -79,34 +79,6 @@
    "value": -0.7735,
    "missing": 0,
    "last_pct": -0.05
-  },
-  {
-   "id": 161,
-   "kind": "call",
-   "mint": "C3bLavQqGbbkg3nQrdLNdur1hXL2KMJmHh7W4WThpump",
-   "name": "USDC",
-   "channel": "SpyDefiLiveSol",
-   "entry_market": 3.682537291e-05,
-   "entry": 3.82983878264e-05,
-   "notional": 10.0,
-   "entry_time": "2026-11-29T05:04:36Z",
-   "entry_ts": 1795928676,
-   "pool": "Huyn7wmLY6Lht5432GjBvTYbh7pzFo6kXeaZdxVv1tKv",
-   "flags": [
-    "ολοκαίνουριο pool"
-   ],
-   "insiders": {
-    "FHpcNSe6tb2n15bAdq4BkeYWGyZKFD7yLYrH92ng7wCT": 613.1,
-    "3GPcskvFMnGX8DfJQ9fykCJgyKPHkbgKM1VcaKAaMhyp": 319.81,
-    "H7ukrD3WrnAWsHxfvUL2BCwrsanZKrEkTRGp5KdxZybZ": 279.24,
-    "HnuBGZT93wykw9zU6cLHsHkTahJodnnfvRsLsPBQqUYu": 196.28,
-    "G72okKuFNDZfqhiaYzoXkdHoN8L1NUqApLY4Ggj8HKdv": 128.47
-   },
-   "peak_pct": 93.3,
-   "low_pct": -39.9,
-   "value": 4.6212,
-   "missing": 0,
-   "last_pct": 58.4
   }
  ],
  "closed": [
@@ -1203,6 +1175,28 @@
    "pnl_pct": 56.46,
    "reason": "dump: οι insiders πούλησαν 50%",
    "hold_min": 19.1
+  },
+  {
+   "id": 161,
+   "kind": "call",
+   "mint": "C3bLavQqGbbkg3nQrdLNdur1hXL2KMJmHh7W4WThpump",
+   "name": "USDC",
+   "channel": "SpyDefiLiveSol",
+   "entry_time": "2026-11-29T05:04:36Z",
+   "entry_market": 3.682537291e-05,
+   "flags": [
+    "ολοκαίνουριο pool"
+   ],
+   "peak_pct": 93.3,
+   "low_pct": -39.9,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-11-29T05:19:36Z",
+   "exit_market": 3.674e-05,
+   "pnl": -0.7906,
+   "pnl_pct": -7.91,
+   "reason": "κλείδωμα κέρδους (κορυφή +93%)",
+   "hold_min": 15.0
   }
  ],
  "seen": {},
@@ -1212,7 +1206,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 1806,
+  "scans": 1808,
   "pools_checked": 0,
   "rejects": {}
  },
@@ -8440,6 +8434,14 @@
   [
    "2026-11-29T05:17:36Z",
    45.2889
+  ],
+  [
+   "2026-11-29T05:18:20Z",
+   46.0935
+  ],
+  [
+   "2026-11-29T05:19:36Z",
+   39.8771
   ]
  ],
  "log": [
@@ -9294,9 +9296,13 @@
   {
    "t": "2026-11-29T05:15:36Z",
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα GAMBALL [SpyDefiLiveSol] — φούσκωσε ήδη πριν το call, οι πρώτοι αγοραστές πουλάνε ήδη, ρηχό pool, ολοκαίνουριο pool"
+  },
+  {
+   "t": "2026-11-29T05:19:36Z",
+   "msg": "ΚΛΕΙΣΙΜΟ USDC — κλείδωμα κέρδους (κορυφή +93%) — -0.79$ (κορυφή +93%)"
   }
  ],
- "last_run": "2026-11-29T05:17:36Z",
+ "last_run": "2026-11-29T05:19:36Z",
  "next_id": 163,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -9466,10 +9472,10 @@
   "C3bLavQqGbbkg3nQrdLNdur1hXL2KMJmHh7W4WThpump": 1795928676,
   "5BPxmmL6Xiqv7UxrB5zPrMra7x3v2D6KMFXMmMgBBZ3e": 1795929336
  },
- "last_dump_check": 1795929456,
+ "last_dump_check": 1795929576,
  "shield": {
-  "taken": 51,
-  "taken_pnl": -60.3284,
+  "taken": 52,
+  "taken_pnl": -61.119,
   "blocked": 107,
   "blocked_pnl": -341.9783
  },
