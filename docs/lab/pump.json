@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 42.2637555859127,
+ "balance": 36.850104141330725,
  "positions": [
   {
    "id": 155,
@@ -1191,6 +1191,28 @@
    "pnl_pct": 33.83,
    "reason": "χρόνος",
    "hold_min": 360.8
+  },
+  {
+   "id": 169,
+   "kind": "call",
+   "mint": "Ega2JWfYufUtmhPCDa3KZySBmGfH2kUPxg3UTk8Epump",
+   "name": "SHITMAS",
+   "channel": "reapergamble",
+   "entry_time": "2026-11-29T07:06:36Z",
+   "entry_market": 7.328102163e-06,
+   "flags": [
+    "ρηχό pool"
+   ],
+   "peak_pct": 0.0,
+   "low_pct": -0.6,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-11-29T07:06:36Z",
+   "exit_market": 3.641e-06,
+   "pnl": -5.4137,
+   "pnl_pct": -54.14,
+   "reason": "rug (έφυγε η ρευστότητα)",
+   "hold_min": 0.0
   }
  ],
  "seen": {},
@@ -1200,7 +1222,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 1914,
+  "scans": 1916,
   "pools_checked": 0,
   "rejects": {}
  },
@@ -8860,6 +8882,14 @@
   [
    "2026-11-29T07:05:20Z",
    40.1365
+  ],
+  [
+   "2026-11-29T07:06:36Z",
+   34.7228
+  ],
+  [
+   "2026-11-29T07:07:20Z",
+   34.7228
   ]
  ],
  "log": [
@@ -9746,10 +9776,18 @@
   {
    "t": "2026-11-29T07:02:36Z",
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα mattfurie [SpyDefiLiveSol] — φούσκωσε ήδη πριν το call, οι πρώτοι αγοραστές πουλάνε ήδη, ρηχό pool, ολοκαίνουριο pool"
+  },
+  {
+   "t": "2026-11-29T07:06:36Z",
+   "msg": "ΑΓΟΡΑ SHITMAS [reapergamble] — call @ 7.3281e-06 · σημάδια: ρηχό pool"
+  },
+  {
+   "t": "2026-11-29T07:06:36Z",
+   "msg": "ΚΛΕΙΣΙΜΟ SHITMAS — rug (έφυγε η ρευστότητα) — -5.41$ (κορυφή +0%)"
   }
  ],
- "last_run": "2026-11-29T07:05:20Z",
- "next_id": 169,
+ "last_run": "2026-11-29T07:07:20Z",
+ "next_id": 170,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
  "shadow": [
@@ -9952,12 +9990,13 @@
   "2ayCGiqEh3AbzwZqJRZn1GTdrYhNhNumFqEQisDzpump": 1795931436,
   "xmraCcXf1qpZgkwaQn5myc7Q6SZ7He7sXQhXUBYNXMR": 1795932156,
   "34j6vEuFRaPsmnHXKk7eDchQgtpadHjKvYfHppurpump": 1795933115,
-  "3vrptVwbArCjFmX7vhvs4XM7U2zVmTjYnkBKfMhepump": 1795935756
+  "3vrptVwbArCjFmX7vhvs4XM7U2zVmTjYnkBKfMhepump": 1795935756,
+  "Ega2JWfYufUtmhPCDa3KZySBmGfH2kUPxg3UTk8Epump": 1795935996
  },
- "last_dump_check": 1795935801,
+ "last_dump_check": 1795935996,
  "shield": {
-  "taken": 53,
-  "taken_pnl": -57.736,
+  "taken": 54,
+  "taken_pnl": -63.1497,
   "blocked": 112,
   "blocked_pnl": -370.5351
  },
@@ -16167,17 +16206,19 @@
    "last": "2026-11-29T05:15:36Z"
   },
   "ssssswdk4RR8HqkE3uwUWzDbd6mXFTTPjcXBKNzQ57E": {
-   "n": 2,
-   "usd": 365.45,
+   "n": 3,
+   "usd": 387.27,
    "mints": [
     "5BPxmmL6Xiqv7UxrB5zPrMra7x3v2D6KMFXMmMgBBZ3e",
-    "3vrptVwbArCjFmX7vhvs4XM7U2zVmTjYnkBKfMhepump"
+    "3vrptVwbArCjFmX7vhvs4XM7U2zVmTjYnkBKfMhepump",
+    "Ega2JWfYufUtmhPCDa3KZySBmGfH2kUPxg3UTk8Epump"
    ],
    "channels": [
-    "SpyDefiLiveSol"
+    "SpyDefiLiveSol",
+    "reapergamble"
    ],
    "first": "2026-11-29T05:15:36Z",
-   "last": "2026-11-29T07:02:36Z"
+   "last": "2026-11-29T07:06:36Z"
   },
   "43E8Uor73ZyU4UvTC5RpdAV4omfnmoNhurBxx9jURcs7": {
    "n": 1,
@@ -16430,7 +16471,19 @@
    ],
    "first": "2026-11-29T07:02:36Z",
    "last": "2026-11-29T07:02:36Z"
+  },
+  "Aint7SvcSvP3KERgAw9wH318m1R6cdRPdDXdx3zRvCCY": {
+   "n": 1,
+   "usd": 140.05,
+   "mints": [
+    "Ega2JWfYufUtmhPCDa3KZySBmGfH2kUPxg3UTk8Epump"
+   ],
+   "channels": [
+    "reapergamble"
+   ],
+   "first": "2026-11-29T07:06:36Z",
+   "last": "2026-11-29T07:06:36Z"
   }
  },
- "repeat_wallets": 6
+ "repeat_wallets": 7
 }
