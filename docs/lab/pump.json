@@ -56,9 +56,9 @@
    },
    "peak_pct": 5.6,
    "low_pct": -0.2,
-   "value": -0.5572,
+   "value": -0.5964,
    "missing": 0,
-   "last_pct": 2.3
+   "last_pct": 1.87
   },
   {
    "id": 293,
@@ -2286,7 +2286,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 3488,
+  "scans": 3490,
   "pools_checked": 0,
   "rejects": {}
  },
@@ -16242,13 +16242,17 @@
   [
    "2026-11-30T11:57:56Z",
    -32.6514
+  ],
+  [
+   "2026-11-30T11:58:33Z",
+   -32.6481
+  ],
+  [
+   "2026-11-30T11:59:56Z",
+   -32.6906
   ]
  ],
  "log": [
-  {
-   "t": "2026-11-28T14:31:10Z",
-   "msg": "ΑΣΠΙΔΑ: δεν αγόρασα FIX6900 [SpyDefiLive] — φούσκωσε ήδη πριν το call, οι πρώτοι αγοραστές πουλάνε ήδη, ρηχό pool"
-  },
   {
    "t": "2026-11-28T14:31:10Z",
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα nothing [SpyDefiLive] — φούσκωσε ήδη πριν το call, ολοκαίνουριο pool"
@@ -17444,13 +17448,47 @@
   {
    "t": "2026-11-30T11:48:33Z",
    "msg": "ΚΛΕΙΣΙΜΟ PEPO — SL -40% — -5.80$ (κορυφή +0%)"
+  },
+  {
+   "t": "2026-11-30T11:59:56Z",
+   "msg": "ΑΣΠΙΔΑ: δεν αγόρασα XSTR [SpyDefiLive] — οι πρώτοι αγοραστές πουλάνε ήδη, ολοκαίνουριο pool"
   }
  ],
- "last_run": "2026-11-30T11:57:56Z",
- "next_id": 296,
+ "last_run": "2026-11-30T11:59:56Z",
+ "next_id": 297,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
- "shadow": [],
+ "shadow": [
+  {
+   "id": 296,
+   "kind": "call",
+   "mint": "AYjZuRK1sdEBE4NhvsD9vrh4FCJVyTWnjvBJGLUtpump",
+   "name": "XSTR",
+   "channel": "SpyDefiLive",
+   "entry_market": 5.01897226e-05,
+   "entry": 5.2197311504000005e-05,
+   "notional": 10.0,
+   "entry_time": "2026-11-30T11:59:56Z",
+   "entry_ts": 1796039996,
+   "pool": "67xqyk5kPJRin3rZF2YmJ1hbLGv7Nk85wQ8knUJQWn6X",
+   "flags": [
+    "οι πρώτοι αγοραστές πουλάνε ήδη",
+    "ολοκαίνουριο pool"
+   ],
+   "insiders": {
+    "AkfNPpBdnUdGk1e6tVn2C6NCHoQwEW2fqsJjCP5S3nm1": 244.91,
+    "HzZVoL3tLauqEiekqZopheLbzoJXx3uWbQdPCgQnE7fU": 180.78,
+    "J2DgNwnNVPkZFsATsKCYupd5xckaSMPSXTTwCXbJzWUf": 146.6,
+    "2wqUc48ide6FjgxzcqvWvr7QWKriZsLPGumtuF8twPEq": 140.33,
+    "HXU7xD9hp9hVZQiSRcCRq6n4rSBNjueUKDmnk2aHZXiP": 133.41
+   },
+   "peak_pct": 3.1,
+   "low_pct": 0.0,
+   "value": -0.4841,
+   "missing": 0,
+   "last_pct": 3.09
+  }
+ ],
  "events": [],
  "seen_mints": {
   "B2HU7PEkoKmhkMhfZa5tFN3YJdwLeLq6Fg85saoo111": 1795938576,
@@ -17737,9 +17775,10 @@
   "4adNu1xKcZMBUKm28ntgzTbjXBeAFBgAS5JNegX7pump": 1796038076,
   "GKg5RfhuCVprXSyESwpNznuzrWD5mCmjeg1eb1LejyZP": 1796038317,
   "H3xb2N5B9MJeBr6GyphFEqMVASsgTKBJx9DoaY92pump": 1796038797,
-  "77zVw8p1F8mBXuTyotwP1JJ3FjgYHhySuZ49BKQfpump": 1796039159
+  "77zVw8p1F8mBXuTyotwP1JJ3FjgYHhySuZ49BKQfpump": 1796039159,
+  "AYjZuRK1sdEBE4NhvsD9vrh4FCJVyTWnjvBJGLUtpump": 1796039996
  },
- "last_dump_check": 1796039793,
+ "last_dump_check": 1796039913,
  "shield": {
   "taken": 102,
   "taken_pnl": -130.6118,
@@ -31726,6 +31765,66 @@
    ],
    "first": "2026-11-30T11:45:59Z",
    "last": "2026-11-30T11:45:59Z"
+  },
+  "AkfNPpBdnUdGk1e6tVn2C6NCHoQwEW2fqsJjCP5S3nm1": {
+   "n": 1,
+   "usd": 244.91,
+   "mints": [
+    "AYjZuRK1sdEBE4NhvsD9vrh4FCJVyTWnjvBJGLUtpump"
+   ],
+   "channels": [
+    "SpyDefiLive"
+   ],
+   "first": "2026-11-30T11:59:56Z",
+   "last": "2026-11-30T11:59:56Z"
+  },
+  "HzZVoL3tLauqEiekqZopheLbzoJXx3uWbQdPCgQnE7fU": {
+   "n": 1,
+   "usd": 180.78,
+   "mints": [
+    "AYjZuRK1sdEBE4NhvsD9vrh4FCJVyTWnjvBJGLUtpump"
+   ],
+   "channels": [
+    "SpyDefiLive"
+   ],
+   "first": "2026-11-30T11:59:56Z",
+   "last": "2026-11-30T11:59:56Z"
+  },
+  "J2DgNwnNVPkZFsATsKCYupd5xckaSMPSXTTwCXbJzWUf": {
+   "n": 1,
+   "usd": 146.6,
+   "mints": [
+    "AYjZuRK1sdEBE4NhvsD9vrh4FCJVyTWnjvBJGLUtpump"
+   ],
+   "channels": [
+    "SpyDefiLive"
+   ],
+   "first": "2026-11-30T11:59:56Z",
+   "last": "2026-11-30T11:59:56Z"
+  },
+  "2wqUc48ide6FjgxzcqvWvr7QWKriZsLPGumtuF8twPEq": {
+   "n": 1,
+   "usd": 140.33,
+   "mints": [
+    "AYjZuRK1sdEBE4NhvsD9vrh4FCJVyTWnjvBJGLUtpump"
+   ],
+   "channels": [
+    "SpyDefiLive"
+   ],
+   "first": "2026-11-30T11:59:56Z",
+   "last": "2026-11-30T11:59:56Z"
+  },
+  "HXU7xD9hp9hVZQiSRcCRq6n4rSBNjueUKDmnk2aHZXiP": {
+   "n": 1,
+   "usd": 133.41,
+   "mints": [
+    "AYjZuRK1sdEBE4NhvsD9vrh4FCJVyTWnjvBJGLUtpump"
+   ],
+   "channels": [
+    "SpyDefiLive"
+   ],
+   "first": "2026-11-30T11:59:56Z",
+   "last": "2026-11-30T11:59:56Z"
   }
  },
  "repeat_wallets": 17
