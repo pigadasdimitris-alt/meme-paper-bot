@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": -40.77839471074799,
+ "balance": -42.37677046089134,
  "positions": [
   {
    "id": 281,
@@ -28,9 +28,9 @@
    },
    "peak_pct": 9.7,
    "low_pct": -0.2,
-   "value": 0.0075,
+   "value": -0.2177,
    "missing": 0,
-   "last_pct": 8.41
+   "last_pct": 5.97
   },
   {
    "id": 293,
@@ -55,10 +55,10 @@
     "gasTzr94Pmp4Gf8vknQnqxeYxdgwFjbgdJa4msYRpnB": 39.94
    },
    "peak_pct": 0.0,
-   "low_pct": -12.7,
-   "value": -1.8429,
+   "low_pct": -14.2,
+   "value": -2.0778,
    "missing": 0,
-   "last_pct": -11.63
+   "last_pct": -14.18
   },
   {
    "id": 302,
@@ -87,34 +87,6 @@
    "last_pct": -1.34
   },
   {
-   "id": 303,
-   "kind": "call",
-   "mint": "AGWk4iqkVamdzUXNqnceK3t5Mwifc1F47ZCrvxcopump",
-   "name": "RED",
-   "channel": "SpyDefiLive",
-   "entry_market": 3.369678099e-05,
-   "entry": 3.50446522296e-05,
-   "notional": 10.0,
-   "entry_time": "2026-11-30T13:09:58Z",
-   "entry_ts": 1796044198,
-   "pool": "HuiPwDtGaYhWGBmcGRw34EzuE4fLKEDBWav3aZBYnz3Y",
-   "flags": [
-    "ολοκαίνουριο pool"
-   ],
-   "insiders": {
-    "8xobJmCxz2TY7uWrH4qugyk2kXER2vKUNdhgEFu5zAVa": 292.43,
-    "ssssssA47RhvLY4jkMQFZBTjiSoL5gUr4b8QbnB5thY": 244.33,
-    "93UKW44YotPjotLL7GGDWNWTmFbQKVmaSjxVKzdyzEgU": 209.74,
-    "FdMAnBtHTmikUU4XY5oi971TLozS88AZGk7rDgKXFRij": 189.44,
-    "Ctq43SAZ18V6fBc3SY6gtxEyrB4yhwSXg21LWzk2utxQ": 186.74
-   },
-   "peak_pct": 94.9,
-   "low_pct": 0.0,
-   "value": 7.9921,
-   "missing": 0,
-   "last_pct": 94.91
-  },
-  {
    "id": 304,
    "kind": "call",
    "mint": "6iUizCbYh4nCWBcpK7DwZpR9PFcjnrkMcS48fE5wpump",
@@ -136,9 +108,9 @@
    },
    "peak_pct": 0.0,
    "low_pct": -0.2,
-   "value": -0.7883,
+   "value": -0.7657,
    "missing": 0,
-   "last_pct": -0.21
+   "last_pct": 0.04
   }
  ],
  "closed": [
@@ -2393,6 +2365,28 @@
    "pnl_pct": -8.3,
    "reason": "dump: οι insiders πούλησαν 59%",
    "hold_min": 0.6
+  },
+  {
+   "id": 303,
+   "kind": "call",
+   "mint": "AGWk4iqkVamdzUXNqnceK3t5Mwifc1F47ZCrvxcopump",
+   "name": "RED",
+   "channel": "SpyDefiLive",
+   "entry_time": "2026-11-30T13:09:58Z",
+   "entry_market": 3.369678099e-05,
+   "flags": [
+    "ολοκαίνουριο pool"
+   ],
+   "peak_pct": 94.9,
+   "low_pct": -9.0,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-11-30T13:17:56Z",
+   "exit_market": 3.067e-05,
+   "pnl": -1.5984,
+   "pnl_pct": -15.98,
+   "reason": "κλείδωμα κέρδους (κορυφή +95%)",
+   "hold_min": 8.0
   }
  ],
  "seen": {},
@@ -2402,7 +2396,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 3566,
+  "scans": 3568,
   "pools_checked": 0,
   "rejects": {}
  },
@@ -16670,13 +16664,17 @@
   [
    "2026-11-30T13:16:04Z",
    -36.3033
+  ],
+  [
+   "2026-11-30T13:16:33Z",
+   -36.3033
+  ],
+  [
+   "2026-11-30T13:17:56Z",
+   -46.3313
   ]
  ],
  "log": [
-  {
-   "t": "2026-11-28T15:13:59Z",
-   "msg": "ΑΓΟΡΑ Split [SpyDefiLive] — call @ 0.000173813 · σημάδια: οι πρώτοι αγοραστές πουλάνε ήδη"
-  },
   {
    "t": "2026-11-28T15:25:59Z",
    "msg": "ΑΓΟΡΑ MARS [SpyDefiLive] — call @ 5.30898e-05 · καθαρό"
@@ -17872,9 +17870,13 @@
   {
    "t": "2026-11-30T13:16:04Z",
    "msg": "ΑΓΟΡΑ 9LIVES [SpyDefiLive] — call @ 5.29995e-05 · καθαρό"
+  },
+  {
+   "t": "2026-11-30T13:17:56Z",
+   "msg": "ΚΛΕΙΣΙΜΟ RED — κλείδωμα κέρδους (κορυφή +95%) — -1.60$ (κορυφή +95%)"
   }
  ],
- "last_run": "2026-11-30T13:16:04Z",
+ "last_run": "2026-11-30T13:17:56Z",
  "next_id": 305,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -18176,10 +18178,10 @@
   "AGWk4iqkVamdzUXNqnceK3t5Mwifc1F47ZCrvxcopump": 1796044198,
   "6iUizCbYh4nCWBcpK7DwZpR9PFcjnrkMcS48fE5wpump": 1796044564
  },
- "last_dump_check": 1796044473,
+ "last_dump_check": 1796044593,
  "shield": {
-  "taken": 105,
-  "taken_pnl": -140.7779,
+  "taken": 106,
+  "taken_pnl": -142.3763,
   "blocked": 194,
   "blocked_pnl": -692.2309
  },
