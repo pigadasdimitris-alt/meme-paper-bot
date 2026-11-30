@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": -47.66575657246125,
+ "balance": -52.95265321164839,
  "positions": [
   {
    "id": 335,
@@ -26,11 +26,11 @@
     "Cgsk63ZwXSXD3HD2JPxgz4gxd18Uk2SfmUrMyJxQtzSL": 25.15,
     "93bvVSbdngdMvvGUhVCJZV1oSWqrx4XyD9rn8Vd1heQF": 23.99
    },
-   "peak_pct": 22.8,
+   "peak_pct": 24.0,
    "low_pct": -11.4,
-   "value": 1.2728,
+   "value": 1.4495,
    "missing": 0,
-   "last_pct": 22.12
+   "last_pct": 24.04
   },
   {
    "id": 353,
@@ -54,9 +54,9 @@
    },
    "peak_pct": 0.3,
    "low_pct": -15.8,
-   "value": -1.3889,
+   "value": -1.5715,
    "missing": 0,
-   "last_pct": -6.71
+   "last_pct": -8.69
   },
   {
    "id": 357,
@@ -79,34 +79,6 @@
    "value": 0.9188,
    "missing": 0,
    "last_pct": 18.29
-  },
-  {
-   "id": 367,
-   "kind": "call",
-   "mint": "FUGGLER5Pq6YjdvtXYi3fN1NRjRkRf1HfH4y3ryixNfa",
-   "name": "FUGGLER",
-   "channel": "SpyDefiLiveSol",
-   "entry_market": 2.469710318e-05,
-   "entry": 2.5684987307200002e-05,
-   "notional": 10.0,
-   "entry_time": "2026-11-30T21:36:33Z",
-   "entry_ts": 1796074593,
-   "pool": "7wNXdr7QSwhaFNJxA8VBXmAJ1yA1EUdSKGSnQ5Juerhp",
-   "flags": [
-    "ολοκαίνουριο pool"
-   ],
-   "insiders": {
-    "GgbCFRHHAPv5i1fqt1D1buf8FPNA31oKrkZvXDyZymsT": 416.97,
-    "4xd3Y2qvX43wwfLupdQVsE5ZTpnhXmpn8Dmf4Hufkj9n": 416.97,
-    "6m77pX9Exq5kmzRncXGLJL8d7XmoG4ZsugjMbRVE7AzZ": 416.97,
-    "GQ7oz2KpbnFiwW5NmBKCrURU3DAaAjQMoinqFHT9waBw": 180.69,
-    "2irjscdyZaqCukg9bcutqDES1FwXifyctuUARirHqV85": 175.49
-   },
-   "peak_pct": 55.2,
-   "low_pct": 0.0,
-   "value": 4.3262,
-   "missing": 0,
-   "last_pct": 55.2
   }
  ],
  "closed": [
@@ -2769,6 +2741,28 @@
    "pnl_pct": -15.39,
    "reason": "χρόνος",
    "hold_min": 360.3
+  },
+  {
+   "id": 367,
+   "kind": "call",
+   "mint": "FUGGLER5Pq6YjdvtXYi3fN1NRjRkRf1HfH4y3ryixNfa",
+   "name": "FUGGLER",
+   "channel": "SpyDefiLiveSol",
+   "entry_time": "2026-11-30T21:36:33Z",
+   "entry_market": 2.469710318e-05,
+   "flags": [
+    "ολοκαίνουριο pool"
+   ],
+   "peak_pct": 55.2,
+   "low_pct": -48.9,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-11-30T21:40:33Z",
+   "exit_market": 1.261e-05,
+   "pnl": -5.2869,
+   "pnl_pct": -52.87,
+   "reason": "κλείδωμα κέρδους (κορυφή +55%)",
+   "hold_min": 4.0
   }
  ],
  "seen": {},
@@ -2778,7 +2772,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 4051,
+  "scans": 4053,
   "pools_checked": 0,
   "rejects": {}
  },
@@ -18986,13 +18980,17 @@
   [
    "2026-11-30T21:38:33Z",
    -42.5369
+  ],
+  [
+   "2026-11-30T21:39:15Z",
+   -42.5369
+  ],
+  [
+   "2026-11-30T21:40:33Z",
+   -52.1559
   ]
  ],
  "log": [
-  {
-   "t": "2026-11-29T01:32:54Z",
-   "msg": "ΑΣΠΙΔΑ: δεν αγόρασα NEKOJIRU [SpyDefiLiveSol] — φούσκωσε ήδη πριν το call, οι πρώτοι αγοραστές πουλάνε ήδη, ρηχό pool"
-  },
   {
    "t": "2026-11-29T01:32:54Z",
    "msg": "ΚΛΕΙΣΙΜΟ INSCRIBOOR — χρόνος — +2.96$ (κορυφή +69%)"
@@ -20188,9 +20186,13 @@
   {
    "t": "2026-11-30T21:36:33Z",
    "msg": "ΑΓΟΡΑ FUGGLER [SpyDefiLiveSol] — call @ 2.46971e-05 · σημάδια: ολοκαίνουριο pool"
+  },
+  {
+   "t": "2026-11-30T21:40:33Z",
+   "msg": "ΚΛΕΙΣΙΜΟ FUGGLER — κλείδωμα κέρδους (κορυφή +55%) — -5.29$ (κορυφή +55%)"
   }
  ],
- "last_run": "2026-11-30T21:38:33Z",
+ "last_run": "2026-11-30T21:40:33Z",
  "next_id": 368,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -20280,7 +20282,7 @@
    "peak_pct": 0.0,
    "low_pct": 0.0,
    "value": 0.0,
-   "missing": 23
+   "missing": 25
   }
  ],
  "events": [],
@@ -20638,10 +20640,10 @@
   "B66JevE78WKFmdviTskB4W7eXmnGr62Rbi2riBRTpump": 1796074593,
   "FUGGLER5Pq6YjdvtXYi3fN1NRjRkRf1HfH4y3ryixNfa": 1796074593
  },
- "last_dump_check": 1796074635,
+ "last_dump_check": 1796074755,
  "shield": {
-  "taken": 124,
-  "taken_pnl": -147.6651,
+  "taken": 125,
+  "taken_pnl": -152.952,
   "blocked": 236,
   "blocked_pnl": -893.3479
  },
