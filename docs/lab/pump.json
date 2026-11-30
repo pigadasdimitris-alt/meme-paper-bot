@@ -2,28 +2,8 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 18.6181945404376,
+ "balance": 18.17308726600198,
  "positions": [
-  {
-   "id": 238,
-   "kind": "call",
-   "mint": "68EB2XWzg6ZMUg1VXgWEHgx4WP1X1JG8mWY4SB86pump",
-   "name": "KRYOX",
-   "channel": "SpyDefiLive",
-   "entry_market": 4.017917347e-05,
-   "entry": 4.17863404088e-05,
-   "notional": 10.0,
-   "entry_time": "2026-11-29T20:56:43Z",
-   "entry_ts": 1795985803,
-   "pool": "F6JSQHTyuDgyL6d6uU9yEKpizkMtSU5LePacst7E6iHu",
-   "flags": [],
-   "insiders": {},
-   "peak_pct": 3.5,
-   "low_pct": -0.8,
-   "value": -0.4451,
-   "missing": 0,
-   "last_pct": 3.51
-  },
   {
    "id": 259,
    "kind": "call",
@@ -46,9 +26,9 @@
    },
    "peak_pct": 0.0,
    "low_pct": -10.1,
-   "value": -1.1906,
+   "value": -1.165,
    "missing": 0,
-   "last_pct": -4.56
+   "last_pct": -4.29
   },
   {
    "id": 264,
@@ -72,9 +52,9 @@
    },
    "peak_pct": 19.4,
    "low_pct": -13.1,
-   "value": -1.7211,
+   "value": -1.221,
    "missing": 0,
-   "last_pct": -10.31
+   "last_pct": -4.89
   },
   {
    "id": 266,
@@ -100,9 +80,9 @@
    },
    "peak_pct": 20.4,
    "low_pct": -0.8,
-   "value": 0.6688,
+   "value": 0.6013,
    "missing": 0,
-   "last_pct": 15.58
+   "last_pct": 14.85
   },
   {
    "id": 267,
@@ -126,11 +106,11 @@
     "F8B8pxyKxxHfjmspS5uPYChrR4F7EUkNafQLH5hD5Ux7": 78.67,
     "FHpcNSe6tb2n15bAdq4BkeYWGyZKFD7yLYrH92ng7wCT": 48.26
    },
-   "peak_pct": 2.3,
+   "peak_pct": 3.0,
    "low_pct": -0.8,
-   "value": -0.8465,
+   "value": -0.4951,
    "missing": 0,
-   "last_pct": -0.84
+   "last_pct": 2.97
   },
   {
    "id": 268,
@@ -154,11 +134,11 @@
     "22qPDBRqkP1oDomFP9B3QZYyCujFYfMqsZEGek8EUSpo": 236.77,
     "DCALMxccSQxTnxfwhWw8fDUAqp8Ekz4FtnZxfA6TKBLR": 234.39
    },
-   "peak_pct": 80.1,
+   "peak_pct": 94.0,
    "low_pct": 0.0,
-   "value": 6.2693,
+   "value": 6.346,
    "missing": 0,
-   "last_pct": 76.25
+   "last_pct": 77.08
   }
  ],
  "closed": [
@@ -2051,6 +2031,26 @@
    "pnl_pct": 36.11,
    "reason": "dump: οι insiders πούλησαν 322%",
    "hold_min": 2.8
+  },
+  {
+   "id": 238,
+   "kind": "call",
+   "mint": "68EB2XWzg6ZMUg1VXgWEHgx4WP1X1JG8mWY4SB86pump",
+   "name": "KRYOX",
+   "channel": "SpyDefiLive",
+   "entry_time": "2026-11-29T20:56:43Z",
+   "entry_market": 4.017917347e-05,
+   "flags": [],
+   "peak_pct": 3.5,
+   "low_pct": -0.8,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-11-30T02:56:47Z",
+   "exit_market": 4.159e-05,
+   "pnl": -0.4451,
+   "pnl_pct": -4.45,
+   "reason": "χρόνος",
+   "hold_min": 360.1
   }
  ],
  "seen": {},
@@ -2060,7 +2060,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 3102,
+  "scans": 3104,
   "pools_checked": 0,
   "rejects": {}
  },
@@ -14472,13 +14472,17 @@
   [
    "2026-11-30T02:55:33Z",
    21.353
+  ],
+  [
+   "2026-11-30T02:56:47Z",
+   23.7614
+  ],
+  [
+   "2026-11-30T02:57:32Z",
+   22.2393
   ]
  ],
  "log": [
-  {
-   "t": "2026-11-28T07:10:37Z",
-   "msg": "ΑΣΠΙΔΑ: δεν αγόρασα MACH [SpyDefiLive] — λίγα πορτοφόλια μάζεψαν πριν το call, ρηχό pool"
-  },
   {
    "t": "2026-11-28T07:24:53Z",
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα USD1 [SpyDefiLive] — οι πρώτοι αγοραστές πουλάνε ήδη, ολοκαίνουριο pool"
@@ -15674,9 +15678,13 @@
   {
    "t": "2026-11-30T02:53:33Z",
    "msg": "ΚΛΕΙΣΙΜΟ HEPE — dump: οι insiders πούλησαν 322% — +3.61$ (κορυφή +48%)"
+  },
+  {
+   "t": "2026-11-30T02:56:47Z",
+   "msg": "ΚΛΕΙΣΙΜΟ KRYOX — χρόνος — -0.45$ (κορυφή +4%)"
   }
  ],
- "last_run": "2026-11-30T02:55:33Z",
+ "last_run": "2026-11-30T02:57:32Z",
  "next_id": 271,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -15706,9 +15714,9 @@
    },
    "peak_pct": 53.6,
    "low_pct": -2.8,
-   "value": 3.0827,
+   "value": 3.1886,
    "missing": 0,
-   "last_pct": 41.73
+   "last_pct": 42.88
   },
   {
    "id": 250,
@@ -15735,9 +15743,9 @@
    },
    "peak_pct": 42.1,
    "low_pct": -31.9,
-   "value": 0.9238,
+   "value": 1.8973,
    "missing": 0,
-   "last_pct": 18.34
+   "last_pct": 28.89
   },
   {
    "id": 265,
@@ -15764,9 +15772,9 @@
    },
    "peak_pct": 94.4,
    "low_pct": -28.6,
-   "value": 0.2514,
+   "value": 0.5015,
    "missing": 0,
-   "last_pct": 11.06
+   "last_pct": 13.77
   },
   {
    "id": 270,
@@ -15793,9 +15801,9 @@
    },
    "peak_pct": 51.2,
    "low_pct": -3.2,
-   "value": 2.7153,
+   "value": 3.2905,
    "missing": 0,
-   "last_pct": 37.75
+   "last_pct": 43.98
   }
  ],
  "events": [],
@@ -16065,8 +16073,8 @@
  },
  "last_dump_check": 1796007333,
  "shield": {
-  "taken": 88,
-  "taken_pnl": -81.3816,
+  "taken": 89,
+  "taken_pnl": -81.8267,
   "blocked": 172,
   "blocked_pnl": -616.2939
  },
