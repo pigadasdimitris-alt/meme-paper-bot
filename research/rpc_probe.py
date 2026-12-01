@@ -19,3 +19,19 @@ for ep in EPS:
                ("getSignaturesForAddress", ["9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM", {"limit": 5}])]}
 print(json.dumps(out, indent=1))
 json.dump(out, open("docs/rpc_probe.json", "w"), indent=1)
+
+# Πλήρης δοκιμή bubble map σε 2 πρόσφατα coins του Pump & Dump
+import sys; sys.path.insert(0, ".")
+from bot import bubbles
+st = json.load(open("docs/lab/pump.json"))
+mints = [t["mint"] for t in (st.get("closed", []) + st.get("shadow_closed", []))[-6:] if t.get("mint")][-2:]
+res = {}
+for m in mints:
+    t = time.time()
+    r = bubbles.analyze(m)
+    res[m] = {"sec": round(time.time() - t, 1), "ok": r is not None, "err": bubbles.LAST_ERR.get("msg"),
+              "cluster_pct": r and r["cluster_pct"], "groups": r and [(g["pct"], len(g["wallets"])) for g in r["groups"]],
+              "holders": r and len(r["holders"])}
+print(json.dumps(res, indent=1))
+out["analyze"] = res
+json.dump(out, open("docs/rpc_probe.json", "w"), indent=1)

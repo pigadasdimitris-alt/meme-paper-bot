@@ -327,6 +327,7 @@ def cycle(st, now=None, feed=None, price_fn=calls.ds_tokens, risk_fn=risk, trade
                 st["stats"]["bubbles_ok"] = st["stats"].get("bubbles_ok", 0) + 1
             else:
                 st["stats"]["bubbles_fail"] = st["stats"].get("bubbles_fail", 0) + 1
+                st["stats"]["bubbles_err"] = bubbles.LAST_ERR.get("msg")
             shadow = len(info["flags"]) > RISK_MAX or info.get("force_block", False)
             if not shadow and len(st["positions"]) >= MAX_OPEN:
                 break

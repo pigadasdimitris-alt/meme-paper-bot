@@ -10,7 +10,8 @@ import json
 import time
 import urllib.request
 
-RPC = "https://api.mainnet-beta.solana.com"
+RPCS = ["https://api.mainnet-beta.solana.com", "https://solana-rpc.publicnode.com"]
+LAST_ERR = {"msg": None}
 TOP_N, CLUSTER_PCT, BUSY_SIGS = 20, 25.0, 1000
 SKIP_OWNERS = {"5Q544fKrFoe6tsEbD7S8EmxGTJYAKtTVhAW5Q5pge4j1",      # Raydium authority
                "11111111111111111111111111111111"}
@@ -18,20 +19,52 @@ PAUSE = 0.12
 
 
 def rpc(method, params):
+    """Κλήση Solana RPC με εναλλακτικούς δημόσιους κόμβους (από το GitHub κάποιες κλήσεις κόβονται με 429/403)."""
     body = json.dumps({"jsonrpc": "2.0", "id": 1, "method": method, "params": params}).encode()
-    req = urllib.request.Request(RPC, data=body, headers={"Content-Type": "application/json",
-                                                          "User-Agent": "meme-paper-bot/1.0 (paper research)"})
-    for i in range(3):
+    for i in range(4):
+        url = RPCS[i % len(RPCS)]
+        req = urllib.request.Request(url, data=body, headers={"Content-Type": "application/json",
+                                                               "User-Agent": "meme-paper-bot/1.0 (paper research)"})
         try:
             with urllib.request.urlopen(req, timeout=20) as r:
                 d = json.loads(r.read())
             time.sleep(PAUSE)
             if "error" in d:
-                raise RuntimeError(d["error"])
+                raise RuntimeError(str(d["error"])[:150])
             return d.get("result")
-        except Exception:
-            time.sleep(1.5 * (i + 1))
+        except Exception as e:
+            LAST_ERR["msg"] = f"{method} @ {url.split('//')[1].split('/')[0]}: {str(e)[:150]}"
+            time.sleep(1.0 * (i + 1))
     return None
+
+
+def rugcheck_holders(mint):
+    """Οι μεγαλύτεροι κάτοχοι από το RugCheck (το Solana RPC κόβει αυτή την κλήση από το GitHub):
+    [(πορτοφόλι, % της προσφοράς)], χωρίς pools/lockers."""
+    from . import data
+    rep = data._get(data.RUGCHECK_API.format(mint), retries=2)
+    if not isinstance(rep, dict):
+        LAST_ERR["msg"] = "rugcheck: χωρίς απάντηση"
+        return []
+    known = rep.get("knownAccounts") or {}
+    skip = {k for k, v in known.items() if isinstance(v, dict) and str(v.get("type", "")).upper() in ("AMM", "LOCKER")}
+    for m in rep.get("markets") or []:
+        skip.add(m.get("pubkey"))
+        lp = m.get("lp") or {}
+        for k in ("baseVault", "quoteVault"):
+            skip.add(lp.get(k))
+        for k in ("liquidityA", "liquidityB", "liquidityAAccount", "liquidityBAccount"):
+            skip.add(m.get(k))
+    out = []
+    for h in rep.get("topHolders") or []:
+        owner = h.get("owner")
+        if not owner or owner in skip or h.get("address") in skip:
+            continue
+        try:
+            out.append((owner, float(h.get("pct") or 0)))
+        except (TypeError, ValueError):
+            continue
+    return out[:TOP_N]
 
 
 def holders(mint, call=rpc):
@@ -84,9 +117,12 @@ def is_busy(wallet, call=rpc):
     return len(s) >= BUSY_SIGS
 
 
-def analyze(mint, pool=None, call=rpc):
+def analyze(mint, pool=None, call=rpc, holders_fn=None):
     """{'cluster_pct', 'groups':[{'funder','pct','wallets'}], 'holders':[{'w','pct','g'}]} ή None."""
-    hs, total = holders(mint, call)
+    if holders_fn is None and call is rpc:
+        hs, total = [(w, p) for w, p in rugcheck_holders(mint)], 100.0      # p ήδη σε %
+    else:
+        hs, total = (holders_fn or (lambda m: holders(m, call)))(mint)
     if not hs:
         return None
     skip = set(SKIP_OWNERS) | ({pool} if pool else set())
