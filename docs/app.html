@@ -89,7 +89,11 @@
   .bm:first-child{border-top:0}
   .bm .hd{display:flex;justify-content:space-between;gap:8px;align-items:baseline}
   .bm .hd b{font-size:14px}
-  .bm svg{display:block;width:100%;height:auto;margin-top:6px}
+  .bmwrap{margin-top:8px;border-radius:12px;background:radial-gradient(120% 90% at 50% 40%,#2a1656 0%,#160b2e 60%,#100821 100%);border:1px solid #3d2b70;overflow:hidden}
+  .bm svg{display:block;width:100%;height:auto}
+  .bm .pulse{transform-box:fill-box;transform-origin:center;animation:bmp 2.4s ease-out infinite}
+  @keyframes bmp{0%{transform:scale(.6);opacity:.9}100%{transform:scale(2.1);opacity:0}}
+  @media (prefers-reduced-motion:reduce){.bm .pulse{animation:none}}
   .shs{padding:12px 14px;font-size:13px;color:var(--sub);line-height:1.45}
   .card{background:rgba(34,21,63,.85);border:1px solid var(--line);border-radius:14px;overflow:hidden}
   .row{display:flex;align-items:center;gap:10px;padding:10px 12px;position:relative;cursor:pointer}
@@ -433,30 +437,78 @@ function allEvents(){
       if(/ΑΝΟΙΓΜΑ|ΚΛΕΙΣΙΜΟ|ΑΓΟΡΑ|ΠΩΛΗΣΗ/.test(txt||"")) ev.push({k,who:I.nick,col:I.col,t,txt}); }); }
   return ev.filter(e=>e.t&&!isNaN(new Date(e.t))).sort((a,b)=>new Date(b.t)-new Date(a.t));
 }
-const BPAL=["#ff4d6d","#ffd23f","#ff6ad5","#4dd0e1","#ff9f43","#9b6bff"];
-function bubbleSvg(b){
-  const W=340,H=180,gs=b.groups||[],hs=(b.holders||[]).slice(0,20);
-  const rr=p=>Math.max(4,Math.min(26,4+Math.sqrt(Math.max(0,p))*5));
-  const nodes=[],links=[],hubs=[];
-  const n=Math.max(1,gs.length);
-  gs.forEach((g,i)=>{ const cx=(W/(n+1))*(i+1), cy=62; hubs.push({x:cx,y:cy,c:BPAL[i%BPAL.length],pct:g.pct});
-    const mem=hs.filter(h=>h.g===i);
-    mem.forEach((h,j)=>{ const a=(Math.PI*2*j)/Math.max(1,mem.length)-Math.PI/2, d=34+rr(h.pct);
-      const x=cx+Math.cos(a)*d*(n>2?.7:1), y=cy+Math.sin(a)*d*.75;
-      nodes.push({x,y,r:rr(h.pct),c:BPAL[i%BPAL.length],pct:h.pct}); links.push([cx,cy,x,y,BPAL[i%BPAL.length]]); }); });
-  const free=hs.filter(h=>h.g==null||h.g===undefined||h.g>=gs.length);
-  free.forEach((h,j)=>{ const x=14+(j+.5)*((W-28)/Math.max(1,free.length)), y=H-22;
-    nodes.push({x,y,r:Math.min(rr(h.pct),12),c:"#6b5f8f",pct:h.pct}); });
-  return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="bubble map">
-    ${links.map(l=>`<line x1="${l[0].toFixed(1)}" y1="${l[1].toFixed(1)}" x2="${l[2].toFixed(1)}" y2="${l[3].toFixed(1)}" stroke="${l[4]}" stroke-opacity=".55" stroke-width="1.5"/>`).join("")}
-    ${hubs.map(h=>`<rect x="${(h.x-6).toFixed(1)}" y="${(h.y-6).toFixed(1)}" width="12" height="12" transform="rotate(45 ${h.x.toFixed(1)} ${h.y.toFixed(1)})" fill="${h.c}"/>`).join("")}
-    ${nodes.map(o=>`<circle cx="${o.x.toFixed(1)}" cy="${o.y.toFixed(1)}" r="${o.r.toFixed(1)}" fill="${o.c}" fill-opacity=".8" stroke="#100821" stroke-width="1"><title>${o.pct}%</title></circle>`).join("")}
-  </svg>`;
+const BPAL=["#ff3d7f","#ffc83d","#b46bff","#3de0ff","#ff8a3d","#5cff9d"];
+let BMID=0;
+function rng(seed){ let x=0; for(const ch of String(seed)) x=(x*31+ch.charCodeAt(0))|0; return ()=>{ x^=x<<13; x^=x>>>17; x^=x<<5; return ((x>>>0)%10000)/10000; }; }
+function bubbleLayout(b,W,H){
+  const gs=b.groups||[], hs=(b.holders||[]).slice(0,20), R=rng(b.mint||b.name||"x");
+  const rr=p=>Math.max(5,Math.min(30,5+Math.sqrt(Math.max(0,p))*6.2));
+  const N=[],L=[];
+  gs.forEach((g,i)=>{ const a=(Math.PI*2*i)/Math.max(1,gs.length);
+    N.push({hub:true,g:i,r:4.5,x:W/2+Math.cos(a)*W*.18,y:H/2+Math.sin(a)*H*.18,vx:0,vy:0,pct:g.pct}); });
+  hs.forEach(h=>{ const gi=(h.g!=null&&h.g<gs.length)?h.g:null;
+    const n={hub:false,g:gi,r:rr(h.pct),pct:h.pct,x:W*(.15+.7*R()),y:H*(.15+.7*R()),vx:0,vy:0};
+    N.push(n); if(gi!=null) L.push([N[gi],n]); });
+  for(let it=0;it<420;it++){
+    const k=1-it/420;
+    for(let i=0;i<N.length;i++) for(let j=i+1;j<N.length;j++){
+      const A=N[i],B=N[j]; let dx=B.x-A.x, dy=B.y-A.y, d=Math.hypot(dx,dy)||.01;
+      const min=A.r+B.r+(A.g!=null&&A.g===B.g?3:9);
+      let f=(A.g!=null&&A.g===B.g?220:900)/(d*d); if(d<min) f+=(min-d)*.5;
+      dx/=d; dy/=d; A.vx-=dx*f; A.vy-=dy*f; B.vx+=dx*f; B.vy+=dy*f; }
+    L.forEach(([h,n])=>{ const dx=n.x-h.x, dy=n.y-h.y, d=Math.hypot(dx,dy)||.01, want=h.r+n.r+14, f=(d-want)*.06;
+      n.vx-=dx/d*f; n.vy-=dy/d*f; h.vx+=dx/d*f*.5; h.vy+=dy/d*f*.5; });
+    N.forEach(n=>{ const gpull=n.g==null?.004:.012; n.vx+=(W/2-n.x)*gpull; n.vy+=(H/2-n.y)*gpull*1.4;
+      n.x+=Math.max(-8,Math.min(8,n.vx))*k; n.y+=Math.max(-8,Math.min(8,n.vy))*k; n.vx*=.55; n.vy*=.55;
+      n.x=Math.max(n.r+4,Math.min(W-n.r-4,n.x)); n.y=Math.max(n.r+4,Math.min(H-n.r-4,n.y)); });
+  }
+  N.forEach(n=>{ n.ph=R()*Math.PI*2; n.sp=.6+R()*.8; });
+  const M=[], seen=new Set();                       // αχνό «νευρικό» πλέγμα: κάθε φούσκα με τις 2 πιο κοντινές
+  N.forEach((a,i)=>{ N.map((b,j)=>[j,Math.hypot(a.x-b.x,a.y-b.y)]).filter(([j])=>j!==i).sort((p,q)=>p[1]-q[1]).slice(0,2)
+    .forEach(([j])=>{ const k=i<j?i+"-"+j:j+"-"+i; if(!seen.has(k)){ seen.add(k); M.push([a,N[j]]); } }); });
+  return {N,L,M};
 }
-const BDEMO={name:"ΠΑΡΑΔΕΙΓΜΑ",demo:true,cluster_pct:38,
+function bubbleSvg(b){
+  const W=340,H=250,id="bm"+(BMID++), {N,L,M}=bubbleLayout(b,W,H);
+  const off=(b.cluster_pct||0)>=25?0:3;                 // καθαρό coin: χωρίς κόκκινο
+  const col=n=>n.g==null?"#7d6fb0":BPAL[(n.g+off)%BPAL.length];
+  const grads=[...new Set(N.map(col))].map((c,i)=>`<radialGradient id="${id}g${i}" cx="35%" cy="30%" r="75%"><stop offset="0" stop-color="#fff" stop-opacity=".95"/><stop offset=".25" stop-color="${c}" stop-opacity=".95"/><stop offset="1" stop-color="${c}" stop-opacity=".35"/></radialGradient>`);
+  const gi=c=>[...new Set(N.map(col))].indexOf(c);
+  const path=(h,n)=>{ const mx=(h.x+n.x)/2+(n.y-h.y)*.18, my=(h.y+n.y)/2-(n.x-h.x)*.18; return `M${h.x.toFixed(1)},${h.y.toFixed(1)} Q${mx.toFixed(1)},${my.toFixed(1)} ${n.x.toFixed(1)},${n.y.toFixed(1)}`; };
+  BMAPS.push({id,N,L,M});
+  return `<div class="bmwrap"><svg id="${id}" viewBox="0 0 ${W} ${H}" role="img" aria-label="Χάρτης συνδεδεμένων πορτοφολιών">
+    <defs>${grads.join("")}
+      <filter id="${id}f" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+      <radialGradient id="${id}bg" cx="50%" cy="50%" r="65%"><stop offset="0" stop-color="#3a1f73" stop-opacity=".55"/><stop offset="1" stop-color="#100821" stop-opacity="0"/></radialGradient></defs>
+    <rect width="${W}" height="${H}" fill="url(#${id}bg)"/>
+    <g class="ms">${M.map(([a,c])=>`<line x1="${a.x.toFixed(1)}" y1="${a.y.toFixed(1)}" x2="${c.x.toFixed(1)}" y2="${c.y.toFixed(1)}" stroke="#b9a6ff" stroke-opacity=".13" stroke-width=".8"/>`).join("")}</g>
+    <g class="lk">${L.map(([h,n],i)=>`<path data-i="${i}" d="${path(h,n)}" fill="none" stroke="${col(n)}" stroke-width="1.4" stroke-opacity=".55" filter="url(#${id}f)"/>`).join("")}</g>
+    <g class="nd">${N.map((n,i)=>n.hub
+      ?`<g data-i="${i}" transform="translate(${n.x.toFixed(1)},${n.y.toFixed(1)})"><circle r="11" fill="none" stroke="${col(n)}" stroke-opacity=".5" class="pulse"/><circle r="${n.r}" fill="#fff" filter="url(#${id}f)"/><circle r="${n.r-1.5}" fill="${col(n)}"/></g>`
+      :`<g data-i="${i}" transform="translate(${n.x.toFixed(1)},${n.y.toFixed(1)})"><circle r="${n.r.toFixed(1)}" fill="url(#${id}g${gi(col(n))})" stroke="${col(n)}" stroke-opacity=".9" stroke-width="1" ${n.g!=null?`filter="url(#${id}f)"`:""}/>${n.r>=13?`<text text-anchor="middle" dy="3.5" font-size="${n.r>=20?10:8.5}" font-weight="700" fill="#fff" fill-opacity=".92">${n.pct.toFixed(0)}%</text>`:""}<title>${n.pct}% του coin</title></g>`).join("")}</g>
+  </svg></div>`;
+}
+let BMAPS=[], BMRAF=0;
+function animateBubbles(){
+  cancelAnimationFrame(BMRAF);
+  const t0=performance.now();
+  const step=now=>{ const t=(now-t0)/1000;
+    BMAPS.forEach(m=>{ const svg=document.getElementById(m.id); if(!svg) return;
+      const gs=svg.querySelectorAll(".nd > g"), ps=svg.querySelectorAll(".lk > path"), ms=svg.querySelectorAll(".ms > line");
+      m.N.forEach((n,i)=>{ n.dx=Math.sin(t*n.sp+n.ph)*1.8; n.dy=Math.cos(t*n.sp*.8+n.ph)*1.6;
+        if(gs[i]) gs[i].setAttribute("transform",`translate(${(n.x+n.dx).toFixed(1)},${(n.y+n.dy).toFixed(1)})`); });
+      m.L.forEach(([h,n],i)=>{ const hx=h.x+h.dx,hy=h.y+h.dy,nx=n.x+n.dx,ny=n.y+n.dy, mx=(hx+nx)/2+(ny-hy)*.18, my=(hy+ny)/2-(nx-hx)*.18;
+        if(ps[i]) ps[i].setAttribute("d",`M${hx.toFixed(1)},${hy.toFixed(1)} Q${mx.toFixed(1)},${my.toFixed(1)} ${nx.toFixed(1)},${ny.toFixed(1)}`); });
+      m.M.forEach(([a,c],i)=>{ const e=ms[i]; if(!e) return; e.setAttribute("x1",(a.x+a.dx).toFixed(1)); e.setAttribute("y1",(a.y+a.dy).toFixed(1));
+        e.setAttribute("x2",(c.x+c.dx).toFixed(1)); e.setAttribute("y2",(c.y+c.dy).toFixed(1)); }); });
+    BMRAF=requestAnimationFrame(step); };
+  if(!window.matchMedia||!matchMedia("(prefers-reduced-motion: reduce)").matches) BMRAF=requestAnimationFrame(step);
+}
+const BDEMO={name:"ΠΑΡΑΔΕΙΓΜΑ",mint:"demo7",demo:true,cluster_pct:38,
   groups:[{pct:31},{pct:7}],
   holders:[{pct:12,g:0},{pct:9,g:0},{pct:6,g:0},{pct:4,g:0},{pct:4.5,g:1},{pct:3,g:1}].concat(Array.from({length:10},(_,i)=>({pct:1.6-i*.1,g:null})))};
 function drawShield(st){
+  BMAPS=[]; BMID=0;
   const sh=st.shield||{}, real=st.bubbles||[], bs=real.length?real:[BDEMO];
   const head=`<div class="shs">Η ασπίδα μπλόκαρε <b style="color:var(--text)">${sh.blocked||0}</b> coins${sh.blocked?` που θα έχαναν <b class="r">${sgnUsd(sh.blocked_pnl||0)}</b>`:""}.`+
     (sh.cluster_n?` Από αυτά με συνδεδεμένα πορτοφόλια: <b style="color:var(--text)">${sh.cluster_n}</b> (αποτέλεσμα <b class="${cls(sh.cluster_pnl)}">${sgnUsd(sh.cluster_pnl)}</b>).`:"")+
@@ -465,6 +517,7 @@ function drawShield(st){
     return `<div class="bm"><div class="hd"><b>${esc(b.name||String(b.mint).slice(0,6))}</b>
       <span class="pc ${bad?"r":"g"}">${bad?"ΣΤΗΜΕΝΟ":"καθαρό"} · ${(b.cluster_pct||0).toFixed(0)}% σε μία ομάδα</span></div>
       <div class="s">${b.demo?"Όχι πραγματικό coin: έτσι μοιάζει ένα στημένο":ago(b.time)+" · "+((b.groups||[]).length===1?"1 ομάδα":(b.groups||[]).length+" ομάδες")+" συνδεδεμένων"}</div>${bubbleSvg(b)}</div>`; }).join("");
+  animateBubbles();
 }
 
 function drawFeed(){
