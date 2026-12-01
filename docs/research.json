@@ -1,12 +1,60 @@
 {
- "updated": "2026-11-29T17:02:02Z",
+ "updated": "2026-12-01T19:50:10Z",
  "now": {
-  "topic": "Στην ουρά: γρήγορα long/short στο Hyperliquid",
-  "detail": "Ιδέα από post στο X· θα ελεγχθεί σε απλοποιημένες εκδοχές με κεριά 1′."
+  "topic": "Σε αναμονή μέχρι αύριο",
+  "detail": "Απόψε απέτυχαν 3 ιδέες: γρήγορα long/short, εποχικότητα ώρας, ενδοημερήσιο momentum."
  },
  "next": "Νέες ιδέες με out-of-sample έλεγχο, χωρίς επανάληψη όσων απέτυχαν.",
  "criteria": "ΥΠΟΣΧΟΜΕΝΗ: out-of-sample PF ≥ 1,2, ≥ 50 trades, θετική στα περισσότερα έτη, σταθερή σε γειτονικές ρυθμίσεις.",
  "ideas": [
+  {
+   "id": "hl_scalp_both_ways",
+   "date": "2026-12-01",
+   "name": "Γρήγορα long/short 1–15′",
+   "verdict": "ΑΠΕΤΥΧΕ",
+   "source": "Post στο X @x_insider4 (1/12/2026)",
+   "file": null,
+   "oos": {
+    "period": "τελευταίο 1/3",
+    "pf": 0.92,
+    "trades": 610,
+    "max_dd_pct": -17.9,
+    "cagr_pct": null
+   },
+   "note": "Απλοποιημένες εκδοχές (όγκος, funding, VWAP) με κεριά 1′ και κόστη: PF κάτω από 1 εκτός δείγματος. Ο ισχυρισμός του post δεν επαληθεύεται."
+  },
+  {
+   "id": "hour_season_21_23",
+   "date": "2026-12-01",
+   "name": "Εποχικότητα ώρας: long 21–23 UTC",
+   "verdict": "ΑΠΕΤΥΧΕ",
+   "source": "Quantpedia",
+   "file": null,
+   "oos": {
+    "period": "2025–2026",
+    "pf": 0.76,
+    "trades": 7634,
+    "max_dd_pct": -80.1,
+    "cagr_pct": null
+   },
+   "note": "Το φαινόμενο δεν επιβιώνει εκτός δείγματος και με κόστη."
+  },
+  {
+   "id": "intraday_tsmom_crypto",
+   "date": "2026-12-01",
+   "name": "Ενδοημερήσιο momentum",
+   "verdict": "ΑΠΕΤΥΧΕ",
+   "source": "Shen, Urquhart & Wang (2022)",
+   "file": null,
+   "oos": {
+    "period": "2025–2026",
+    "pf": "0.45–0.73",
+    "trades": 7634,
+    "max_dd_pct": -85.3,
+    "cagr_pct": null
+   },
+   "note": "Όλες οι παραλλαγές με PF 0,45–0,73 εκτός δείγματος· τα κόστη τρώνε το μικρό πλεονέκτημα."
+  },
   {
    "id": "compress_vol2",
    "date": null,
@@ -331,13 +379,5 @@
    "note": "Η καλύτερη ρύθμιση: εκπαίδευση +2.0%/trade, holdout -2.6%/trade. Τυπικό overfitting."
   }
  ],
- "queue": [
-  {
-   "id": "hl_scalp_both_ways",
-   "added": "2026-12-01",
-   "name": "Γρήγορα long/short 1–5′ στο Hyperliquid (όγκος, order flow, funding, OI, liquidations, VWAP)",
-   "source": "Post στο X (@x_insider4, 1/12/2026) — ισχυρισμός $300→$5.150 σε μία μέρα με 20x, ανεπιβεβαίωτος",
-   "ask": "Δοκίμασε απλοποιημένες, ελέγξιμες εκδοχές (π.χ. spike όγκου σε πράσινο κερί 1′ → long· funding πολύ υψηλό → short· χάσιμο VWAP μετά από άνοδο → short) με κεριά 1′ (Binance/Hyperliquid), maker και taker κόστη, χωρίς υπερβολική μόχλευση στο backtest. Σημείωσε ότι ο ισχυρισμός δεν είναι επαληθεύσιμος."
-  }
- ]
+ "queue": []
 }
