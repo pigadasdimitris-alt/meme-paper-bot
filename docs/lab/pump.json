@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": -34.40235587135794,
+ "balance": -35.67252584120041,
  "positions": [
   {
    "id": 485,
@@ -50,9 +50,9 @@
    "cluster_pct": null,
    "peak_pct": 20.5,
    "low_pct": -11.6,
-   "value": -0.6637,
+   "value": -0.6079,
    "missing": 0,
-   "last_pct": 1.14
+   "last_pct": 1.75
   },
   {
    "id": 516,
@@ -95,35 +95,6 @@
    "value": -0.7709,
    "missing": 0,
    "last_pct": -0.02
-  },
-  {
-   "id": 526,
-   "kind": "call",
-   "mint": "7qAXni5VokjjPRJrPtLKTdBCdtWX6t97cpr13JhSvabh",
-   "name": "2027",
-   "channel": "SpyDefiLive",
-   "entry_market": 3.030458156e-05,
-   "entry": 3.15167648224e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-01T22:39:49Z",
-   "entry_ts": 1796164789,
-   "pool": "9p6P95mYbFuaTuZm2iGDTLQjFreWPSR3ML7V85WPP6oL",
-   "flags": [
-    "ολοκαίνουριο pool"
-   ],
-   "insiders": {
-    "F7F9Drs5tCfyG4TJbZsZ9cockkhE2aZPyWWQ2eTVh9DF": 356.56,
-    "7rR3fm9zFBS4vHTJVc6qFLpNi1KRwecTyt6rJTXpoAta": 214.82,
-    "82WnchxKUVpHnrqcTSzX7ZTVjiqKaCRtmhEHRq754Szt": 212.73,
-    "AwqHrrj5uKu2GcJSv2TRsYttxKmoKim7Zr2ZSKff996t": 196.67,
-    "ssssssA47RhvLY4jkMQFZBTjiSoL5gUr4b8QbnB5thY": 194.04
-   },
-   "cluster_pct": null,
-   "peak_pct": 42.7,
-   "low_pct": -24.9,
-   "value": 3.1709,
-   "missing": 0,
-   "last_pct": 42.68
   }
  ],
  "closed": [
@@ -3844,6 +3815,29 @@
    "pnl_pct": -44.98,
    "reason": "SL -40%",
    "hold_min": 2.3
+  },
+  {
+   "id": 526,
+   "kind": "call",
+   "mint": "7qAXni5VokjjPRJrPtLKTdBCdtWX6t97cpr13JhSvabh",
+   "name": "2027",
+   "channel": "SpyDefiLive",
+   "entry_time": "2026-12-01T22:39:49Z",
+   "entry_market": 3.030458156e-05,
+   "flags": [
+    "ολοκαίνουριο pool"
+   ],
+   "cluster_pct": null,
+   "peak_pct": 56.1,
+   "low_pct": -24.9,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-01T22:47:07Z",
+   "exit_market": 2.866e-05,
+   "pnl": -1.2702,
+   "pnl_pct": -12.7,
+   "reason": "κλείδωμα κέρδους (κορυφή +56%)",
+   "hold_min": 7.3
   }
  ],
  "seen": {},
@@ -3853,20 +3847,12 @@
   "entries": 0
  },
  "stats": {
-  "scans": 5551,
+  "scans": 5553,
   "pools_checked": 0,
   "rejects": {},
-  "bubbles_fail": 26
+  "bubbles_fail": 27
  },
  "equity_history": [
-  [
-   "2026-11-28T08:20:44Z",
-   66.5757
-  ],
-  [
-   "2026-11-28T08:21:23Z",
-   67.447
-  ],
   [
    "2026-11-28T08:22:44Z",
    67.7682
@@ -23858,17 +23844,17 @@
   [
    "2026-12-01T22:44:45Z",
    -35.1947
+  ],
+  [
+   "2026-12-01T22:45:45Z",
+   -33.8442
+  ],
+  [
+   "2026-12-01T22:47:07Z",
+   -39.5799
   ]
  ],
  "log": [
-  {
-   "t": "2026-11-30T12:01:56Z",
-   "msg": "ΑΓΟΡΑ DEEP [SpyDefiLive] — call @ 0.00142312 · καθαρό"
-  },
-  {
-   "t": "2026-11-30T12:01:56Z",
-   "msg": "ΑΣΠΙΔΑ: δεν αγόρασα tremps [SpyDefiLive] — οι πρώτοι αγοραστές πουλάνε ήδη, ολοκαίνουριο pool"
-  },
   {
    "t": "2026-11-30T12:07:56Z",
    "msg": "ΚΛΕΙΣΙΜΟ RECRUIT — χρόνος — +0.20$ (κορυφή +43%)"
@@ -25060,10 +25046,18 @@
   {
    "t": "2026-12-01T22:42:07Z",
    "msg": "ΚΛΕΙΣΙΜΟ FOMOGUY — SL -40% — -4.50$ (κορυφή +0%)"
+  },
+  {
+   "t": "2026-12-01T22:47:07Z",
+   "msg": "ΑΣΠΙΔΑ: δεν αγόρασα FOMOGUY [SpyDefiLive] — οι πρώτοι αγοραστές πουλάνε ήδη, ρηχό pool, ολοκαίνουριο pool"
+  },
+  {
+   "t": "2026-12-01T22:47:07Z",
+   "msg": "ΚΛΕΙΣΙΜΟ 2027 — κλείδωμα κέρδους (κορυφή +56%) — -1.27$ (κορυφή +56%)"
   }
  ],
- "last_run": "2026-12-01T22:44:45Z",
- "next_id": 527,
+ "last_run": "2026-12-01T22:47:07Z",
+ "next_id": 528,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
  "shadow": [
@@ -25092,9 +25086,9 @@
    },
    "peak_pct": 22.1,
    "low_pct": -23.4,
-   "value": -1.6532,
+   "value": -1.6751,
    "missing": 0,
-   "last_pct": -9.58
+   "last_pct": -9.81
   },
   {
    "id": 512,
@@ -25149,9 +25143,9 @@
    "cluster_pct": null,
    "peak_pct": 19.6,
    "low_pct": 0.0,
-   "value": 0.4603,
+   "value": 0.0905,
    "missing": 0,
-   "last_pct": 13.32
+   "last_pct": 9.31
   }
  ],
  "events": [],
@@ -25539,14 +25533,15 @@
   "9Eca5FuG9jqGPfqgXP9JBFneqHs1ob9bPSFAVu4me2TK": 1796162989,
   "6RGaPtSQSHCaqmU7k9sQZCVfTDqE5yyuqiJoi6tapump": 1796164189,
   "DZnjidkvybowMjkwTJFGfEgcJ1b7WAjzv4oKi9X4pump": 1796164789,
-  "7qAXni5VokjjPRJrPtLKTdBCdtWX6t97cpr13JhSvabh": 1796164789
+  "7qAXni5VokjjPRJrPtLKTdBCdtWX6t97cpr13JhSvabh": 1796164789,
+  "3hQetXTzGLxaqJUmbbEwniN3DtXnPA3T1F1X489gUk4L": 1796165227
  },
- "last_dump_check": 1796165085,
+ "last_dump_check": 1796165227,
  "shield": {
-  "taken": 172,
-  "taken_pnl": -134.4017,
-  "blocked": 346,
-  "blocked_pnl": 3186.6422
+  "taken": 173,
+  "taken_pnl": -135.6719,
+  "blocked": 347,
+  "blocked_pnl": 3181.0294
  },
  "shadow_closed": [
   {
@@ -33710,6 +33705,31 @@
    "pnl_pct": -95.38,
    "reason": "χάθηκε η τιμή (rug;)",
    "hold_min": 28.6
+  },
+  {
+   "id": 527,
+   "kind": "call",
+   "mint": "3hQetXTzGLxaqJUmbbEwniN3DtXnPA3T1F1X489gUk4L",
+   "name": "FOMOGUY",
+   "channel": "SpyDefiLive",
+   "entry_time": "2026-12-01T22:47:07Z",
+   "entry_market": 3.917696407e-06,
+   "flags": [
+    "οι πρώτοι αγοραστές πουλάνε ήδη",
+    "ρηχό pool",
+    "ολοκαίνουριο pool"
+   ],
+   "cluster_pct": null,
+   "peak_pct": 0.0,
+   "low_pct": -4.9,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-01T22:47:07Z",
+   "exit_market": 1.862e-06,
+   "pnl": -5.6128,
+   "pnl_pct": -56.13,
+   "reason": "rug (έφυγε η ρευστότητα)",
+   "hold_min": 0.0
   }
  ],
  "wallets": {
@@ -37183,36 +37203,38 @@
    "last": "2026-11-29T03:39:14Z"
   },
   "743wxXzAE5asUoboQ7YYzmGQwE3kf7b3Rf7rDq6NxLb4": {
-   "n": 5,
-   "usd": 1982.64,
+   "n": 6,
+   "usd": 2204.24,
    "mints": [
     "Awi1MFEbWGAAC7NjmgmxYrQrvuLYPjFeeih72CUCpump",
     "Fe3q2LFJxNNxmavugUYZB1ooEf1w1z9SXhWw9gaxuMp8",
     "4KZnXk9KR9Y1RDPxacamuaXpnVX2GQR1DvUzCeHLVDuu",
     "2jgbfb4eZtdJcUpNBExPq4qi1q5ZMzKgi2F18Qckpump",
-    "5sSJU44TePYSxbDUzYrLiwyArKVmu4cfW4sxgAB9wCQn"
+    "5sSJU44TePYSxbDUzYrLiwyArKVmu4cfW4sxgAB9wCQn",
+    "3hQetXTzGLxaqJUmbbEwniN3DtXnPA3T1F1X489gUk4L"
    ],
    "channels": [
     "SpyDefiLive",
     "SpyDefiLiveSol"
    ],
    "first": "2026-11-29T03:39:14Z",
-   "last": "2026-12-01T15:36:38Z"
+   "last": "2026-12-01T22:47:07Z"
   },
   "G3A4eyKyhAyAFro3r8LsoPaBprMstUJYeWtjnjsDhcRL": {
-   "n": 4,
-   "usd": 838.68,
+   "n": 5,
+   "usd": 1033.52,
    "mints": [
     "Awi1MFEbWGAAC7NjmgmxYrQrvuLYPjFeeih72CUCpump",
     "EHuwkSqcdBcQrmej1bANiccmeGimzgmwutFtMyKDpump",
     "HjbyRNMVVfzkFpaRshaXjk5DD9rbRAEXAxwi1MQrpump",
-    "G8mBCUDBq7AxXhXwrjSjmNmVyUTd9aCbDBh7jvJfpump"
+    "G8mBCUDBq7AxXhXwrjSjmNmVyUTd9aCbDBh7jvJfpump",
+    "3hQetXTzGLxaqJUmbbEwniN3DtXnPA3T1F1X489gUk4L"
    ],
    "channels": [
     "SpyDefiLive"
    ],
    "first": "2026-11-29T03:39:14Z",
-   "last": "2026-12-01T07:50:44Z"
+   "last": "2026-12-01T22:47:07Z"
   },
   "7DAVWcPsXWrwDPaFqaTws9QrWNYmrnHsVUoy4VfuW6P4": {
    "n": 1,
@@ -52962,6 +52984,42 @@
    ],
    "first": "2026-12-01T22:39:49Z",
    "last": "2026-12-01T22:39:49Z"
+  },
+  "LiuA7a1UCh6rtgQijmkakQakByW5i5ycYkyj2FHvrY7": {
+   "n": 1,
+   "usd": 204.42,
+   "mints": [
+    "3hQetXTzGLxaqJUmbbEwniN3DtXnPA3T1F1X489gUk4L"
+   ],
+   "channels": [
+    "SpyDefiLive"
+   ],
+   "first": "2026-12-01T22:47:07Z",
+   "last": "2026-12-01T22:47:07Z"
+  },
+  "GSUWNLeDMAdhgyvmpgzJQ6oWdVwWGLCB5UqCogCVj9S3": {
+   "n": 1,
+   "usd": 197.81,
+   "mints": [
+    "3hQetXTzGLxaqJUmbbEwniN3DtXnPA3T1F1X489gUk4L"
+   ],
+   "channels": [
+    "SpyDefiLive"
+   ],
+   "first": "2026-12-01T22:47:07Z",
+   "last": "2026-12-01T22:47:07Z"
+  },
+  "GVdKufrVF3EZfNZTSc4FyMMyfbE6ZtKy9GXCtPF1sXj1": {
+   "n": 1,
+   "usd": 193.59,
+   "mints": [
+    "3hQetXTzGLxaqJUmbbEwniN3DtXnPA3T1F1X489gUk4L"
+   ],
+   "channels": [
+    "SpyDefiLive"
+   ],
+   "first": "2026-12-01T22:47:07Z",
+   "last": "2026-12-01T22:47:07Z"
   }
  },
  "repeat_wallets": 61
