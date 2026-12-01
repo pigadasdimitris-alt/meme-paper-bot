@@ -85,6 +85,12 @@
   .caret{display:inline-block;width:7px;height:12px;background:var(--y);vertical-align:-1px;margin-left:2px;animation:pulse 1s steps(1) infinite}
   .sec{font:800 11px/1 var(--px);letter-spacing:2px;color:var(--c);text-transform:uppercase;margin:22px 4px 8px;display:flex;align-items:center;gap:8px}
   .sec::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,var(--line),transparent)}
+  .bm{padding:12px 14px;border-top:1px solid var(--line)}
+  .bm:first-child{border-top:0}
+  .bm .hd{display:flex;justify-content:space-between;gap:8px;align-items:baseline}
+  .bm .hd b{font-size:14px}
+  .bm svg{display:block;width:100%;height:auto;margin-top:6px}
+  .shs{padding:12px 14px;font-size:13px;color:var(--sub);line-height:1.45}
   .card{background:rgba(34,21,63,.85);border:1px solid var(--line);border-radius:14px;overflow:hidden}
   .row{display:flex;align-items:center;gap:10px;padding:10px 12px;position:relative;cursor:pointer}
   .row+.row{border-top:1px solid rgba(61,43,112,.7)}
@@ -180,6 +186,10 @@
 
   <div class="sec">Ζωντανή δραστηριότητα</div>
   <div class="card feed" id="feed"><div class="empty">φόρτωση…</div></div>
+
+  <div class="sec">Ασπίδα · συνδεδεμένα πορτοφόλια</div>
+  <div class="card" id="shield"><div class="empty">φόρτωση…</div></div>
+  <div class="foot">Κάθε φούσκα είναι ένας από τους 20 μεγαλύτερους κατόχους (μέγεθος = % του coin). Ίδιο χρώμα και γραμμή προς τον ίδιο κόμβο = πήραν τα πρώτα τους SOL από την ίδια πηγή, δηλαδή πιθανότατα ένας άνθρωπος. Γκρι = χωρίς σύνδεση.</div>
 
   <div class="sec">Τι μάθαμε ως τώρα</div>
   <div class="card" id="lessons"><div class="empty">φόρτωση…</div></div>
@@ -305,6 +315,7 @@ async function load(){
   $("led").className="led"+(age>30?" bad":age>12?" warn":"");
   $("ago").textContent=(age>30?"ΣΤΑΜΑΤΗΜΕΝΟ":"ONLINE")+" · ενημέρωση "+ago(lab.updated)+" · "+rows.length+" στρατηγικές";
   drawScene(); drawRank(); drawFeed();
+  try{ drawShield(await fetchFile("lab/pump.json")); }catch(e){ $("shield").innerHTML='<div class="empty">δεν υπάρχουν δεδομένα ακόμα</div>'; }
   try{ const r=await fetch(`https://raw.githubusercontent.com/${OWNER}/${REPO}/main/control.json?t=${Date.now()}`,{cache:"no-store"});
     if(r.ok){ const on=String((await r.json()).live||"off").toLowerCase()==="on";
       $("live").style.display=on?"":"none"; } }catch(e){}
@@ -422,6 +433,37 @@ function allEvents(){
       if(/ΑΝΟΙΓΜΑ|ΚΛΕΙΣΙΜΟ|ΑΓΟΡΑ|ΠΩΛΗΣΗ/.test(txt||"")) ev.push({k,who:I.nick,col:I.col,t,txt}); }); }
   return ev.filter(e=>e.t&&!isNaN(new Date(e.t))).sort((a,b)=>new Date(b.t)-new Date(a.t));
 }
+const BPAL=["#ff4d6d","#ffd23f","#ff6ad5","#4dd0e1","#ff9f43","#9b6bff"];
+function bubbleSvg(b){
+  const W=340,H=180,gs=b.groups||[],hs=(b.holders||[]).slice(0,20);
+  const rr=p=>Math.max(4,Math.min(26,4+Math.sqrt(Math.max(0,p))*5));
+  const nodes=[],links=[],hubs=[];
+  const n=Math.max(1,gs.length);
+  gs.forEach((g,i)=>{ const cx=(W/(n+1))*(i+1), cy=62; hubs.push({x:cx,y:cy,c:BPAL[i%BPAL.length],pct:g.pct});
+    const mem=hs.filter(h=>h.g===i);
+    mem.forEach((h,j)=>{ const a=(Math.PI*2*j)/Math.max(1,mem.length)-Math.PI/2, d=34+rr(h.pct);
+      const x=cx+Math.cos(a)*d*(n>2?.7:1), y=cy+Math.sin(a)*d*.75;
+      nodes.push({x,y,r:rr(h.pct),c:BPAL[i%BPAL.length],pct:h.pct}); links.push([cx,cy,x,y,BPAL[i%BPAL.length]]); }); });
+  const free=hs.filter(h=>h.g==null||h.g===undefined||h.g>=gs.length);
+  free.forEach((h,j)=>{ const x=14+(j+.5)*((W-28)/Math.max(1,free.length)), y=H-22;
+    nodes.push({x,y,r:Math.min(rr(h.pct),12),c:"#6b5f8f",pct:h.pct}); });
+  return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="bubble map">
+    ${links.map(l=>`<line x1="${l[0].toFixed(1)}" y1="${l[1].toFixed(1)}" x2="${l[2].toFixed(1)}" y2="${l[3].toFixed(1)}" stroke="${l[4]}" stroke-opacity=".55" stroke-width="1.5"/>`).join("")}
+    ${hubs.map(h=>`<rect x="${(h.x-6).toFixed(1)}" y="${(h.y-6).toFixed(1)}" width="12" height="12" transform="rotate(45 ${h.x.toFixed(1)} ${h.y.toFixed(1)})" fill="${h.c}"/>`).join("")}
+    ${nodes.map(o=>`<circle cx="${o.x.toFixed(1)}" cy="${o.y.toFixed(1)}" r="${o.r.toFixed(1)}" fill="${o.c}" fill-opacity=".8" stroke="#100821" stroke-width="1"><title>${o.pct}%</title></circle>`).join("")}
+  </svg>`;
+}
+function drawShield(st){
+  const sh=st.shield||{}, bs=st.bubbles||[];
+  const head=`<div class="shs">Η ασπίδα μπλόκαρε <b style="color:var(--text)">${sh.blocked||0}</b> coins${sh.blocked?` που θα έχαναν <b class="r">${sgnUsd(sh.blocked_pnl||0)}</b>`:""}.`+
+    (sh.cluster_n?` Από αυτά με συνδεδεμένα πορτοφόλια: <b style="color:var(--text)">${sh.cluster_n}</b> (αποτέλεσμα <b class="${cls(sh.cluster_pnl)}">${sgnUsd(sh.cluster_pnl)}</b>).`:"")+
+    (bs.length?"":" Ο έλεγχος πορτοφολιών ξεκινά με τα επόμενα calls.")+`</div>`;
+  $("shield").innerHTML=head+bs.slice(0,6).map(b=>{ const bad=b.cluster_pct>=25;
+    return `<div class="bm"><div class="hd"><b>${esc(b.name||String(b.mint).slice(0,6))}</b>
+      <span class="pc ${bad?"r":"g"}">${bad?"ΣΤΗΜΕΝΟ":"καθαρό"} · ${(b.cluster_pct||0).toFixed(0)}% σε μία ομάδα</span></div>
+      <div class="s">${ago(b.time)} · ${(b.groups||[]).length===1?"1 ομάδα":(b.groups||[]).length+" ομάδες"} συνδεδεμένων</div>${bubbleSvg(b)}</div>`; }).join("");
+}
+
 function drawFeed(){
   const ev=allEvents().slice(0,14);
   $("feed").innerHTML=ev.length?ev.map(e=>`<div class="row"><span class="tm">${hm(e.t)}</span><span class="dot" style="background:${e.col}"></span>

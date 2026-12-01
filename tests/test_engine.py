@@ -869,3 +869,44 @@ def test_hidden_and_retired_strategies_not_in_lab_rows():
     from bot import run
     assert "trench" not in C.LAB and run.HIDDEN == {"calls", "pump"}
     assert "calls_half" not in run.MAJORS and "tsmom" in run.MAJORS and "hlp" in run.MAJORS
+
+
+def test_bubbles_clusters_wallets_with_same_funder():
+    from bot import bubbles
+    mint, pool = "MINT", "POOL"
+    owners = {"ta0": "POOLOWN", "ta1": "w1", "ta2": "w2", "ta3": "w3", "ta4": "w4"}
+    amounts = {"ta0": 500.0, "ta1": 150.0, "ta2": 100.0, "ta3": 60.0, "ta4": 40.0}
+    funder = {"w1": "BOSS", "w2": "BOSS", "w3": "BOSS", "w4": "OTHER"}
+
+    def call(method, params):
+        if method == "getTokenLargestAccounts":
+            return {"value": [{"address": a, "uiAmount": amounts[a]} for a in amounts]}
+        if method == "getTokenSupply":
+            return {"value": {"uiAmount": 1000.0}}
+        if method == "getMultipleAccounts":
+            return {"value": [{"data": {"parsed": {"info": {"owner": owners[a]}}}} for a in params[0]]}
+        if method == "getSignaturesForAddress":
+            w = params[0]
+            return [{"signature": "sig_" + w}] * (5 if w in funder else 3)
+        if method == "getTransaction":
+            w = params[0][4:]
+            return {"transaction": {"message": {"accountKeys": [{"pubkey": funder[w]}], "instructions": [
+                {"parsed": {"type": "transfer", "info": {"source": funder[w], "destination": w, "lamports": 1}}}]}},
+                "meta": {"innerInstructions": []}}
+    r = bubbles.analyze(mint, pool, call=call)
+    assert r["cluster_pct"] == 31.0 and r["groups"][0]["funder"] == "BOSS"
+    assert len(r["groups"][0]["wallets"]) == 3 and all(h["w"] != "POOLOWN" for h in r["holders"])
+
+
+def test_pump_risk_blocks_on_wallet_cluster():
+    from bot import majors, pump
+    t = engine.now_utc()
+    pool = lambda m: ("P", 1.0, 50000.0, None, "X")
+    bm = lambda m, p: {"cluster_pct": 40.0, "groups": [{"funder": "F", "pct": 40.0, "wallets": ["a", "b"]}], "holders": []}
+    info = pump.risk("M" * 32, t, pool_fn=pool, trades_fn=lambda p: [], ohlcv_fn=lambda p: [], bubbles_fn=bm)
+    assert info["force_block"] and any("συνδεδεμένα" in f for f in info["flags"])
+    st = majors.new_state(t, pump.EPOCH, "pump")
+    feed = [("ch", 1, t, "x", ["M" * 32])]
+    pump.cycle(st, t, feed=feed, price_fn=lambda ms: {m: (1.0, 50000.0, "X") for m in ms},
+               risk_fn=lambda m, n: info, trades_fn=lambda p: [])
+    assert not st["positions"] and len(st["shadow"]) == 1 and st["bubbles"][0]["cluster_pct"] == 40.0

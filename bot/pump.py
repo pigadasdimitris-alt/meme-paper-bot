@@ -19,7 +19,7 @@ import re
 import time
 from datetime import datetime, timedelta, timezone
 
-from . import calls, data, engine, majors
+from . import bubbles, calls, data, engine, majors
 
 EPOCH = "2026-11-28-pump"
 SIZE, MAX_OPEN, SLIP = 10.0, 8, 0.04
@@ -71,7 +71,7 @@ def gt_ohlcv(pool):
 
 # ---------------- 1. ασπίδα ----------------
 
-def risk(mint, now, pool_fn=gt_pool, trades_fn=gt_trades, ohlcv_fn=gt_ohlcv):
+def risk(mint, now, pool_fn=gt_pool, trades_fn=gt_trades, ohlcv_fn=gt_ohlcv, bubbles_fn=bubbles.analyze):
     pool = pool_fn(mint)
     if not pool:
         return None
@@ -107,6 +107,15 @@ def risk(mint, now, pool_fn=gt_pool, trades_fn=gt_trades, ohlcv_fn=gt_ohlcv):
     ct = engine.parse_time(created) if created else None
     if ct and (now - ct).total_seconds() < MIN_AGE_MIN * 60:
         flags.append("ολοκαίνουριο pool")
+    # bubble map: συνδεδεμένα πορτοφόλια (ίδια πηγή χρηματοδότησης) — αρκεί μόνο του για να μπλοκάρει
+    try:
+        bm = bubbles_fn(mint, addr) if bubbles_fn else None
+    except Exception:
+        bm = None
+    info["bubbles"] = bm
+    if bm and bm["cluster_pct"] >= bubbles.CLUSTER_PCT:
+        flags.append(f"συνδεδεμένα πορτοφόλια {bm['cluster_pct']:.0f}%")
+        info["force_block"] = True
     info["flags"] = flags
     return info
 
@@ -140,7 +149,7 @@ def _open(st, now, kind, mint, name, channel, price, info, shadow=False, extra=N
     pos = {"id": st["next_id"], "kind": kind, "mint": mint, "name": name, "channel": channel,
            "entry_market": price, "entry": price * (1 + SLIP), "notional": SIZE, "entry_time": engine.iso(now),
            "entry_ts": int(now.timestamp()), "pool": info.get("pool"), "flags": info.get("flags", []),
-           "insiders": info.get("insiders", {}), "peak_pct": 0.0, "low_pct": 0.0, "value": 0.0, **(extra or {})}
+           "insiders": info.get("insiders", {}), "cluster_pct": (info.get("bubbles") or {}).get("cluster_pct"), "peak_pct": 0.0, "low_pct": 0.0, "value": 0.0, **(extra or {})}
     st["next_id"] += 1
     (st["shadow"] if shadow else st["positions"]).append(pos)
     if not shadow:
@@ -153,12 +162,15 @@ def _open(st, now, kind, mint, name, channel, price, info, shadow=False, extra=N
 
 def _close(st, p, px, now, reason, shadow=False):
     pnl = (px * (1 - SLIP) / p["entry"] - 1) * p["notional"]
-    row = {k: p.get(k) for k in ("id", "kind", "mint", "name", "channel", "entry_time", "entry_market", "flags",
+    row = {k: p.get(k) for k in ("id", "kind", "mint", "name", "channel", "entry_time", "entry_market", "flags", "cluster_pct",
                                  "peak_pct", "low_pct", "sec_after", "path")}
     row.update({"exit_time": engine.iso(now), "exit_market": px, "pnl": round(pnl, 4),
                 "pnl_pct": round(100 * pnl / p["notional"], 2), "reason": reason,
                 "hold_min": round((now - engine.parse_time(p["entry_time"])).total_seconds() / 60, 1)})
     sh = st.setdefault("shield", {"taken": 0, "taken_pnl": 0.0, "blocked": 0, "blocked_pnl": 0.0})
+    if p.get("cluster_pct") is not None and p["cluster_pct"] >= bubbles.CLUSTER_PCT:
+        sh["cluster_n"] = sh.get("cluster_n", 0) + 1
+        sh["cluster_pnl"] = round(sh.get("cluster_pnl", 0.0) + pnl, 4)
     if shadow:
         st["shadow"].remove(p)
         st.setdefault("shadow_closed", []).append(row)
@@ -306,7 +318,16 @@ def cycle(st, now=None, feed=None, price_fn=calls.ds_tokens, risk_fn=risk, trade
                 continue
             seen[mint] = now_s
             record_wallets(st, info.get("insiders") or {}, mint, channel, now)
-            shadow = len(info["flags"]) > RISK_MAX
+            bm = info.get("bubbles")
+            if bm:
+                st.setdefault("bubbles", []).insert(0, {"name": info.get("name"), "mint": mint, "time": engine.iso(now),
+                                                         "cluster_pct": bm["cluster_pct"], "groups": bm["groups"],
+                                                         "holders": bm["holders"]})
+                st["bubbles"] = st["bubbles"][:12]
+                st["stats"]["bubbles_ok"] = st["stats"].get("bubbles_ok", 0) + 1
+            else:
+                st["stats"]["bubbles_fail"] = st["stats"].get("bubbles_fail", 0) + 1
+            shadow = len(info["flags"]) > RISK_MAX or info.get("force_block", False)
             if not shadow and len(st["positions"]) >= MAX_OPEN:
                 break
             _open(st, now, "call", mint, info.get("name") or mint[:6], channel, info["price"], info, shadow=shadow)
