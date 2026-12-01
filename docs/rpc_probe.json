@@ -1,87 +1,105 @@
 {
  "https://api.mainnet-beta.solana.com": {
   "getTokenLargestAccounts": {
-   "ms": 1261,
+   "ms": 122,
    "ok": false,
    "err": "HTTP Error 429: Too Many Requests"
   },
   "getTokenSupply": {
-   "ms": 42,
+   "ms": 108,
    "ok": false,
    "err": "{'code': -32602, 'message': 'Invalid param: WrongSize'}"
   },
   "getSignaturesForAddress": {
-   "ms": 2597,
+   "ms": 89,
    "ok": true,
    "err": null
   }
  },
  "https://solana-rpc.publicnode.com": {
   "getTokenLargestAccounts": {
-   "ms": 49,
+   "ms": 185,
    "ok": false,
    "err": "HTTP Error 403: Forbidden"
   },
   "getTokenSupply": {
-   "ms": 3027,
+   "ms": 106,
    "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "err": "HTTP Error 403: Forbidden"
   },
   "getSignaturesForAddress": {
-   "ms": 37,
+   "ms": 120,
    "ok": true,
    "err": null
   }
  },
  "https://solana.drpc.org": {
   "getTokenLargestAccounts": {
-   "ms": 60,
+   "ms": 100,
    "ok": false,
    "err": "HTTP Error 400: Bad Request"
   },
   "getTokenSupply": {
-   "ms": 46,
+   "ms": 49,
    "ok": false,
    "err": "HTTP Error 400: Bad Request"
   },
   "getSignaturesForAddress": {
-   "ms": 57,
+   "ms": 60,
    "ok": false,
    "err": "HTTP Error 400: Bad Request"
   }
  },
  "https://rpc.ankr.com/solana": {
   "getTokenLargestAccounts": {
-   "ms": 142,
+   "ms": 264,
    "ok": false,
    "err": "HTTP Error 403: Forbidden"
   },
   "getTokenSupply": {
-   "ms": 27,
+   "ms": 171,
    "ok": false,
    "err": "HTTP Error 403: Forbidden"
   },
   "getSignaturesForAddress": {
-   "ms": 25,
+   "ms": 171,
    "ok": false,
    "err": "HTTP Error 403: Forbidden"
   }
  },
  "https://solana.api.onfinality.io/public": {
   "getTokenLargestAccounts": {
-   "ms": 269,
+   "ms": 352,
    "ok": false,
    "err": "HTTP Error 429: Too Many Requests"
   },
   "getTokenSupply": {
-   "ms": 345,
+   "ms": 493,
    "ok": false,
    "err": "HTTP Error 429: Too Many Requests"
   },
   "getSignaturesForAddress": {
-   "ms": 377,
+   "ms": 388,
    "ok": false,
    "err": "HTTP Error 429: Too Many Requests"
+  }
+ },
+ "analyze": {
+  "8QEtE9fanpY2H2A2a8GXrPuw2uW8Mdj1965msCmCpump": {
+   "sec": 94.5,
+   "ok": true,
+   "err": "getTransaction @ solana-rpc.publicnode.com: {'code': -32015, 'message': 'Transaction version (1) is not supported by the requesting client. Please try the request again with the following config",
+   "cluster_pct": 0.0,
+   "groups": [],
+   "holders": 19
+  },
+  "FA2cSNtL4W3dgbWK6NXuVzwJAtfNdRJnPEX5BFznpump": {
+   "sec": 98.2,
+   "ok": true,
+   "err": "getTransaction @ solana-rpc.publicnode.com: {'code': -32015, 'message': 'Transaction version (1) is not supported by the requesting client. Please try the request again with the following config",
+   "cluster_pct": 0.0,
+   "groups": [],
+   "holders": 19
   }
  }
 }
