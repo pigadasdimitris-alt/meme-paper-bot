@@ -453,15 +453,18 @@ function bubbleSvg(b){
     ${nodes.map(o=>`<circle cx="${o.x.toFixed(1)}" cy="${o.y.toFixed(1)}" r="${o.r.toFixed(1)}" fill="${o.c}" fill-opacity=".8" stroke="#100821" stroke-width="1"><title>${o.pct}%</title></circle>`).join("")}
   </svg>`;
 }
+const BDEMO={name:"ΠΑΡΑΔΕΙΓΜΑ",demo:true,cluster_pct:38,
+  groups:[{pct:31},{pct:7}],
+  holders:[{pct:12,g:0},{pct:9,g:0},{pct:6,g:0},{pct:4,g:0},{pct:4.5,g:1},{pct:3,g:1}].concat(Array.from({length:10},(_,i)=>({pct:1.6-i*.1,g:null})))};
 function drawShield(st){
-  const sh=st.shield||{}, bs=st.bubbles||[];
+  const sh=st.shield||{}, real=st.bubbles||[], bs=real.length?real:[BDEMO];
   const head=`<div class="shs">Η ασπίδα μπλόκαρε <b style="color:var(--text)">${sh.blocked||0}</b> coins${sh.blocked?` που θα έχαναν <b class="r">${sgnUsd(sh.blocked_pnl||0)}</b>`:""}.`+
     (sh.cluster_n?` Από αυτά με συνδεδεμένα πορτοφόλια: <b style="color:var(--text)">${sh.cluster_n}</b> (αποτέλεσμα <b class="${cls(sh.cluster_pnl)}">${sgnUsd(sh.cluster_pnl)}</b>).`:"")+
-    (bs.length?"":" Ο έλεγχος πορτοφολιών ξεκινά με τα επόμενα calls.")+`</div>`;
+    (real.length?"":" Ο έλεγχος πορτοφολιών ξεκινά με τα επόμενα calls· μέχρι τότε βλέπεις ένα παράδειγμα στημένου coin.")+`</div>`;
   $("shield").innerHTML=head+bs.slice(0,6).map(b=>{ const bad=b.cluster_pct>=25;
     return `<div class="bm"><div class="hd"><b>${esc(b.name||String(b.mint).slice(0,6))}</b>
       <span class="pc ${bad?"r":"g"}">${bad?"ΣΤΗΜΕΝΟ":"καθαρό"} · ${(b.cluster_pct||0).toFixed(0)}% σε μία ομάδα</span></div>
-      <div class="s">${ago(b.time)} · ${(b.groups||[]).length===1?"1 ομάδα":(b.groups||[]).length+" ομάδες"} συνδεδεμένων</div>${bubbleSvg(b)}</div>`; }).join("");
+      <div class="s">${b.demo?"Όχι πραγματικό coin: έτσι μοιάζει ένα στημένο":ago(b.time)+" · "+((b.groups||[]).length===1?"1 ομάδα":(b.groups||[]).length+" ομάδες")+" συνδεδεμένων"}</div>${bubbleSvg(b)}</div>`; }).join("");
 }
 
 function drawFeed(){
