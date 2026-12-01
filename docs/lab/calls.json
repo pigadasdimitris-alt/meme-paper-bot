@@ -2,27 +2,8 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": -375.6678684844487,
+ "balance": -375.8738511898447,
  "positions": [
-  {
-   "id": 242,
-   "mint": "217Ye9kMACuvUFTUq5ytKTKVkaLhPHpuQSQHWrzivzWM",
-   "name": "MOB",
-   "channel": "SpyDefiLive",
-   "msg": 46048,
-   "entry_market": 4.261e-06,
-   "entry": 4.431440000000001e-06,
-   "notional": 10.0,
-   "entry_time": "2026-12-01T01:28:15Z",
-   "entry_ts": 1796088495,
-   "delay_min": 1.8,
-   "entry_liq": 5488,
-   "peak_pct": 27.7,
-   "low_pct": -2.0,
-   "value": -0.206,
-   "missing": 0,
-   "last_pct": 6.1
-  },
   {
    "id": 248,
    "mint": "4wmT5vPBJ3iiFRmNhciCZ67yasiXSjzz3g9VukXrpump",
@@ -38,9 +19,9 @@
    "entry_liq": 13920,
    "peak_pct": 22.7,
    "low_pct": -18.0,
-   "value": -0.7119,
+   "value": -0.626,
    "missing": 0,
-   "last_pct": 0.62
+   "last_pct": 1.55
   },
   {
    "id": 254,
@@ -76,9 +57,9 @@
    "entry_liq": 27686,
    "peak_pct": 27.1,
    "low_pct": -38.9,
-   "value": 0.1612,
+   "value": -0.9726,
    "missing": 0,
-   "last_pct": 10.08
+   "last_pct": -2.2
   },
   {
    "id": 271,
@@ -95,9 +76,9 @@
    "entry_liq": 7485,
    "peak_pct": 78.2,
    "low_pct": 0.0,
-   "value": 5.2111,
+   "value": 4.893,
    "missing": 0,
-   "last_pct": 64.79
+   "last_pct": 61.34
   },
   {
    "id": 278,
@@ -113,10 +94,10 @@
    "delay_min": 1.7,
    "entry_liq": 26790,
    "peak_pct": 7.9,
-   "low_pct": -8.3,
-   "value": -1.5379,
+   "low_pct": -13.5,
+   "value": -1.9082,
    "missing": 0,
-   "last_pct": -8.33
+   "last_pct": -12.34
   }
  ],
  "closed": [
@@ -5015,6 +4996,24 @@
    "peak_pct": 19.9,
    "low_pct": -43.2,
    "reason": "SL -40%"
+  },
+  {
+   "id": 242,
+   "name": "MOB",
+   "mint": "217Ye9kMACuvUFTUq5ytKTKVkaLhPHpuQSQHWrzivzWM",
+   "channel": "SpyDefiLive",
+   "msg": 46048,
+   "entry_time": "2026-12-01T01:28:15Z",
+   "exit_time": "2026-12-01T13:28:31Z",
+   "delay_min": 1.8,
+   "entry_market": 4.261e-06,
+   "exit_market": 4.521e-06,
+   "hold_min": 720.3,
+   "pnl": -0.206,
+   "pnl_pct": -2.06,
+   "peak_pct": 27.7,
+   "low_pct": -2.0,
+   "reason": "12 ώρες"
   }
  ],
  "seen": {},
@@ -5024,7 +5023,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 4997,
+  "scans": 4999,
   "pools_checked": 0,
   "rejects": {}
  },
@@ -25016,13 +25015,17 @@
   [
    "2026-12-01T13:26:32Z",
    -375.7164
+  ],
+  [
+   "2026-12-01T13:27:32Z",
+   -376.9478
+  ],
+  [
+   "2026-12-01T13:28:31Z",
+   -377.4527
   ]
  ],
  "log": [
-  {
-   "t": "2026-11-29T12:44:06Z",
-   "msg": "ΚΛΕΙΣΙΜΟ NEMU [SpyDefiLive] — SL -40% — -4.58$ (κορυφή +0%)"
-  },
   {
    "t": "2026-11-29T12:48:06Z",
    "msg": "ΑΓΟΡΑ Joe — call από GemsmineEth (πριν 1′) @ 4.227e-05, ρευστ. 13,654$"
@@ -26218,9 +26221,13 @@
   {
    "t": "2026-12-01T13:16:31Z",
    "msg": "ΑΓΟΡΑ BAG — call από SpyDefiLive (πριν 2′) @ 0.0001321, ρευστ. 26,790$"
+  },
+  {
+   "t": "2026-12-01T13:28:31Z",
+   "msg": "ΚΛΕΙΣΙΜΟ MOB [SpyDefiLive] — 12 ώρες — -0.21$ (κορυφή +28%)"
   }
  ],
- "last_run": "2026-12-01T13:26:32Z",
+ "last_run": "2026-12-01T13:28:31Z",
  "next_id": 279,
  "epoch": "2026-11-28-calls",
  "mode": "calls",
@@ -26253,8 +26260,8 @@
    "last_id": 46160,
    "posts": 880,
    "calls": 736,
-   "pnl": -446.9663,
-   "trades": 223,
+   "pnl": -447.1723,
+   "trades": 224,
    "wins": 57,
    "dupes": 169
   },
