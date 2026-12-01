@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": -449.86809462829376,
+ "balance": -459.5639438028159,
  "positions": [
   {
    "id": 289,
@@ -38,9 +38,9 @@
    "entry_liq": 213060,
    "peak_pct": 41.1,
    "low_pct": -9.4,
-   "value": -0.6301,
+   "value": -0.6721,
    "missing": 0,
-   "last_pct": 1.51
+   "last_pct": 1.05
   },
   {
    "id": 295,
@@ -57,9 +57,9 @@
    "entry_liq": 295019,
    "peak_pct": 9.7,
    "low_pct": -4.4,
-   "value": -0.8259,
+   "value": -0.8347,
    "missing": 0,
-   "last_pct": -0.61
+   "last_pct": -0.71
   },
   {
    "id": 299,
@@ -114,9 +114,9 @@
    "entry_liq": 40317,
    "peak_pct": 18.9,
    "low_pct": -30.4,
-   "value": -2.1634,
+   "value": -2.1945,
    "missing": 0,
-   "last_pct": -15.1
+   "last_pct": -15.44
   },
   {
    "id": 309,
@@ -151,27 +151,10 @@
    "delay_min": 0.3,
    "entry_liq": 51165,
    "peak_pct": 0.9,
-   "low_pct": -29.5,
-   "value": -3.4967,
+   "low_pct": -31.6,
+   "value": -3.6845,
    "missing": 0,
-   "last_pct": -29.55
-  },
-  {
-   "id": 314,
-   "mint": "8ixLXGPxYTQMn8R1M3MXP2WgC2im7UpFkESekLampump",
-   "name": "PUMPCEMBER",
-   "channel": "SpyDefiLive",
-   "msg": 46281,
-   "entry_market": 4.431e-05,
-   "entry": 4.6082400000000005e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-01T23:00:45Z",
-   "entry_ts": 1796166045,
-   "delay_min": 1.0,
-   "entry_liq": 13967,
-   "peak_pct": 0.0,
-   "low_pct": 0.0,
-   "value": 0.0
+   "last_pct": -31.58
   }
  ],
  "closed": [
@@ -5664,6 +5647,24 @@
    "peak_pct": 21.0,
    "low_pct": -41.0,
    "reason": "SL -40%"
+  },
+  {
+   "id": 314,
+   "name": "PUMPCEMBER",
+   "mint": "8ixLXGPxYTQMn8R1M3MXP2WgC2im7UpFkESekLampump",
+   "channel": "SpyDefiLive",
+   "msg": 46281,
+   "entry_time": "2026-12-01T23:00:45Z",
+   "exit_time": "2026-12-01T23:02:44Z",
+   "delay_min": 1.0,
+   "entry_market": 4.431e-05,
+   "exit_market": 1.46e-06,
+   "hold_min": 2.0,
+   "pnl": -9.6958,
+   "pnl_pct": -96.96,
+   "peak_pct": 2.4,
+   "low_pct": -96.7,
+   "reason": "SL -40%"
   }
  ],
  "seen": {},
@@ -5673,19 +5674,11 @@
   "entries": 0
  },
  "stats": {
-  "scans": 5567,
+  "scans": 5569,
   "pools_checked": 0,
   "rejects": {}
  },
  "equity_history": [
-  [
-   "2026-11-28T08:37:20Z",
-   92.305
-  ],
-  [
-   "2026-11-28T08:38:20Z",
-   92.9385
-  ],
   [
    "2026-11-28T08:39:24Z",
    93.565
@@ -25677,13 +25670,17 @@
   [
    "2026-12-01T23:00:45Z",
    -460.6078
+  ],
+  [
+   "2026-12-01T23:01:44Z",
+   -460.5821
+  ],
+  [
+   "2026-12-01T23:02:44Z",
+   -470.5733
   ]
  ],
  "log": [
-  {
-   "t": "2026-11-29T22:04:23Z",
-   "msg": "ΑΓΟΡΑ Spud — call από SpyDefiLive (πριν 1′) @ 0.0001359, ρευστ. 26,339$"
-  },
   {
    "t": "2026-11-29T22:14:23Z",
    "msg": "ΑΓΟΡΑ GROKTIMUS — call από SpyDefiLive (πριν 1′) @ 0.0002304, ρευστ. 32,782$"
@@ -26879,9 +26876,13 @@
   {
    "t": "2026-12-01T23:00:45Z",
    "msg": "ΑΓΟΡΑ PUMPCEMBER — call από SpyDefiLive (πριν 1′) @ 4.431e-05, ρευστ. 13,967$"
+  },
+  {
+   "t": "2026-12-01T23:02:44Z",
+   "msg": "ΚΛΕΙΣΙΜΟ PUMPCEMBER [SpyDefiLive] — SL -40% — -9.70$ (κορυφή +2%)"
   }
  ],
- "last_run": "2026-12-01T23:00:45Z",
+ "last_run": "2026-12-01T23:02:44Z",
  "next_id": 315,
  "epoch": "2026-11-28-calls",
  "mode": "calls",
@@ -26914,8 +26915,8 @@
    "last_id": 46281,
    "posts": 1001,
    "calls": 841,
-   "pnl": -496.3699,
-   "trades": 248,
+   "pnl": -506.0657,
+   "trades": 249,
    "wins": 62,
    "dupes": 191
   },
