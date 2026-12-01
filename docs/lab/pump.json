@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": -35.94836899651075,
+ "balance": -37.63290987784838,
  "positions": [
   {
    "id": 389,
@@ -53,28 +53,6 @@
    "value": -0.771,
    "missing": 0,
    "last_pct": -0.02
-  },
-  {
-   "id": 406,
-   "kind": "call",
-   "mint": "FvUt8mzXUUQHES4yYnwidvVtUzZwUH3BLR2jcEteRUG",
-   "name": "RUG",
-   "channel": "SpyDefiLive",
-   "entry_market": 2.621993159e-05,
-   "entry": 2.7268728853600002e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-01T03:56:01Z",
-   "entry_ts": 1796097361,
-   "pool": "6T8UqU7UE4BYWB94kBy2jiXQmexU7aSopmCzLMDVbam7",
-   "flags": [
-    "ολοκαίνουριο pool"
-   ],
-   "insiders": {},
-   "peak_pct": 94.5,
-   "low_pct": 0.0,
-   "value": 1.9381,
-   "missing": 0,
-   "last_pct": 29.33
   }
  ],
  "closed": [
@@ -2997,6 +2975,28 @@
    "pnl_pct": -44.67,
    "reason": "SL -40%",
    "hold_min": 9.0
+  },
+  {
+   "id": 406,
+   "kind": "call",
+   "mint": "FvUt8mzXUUQHES4yYnwidvVtUzZwUH3BLR2jcEteRUG",
+   "name": "RUG",
+   "channel": "SpyDefiLive",
+   "entry_time": "2026-12-01T03:56:01Z",
+   "entry_market": 2.621993159e-05,
+   "flags": [
+    "ολοκαίνουριο pool"
+   ],
+   "peak_pct": 94.5,
+   "low_pct": -9.9,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-01T04:37:28Z",
+   "exit_market": 2.362e-05,
+   "pnl": -1.6845,
+   "pnl_pct": -16.85,
+   "reason": "κλείδωμα κέρδους (κορυφή +94%)",
+   "hold_min": 41.5
   }
  ],
  "seen": {},
@@ -3006,7 +3006,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 4467,
+  "scans": 4469,
   "pools_checked": 0,
   "rejects": {}
  },
@@ -20878,13 +20878,17 @@
   [
    "2026-12-01T04:36:44Z",
    -32.1656
+  ],
+  [
+   "2026-12-01T04:37:28Z",
+   -35.7882
+  ],
+  [
+   "2026-12-01T04:38:44Z",
+   -35.7882
   ]
  ],
  "log": [
-  {
-   "t": "2026-11-29T11:36:30Z",
-   "msg": "ΑΣΠΙΔΑ: δεν αγόρασα WOLF21 [SpyDefiLive] — οι πρώτοι αγοραστές πουλάνε ήδη, ρηχό pool"
-  },
   {
    "t": "2026-11-29T11:38:30Z",
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα BABY [SpyDefiLive] — λίγα πορτοφόλια μάζεψαν πριν το call, ρηχό pool, ολοκαίνουριο pool"
@@ -22080,9 +22084,13 @@
   {
    "t": "2026-12-01T04:08:23Z",
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα JOKE [SpyDefiLive] — ρηχό pool, ολοκαίνουριο pool"
+  },
+  {
+   "t": "2026-12-01T04:37:28Z",
+   "msg": "ΚΛΕΙΣΙΜΟ RUG — κλείδωμα κέρδους (κορυφή +94%) — -1.68$ (κορυφή +94%)"
   }
  ],
- "last_run": "2026-12-01T04:36:44Z",
+ "last_run": "2026-12-01T04:38:44Z",
  "next_id": 409,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -22112,9 +22120,9 @@
    },
    "peak_pct": 1.6,
    "low_pct": -37.6,
-   "value": -2.2663,
+   "value": -3.1201,
    "missing": 0,
-   "last_pct": -16.22
+   "last_pct": -25.47
   }
  ],
  "events": [],
@@ -22482,10 +22490,10 @@
   "8JDn5TSGvXPwkkbW9sT2Cm8AqBn713RFiy5nXJxipump": 1796098103,
   "9iXSWAV8dVxnSM7pSFgTsuKiaud4cnAUL43SNBLnpump": 1796098103
  },
- "last_dump_check": 1796099728,
+ "last_dump_check": 1796099848,
  "shield": {
-  "taken": 136,
-  "taken_pnl": -135.9477,
+  "taken": 137,
+  "taken_pnl": -137.6322,
   "blocked": 268,
   "blocked_pnl": -1027.0416
  },
