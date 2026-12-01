@@ -12,7 +12,8 @@ import urllib.request
 
 RPCS = ["https://api.mainnet-beta.solana.com", "https://solana-rpc.publicnode.com"]
 LAST_ERR = {"msg": None}
-TOP_N, CLUSTER_PCT, BUSY_SIGS = 20, 25.0, 1000
+TOP_N, CLUSTER_PCT, BUSY_SIGS = 15, 25.0, 1000
+FUNDER_CACHE = {}   # πορτοφόλι → πηγή (τα ίδια πορτοφόλια εμφανίζονται σε πολλά coins)
 SKIP_OWNERS = {"5Q544fKrFoe6tsEbD7S8EmxGTJYAKtTVhAW5Q5pge4j1",      # Raydium authority
                "11111111111111111111111111111111"}
 PAUSE = 0.35
@@ -98,7 +99,7 @@ def first_funder(wallet, call=rpc):
     sigs = call("getSignaturesForAddress", [wallet, {"limit": 1000}]) or []
     if not sigs or len(sigs) >= BUSY_SIGS:      # πολύ «παλιό»/πολυάσχολο πορτοφόλι: δεν φτάνουμε στην αρχή
         return None
-    tx = call("getTransaction", [sigs[-1]["signature"], {"encoding": "jsonParsed", "maxSupportedTransactionVersion": 0}])
+    tx = call("getTransaction", [sigs[-1]["signature"], {"encoding": "jsonParsed", "maxSupportedTransactionVersion": 1}])
     if not tx:
         return None
     msg = (tx.get("transaction") or {}).get("message") or {}
@@ -136,7 +137,13 @@ def analyze(mint, pool=None, call=rpc, holders_fn=None):
     hs = [(w, q) for w, q in hs if w not in skip]
     if hs and 100 * hs[0][1] / total > 40:          # ο #1 κάτοχος συνήθως είναι το pool/bonding curve
         hs = hs[1:]
-    funders = {w: first_funder(w, call) for w, _ in hs}
+    funders = {}
+    for w, _ in hs:
+        if w not in FUNDER_CACHE or call is not rpc:
+            FUNDER_CACHE[w] = first_funder(w, call)
+        funders[w] = FUNDER_CACHE[w]
+    if len(FUNDER_CACHE) > 5000:
+        FUNDER_CACHE.clear()
     by = {}
     for w, f in funders.items():
         if f:
