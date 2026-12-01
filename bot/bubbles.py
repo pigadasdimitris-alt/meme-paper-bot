@@ -15,7 +15,7 @@ LAST_ERR = {"msg": None}
 TOP_N, CLUSTER_PCT, BUSY_SIGS = 20, 25.0, 1000
 SKIP_OWNERS = {"5Q544fKrFoe6tsEbD7S8EmxGTJYAKtTVhAW5Q5pge4j1",      # Raydium authority
                "11111111111111111111111111111111"}
-PAUSE = 0.12
+PAUSE = 0.35
 
 
 def rpc(method, params):
@@ -34,7 +34,7 @@ def rpc(method, params):
             return d.get("result")
         except Exception as e:
             LAST_ERR["msg"] = f"{method} @ {url.split('//')[1].split('/')[0]}: {str(e)[:150]}"
-            time.sleep(1.0 * (i + 1))
+            time.sleep(2.0 * (i + 1) if "429" in str(e) else 1.0)
     return None
 
 
@@ -48,13 +48,20 @@ def rugcheck_holders(mint):
         return []
     known = rep.get("knownAccounts") or {}
     skip = {k for k, v in known.items() if isinstance(v, dict) and str(v.get("type", "")).upper() in ("AMM", "LOCKER")}
+    def add(v):
+        if isinstance(v, str):
+            skip.add(v)
+        elif isinstance(v, dict):
+            for x in v.values():
+                if isinstance(x, str):
+                    skip.add(x)
     for m in rep.get("markets") or []:
-        skip.add(m.get("pubkey"))
+        add(m.get("pubkey"))
         lp = m.get("lp") or {}
         for k in ("baseVault", "quoteVault"):
-            skip.add(lp.get(k))
+            add(lp.get(k))
         for k in ("liquidityA", "liquidityB", "liquidityAAccount", "liquidityBAccount"):
-            skip.add(m.get(k))
+            add(m.get(k))
     out = []
     for h in rep.get("topHolders") or []:
         owner = h.get("owner")
