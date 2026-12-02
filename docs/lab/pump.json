@@ -29,9 +29,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 74.2,
    "low_pct": 0.0,
-   "value": 3.6992,
+   "value": 4.3138,
    "missing": 0,
-   "last_pct": 48.41
+   "last_pct": 55.07
   },
   {
    "id": 560,
@@ -56,9 +56,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 69.5,
    "low_pct": -7.7,
-   "value": 1.5686,
+   "value": 1.4408,
    "missing": 0,
-   "last_pct": 25.33
+   "last_pct": 23.94
   },
   {
    "id": 575,
@@ -4215,21 +4215,13 @@
   "entries": 0
  },
  "stats": {
-  "scans": 5953,
+  "scans": 5955,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 48,
   "bubbles_ok": 10
  },
  "equity_history": [
-  [
-   "2026-11-28T15:03:59Z",
-   65.4842
-  ],
-  [
-   "2026-11-28T15:04:33Z",
-   65.4842
-  ],
   [
    "2026-11-28T15:05:59Z",
    65.4842
@@ -24221,6 +24213,14 @@
   [
    "2026-12-02T05:33:06Z",
    178867.2311
+  ],
+  [
+   "2026-12-02T05:34:21Z",
+   178867.0593
+  ],
+  [
+   "2026-12-02T05:35:05Z",
+   178867.7179
   ]
  ],
  "log": [
@@ -25425,7 +25425,7 @@
    "msg": "ΑΓΟΡΑ BYND [SpyDefiLiveSol] — call @ 9.78819e-06 · σημάδια: ρηχό pool"
   }
  ],
- "last_run": "2026-12-02T05:33:06Z",
+ "last_run": "2026-12-02T05:35:05Z",
  "next_id": 576,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -25459,36 +25459,6 @@
    "value": -2.6928,
    "missing": 0,
    "last_pct": -20.84
-  },
-  {
-   "id": 574,
-   "kind": "call",
-   "mint": "Gma2G6Uc6ciGzbHPeQLuXakeQv7ZDCpb8bHjU1cKpump",
-   "name": "BIBBLOOP",
-   "channel": "GemsmineEth",
-   "entry_market": 7.851110144e-05,
-   "entry": 8.165154549760001e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-02T05:18:02Z",
-   "entry_ts": 1796188682,
-   "pool": "CNJR8yAhZxTqVXgFRCRTjKvqeCh3KCVTEqjDqsqG9pXp",
-   "flags": [
-    "φούσκωσε ήδη πριν το call",
-    "οι πρώτοι αγοραστές πουλάνε ήδη"
-   ],
-   "insiders": {
-    "CvfHAHw3YmkiCr99cMteJevKzvWPbL8LgHTGPHrBjrgr": 457.68,
-    "9WFgM841mdoG7DRz1tMhz3A2RZGecVXNrVJBW8qs4sAD": 393.46,
-    "A9ERo4wUrVK8sxzcXcv6eutQ57k9HbFR7qm2pq5Hokf8": 291.2,
-    "3YJyjCCmjeQXyVRpNYHu4ScrkPpoK7A1w8K95aVy5o4g": 253.35,
-    "HgGkykPUqbPXxBkwLZKV3vwjHr3KVXJwiP7o9RJmm5VS": 234.13
-   },
-   "cluster_pct": null,
-   "peak_pct": 19.1,
-   "low_pct": -34.1,
-   "value": -3.3242,
-   "missing": 0,
-   "last_pct": -27.68
   }
  ],
  "events": [],
@@ -25897,12 +25867,12 @@
   "Gma2G6Uc6ciGzbHPeQLuXakeQv7ZDCpb8bHjU1cKpump": 1796188682,
   "5BCTqesC7EKWdGzepDv4zHriWSV1mnPitLMLGtVBpump": 1796189421
  },
- "last_dump_check": 1796189542,
+ "last_dump_check": 1796189705,
  "shield": {
   "taken": 190,
   "taken_pnl": 178762.1654,
-  "blocked": 380,
-  "blocked_pnl": 3059.3711
+  "blocked": 381,
+  "blocked_pnl": 3054.3009
  },
  "shadow_closed": [
   {
@@ -34894,6 +34864,30 @@
    "pnl_pct": -17.45,
    "reason": "χρόνος",
    "hold_min": 360.9
+  },
+  {
+   "id": 574,
+   "kind": "call",
+   "mint": "Gma2G6Uc6ciGzbHPeQLuXakeQv7ZDCpb8bHjU1cKpump",
+   "name": "BIBBLOOP",
+   "channel": "GemsmineEth",
+   "entry_time": "2026-12-02T05:18:02Z",
+   "entry_market": 7.851110144e-05,
+   "flags": [
+    "φούσκωσε ήδη πριν το call",
+    "οι πρώτοι αγοραστές πουλάνε ήδη"
+   ],
+   "cluster_pct": null,
+   "peak_pct": 19.1,
+   "low_pct": -46.6,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-02T05:34:21Z",
+   "exit_market": 4.193e-05,
+   "pnl": -5.0702,
+   "pnl_pct": -50.7,
+   "reason": "SL -40%",
+   "hold_min": 16.3
   }
  ],
  "wallets": {
