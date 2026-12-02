@@ -50,9 +50,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 15.5,
    "low_pct": -1.5,
-   "value": -0.6638,
+   "value": -0.6339,
    "missing": 0,
-   "last_pct": 1.14
+   "last_pct": 1.47
   },
   {
    "id": 586,
@@ -79,9 +79,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 25.0,
    "low_pct": 0.0,
-   "value": 0.6807,
+   "value": 0.7273,
    "missing": 0,
-   "last_pct": 15.71
+   "last_pct": 16.21
   },
   {
    "id": 590,
@@ -108,9 +108,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 4.2,
    "low_pct": -8.2,
-   "value": -1.0071,
+   "value": -0.9051,
    "missing": 0,
-   "last_pct": -2.58
+   "last_pct": -1.47
   }
  ],
  "closed": [
@@ -4403,21 +4403,13 @@
   "entries": 0
  },
  "stats": {
-  "scans": 6176,
+  "scans": 6178,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 48,
   "bubbles_ok": 18
  },
  "equity_history": [
-  [
-   "2026-11-28T18:46:41Z",
-   48.4007
-  ],
-  [
-   "2026-11-28T18:47:20Z",
-   48.809
-  ],
   [
    "2026-11-28T18:48:41Z",
    48.1795
@@ -24409,13 +24401,17 @@
   [
    "2026-12-02T09:19:15Z",
    178876.7219
+  ],
+  [
+   "2026-12-02T09:20:16Z",
+   178876.7818
+  ],
+  [
+   "2026-12-02T09:21:32Z",
+   178876.9004
   ]
  ],
  "log": [
-  {
-   "t": "2026-11-30T21:36:33Z",
-   "msg": "ΑΓΟΡΑ FUGGLER [SpyDefiLiveSol] — call @ 2.46971e-05 · σημάδια: ολοκαίνουριο pool"
-  },
   {
    "t": "2026-11-30T21:40:33Z",
    "msg": "ΚΛΕΙΣΙΜΟ FUGGLER — κλείδωμα κέρδους (κορυφή +55%) — -5.29$ (κορυφή +55%)"
@@ -25611,13 +25607,50 @@
   {
    "t": "2026-12-02T08:59:15Z",
    "msg": "ΚΛΕΙΣΙΜΟ Jellykit — TP +100% — +8.75$ (κορυφή +103%)"
+  },
+  {
+   "t": "2026-12-02T09:21:32Z",
+   "msg": "ΑΣΠΙΔΑ: δεν αγόρασα JellyDog [SpyDefiLive] — φούσκωσε ήδη πριν το call, λίγα πορτοφόλια μάζεψαν πριν το call, οι πρώτοι αγοραστές πουλάνε ήδη, ρηχό pool, ολοκαίνουριο pool"
   }
  ],
- "last_run": "2026-12-02T09:19:15Z",
- "next_id": 594,
+ "last_run": "2026-12-02T09:21:32Z",
+ "next_id": 595,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
- "shadow": [],
+ "shadow": [
+  {
+   "id": 594,
+   "kind": "call",
+   "mint": "FqNEYM2N4u1LvjjiQwsSHizqdH62FynJxs8Vnc5Apump",
+   "name": "JellyDog",
+   "channel": "SpyDefiLive",
+   "entry_market": 4.139185895e-06,
+   "entry": 4.3047533308e-06,
+   "notional": 10.0,
+   "entry_time": "2026-12-02T09:21:32Z",
+   "entry_ts": 1796203292,
+   "pool": "GPqapJRJu5DkTmjXBU7raA8GvAgNAaYpk5Q86EeuN1TD",
+   "flags": [
+    "φούσκωσε ήδη πριν το call",
+    "λίγα πορτοφόλια μάζεψαν πριν το call",
+    "οι πρώτοι αγοραστές πουλάνε ήδη",
+    "ρηχό pool",
+    "ολοκαίνουριο pool"
+   ],
+   "insiders": {
+    "FHpcNSe6tb2n15bAdq4BkeYWGyZKFD7yLYrH92ng7wCT": 706.55,
+    "2tWpBrPeJJfnznZ7m9iYyKcCZyjJVW2uNzvpJ45QS914": 615.66,
+    "5555yxjSfvbWzYxa3UG3ecVBwHxEMoz6WVJBxmnAMcd5": 253.17,
+    "FQqtmPV69ynw9D3rH2Rhixe6hKZSbrvnwapAaXCqfVBR": 88.15,
+    "CApkzyVexwDaRjAJQi7P9se67NJ12AGxCbgaDHAY1TKV": 85.63
+   },
+   "cluster_pct": null,
+   "peak_pct": 0.0,
+   "low_pct": 0.0,
+   "value": 0.0,
+   "missing": 1
+  }
+ ],
  "events": [],
  "seen_mints": {
   "AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT": 1796135608,
@@ -26024,9 +26057,10 @@
   "9TKbd3VFaMSXsEAicD9JVQWpWwAoLi4fSgWmZL2cpump": 1796199476,
   "zjV6ABzHVsGZCXFZqtvizWJB19ubRorXgaLtQGupump": 1796199603,
   "As3rxG4S3zAfWiKfxdJmZNP2YERkif94yio9MZ7Jpump": 1796200447,
-  "GTLdQVTs9VWQX7wEv22mwP5t8CvmtC7sAUj4kyBvpump": 1796200892
+  "GTLdQVTs9VWQX7wEv22mwP5t8CvmtC7sAUj4kyBvpump": 1796200892,
+  "FqNEYM2N4u1LvjjiQwsSHizqdH62FynJxs8Vnc5Apump": 1796203292
  },
- "last_dump_check": 1796203039,
+ "last_dump_check": 1796203216,
  "shield": {
   "taken": 197,
   "taken_pnl": 178777.0749,
@@ -35519,10 +35553,9 @@
    "last": "2026-11-28T16:08:41Z"
   },
   "FHpcNSe6tb2n15bAdq4BkeYWGyZKFD7yLYrH92ng7wCT": {
-   "n": 154,
-   "usd": 75292.91,
+   "n": 155,
+   "usd": 75999.46,
    "mints": [
-    "EtzMaomH5GXYsJjpJ2wXTC1BmMkpFfk8Xu8GXBgkpump",
     "A9HwEvn65sNC9gqChTqztv9paNPor2zZ6b1D4Lw6pump",
     "DW31zS4cW8r355ydSU1azTQeAGRuRQNRczpkV6KTpump",
     "Ai8AhTWXzEnfVGTPs7hKJoNkVV2PHp9r9qqAdjoupump",
@@ -35531,7 +35564,8 @@
     "NqivfDoKhGF5nJAcbuDNpLzfLhUEt12CPykcLg4pump",
     "4Rdtm5DFLocC2vACvbH9qzJ87PaNKgJZofttVBFupump",
     "J49QhskHdYkE16kJyj7jPDu3X1YezKkF2Jva6F6Mpump",
-    "zjV6ABzHVsGZCXFZqtvizWJB19ubRorXgaLtQGupump"
+    "zjV6ABzHVsGZCXFZqtvizWJB19ubRorXgaLtQGupump",
+    "FqNEYM2N4u1LvjjiQwsSHizqdH62FynJxs8Vnc5Apump"
    ],
    "channels": [
     "SpyDefiLiveSol",
@@ -35541,7 +35575,7 @@
     "InfinityGainCalls"
    ],
    "first": "2026-11-28T16:08:41Z",
-   "last": "2026-12-02T08:20:03Z"
+   "last": "2026-12-02T09:21:32Z"
   },
   "GqQN1Kf336pugpeieqgSUkhKhh77upny6eow7FaBoL9y": {
    "n": 1,
@@ -40069,18 +40103,19 @@
    "last": "2026-11-29T11:36:30Z"
   },
   "2tWpBrPeJJfnznZ7m9iYyKcCZyjJVW2uNzvpJ45QS914": {
-   "n": 3,
-   "usd": 688.74,
+   "n": 4,
+   "usd": 1304.4,
    "mints": [
     "6PLZ5gidQwQMYd2KpM4nfPLHukyFAfHktqndDWkxpump",
     "CGdQYCmWbU1jzsJUvBdStFvDVUu8qGK82eUm7YpUpump",
-    "C493YhUFRt9zFgzLRm3SckCEXeouGse8iUoW3EeFpump"
+    "C493YhUFRt9zFgzLRm3SckCEXeouGse8iUoW3EeFpump",
+    "FqNEYM2N4u1LvjjiQwsSHizqdH62FynJxs8Vnc5Apump"
    ],
    "channels": [
     "SpyDefiLive"
    ],
    "first": "2026-11-29T11:38:30Z",
-   "last": "2026-12-01T11:21:04Z"
+   "last": "2026-12-02T09:21:32Z"
   },
   "9eoA3wQNGGtwcnVnaGkwfZVuViimB7wXYRcFqayp4qvq": {
    "n": 1,
@@ -57510,6 +57545,42 @@
    ],
    "first": "2026-12-02T08:41:32Z",
    "last": "2026-12-02T08:41:32Z"
+  },
+  "5555yxjSfvbWzYxa3UG3ecVBwHxEMoz6WVJBxmnAMcd5": {
+   "n": 1,
+   "usd": 253.17,
+   "mints": [
+    "FqNEYM2N4u1LvjjiQwsSHizqdH62FynJxs8Vnc5Apump"
+   ],
+   "channels": [
+    "SpyDefiLive"
+   ],
+   "first": "2026-12-02T09:21:32Z",
+   "last": "2026-12-02T09:21:32Z"
+  },
+  "FQqtmPV69ynw9D3rH2Rhixe6hKZSbrvnwapAaXCqfVBR": {
+   "n": 1,
+   "usd": 88.15,
+   "mints": [
+    "FqNEYM2N4u1LvjjiQwsSHizqdH62FynJxs8Vnc5Apump"
+   ],
+   "channels": [
+    "SpyDefiLive"
+   ],
+   "first": "2026-12-02T09:21:32Z",
+   "last": "2026-12-02T09:21:32Z"
+  },
+  "CApkzyVexwDaRjAJQi7P9se67NJ12AGxCbgaDHAY1TKV": {
+   "n": 1,
+   "usd": 85.63,
+   "mints": [
+    "FqNEYM2N4u1LvjjiQwsSHizqdH62FynJxs8Vnc5Apump"
+   ],
+   "channels": [
+    "SpyDefiLive"
+   ],
+   "first": "2026-12-02T09:21:32Z",
+   "last": "2026-12-02T09:21:32Z"
   }
  },
  "repeat_wallets": 73,
