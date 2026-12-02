@@ -2,37 +2,8 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 178901.53960079735,
+ "balance": 178898.8591487858,
  "positions": [
-  {
-   "id": 630,
-   "kind": "call",
-   "mint": "29KwvQ2RTikPu4onn575HsM9uUFiEEnWeEQbKoEavamp",
-   "name": "VAMP",
-   "channel": "SpyDefiLive",
-   "entry_market": 4.098613746e-05,
-   "entry": 4.26255829584e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-02T14:11:28Z",
-   "entry_ts": 1796220688,
-   "pool": "nWt3Hy3bZCdsNJcTnMbLwBVF6wZQP4hH7Z2Au9xHcg8",
-   "flags": [
-    "λίγα πορτοφόλια μάζεψαν πριν το call"
-   ],
-   "insiders": {
-    "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51": 1170.51,
-    "8pcTKVKzBwz4fDhgVQwxdoow5QThVzaWdRTGDzSxqG6L": 606.28,
-    "BJFn5QQDrAptGNHPSSBNsr56JXZiMqk7YkrutS1XKVxf": 500.54,
-    "9UF7QLwJmJwwnGPpv4L54xKSAscB3ZwMSbqWrsqtUzhs": 324.94,
-    "2UZCgGVUEpppaK3throBhUL9ungAw1K1pU8kiRvAXHAX": 119.11
-   },
-   "cluster_pct": 0.0,
-   "peak_pct": 4.6,
-   "low_pct": -15.7,
-   "value": -2.2007,
-   "missing": 0,
-   "last_pct": -15.51
-  },
   {
    "id": 644,
    "kind": "call",
@@ -4959,6 +4930,29 @@
    "pnl_pct": 160.23,
    "reason": "TP +100%",
    "hold_min": 6.0
+  },
+  {
+   "id": 630,
+   "kind": "call",
+   "mint": "29KwvQ2RTikPu4onn575HsM9uUFiEEnWeEQbKoEavamp",
+   "name": "VAMP",
+   "channel": "SpyDefiLive",
+   "entry_time": "2026-12-02T14:11:28Z",
+   "entry_market": 4.098613746e-05,
+   "flags": [
+    "λίγα πορτοφόλια μάζεψαν πριν το call"
+   ],
+   "cluster_pct": 0.0,
+   "peak_pct": 4.6,
+   "low_pct": -20.7,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-02T17:27:32Z",
+   "exit_market": 3.25e-05,
+   "pnl": -2.6805,
+   "pnl_pct": -26.8,
+   "reason": "dump: οι insiders πούλησαν 53%",
+   "hold_min": 196.1
   }
  ],
  "seen": {},
@@ -4968,21 +4962,13 @@
   "entries": 0
  },
  "stats": {
-  "scans": 6646,
+  "scans": 6648,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 48,
   "bubbles_ok": 43
  },
  "equity_history": [
-  [
-   "2026-11-29T02:37:58Z",
-   35.4005
-  ],
-  [
-   "2026-11-29T02:39:14Z",
-   35.6714
-  ],
   [
    "2026-11-29T02:39:58Z",
    35.6714
@@ -24974,13 +24960,17 @@
   [
    "2026-12-02T17:25:32Z",
    178898.4269
+  ],
+  [
+   "2026-12-02T17:26:57Z",
+   178897.9471
+  ],
+  [
+   "2026-12-02T17:27:32Z",
+   178897.9471
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-01T10:07:11Z",
-   "msg": "ΑΣΠΙΔΑ: δεν αγόρασα John [SpyDefiLive] — λίγα πορτοφόλια μάζεψαν πριν το call, οι πρώτοι αγοραστές πουλάνε ήδη, ρηχό pool"
-  },
   {
    "t": "2026-12-01T10:19:04Z",
    "msg": "ΑΓΟΡΑ SICLA [SpyDefiLive] — call @ 0.00127322 · σημάδια: λίγα πορτοφόλια μάζεψαν πριν το call"
@@ -26176,9 +26166,13 @@
   {
    "t": "2026-12-02T17:18:57Z",
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα CI [SpyDefiLive] — λίγα πορτοφόλια μάζεψαν πριν το call, οι πρώτοι αγοραστές πουλάνε ήδη, ολοκαίνουριο pool"
+  },
+  {
+   "t": "2026-12-02T17:27:32Z",
+   "msg": "ΚΛΕΙΣΙΜΟ VAMP — dump: οι insiders πούλησαν 53% — -2.68$ (κορυφή +5%)"
   }
  ],
- "last_run": "2026-12-02T17:25:32Z",
+ "last_run": "2026-12-02T17:27:32Z",
  "next_id": 658,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -26211,9 +26205,9 @@
    "cluster_pct": null,
    "peak_pct": 87.3,
    "low_pct": -7.6,
-   "value": 5.2277,
+   "value": 3.507,
    "missing": 0,
-   "last_pct": 64.97
+   "last_pct": 46.33
   },
   {
    "id": 647,
@@ -26680,10 +26674,10 @@
   "5PsDGSeiQzXUrz2QDhpN9vHBgDjcZn13GgAzm3ag1emo": 1796231824,
   "5mVaTUuH8JbeHJgtYWV4Cx4iUzzhMW58cQoomthrpump": 1796231937
  },
- "last_dump_check": 1796232332,
+ "last_dump_check": 1796232452,
  "shield": {
-  "taken": 224,
-  "taken_pnl": 178801.5399,
+  "taken": 225,
+  "taken_pnl": 178798.8594,
   "blocked": 429,
   "blocked_pnl": 2847.5479
  },
