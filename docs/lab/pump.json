@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 178878.49896804665,
+ "balance": 178887.13778338736,
  "positions": [
   {
    "id": 644,
@@ -56,9 +56,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 32.1,
    "low_pct": -1.0,
-   "value": 2.1909,
+   "value": 1.9951,
    "missing": 0,
-   "last_pct": 32.07
+   "last_pct": 29.95
   },
   {
    "id": 682,
@@ -85,38 +85,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 0.0,
    "low_pct": -29.8,
-   "value": -2.8895,
+   "value": -2.8229,
    "missing": 0,
-   "last_pct": -22.97
-  },
-  {
-   "id": 683,
-   "kind": "call",
-   "mint": "56nT8aTrM5zSTfUUix66no3NdY6EoXZmQwjnKGT9pump",
-   "name": "CASINU",
-   "channel": "SpyDefiLive",
-   "entry_market": 0.0001467904451,
-   "entry": 0.000152662062904,
-   "notional": 10.0,
-   "entry_time": "2026-12-02T19:41:15Z",
-   "entry_ts": 1796240475,
-   "pool": "2JYKVrKnQeSR9tiMjDta5WfdkUeKyTBZw3nHte61m5Mc",
-   "flags": [
-    "φούσκωσε ήδη πριν το call"
-   ],
-   "insiders": {
-    "HA8FHT4Gc7pTEQ1povJoMkHrrjRkD1kP7m9dMJxNRRFB": 243.67,
-    "D6qd7fJ5n567KEFTzmpJByPhUGYqSU8jKSM7AUa9QA8t": 216.94,
-    "Bfqr2EYbB1s6aXKrs46N16MA7yo5sdwSWjC4HpnqyxGX": 215.2,
-    "BDWXiTASKYX6BwY7u3L1kYFqH4QjV8fdVz11HgYQ6MnD": 203.61,
-    "FTrZrwqsjXv6wa6ML8bsma6i6MwheRMWu4NBeLmHMH5E": 192.2
-   },
-   "cluster_pct": 5.58,
-   "peak_pct": 0.0,
-   "low_pct": -8.2,
-   "value": -0.8441,
-   "missing": 0,
-   "last_pct": -0.81
+   "last_pct": -22.25
   }
  ],
  "closed": [
@@ -5176,6 +5147,29 @@
    "pnl_pct": -8.37,
    "reason": "κλείδωμα κέρδους (κορυφή +97%)",
    "hold_min": 65.4
+  },
+  {
+   "id": 683,
+   "kind": "call",
+   "mint": "56nT8aTrM5zSTfUUix66no3NdY6EoXZmQwjnKGT9pump",
+   "name": "CASINU",
+   "channel": "SpyDefiLive",
+   "entry_time": "2026-12-02T19:41:15Z",
+   "entry_market": 0.0001467904451,
+   "flags": [
+    "φούσκωσε ήδη πριν το call"
+   ],
+   "cluster_pct": 5.58,
+   "peak_pct": 101.9,
+   "low_pct": -8.2,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-02T19:45:15Z",
+   "exit_market": 0.0002964,
+   "pnl": 8.6388,
+   "pnl_pct": 86.39,
+   "reason": "TP +100%",
+   "hold_min": 4.0
   }
  ],
  "seen": {},
@@ -5185,21 +5179,13 @@
   "entries": 0
  },
  "stats": {
-  "scans": 6770,
+  "scans": 6772,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 48,
   "bubbles_ok": 52
  },
  "equity_history": [
-  [
-   "2026-11-29T04:42:40Z",
-   41.0926
-  ],
-  [
-   "2026-11-29T04:43:20Z",
-   41.0926
-  ],
   [
    "2026-11-29T04:44:36Z",
    38.5878
@@ -25191,13 +25177,17 @@
   [
    "2026-12-02T19:43:14Z",
    178875.8302
+  ],
+  [
+   "2026-12-02T19:43:50Z",
+   178879.1502
+  ],
+  [
+   "2026-12-02T19:45:15Z",
+   178885.1839
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-01T15:11:29Z",
-   "msg": "ΑΓΟΡΑ BOPZOP [SpyDefiLive] — call @ 0.000134609 · σημάδια: οι πρώτοι αγοραστές πουλάνε ήδη"
-  },
   {
    "t": "2026-12-01T15:14:10Z",
    "msg": "ΚΛΕΙΣΙΜΟ BOPZOP — dump: οι insiders πούλησαν 91% — -0.85$ (κορυφή +1%)"
@@ -26393,9 +26383,13 @@
   {
    "t": "2026-12-02T19:41:15Z",
    "msg": "ΑΓΟΡΑ CASINU [SpyDefiLive] — call @ 0.00014679 · σημάδια: φούσκωσε ήδη πριν το call"
+  },
+  {
+   "t": "2026-12-02T19:45:15Z",
+   "msg": "ΚΛΕΙΣΙΜΟ CASINU — TP +100% — +8.64$ (κορυφή +102%)"
   }
  ],
- "last_run": "2026-12-02T19:43:14Z",
+ "last_run": "2026-12-02T19:45:15Z",
  "next_id": 684,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -26424,11 +26418,11 @@
     "Fn9n3ftUzjhcmoLwXbTqJdATzamCp3xPEu4LmLSS8ELr": 0.0
    },
    "cluster_pct": null,
-   "peak_pct": 0.2,
+   "peak_pct": 0.5,
    "low_pct": -0.4,
-   "value": -0.7468,
+   "value": -0.7275,
    "missing": 0,
-   "last_pct": 0.24
+   "last_pct": 0.45
   },
   {
    "id": 666,
@@ -26488,7 +26482,7 @@
    "peak_pct": 0.0,
    "low_pct": 0.0,
    "value": 0.0,
-   "missing": 19
+   "missing": 21
   },
   {
    "id": 681,
@@ -26515,10 +26509,10 @@
    },
    "cluster_pct": null,
    "peak_pct": 2.8,
-   "low_pct": -12.0,
-   "value": -1.6015,
+   "low_pct": -14.0,
+   "value": -1.5807,
    "missing": 0,
-   "last_pct": -9.02
+   "last_pct": -8.79
   }
  ],
  "events": [],
@@ -26968,10 +26962,10 @@
   "D3yefJ1n4FaaPSdYw4X7sikvvsgwxdk1zfajkdt9pump": 1796240114,
   "56nT8aTrM5zSTfUUix66no3NdY6EoXZmQwjnKGT9pump": 1796240475
  },
- "last_dump_check": 1796240511,
+ "last_dump_check": 1796240715,
  "shield": {
-  "taken": 231,
-  "taken_pnl": 178778.4992,
+  "taken": 232,
+  "taken_pnl": 178787.138,
   "blocked": 444,
   "blocked_pnl": 2795.7245
  },
