@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 178889.5258313584,
+ "balance": 178879.77743764853,
  "positions": [
   {
    "id": 630,
@@ -29,9 +29,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 4.6,
    "low_pct": -9.9,
-   "value": -1.2728,
+   "value": -1.4643,
    "missing": 0,
-   "last_pct": -5.46
+   "last_pct": -7.53
   },
   {
    "id": 644,
@@ -58,38 +58,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 0.4,
    "low_pct": 0.0,
-   "value": -0.7527,
+   "value": -0.7417,
    "missing": 0,
-   "last_pct": 0.18
-  },
-  {
-   "id": 651,
-   "kind": "call",
-   "mint": "BndTnVHrUXD33vDtj5V7i2d1fnDAA8w5Gnn8DZ2Hpump",
-   "name": "GRASS",
-   "channel": "SpyDefiLive",
-   "entry_market": 5.169248288e-05,
-   "entry": 5.37601821952e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-02T16:38:41Z",
-   "entry_ts": 1796229521,
-   "pool": "CmLKciRJ5G8PotGRHGNk6JvUFPxJ7z9tJmDf8pAWauy8",
-   "flags": [
-    "ολοκαίνουριο pool"
-   ],
-   "insiders": {
-    "2HpFCPMzc9oB1GgRubKW3amsoLzr9qKcGAmytZnxjQ6e": 123.69,
-    "6JbxuVW7GtwwJxr7wt2CxCJmrYekTMky8D1n8DX2fWkM": 122.88,
-    "FUa3pQvKny4NyLvUKRshfQujMZBYer7UG2MFmavabg7S": 116.46,
-    "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51": 113.88,
-    "EphgC8jfAKDpYr389mfeFkWEWoC1uSgYKofWbcihNzMD": 102.87
-   },
-   "cluster_pct": 0.0,
-   "peak_pct": 3.3,
-   "low_pct": -6.5,
-   "value": -0.4661,
-   "missing": 0,
-   "last_pct": 3.28
+   "last_pct": 0.3
   }
  ],
  "closed": [
@@ -4896,6 +4867,29 @@
    "pnl_pct": 24.87,
    "reason": "dump: οι insiders πούλησαν 55%",
    "hold_min": 7.4
+  },
+  {
+   "id": 651,
+   "kind": "call",
+   "mint": "BndTnVHrUXD33vDtj5V7i2d1fnDAA8w5Gnn8DZ2Hpump",
+   "name": "GRASS",
+   "channel": "SpyDefiLive",
+   "entry_time": "2026-12-02T16:38:41Z",
+   "entry_market": 5.169248288e-05,
+   "flags": [
+    "ολοκαίνουριο pool"
+   ],
+   "cluster_pct": 0.0,
+   "peak_pct": 15.5,
+   "low_pct": -97.3,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-02T16:43:24Z",
+   "exit_market": 1.409e-06,
+   "pnl": -9.7484,
+   "pnl_pct": -97.48,
+   "reason": "SL -40%",
+   "hold_min": 4.7
   }
  ],
  "seen": {},
@@ -4905,21 +4899,13 @@
   "entries": 0
  },
  "stats": {
-  "scans": 6604,
+  "scans": 6606,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 48,
   "bubbles_ok": 40
  },
  "equity_history": [
-  [
-   "2026-11-29T01:56:52Z",
-   32.8621
-  ],
-  [
-   "2026-11-29T01:57:36Z",
-   33.5563
-  ],
   [
    "2026-11-29T01:58:54Z",
    35.5487
@@ -24911,13 +24897,17 @@
   [
    "2026-12-02T16:41:25Z",
    178887.0342
+  ],
+  [
+   "2026-12-02T16:42:42Z",
+   178887.9748
+  ],
+  [
+   "2026-12-02T16:43:24Z",
+   178877.5714
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-01T08:08:44Z",
-   "msg": "ΚΛΕΙΣΙΜΟ HOPE — χρόνος — -0.20$ (κορυφή +33%)"
-  },
   {
    "t": "2026-12-01T08:18:03Z",
    "msg": "ΑΓΟΡΑ SpaceX [SpyDefiLive] — call @ 1.47025e-06 · σημάδια: ρηχό pool"
@@ -26113,9 +26103,13 @@
   {
    "t": "2026-12-02T16:38:41Z",
    "msg": "ΑΓΟΡΑ GRASS [SpyDefiLive] — call @ 5.16925e-05 · σημάδια: ολοκαίνουριο pool"
+  },
+  {
+   "t": "2026-12-02T16:43:24Z",
+   "msg": "ΚΛΕΙΣΙΜΟ GRASS — SL -40% — -9.75$ (κορυφή +16%)"
   }
  ],
- "last_run": "2026-12-02T16:41:25Z",
+ "last_run": "2026-12-02T16:43:24Z",
  "next_id": 652,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -26148,9 +26142,9 @@
    "cluster_pct": null,
    "peak_pct": 45.0,
    "low_pct": -7.6,
-   "value": 1.9604,
+   "value": 2.5074,
    "missing": 0,
-   "last_pct": 29.57
+   "last_pct": 35.5
   },
   {
    "id": 647,
@@ -26210,7 +26204,7 @@
    "peak_pct": 0.0,
    "low_pct": 0.0,
    "value": 0.0,
-   "missing": 15
+   "missing": 17
   }
  ],
  "events": [],
@@ -26644,10 +26638,10 @@
   "AYqrdNmsp2o3EDp37ut9aRdkTx9K8ikvEq4BxDqTpump": 1796228982,
   "BndTnVHrUXD33vDtj5V7i2d1fnDAA8w5Gnn8DZ2Hpump": 1796229521
  },
- "last_dump_check": 1796229642,
+ "last_dump_check": 1796229762,
  "shield": {
-  "taken": 220,
-  "taken_pnl": 178789.5262,
+  "taken": 221,
+  "taken_pnl": 178779.7778,
   "blocked": 425,
   "blocked_pnl": 2875.3199
  },
