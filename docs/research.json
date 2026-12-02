@@ -1,12 +1,60 @@
 {
- "updated": "2026-12-02T19:14:02Z",
+ "updated": "2026-12-02T19:18:56Z",
  "now": {
-  "topic": "Mean reversion μετά από ακραίες κινήσεις 1h & weekend effect",
-  "detail": "Δοκιμή contrarian εισόδων σε 13 coins (Binance 1h) με fees/slippage, IS 2021–24 / OOS 2025–26."
+  "topic": "Σε αναμονή μέχρι αύριο",
+  "detail": "3 ιδέες: RSI(2) Nasdaq ΥΠΟΣΧΟΜΕΝΗ → νέος paper agent «rsi2». Stat-arb 1h και ημερήσιο cross-sectional crypto ΑΠΕΤΥΧΑΝ (κόστη > πλεονέκτημα)."
  },
- "next": "Νέες ιδέες με out-of-sample έλεγχο, χωρίς επανάληψη όσων απέτυχαν.",
+ "next": "2026-12-03",
  "criteria": "ΥΠΟΣΧΟΜΕΝΗ: out-of-sample PF ≥ 1,2, ≥ 50 trades, θετική στα περισσότερα έτη, σταθερή σε γειτονικές ρυθμίσεις.",
  "ideas": [
+  {
+   "id": "rsi2-qqq",
+   "date": "2026-12-02",
+   "name": "RSI(2) Nasdaq (Connors): αγορά βουτιάς σε ανοδική τάση",
+   "verdict": "ΥΠΟΣΧΟΜΕΝΗ",
+   "source": "Larry Connors, RSI(2)· CXO Advisory out-of-sample tests· backtest.substack.com «The 2-Period RSI»",
+   "file": "bot/rsi2.py",
+   "oos": {
+    "period": "2022–2026",
+    "pf": 2.04,
+    "trades": 69,
+    "max_dd_pct": -6.9,
+    "cagr_pct": 7.0
+   },
+   "note": "Long QQQ στο κλείσιμο όταν RSI2<20 και τιμή>SMA200· έξοδος κλείσιμο>SMA5 ή 10 μέρες· κόστος 0,03%/πλευρά. IS 2012–21: PF 2,01, 146 trades, DD −8%. OOS: 75% επιτυχία, χωρίς τα 2 καλύτερα PF 1,78, με διπλά κόστη PF 1,88. Όλοι οι γείτονες (RSI 5–20, SMA 100/200, έξοδος SMA5/RSI>70) PF 1,6–2,9. Αρνητικά έτη: 2016, 2018, 2022. B&H OOS +69% (μεγαλύτερο, αλλά με πολύ μεγαλύτερη πτώση)· η στρατηγική είναι στην αγορά ~22% του χρόνου. Λίγα trades (~14/χρόνο). Μπήκε ως paper agent 2026-12-02 (σήμερα QQQ κάτω από SMA200 → αναμονή)."
+  },
+  {
+   "id": "xs-daily-mom",
+   "date": "2026-12-02",
+   "name": "Ημερήσιο momentum/reversal ανάμεσα σε 13 coins (long/short)",
+   "verdict": "ΑΠΕΤΥΧΕ",
+   "source": "Zaremba et al. 2021, «Up or down? Short-term reversal, momentum and liquidity in crypto» (Int. Rev. Financial Analysis)",
+   "file": "",
+   "oos": {
+    "period": "2025–2026",
+    "pf": 0.93,
+    "trades": 693,
+    "max_dd_pct": -61.3,
+    "cagr_pct": -28.0
+   },
+   "note": "Top/bottom 2–3 coins με βάση απόδοση 24/72/168 ωρών, ημερήσια αναδιάρθρωση. Momentum IS ακαθάριστο +11–14 bp/μέρα αλλά OOS ≈ 0· κόστος 16–39 bp/μέρα. Καμία παραλλαγή με PF>1 OOS (καλύτερη reversal 168h PF 0,93)."
+  },
+  {
+   "id": "resid-mr-1h",
+   "date": "2026-12-02",
+   "name": "Stat-arb: επιστροφή υπολοίπου coin έναντι καλαθιού (1h)",
+   "verdict": "ΑΠΕΤΥΧΕ",
+   "source": "Fil & Kristoufek 2020, «Pairs Trading in Cryptocurrency Markets» (IEEE Access)· arXiv 2109.10662",
+   "file": "",
+   "oos": {
+    "period": "2025–2026",
+    "pf": 0.95,
+    "trades": 1266,
+    "max_dd_pct": -46.0,
+    "cagr_pct": -13.7
+   },
+   "note": "z-score υπολοίπου (beta 168h, παράθυρα 12/24/48h, είσοδος |z| 2–3, έξοδος z=0, max 48h), με και χωρίς αντιστάθμιση. Ακαθάριστο κέρδος 0–18 bp/trade < κόστος ~29 bp. Με αντιστάθμιση PF 0,4–0,6. Το quarter-hour effect (arXiv 2607.09426) απορρίφθηκε από τη βιβλιογραφία: ~0,5 bp ακαθάριστα ανά trade."
+  },
   {
    "id": "hl_scalp_both_ways",
    "date": "2026-12-01",

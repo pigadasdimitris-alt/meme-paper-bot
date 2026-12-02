@@ -10,7 +10,7 @@ from pathlib import Path
 import contextlib
 import urllib.request
 
-from . import attention, calls, compress, hlp, orb, pump, tsmom, config as C
+from . import attention, calls, compress, hlp, orb, pump, rsi2, tsmom, config as C
 from . import copybot, data, engine, live, majors
 from .report import write_readme
 
@@ -234,6 +234,8 @@ _CSH = {}   # κοινά κεριά/τιμές για όλες τις παραλ
 #   trend (1 trade / εβδομάδες), funding (κανένα trade, ~3%/χρόνο· μένει ως πήχης από το backtest),
 #   compress baseline (αρνητικό 2024–2026 στο backtest) και compress_vol2_t2 (ίδια σήματα με το vol2).
 MAJORS = {"orb": ("ORB Nasdaq (QQQ)", orb.EPOCH, orb.cycle),
+          # 2/12/2026: προστέθηκε από τον ερευνητή (backtest εκτός δείγματος PF 2,0, 69 trades)
+          "rsi2": ("RSI(2) Nasdaq (QQQ)", rsi2.EPOCH, rsi2.cycle),
           "attention": ("Attention (CoinGecko trending)", attention.EPOCH, attention.cycle),
           "tsmom": ("Τάση ανά coin", tsmom.EPOCH, tsmom.cycle),
           "hlp": ("HLP vault", hlp.EPOCH, hlp.cycle),
