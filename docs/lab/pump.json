@@ -6276,21 +6276,13 @@
   "entries": 0
  },
  "stats": {
-  "scans": 8079,
+  "scans": 8081,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 48,
   "bubbles_ok": 102
  },
  "equity_history": [
-  [
-   "2026-11-30T05:08:51Z",
-   0.2763
-  ],
-  [
-   "2026-11-30T05:10:07Z",
-   0.2389
-  ],
   [
    "2026-11-30T05:10:51Z",
    0.2806
@@ -26282,6 +26274,14 @@
   [
    "2026-12-03T18:39:34Z",
    178906.7692
+  ],
+  [
+   "2026-12-03T18:40:33Z",
+   178906.7692
+  ],
+  [
+   "2026-12-03T18:42:13Z",
+   178906.7692
   ]
  ],
  "log": [
@@ -27486,7 +27486,7 @@
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα QEPE [GemsmineEth] — φούσκωσε ήδη πριν το call, ολοκαίνουριο pool"
   }
  ],
- "last_run": "2026-12-03T18:39:34Z",
+ "last_run": "2026-12-03T18:42:13Z",
  "next_id": 864,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -27515,11 +27515,11 @@
     "5v7bxcduBfj3pLsC8EuPJZzir72ZYAwxG8r5Ze74PTed": 44.18
    },
    "cluster_pct": null,
-   "peak_pct": 75.7,
+   "peak_pct": 81.5,
    "low_pct": 0.0,
-   "value": 6.0026,
+   "value": 6.7574,
    "missing": 0,
-   "last_pct": 73.36
+   "last_pct": 81.54
   },
   {
    "id": 861,
@@ -27547,39 +27547,9 @@
    "cluster_pct": 35.64,
    "peak_pct": 79.7,
    "low_pct": -12.3,
-   "value": 2.4796,
+   "value": 2.8161,
    "missing": 0,
-   "last_pct": 35.2
-  },
-  {
-   "id": 863,
-   "kind": "call",
-   "mint": "81wWEc8p5GhyRb8fomEkXtG5tHjG6PRyF67PfDfxpump",
-   "name": "QEPE",
-   "channel": "GemsmineEth",
-   "entry_market": 0.0006666433703,
-   "entry": 0.0006933091051120001,
-   "notional": 10.0,
-   "entry_time": "2026-12-03T18:35:10Z",
-   "entry_ts": 1796322910,
-   "pool": "5bLQR5gjvh7WicvNFCMjTimWSQxZ2E4ZotNscku8YWJa",
-   "flags": [
-    "φούσκωσε ήδη πριν το call",
-    "ολοκαίνουριο pool"
-   ],
-   "insiders": {
-    "5sd8J5aJNxvnWGSenGF2puGwbwtbMwEvsB3JrMuhz2W1": 492.34,
-    "BoWXpgH5HKTgsx7b3V47ZXoht8zgWhLC2pJc4XF2ecg": 301.15,
-    "2SDea9DDWRdn3NyMrKYkK7qpsWMs8Gx6yWVBjpfwZBQ8": 299.14,
-    "E6cZWfGJkcNGdx3ZN9XtXGrEgFQwA4XXzPd8K8HUbDqN": 285.34,
-    "6ZhBK4WGnsSQHLaE3MyFa9bGBPfABtFiJ4Sn9djkvhZo": 262.22
-   },
-   "cluster_pct": null,
-   "peak_pct": 8.0,
-   "low_pct": -25.9,
-   "value": -2.2403,
-   "missing": 0,
-   "last_pct": -15.94
+   "last_pct": 38.84
   }
  ],
  "events": [],
@@ -28099,12 +28069,12 @@
   "HHnNVdGRgc9XuLd1FLoctwyy2R37h15cfNTvUM9Pgxev": 1796321350,
   "81wWEc8p5GhyRb8fomEkXtG5tHjG6PRyF67PfDfxpump": 1796322910
  },
- "last_dump_check": 1796323150,
+ "last_dump_check": 1796323333,
  "shield": {
   "taken": 283,
   "taken_pnl": 178806.8066,
-  "blocked": 576,
-  "blocked_pnl": 2468.1277
+  "blocked": 577,
+  "blocked_pnl": 2461.9965
  },
  "shadow_closed": [
   {
@@ -41944,6 +41914,30 @@
    "pnl_pct": -95.38,
    "reason": "χάθηκε η τιμή (rug;)",
    "hold_min": 28.4
+  },
+  {
+   "id": 863,
+   "kind": "call",
+   "mint": "81wWEc8p5GhyRb8fomEkXtG5tHjG6PRyF67PfDfxpump",
+   "name": "QEPE",
+   "channel": "GemsmineEth",
+   "entry_time": "2026-12-03T18:35:10Z",
+   "entry_market": 0.0006666433703,
+   "flags": [
+    "φούσκωσε ήδη πριν το call",
+    "ολοκαίνουριο pool"
+   ],
+   "cluster_pct": null,
+   "peak_pct": 8.0,
+   "low_pct": -58.1,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-03T18:40:33Z",
+   "exit_market": 0.0002794,
+   "pnl": -6.1312,
+   "pnl_pct": -61.31,
+   "reason": "SL -40%",
+   "hold_min": 5.4
   }
  ],
  "wallets": {
