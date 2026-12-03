@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 176495.06628353294,
+ "balance": 176490.47378221276,
  "positions": [
   {
    "id": 444,
@@ -19,9 +19,9 @@
    "entry_liq": 30102,
    "peak_pct": 31.8,
    "low_pct": -32.3,
-   "value": -0.4027,
+   "value": -0.2614,
    "missing": 0,
-   "last_pct": 3.97
+   "last_pct": 5.5
   },
   {
    "id": 447,
@@ -38,9 +38,9 @@
    "entry_liq": 38637,
    "peak_pct": 37.0,
    "low_pct": -18.8,
-   "value": -0.6883,
+   "value": -0.6928,
    "missing": 0,
-   "last_pct": 0.88
+   "last_pct": 0.83
   },
   {
    "id": 460,
@@ -76,9 +76,9 @@
    "entry_liq": 16400,
    "peak_pct": 39.3,
    "low_pct": -13.5,
-   "value": 0.1884,
+   "value": 0.2165,
    "missing": 0,
-   "last_pct": 10.37
+   "last_pct": 10.68
   },
   {
    "id": 472,
@@ -95,9 +95,9 @@
    "entry_liq": 517445,
    "peak_pct": 21.5,
    "low_pct": 0.0,
-   "value": 0.9444,
+   "value": 0.8258,
    "missing": 0,
-   "last_pct": 18.56
+   "last_pct": 17.28
   },
   {
    "id": 475,
@@ -114,9 +114,9 @@
    "entry_liq": 15522,
    "peak_pct": 48.8,
    "low_pct": -14.6,
-   "value": -0.2968,
+   "value": 0.4591,
    "missing": 0,
-   "last_pct": 5.12
+   "last_pct": 13.31
   },
   {
    "id": 478,
@@ -134,27 +134,8 @@
    "peak_pct": 1.8,
    "low_pct": -10.5,
    "value": -1.7389,
-   "missing": 10,
+   "missing": 12,
    "last_pct": -10.5
-  },
-  {
-   "id": 479,
-   "mint": "7y1ug8Sroy5pjCw1mLcAKDZ1CY38FKFf4Cfp8rjDpump",
-   "name": "LMEOW",
-   "channel": "GemsmineEth",
-   "msg": 28692,
-   "entry_market": 0.0002185,
-   "entry": 0.00022724,
-   "notional": 10.0,
-   "entry_time": "2026-12-03T15:36:51Z",
-   "entry_ts": 1796312211,
-   "delay_min": 0.9,
-   "entry_liq": 31250,
-   "peak_pct": 17.4,
-   "low_pct": -35.2,
-   "value": -4.0222,
-   "missing": 0,
-   "last_pct": -35.24
   }
  ],
  "closed": [
@@ -8635,6 +8616,24 @@
    "peak_pct": 105.6,
    "low_pct": 0.0,
    "reason": "TP +100%"
+  },
+  {
+   "id": 479,
+   "name": "LMEOW",
+   "mint": "7y1ug8Sroy5pjCw1mLcAKDZ1CY38FKFf4Cfp8rjDpump",
+   "channel": "GemsmineEth",
+   "msg": 28692,
+   "entry_time": "2026-12-03T15:36:51Z",
+   "exit_time": "2026-12-03T15:48:50Z",
+   "delay_min": 0.9,
+   "entry_market": 0.0002185,
+   "exit_market": 0.000128,
+   "hold_min": 12.0,
+   "pnl": -4.5925,
+   "pnl_pct": -45.93,
+   "peak_pct": 17.4,
+   "low_pct": -41.4,
+   "reason": "SL -40%"
   }
  ],
  "seen": {},
@@ -8644,19 +8643,11 @@
   "entries": 0
  },
  "stats": {
-  "scans": 7913,
+  "scans": 7915,
   "pools_checked": 0,
   "rejects": {}
  },
  "equity_history": [
-  [
-   "2026-11-29T23:47:23Z",
-   -210.563
-  ],
-  [
-   "2026-11-29T23:48:23Z",
-   -210.1804
-  ],
   [
    "2026-11-29T23:49:23Z",
    -210.2978
@@ -28648,13 +28639,17 @@
   [
    "2026-12-03T15:46:51Z",
    176489.1471
+  ],
+  [
+   "2026-12-03T15:47:50Z",
+   176489.0967
+  ],
+  [
+   "2026-12-03T15:48:50Z",
+   176489.379
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-02T00:49:18Z",
-   "msg": "ΑΓΟΡΑ IFO — call από SpyDefiLive (πριν 1′) @ 9.845e-05, ρευστ. 21,673$"
-  },
   {
    "t": "2026-12-02T00:50:18Z",
    "msg": "ΚΛΕΙΣΙΜΟ Forever [SpyDefiLive] — SL -40% — -4.78$ (κορυφή +0%)"
@@ -29850,9 +29845,13 @@
   {
    "t": "2026-12-03T15:36:51Z",
    "msg": "ΑΓΟΡΑ LMEOW — call από GemsmineEth (πριν 1′) @ 0.0002185, ρευστ. 31,250$"
+  },
+  {
+   "t": "2026-12-03T15:48:50Z",
+   "msg": "ΚΛΕΙΣΙΜΟ LMEOW [GemsmineEth] — SL -40% — -4.59$ (κορυφή +17%)"
   }
  ],
- "last_run": "2026-12-03T15:46:51Z",
+ "last_run": "2026-12-03T15:48:50Z",
  "next_id": 480,
  "epoch": "2026-11-28-calls",
  "mode": "calls",
@@ -29910,8 +29909,8 @@
    "posts": 841,
    "calls": 675,
    "dupes": 456,
-   "pnl": -7.7072,
-   "trades": 53,
+   "pnl": -12.2997,
+   "trades": 54,
    "wins": 15
   },
   "TOXICgambols": {
