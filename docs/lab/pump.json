@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 178956.14706588708,
+ "balance": 178951.05032324026,
  "positions": [
   {
    "id": 787,
@@ -29,9 +29,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 7.8,
    "low_pct": -14.9,
-   "value": -1.2224,
+   "value": -0.9661,
    "missing": 0,
-   "last_pct": -4.91
+   "last_pct": -2.13
   },
   {
    "id": 813,
@@ -53,35 +53,6 @@
    "value": -0.7977,
    "missing": 0,
    "last_pct": -0.31
-  },
-  {
-   "id": 828,
-   "kind": "call",
-   "mint": "HYnpWKb4rWz6X6zNX6yDKthP7fDFjDYpVDkDVzzApump",
-   "name": "Vague",
-   "channel": "SpyDefiLive",
-   "entry_market": 3.735036698e-05,
-   "entry": 3.88443816592e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-03T13:38:18Z",
-   "entry_ts": 1796305098,
-   "pool": "AFBLPVgJG12Q6w5PAjMPJrp3kTRWHk1RojcoFKFC3dRV",
-   "flags": [
-    "ολοκαίνουριο pool"
-   ],
-   "insiders": {
-    "6KqACbASiR2mnY4ewFJ8RnssH6q8mQCRaJn7DdvaRf1S": 376.23,
-    "AQ46kfYT3hW28Xg5gWHrJkzFSz1oGWBHC3FsTbqgMEco": 313.58,
-    "ANCbTnUAXRJPkFcShfWtSTPmoXmu2bgen7uEUdegrvYK": 207.75,
-    "FLRk17ikexeATxehhUCDaKRbCkb2rU8LjpkwPBsmxQ37": 126.78,
-    "5hqZDJQidTDmjCrLLYi1NiwNUuCZYFc4vo9bPPMr3w85": 126.33
-   },
-   "cluster_pct": 0.0,
-   "peak_pct": 0.0,
-   "low_pct": -37.8,
-   "value": -4.2614,
-   "missing": 0,
-   "last_pct": -37.83
   }
  ],
  "closed": [
@@ -6072,6 +6043,29 @@
    "pnl_pct": 0.56,
    "reason": "κλείδωμα κέρδους (κορυφή +71%)",
    "hold_min": 10.9
+  },
+  {
+   "id": 828,
+   "kind": "call",
+   "mint": "HYnpWKb4rWz6X6zNX6yDKthP7fDFjDYpVDkDVzzApump",
+   "name": "Vague",
+   "channel": "SpyDefiLive",
+   "entry_time": "2026-12-03T13:38:18Z",
+   "entry_market": 3.735036698e-05,
+   "flags": [
+    "ολοκαίνουριο pool"
+   ],
+   "cluster_pct": 0.0,
+   "peak_pct": 0.0,
+   "low_pct": -46.9,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-03T13:42:08Z",
+   "exit_market": 1.984e-05,
+   "pnl": -5.0967,
+   "pnl_pct": -50.97,
+   "reason": "SL -40%",
+   "hold_min": 3.8
   }
  ],
  "seen": {},
@@ -6081,21 +6075,13 @@
   "entries": 0
  },
  "stats": {
-  "scans": 7786,
+  "scans": 7788,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 48,
   "bubbles_ok": 92
  },
  "equity_history": [
-  [
-   "2026-11-29T21:40:43Z",
-   9.0301
-  ],
-  [
-   "2026-11-29T21:41:23Z",
-   9.0689
-  ],
   [
    "2026-11-29T21:42:42Z",
    8.8052
@@ -26087,13 +26073,17 @@
   [
    "2026-12-03T13:40:25Z",
    178949.8656
+  ],
+  [
+   "2026-12-03T13:41:09Z",
+   178949.7198
+  ],
+  [
+   "2026-12-03T13:42:08Z",
+   178949.2865
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-02T10:24:09Z",
-   "msg": "ΑΣΠΙΔΑ: δεν αγόρασα Hold [SpyDefiLive] — οι πρώτοι αγοραστές πουλάνε ήδη, ρηχό pool, ολοκαίνουριο pool"
-  },
   {
    "t": "2026-12-02T10:48:32Z",
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα 巴菲特 [SpyDefiLive] — φούσκωσε ήδη πριν το call, οι πρώτοι αγοραστές πουλάνε ήδη"
@@ -27289,9 +27279,13 @@
   {
    "t": "2026-12-03T13:39:14Z",
    "msg": "ΚΛΕΙΣΙΜΟ BPAD — κλείδωμα κέρδους (κορυφή +71%) — +0.06$ (κορυφή +71%)"
+  },
+  {
+   "t": "2026-12-03T13:42:08Z",
+   "msg": "ΚΛΕΙΣΙΜΟ Vague — SL -40% — -5.10$ (κορυφή +0%)"
   }
  ],
- "last_run": "2026-12-03T13:40:25Z",
+ "last_run": "2026-12-03T13:42:08Z",
  "next_id": 829,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -27352,9 +27346,9 @@
    "cluster_pct": null,
    "peak_pct": 40.2,
    "low_pct": -15.6,
-   "value": 1.217,
+   "value": 2.606,
    "missing": 0,
-   "last_pct": 21.52
+   "last_pct": 36.57
   },
   {
    "id": 825,
@@ -27382,9 +27376,9 @@
    "cluster_pct": null,
    "peak_pct": 57.5,
    "low_pct": -21.3,
-   "value": 3.907,
+   "value": 3.7982,
    "missing": 0,
-   "last_pct": 50.66
+   "last_pct": 49.48
   }
  ],
  "events": [],
@@ -27401,7 +27395,6 @@
   "65iH8k736QNhuUHm1tt8X7yJXpJ517HPPq8BrVdwring": 1796227777,
   "DpyVL7crxmDAgKuCZ6heGVkPzGAWyx7fkRDRrASadeep": 1796166427,
   "Hm6oB55fQvgT5wnq5KKKqLE6sweimNTeyQvDkDNVpump": 1796194963,
-  "33jENUQnjoitkMFpvNJcSHyLAHFWJuHwT6E3E8CNpump": 1796046117,
   "4KZnXk9KR9Y1RDPxacamuaXpnVX2GQR1DvUzCeHLVDuu": 1796046238,
   "daKZvBEvEvtnX5nhHjoNiuSTWQu5EFWBEJDPkZnm7or": 1796137768,
   "Fu1qKCAtSg9ZPuNSG7RY64kriAXWAx2UDx42NFQqpump": 1796047798,
@@ -27907,8 +27900,8 @@
  },
  "last_dump_check": 1796305225,
  "shield": {
-  "taken": 272,
-  "taken_pnl": 178856.1473,
+  "taken": 273,
+  "taken_pnl": 178851.0506,
   "blocked": 550,
   "blocked_pnl": 2517.2044
  },
