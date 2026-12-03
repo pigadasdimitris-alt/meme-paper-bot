@@ -1,12 +1,60 @@
 {
- "updated": "2026-12-03T19:14:08Z",
+ "updated": "2026-12-03T19:18:05Z",
  "now": {
-  "topic": "Crypto: Bollinger/Keltner mean-reversion 15′–1h και volatility-managed trend",
-  "detail": "Ουρά κενή. Έλεγχος απόσυρσης agents, έρευνα SSRN/arXiv και backtest 2–3 ιδεών με κόστη."
+  "topic": "Σε αναμονή μέχρι αύριο",
+  "detail": "3 ιδέες: IBS Nasdaq ΥΠΟΣΧΟΜΕΝΗ → νέος paper agent «ibs». Noise Area intraday ΟΡΙΑΚΗ (τα κόστη τρώνε το πλεονέκτημα). BTC νυχτερινό 10-day high ΑΠΕΤΥΧΕ."
  },
- "next": "2026-12-03",
+ "next": "2026-12-04",
  "criteria": "ΥΠΟΣΧΟΜΕΝΗ: out-of-sample PF ≥ 1,2, ≥ 50 trades, θετική στα περισσότερα έτη, σταθερή σε γειτονικές ρυθμίσεις.",
  "ideas": [
+  {
+   "id": "ibs-qqq",
+   "date": "2026-12-03",
+   "name": "IBS Nasdaq: αγορά όταν το QQQ κλείνει κοντά στο χαμηλό της ημέρας",
+   "verdict": "ΥΠΟΣΧΟΜΕΝΗ",
+   "source": "Pagonidis, «The IBS Effect: Mean Reversion in Equity ETFs» (NAAIM 2014)· arXiv 2306.12434 (IBS σε country ETFs)· Quantpedia",
+   "file": "bot/ibs.py",
+   "oos": {
+    "period": "2022–2026",
+    "pf": 1.42,
+    "trades": 138,
+    "max_dd_pct": -17.8,
+    "cagr_pct": 8.4
+   },
+   "note": "Long QQQ ~15:55 ΝΥ όταν IBS<0,2· έξοδος IBS>0,8 ή 10 μέρες· κόστος 0,03%/πλευρά. IS 2012–21: PF 1,71, 270 trades, DD −18%. OOS: 69% επιτυχία, χωρίς τα 2 καλύτερα PF 1,33, με διπλό κόστος PF 1,38. Γείτονες (είσοδος 0,15/0,25, έξοδος 0,7/επόμενη μέρα/πρώτη άνοδος, SMA200, max 5) OOS PF 1,36–1,78. Αρνητικά έτη: 2012, 2015, 2016, 2018, 2022 (OOS θετικά 4/5). Μόνο 31% των ημερών εισόδου κοινές με RSI2. ~0,5 trades/εβδομάδα. B&H QQQ OOS ~11,5%/χρόνο με DD −35%. Μπήκε ως paper agent 2026-12-03."
+  },
+  {
+   "id": "noise-area-nq",
+   "date": "2026-12-03",
+   "name": "Noise Area intraday momentum στο Nasdaq (Zarattini–Aziz–Barbon)",
+   "verdict": "ΟΡΙΑΚΗ",
+   "source": "Zarattini, Aziz & Barbon 2024, «Beat the Market: An Effective Intraday Momentum Strategy for S&P500 ETF (SPY)» (SFI RP 24-97)",
+   "file": "",
+   "oos": {
+    "period": "2022–2026",
+    "pf": 0.96,
+    "trades": 1133,
+    "max_dd_pct": -26.4,
+    "cagr_pct": -2.4
+   },
+   "note": "Όρια = max/min(άνοιγμα, χθεσινό κλείσιμο)·(1±μέση κίνηση 14 ημερών ανά ώρα)· έλεγχος κάθε 30′ από 10:00, trailing stop max(όριο, VWAP≈TWAP επειδή δεν υπάρχει όγκος), κλείσιμο 16:00, 1× χωρίς μόχλευση. Ακαθάριστα υπάρχει πλεονέκτημα (OOS PF 1,18, Sharpe 0,9) αλλά με 0,02%/πλευρά PF 0,89–1,10 σε όλες τις παραλλαγές. Μόνο με 0,005–0,01%/πλευρά και έλεγχο κάθε 60′ OOS PF 1,20–1,25 (IS 1,10–1,16). Εξαρτάται πλήρως από σχεδόν μηδενικό κόστος → όχι agent."
+  },
+  {
+   "id": "btc-overnight-10dhigh",
+   "date": "2026-12-03",
+   "name": "BTC μόνο τη νύχτα των ΗΠΑ όταν είναι σε υψηλό 10 ημερών",
+   "verdict": "ΑΠΕΤΥΧΕ",
+   "source": "Quantpedia, «How To Profitably Trade Bitcoin's Overnight Sessions?»",
+   "file": "",
+   "oos": {
+    "period": "2025–2026",
+    "pf": 0.55,
+    "trades": 15,
+    "max_dd_pct": -12.1,
+    "cagr_pct": null
+   },
+   "note": "Αγορά 16:00 ΝΥ αν BTC στο υψηλό 10 ημερών, πώληση 10:00 επόμενης μέρας, κόστος 0,05%/πλευρά. IS 2021–24 PF 2,17 (53 trades) αλλά OOS PF 0,51–0,58 σε όλους τους γείτονες (εκτός Παρ/Δευ/Τρί: 9 trades). Πολύ λίγα trades, δεν επιβιώνει."
+  },
   {
    "id": "rsi2-qqq",
    "date": "2026-12-02",
