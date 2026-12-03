@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 178956.0913969229,
+ "balance": 178956.14706588708,
  "positions": [
   {
    "id": 787,
@@ -55,35 +55,6 @@
    "last_pct": -0.31
   },
   {
-   "id": 826,
-   "kind": "call",
-   "mint": "6euiMba4aXULSgb8JDwhyqRd3UXqNe9kuA6fectKV9ZK",
-   "name": "BPAD",
-   "channel": "SpyDefiLive",
-   "entry_market": 3.229406842e-05,
-   "entry": 3.35858311568e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-03T13:28:19Z",
-   "entry_ts": 1796304499,
-   "pool": "6xPGh7KQxheCYmjXiRpNSMjvWTapmGhCT15qQycrkFPf",
-   "flags": [
-    "ολοκαίνουριο pool"
-   ],
-   "insiders": {
-    "9CaQLdhZ8t4bzRVsqbA5kdB864zxYyvhp3yPBQvUHP71": 495.22,
-    "7S2w8dJgF3sgosTxgkrs7jBLoe3Rv7KLgpUzHyvGhdn7": 456.83,
-    "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51": 406.28,
-    "6F7MvWyLJm8mwaT15G2yAYXn5svWxK3BSx62FHLGY8GU": 398.84,
-    "5SFSTzLg3WcemBM7JbBTrMQ7iNKxpNPfoLHeirFZsMd8": 398.61
-   },
-   "cluster_pct": 0.0,
-   "peak_pct": 71.2,
-   "low_pct": 0.0,
-   "value": 3.3942,
-   "missing": 0,
-   "last_pct": 45.1
-  },
-  {
    "id": 828,
    "kind": "call",
    "mint": "HYnpWKb4rWz6X6zNX6yDKthP7fDFjDYpVDkDVzzApump",
@@ -107,10 +78,10 @@
    },
    "cluster_pct": 0.0,
    "peak_pct": 0.0,
-   "low_pct": -27.1,
-   "value": -3.2704,
+   "low_pct": -37.8,
+   "value": -4.2614,
    "missing": 0,
-   "last_pct": -27.1
+   "last_pct": -37.83
   }
  ],
  "closed": [
@@ -6078,6 +6049,29 @@
    "pnl_pct": 109.8,
    "reason": "TP +100%",
    "hold_min": 0.0
+  },
+  {
+   "id": 826,
+   "kind": "call",
+   "mint": "6euiMba4aXULSgb8JDwhyqRd3UXqNe9kuA6fectKV9ZK",
+   "name": "BPAD",
+   "channel": "SpyDefiLive",
+   "entry_time": "2026-12-03T13:28:19Z",
+   "entry_market": 3.229406842e-05,
+   "flags": [
+    "ολοκαίνουριο pool"
+   ],
+   "cluster_pct": 0.0,
+   "peak_pct": 71.2,
+   "low_pct": 0.0,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-03T13:39:14Z",
+   "exit_market": 3.518e-05,
+   "pnl": 0.0557,
+   "pnl_pct": 0.56,
+   "reason": "κλείδωμα κέρδους (κορυφή +71%)",
+   "hold_min": 10.9
   }
  ],
  "seen": {},
@@ -6087,21 +6081,13 @@
   "entries": 0
  },
  "stats": {
-  "scans": 7784,
+  "scans": 7786,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 48,
   "bubbles_ok": 92
  },
  "equity_history": [
-  [
-   "2026-11-29T21:38:42Z",
-   9.026
-  ],
-  [
-   "2026-11-29T21:39:23Z",
-   9.0137
-  ],
   [
    "2026-11-29T21:40:43Z",
    9.0301
@@ -26093,13 +26079,17 @@
   [
    "2026-12-03T13:38:18Z",
    178954.1951
+  ],
+  [
+   "2026-12-03T13:39:14Z",
+   178950.0806
+  ],
+  [
+   "2026-12-03T13:40:25Z",
+   178949.8656
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-02T10:03:45Z",
-   "msg": "ΑΣΠΙΔΑ: δεν αγόρασα KURO [SpyDefiLive] — φούσκωσε ήδη πριν το call, οι πρώτοι αγοραστές πουλάνε ήδη, ρηχό pool, ολοκαίνουριο pool"
-  },
   {
    "t": "2026-12-02T10:24:09Z",
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα Hold [SpyDefiLive] — οι πρώτοι αγοραστές πουλάνε ήδη, ρηχό pool, ολοκαίνουριο pool"
@@ -27295,9 +27285,13 @@
   {
    "t": "2026-12-03T13:38:18Z",
    "msg": "ΑΓΟΡΑ Vague [SpyDefiLive] — call @ 3.73504e-05 · σημάδια: ολοκαίνουριο pool"
+  },
+  {
+   "t": "2026-12-03T13:39:14Z",
+   "msg": "ΚΛΕΙΣΙΜΟ BPAD — κλείδωμα κέρδους (κορυφή +71%) — +0.06$ (κορυφή +71%)"
   }
  ],
- "last_run": "2026-12-03T13:38:18Z",
+ "last_run": "2026-12-03T13:40:25Z",
  "next_id": 829,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -27358,9 +27352,9 @@
    "cluster_pct": null,
    "peak_pct": 40.2,
    "low_pct": -15.6,
-   "value": 1.5483,
+   "value": 1.217,
    "missing": 0,
-   "last_pct": 25.11
+   "last_pct": 21.52
   },
   {
    "id": 825,
@@ -27388,9 +27382,9 @@
    "cluster_pct": null,
    "peak_pct": 57.5,
    "low_pct": -21.3,
-   "value": 3.4914,
+   "value": 3.907,
    "missing": 0,
-   "last_pct": 46.16
+   "last_pct": 50.66
   }
  ],
  "events": [],
@@ -27911,10 +27905,10 @@
   "4HxNizDppT1Zhjust9PUBQsFW6EER5LVU8DkvnZ8iy37": 1796304738,
   "HYnpWKb4rWz6X6zNX6yDKthP7fDFjDYpVDkDVzzApump": 1796305098
  },
- "last_dump_check": 1796305098,
+ "last_dump_check": 1796305225,
  "shield": {
-  "taken": 271,
-  "taken_pnl": 178856.0916,
+  "taken": 272,
+  "taken_pnl": 178856.1473,
   "blocked": 550,
   "blocked_pnl": 2517.2044
  },
