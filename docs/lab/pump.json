@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 178906.80633395156,
+ "balance": 178897.0821644406,
  "positions": [
   {
    "id": 850,
@@ -50,38 +50,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 0.0,
    "low_pct": -20.8,
-   "value": -2.2395,
+   "value": -2.3578,
    "missing": 0,
-   "last_pct": -15.93
-  },
-  {
-   "id": 866,
-   "kind": "call",
-   "mint": "DU662CuDgBix6p5KKGyVFZCjK3g1eTMS6BVqFFZ8pump",
-   "name": "JWAIL",
-   "channel": "GemsmineEth",
-   "entry_market": 4.414082235e-05,
-   "entry": 4.5906455244e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-03T19:24:14Z",
-   "entry_ts": 1796325854,
-   "pool": "H1Yd4neLYbq8tbGZRZ9SANoXNR1HJdHhwZjUgpLEJj5i",
-   "flags": [
-    "ολοκαίνουριο pool"
-   ],
-   "insiders": {
-    "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51": 304.01,
-    "DGoRcvwiMZi3gV6uz9EhPsPafvTC18NNC5kd1xe86qGZ": 93.11,
-    "9KvgEvGReRAkDvTZJcoRKuhj5LCbnysmCZHhAc5iJ7mE": 76.01,
-    "H2cs4piWvVQkk5P1YiXJjtG3KpKq99r8DdsBnP4BmNkz": 65.12,
-    "F5TJyynmfizZxMRYtfStUZtxPgNVnTNKMwkZyv2GRAYs": 58.31
-   },
-   "cluster_pct": 0.0,
-   "peak_pct": 42.9,
-   "low_pct": 0.0,
-   "value": 3.1872,
-   "missing": 0,
-   "last_pct": 42.86
+   "last_pct": -17.21
   }
  ],
  "closed": [
@@ -6323,6 +6294,29 @@
    "pnl_pct": -51.6,
    "reason": "SL -40%",
    "hold_min": 60.8
+  },
+  {
+   "id": 866,
+   "kind": "call",
+   "mint": "DU662CuDgBix6p5KKGyVFZCjK3g1eTMS6BVqFFZ8pump",
+   "name": "JWAIL",
+   "channel": "GemsmineEth",
+   "entry_time": "2026-12-03T19:24:14Z",
+   "entry_market": 4.414082235e-05,
+   "flags": [
+    "ολοκαίνουριο pool"
+   ],
+   "cluster_pct": 0.0,
+   "peak_pct": 42.9,
+   "low_pct": -97.0,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-03T19:26:18Z",
+   "exit_market": 1.319e-06,
+   "pnl": -9.7242,
+   "pnl_pct": -97.24,
+   "reason": "SL -40%",
+   "hold_min": 2.1
   }
  ],
  "seen": {},
@@ -6332,21 +6326,13 @@
   "entries": 0
  },
  "stats": {
-  "scans": 8123,
+  "scans": 8125,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 48,
   "bubbles_ok": 104
  },
  "equity_history": [
-  [
-   "2026-11-30T05:53:51Z",
-   -3.6735
-  ],
-  [
-   "2026-11-30T05:54:35Z",
-   -3.713
-  ],
   [
    "2026-11-30T05:55:52Z",
    -3.8446
@@ -26338,13 +26324,17 @@
   [
    "2026-12-03T19:24:14Z",
    178907.7169
+  ],
+  [
+   "2026-12-03T19:24:41Z",
+   178907.7169
+  ],
+  [
+   "2026-12-03T19:26:18Z",
+   178894.6873
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-02T15:10:50Z",
-   "msg": "ΑΣΠΙΔΑ: δεν αγόρασα Fiona [SpyDefiLive] — ρηχό pool, ολοκαίνουριο pool"
-  },
   {
    "t": "2026-12-02T15:14:50Z",
    "msg": "ΑΓΟΡΑ CHARITY [SpyDefiLiveSol] — call @ 4.00039e-05 · σημάδια: ολοκαίνουριο pool"
@@ -27540,9 +27530,13 @@
   {
    "t": "2026-12-03T19:24:14Z",
    "msg": "ΑΓΟΡΑ JWAIL [GemsmineEth] — call @ 4.41408e-05 · σημάδια: ολοκαίνουριο pool"
+  },
+  {
+   "t": "2026-12-03T19:26:18Z",
+   "msg": "ΚΛΕΙΣΙΜΟ JWAIL — SL -40% — -9.72$ (κορυφή +43%)"
   }
  ],
- "last_run": "2026-12-03T19:24:14Z",
+ "last_run": "2026-12-03T19:26:18Z",
  "next_id": 867,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -28057,10 +28051,10 @@
   "3v1zS9g7Uzt32tTmt6rPcH2abumx6U1S3RdhRGcUpump": 1796325190,
   "DU662CuDgBix6p5KKGyVFZCjK3g1eTMS6BVqFFZ8pump": 1796325854
  },
- "last_dump_check": 1796325854,
+ "last_dump_check": 1796325978,
  "shield": {
-  "taken": 283,
-  "taken_pnl": 178806.8066,
+  "taken": 284,
+  "taken_pnl": 178797.0824,
   "blocked": 580,
   "blocked_pnl": 2480.7333,
   "cluster_n": 1,
