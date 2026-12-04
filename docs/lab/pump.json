@@ -2,38 +2,8 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 178867.97465428992,
- "positions": [
-  {
-   "id": 923,
-   "kind": "call",
-   "mint": "5mY22SG46PY6nnawsqM6E4HL2fh1ECKNRqiEFd2Ppump",
-   "name": "KROOBERT",
-   "channel": "GemsmineEth",
-   "entry_market": 7.421870522e-05,
-   "entry": 7.71874534288e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-04T07:56:10Z",
-   "entry_ts": 1796370970,
-   "pool": "BPM8cmX8S2GeAtEgpbUfevps9X51pWyG9VAKFap4pB4D",
-   "flags": [
-    "φούσκωσε ήδη πριν το call"
-   ],
-   "insiders": {
-    "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51": 244.52,
-    "F7D1wUxHfDGy97ZBZG44ot9gzChxFZVXcqJWWaUJ6AMD": 119.62,
-    "CW6ZhCn3GSMMWJTS8ExYX5DP7b8vhwYxE79qtNjnuoGZ": 119.07,
-    "ASBh8tUxTEv7zBzJMSmWBM9PKAwsNyDwbnAfzZeKbu31": 112.26,
-    "BH2Vi29Y6RgS44zeakmL5miMkRMqjNgah4LfKWBTq55a": 111.66
-   },
-   "cluster_pct": 0.0,
-   "peak_pct": 17.8,
-   "low_pct": -4.5,
-   "value": -1.1857,
-   "missing": 0,
-   "last_pct": -4.51
-  }
- ],
+ "balance": 178867.52646572105,
+ "positions": [],
  "closed": [
   {
    "id": 3,
@@ -6842,6 +6812,29 @@
    "pnl_pct": -93.7,
    "reason": "SL -40%",
    "hold_min": 42.3
+  },
+  {
+   "id": 923,
+   "kind": "call",
+   "mint": "5mY22SG46PY6nnawsqM6E4HL2fh1ECKNRqiEFd2Ppump",
+   "name": "KROOBERT",
+   "channel": "GemsmineEth",
+   "entry_time": "2026-12-04T07:56:10Z",
+   "entry_market": 7.421870522e-05,
+   "flags": [
+    "φούσκωσε ήδη πριν το call"
+   ],
+   "cluster_pct": 0.0,
+   "peak_pct": 17.8,
+   "low_pct": -4.5,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-04T08:03:11Z",
+   "exit_market": 7.68e-05,
+   "pnl": -0.4482,
+   "pnl_pct": -4.48,
+   "reason": "dump: οι insiders πούλησαν 96%",
+   "hold_min": 7.0
   }
  ],
  "seen": {},
@@ -6851,21 +6844,13 @@
   "entries": 0
  },
  "stats": {
-  "scans": 8869,
+  "scans": 8871,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 48,
   "bubbles_ok": 127
  },
  "equity_history": [
-  [
-   "2026-11-30T18:31:53Z",
-   -65.1109
-  ],
-  [
-   "2026-11-30T18:32:21Z",
-   -65.1109
-  ],
   [
    "2026-11-30T18:33:51Z",
    -64.5736
@@ -26857,13 +26842,17 @@
   [
    "2026-12-04T08:01:53Z",
    178866.789
+  ],
+  [
+   "2026-12-04T08:03:11Z",
+   178867.5265
+  ],
+  [
+   "2026-12-04T08:03:54Z",
+   178867.5265
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-02T20:47:32Z",
-   "msg": "ΑΣΠΙΔΑ: δεν αγόρασα WRAPPED [SpyDefiLive] — φούσκωσε ήδη πριν το call, οι πρώτοι αγοραστές πουλάνε ήδη, ρηχό pool, ολοκαίνουριο pool"
-  },
   {
    "t": "2026-12-02T20:51:31Z",
    "msg": "ΑΓΟΡΑ JOB [AnimeGems] — call @ 0.00703788 · σημάδια: λίγα πορτοφόλια μάζεψαν πριν το call"
@@ -28059,9 +28048,13 @@
   {
    "t": "2026-12-04T07:56:10Z",
    "msg": "ΑΓΟΡΑ KROOBERT [GemsmineEth] — call @ 7.42187e-05 · σημάδια: φούσκωσε ήδη πριν το call"
+  },
+  {
+   "t": "2026-12-04T08:03:11Z",
+   "msg": "ΚΛΕΙΣΙΜΟ KROOBERT — dump: οι insiders πούλησαν 96% — -0.45$ (κορυφή +18%)"
   }
  ],
- "last_run": "2026-12-04T08:01:53Z",
+ "last_run": "2026-12-04T08:03:54Z",
  "next_id": 924,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -28556,10 +28549,10 @@
   "FY9rDxRscAbMGYXb2wZo73yFzLX7LK1DJD6rVHdnpump": 1796369133,
   "5mY22SG46PY6nnawsqM6E4HL2fh1ECKNRqiEFd2Ppump": 1796370970
  },
- "last_dump_check": 1796371271,
+ "last_dump_check": 1796371391,
  "shield": {
-  "taken": 308,
-  "taken_pnl": 178767.975,
+  "taken": 309,
+  "taken_pnl": 178767.5268,
   "blocked": 614,
   "blocked_pnl": 2393.1694,
   "cluster_n": 1,
