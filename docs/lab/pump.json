@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 178831.54783014706,
+ "balance": 178826.44085336282,
  "positions": [
   {
    "id": 932,
@@ -29,9 +29,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 29.2,
    "low_pct": -30.8,
-   "value": -3.6124,
+   "value": -3.2099,
    "missing": 0,
-   "last_pct": -30.8
+   "last_pct": -26.44
   },
   {
    "id": 933,
@@ -56,9 +56,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 3.4,
    "low_pct": -12.2,
-   "value": -1.4022,
+   "value": -1.8528,
    "missing": 0,
-   "last_pct": -6.86
+   "last_pct": -11.74
   },
   {
    "id": 936,
@@ -82,35 +82,6 @@
    "value": -2.6432,
    "missing": 0,
    "last_pct": -20.3
-  },
-  {
-   "id": 947,
-   "kind": "call",
-   "mint": "8vQoWuqBz6HVJS9BiMtPmTUfVnb42eCNmf4yh7HHpump",
-   "name": "SON",
-   "channel": "SpyDefiLive",
-   "entry_market": 3.310836529e-05,
-   "entry": 3.44326999016e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-04T13:54:43Z",
-   "entry_ts": 1796392483,
-   "pool": "Ajf2XXcL3iDuHYyRap1ZTJ74ZTQa5GjjaTYZn65H2kEH",
-   "flags": [
-    "ολοκαίνουριο pool"
-   ],
-   "insiders": {
-    "BJzgtasBwXDra52PJ2iULEASHhee8cztXzp9p7Cp22qk": 717.73,
-    "EkEeCwDzSuxJPbzNTE4zSYPfFVy4VKMdiwqPkRGB7AMB": 472.36,
-    "FHpcNSe6tb2n15bAdq4BkeYWGyZKFD7yLYrH92ng7wCT": 360.5,
-    "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51": 225.18,
-    "ByYoKo2zUhXxY2u24EzWXcYj4TsntD3qXYJhxPDzaNxi": 154.94
-   },
-   "cluster_pct": 0.0,
-   "peak_pct": 13.2,
-   "low_pct": -2.4,
-   "value": -0.1805,
-   "missing": 0,
-   "last_pct": 6.38
   }
  ],
  "closed": [
@@ -7128,6 +7099,29 @@
    "pnl_pct": -46.74,
    "reason": "SL -40%",
    "hold_min": 30.6
+  },
+  {
+   "id": 947,
+   "kind": "call",
+   "mint": "8vQoWuqBz6HVJS9BiMtPmTUfVnb42eCNmf4yh7HHpump",
+   "name": "SON",
+   "channel": "SpyDefiLive",
+   "entry_time": "2026-12-04T13:54:43Z",
+   "entry_market": 3.310836529e-05,
+   "flags": [
+    "ολοκαίνουριο pool"
+   ],
+   "cluster_pct": 0.0,
+   "peak_pct": 13.2,
+   "low_pct": -47.0,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-04T14:02:43Z",
+   "exit_market": 1.755e-05,
+   "pnl": -5.107,
+   "pnl_pct": -51.07,
+   "reason": "SL -40%",
+   "hold_min": 8.0
   }
  ],
  "seen": {},
@@ -7137,21 +7131,13 @@
   "entries": 0
  },
  "stats": {
-  "scans": 9013,
+  "scans": 9015,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 48,
   "bubbles_ok": 140
  },
  "equity_history": [
-  [
-   "2026-11-30T20:59:52Z",
-   -43.0584
-  ],
-  [
-   "2026-11-30T21:01:18Z",
-   -43.3534
-  ],
   [
    "2026-11-30T21:01:52Z",
    -43.1809
@@ -27143,13 +27129,17 @@
   [
    "2026-12-04T14:01:20Z",
    178823.7095
+  ],
+  [
+   "2026-12-04T14:02:43Z",
+   178818.7077
+  ],
+  [
+   "2026-12-04T14:03:21Z",
+   178818.735
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-02T23:44:39Z",
-   "msg": "ΑΣΠΙΔΑ: δεν αγόρασα $Fusion [SpyDefiLive] — λίγα πορτοφόλια μάζεψαν πριν το call, οι πρώτοι αγοραστές πουλάνε ήδη, ρηχό pool"
-  },
   {
    "t": "2026-12-02T23:50:45Z",
    "msg": "ΑΓΟΡΑ DELULU [SpyDefiLive] — call @ 0.000188453 · καθαρό"
@@ -28345,9 +28335,13 @@
   {
    "t": "2026-12-04T13:54:43Z",
    "msg": "ΑΓΟΡΑ SON [SpyDefiLive] — call @ 3.31084e-05 · σημάδια: ολοκαίνουριο pool"
+  },
+  {
+   "t": "2026-12-04T14:02:43Z",
+   "msg": "ΚΛΕΙΣΙΜΟ SON — SL -40% — -5.11$ (κορυφή +13%)"
   }
  ],
- "last_run": "2026-12-04T14:01:20Z",
+ "last_run": "2026-12-04T14:03:21Z",
  "next_id": 948,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -28935,10 +28929,10 @@
   "AWtsqwfDMkGGV53SFL4F74zi4ksjYzXf4AArVqs4pump": 1796390867,
   "8vQoWuqBz6HVJS9BiMtPmTUfVnb42eCNmf4yh7HHpump": 1796392483
  },
- "last_dump_check": 1796392880,
+ "last_dump_check": 1796393001,
  "shield": {
-  "taken": 317,
-  "taken_pnl": 178731.5481,
+  "taken": 318,
+  "taken_pnl": 178726.4411,
   "blocked": 623,
   "blocked_pnl": 2348.0606,
   "cluster_n": 1,
