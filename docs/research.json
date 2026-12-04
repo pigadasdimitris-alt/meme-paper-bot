@@ -1,12 +1,76 @@
 {
- "updated": "2026-12-04T19:13:45Z",
+ "updated": "2026-12-04T19:18:24Z",
  "now": {
-  "topic": "Mean-reversion σε crypto 1h/4h και Nasdaq εποχικότητα",
-  "detail": "Ουρά άδεια. Ψάχνω ιδέες με πολλά trades: short-term reversal μετά από υπερβολικές κινήσεις σε crypto, turn-of-month Nasdaq."
+  "topic": "Σε αναμονή μέχρι αύριο",
+  "detail": "RSI(2) crypto ΥΠΟΣΧΟΜΕΝΗ → νέος paper agent «rsi2c» (περιμένει BTC>SMA200). Gap fade και intraday momentum Nasdaq ΑΠΕΤΥΧΑΝ. Αποσύρθηκε ο attention."
  },
- "next": "2026-12-04",
+ "next": "2026-12-05",
  "criteria": "ΥΠΟΣΧΟΜΕΝΗ: out-of-sample PF ≥ 1,2, ≥ 50 trades, θετική στα περισσότερα έτη, σταθερή σε γειτονικές ρυθμίσεις.",
  "ideas": [
+  {
+   "id": "rsi2-crypto",
+   "date": "2026-12-04",
+   "name": "RSI(2) σε crypto: αγορά βουτιάς σε ανοδική τάση (11 coins)",
+   "verdict": "ΥΠΟΣΧΟΜΕΝΗ",
+   "source": "Connors RSI(2) μεταφερμένο σε crypto· Quantpedia «Revisiting Trend-following and Mean-reversion Strategies in Bitcoin»",
+   "file": "bot/rsi2c.py",
+   "oos": {
+    "period": "2025-01 – 2026-11",
+    "pf": 1.66,
+    "trades": 112,
+    "max_dd_pct": -7.5,
+    "cagr_pct": 5.7
+   },
+   "note": "Ημερήσια (00 UTC), long 1/11 του κεφαλαίου όταν RSI2<10, coin>SMA200 και BTC>SMA200· έξοδος κλείσιμο>SMA5 ή 10 μέρες· κόστη Hyperliquid (0,075–0,145%/πλευρά) + funding 0,03%/μέρα. IS 2021–24 PF 1,21 (229 trades, CAGR 2,4%). Έτη: 2021 +5,4%, 2022 0 (φίλτρο BTC), 2023 +2,0%, 2024 +0,9%, 2025 +6,1%, 2026 +4,3%. BTC B&H 2025–26: −35%. Ευαισθησία OOS: διπλά κόστη 1,48· SMA100 2,04· SMA150 1,77· RSI<5 3,01· RSI<15 1,24· max 5 μέρες 1,27· έξοδος SMA3 1,01 (αδύναμο σημείο)· χωρίς τα 3 καλύτερα 1,32. Μικρή απόδοση, ~1 trade/εβδομάδα· τώρα το BTC είναι κάτω από SMA200, άρα αναμονή. Μπήκε ως paper agent 2026-12-04."
+  },
+  {
+   "id": "gap-fade-nq",
+   "date": "2026-12-04",
+   "name": "Gap fade στο Nasdaq (αντίθετα στο άνοιγμα, στόχος το χθεσινό κλείσιμο)",
+   "verdict": "ΑΠΕΤΥΧΕ",
+   "source": "Κλασικό intraday mean reversion (gap fill)· έλεγχος σε NQ 5′",
+   "file": "",
+   "oos": {
+    "period": "2022–2026",
+    "pf": 0.9,
+    "trades": 471,
+    "max_dd_pct": -25.4,
+    "cagr_pct": -3.3
+   },
+   "note": "Gap 0,2–1,5%, είσοδος 9:30 ΝΥ, έξοδος στο γέμισμα ή 11:00/12:00/16:00, και μόνο-long. Κόστος 0,03%/πλευρά. 24 παραλλαγές: IS PF 0,72–1,01, OOS 0,62–0,93. Κανένα πλεονέκτημα."
+  },
+  {
+   "id": "intraday-mom-nq",
+   "date": "2026-12-04",
+   "name": "Market intraday momentum: η 1η μισή ώρα προβλέπει την τελευταία (Nasdaq)",
+   "verdict": "ΑΠΕΤΥΧΕ",
+   "source": "Gao, Han, Li, Zhou (2018), Journal of Financial Economics 129(2)",
+   "file": "",
+   "oos": {
+    "period": "2022–2026",
+    "pf": 0.53,
+    "trades": 1099,
+    "max_dd_pct": -49.5,
+    "cagr_pct": -13.0
+   },
+   "note": "Σήμα: απόδοση χθες 16:00→10:00 (και/ή 15:00→15:30)· θέση 15:30→16:00. Ακαθάριστο ~+1 bp/trade, κόστος 6 bp ανά γύρο → όλες οι παραλλαγές (r1, r1&r12, μόνο long, |r1|>0,5%) PF 0,5–0,74 σε IS και OOS."
+  },
+  {
+   "id": "attention",
+   "date": "2026-12-04",
+   "name": "Attention (CoinGecko trending)",
+   "verdict": "ΑΠΕΤΥΧΕ",
+   "source": "paper agent",
+   "file": "bot/attention.py",
+   "oos": {
+    "period": "paper 2026-11-27 – 2026-12-04",
+    "pf": null,
+    "trades": 51,
+    "max_dd_pct": null,
+    "cagr_pct": null
+   },
+   "note": "Αποσύρθηκε 2026-12-04: 90,41$, 51 trades"
+  },
   {
    "id": "ibs-qqq",
    "date": "2026-12-03",

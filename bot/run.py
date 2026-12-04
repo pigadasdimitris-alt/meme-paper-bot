@@ -10,7 +10,7 @@ from pathlib import Path
 import contextlib
 import urllib.request
 
-from . import attention, calls, compress, hlp, ibs, orb, pump, rsi2, tsmom, config as C
+from . import attention, calls, compress, hlp, ibs, orb, pump, rsi2, rsi2c, tsmom, config as C
 from . import copybot, data, engine, live, majors
 from .report import write_readme
 
@@ -238,7 +238,9 @@ MAJORS = {"orb": ("ORB Nasdaq (QQQ)", orb.EPOCH, orb.cycle),
           "rsi2": ("RSI(2) Nasdaq (QQQ)", rsi2.EPOCH, rsi2.cycle),
           # 3/12/2026: προστέθηκε από τον ερευνητή (IBS, εκτός δείγματος PF 1,42, 138 trades)
           "ibs": ("IBS Nasdaq (QQQ)", ibs.EPOCH, ibs.cycle),
-          "attention": ("Attention (CoinGecko trending)", attention.EPOCH, attention.cycle),
+          # 4/12/2026: αποσύρθηκε από τον ερευνητή — attention 90,41$ μετά από 51 κλειστά trades (κανόνας: ≥20 trades και <92$)
+          # 4/12/2026: προστέθηκε από τον ερευνητή (RSI2 crypto, εκτός δείγματος PF 1,66, 112 trades)
+          "rsi2c": ("RSI(2) crypto", rsi2c.EPOCH, rsi2c.cycle),
           "tsmom": ("Τάση ανά coin", tsmom.EPOCH, tsmom.cycle),
           "hlp": ("HLP vault", hlp.EPOCH, hlp.cycle),
           "calls": ("Telegram calls", calls.EPOCH, calls.cycle),
