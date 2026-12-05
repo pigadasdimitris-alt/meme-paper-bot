@@ -37,17 +37,37 @@
   .led{width:8px;height:8px;border-radius:50%;background:var(--g);box-shadow:0 0 8px var(--g);animation:pulse 1.6s infinite;flex:none}
   .led.warn{background:var(--y);box-shadow:0 0 8px var(--y)}.led.bad{background:var(--r);box-shadow:0 0 8px var(--r);animation:none}
   @keyframes pulse{50%{opacity:.35}}
-  .scene{position:relative;border-radius:16px;overflow:hidden;border:1px solid var(--line);padding:12px 8px 14px;
+  .scene{position:relative;border-radius:18px;overflow:hidden;border:1px solid #4a3590;padding:14px 8px 16px;isolation:isolate;
     background:
-      repeating-linear-gradient(0deg,rgba(199,155,255,.07) 0 1px,transparent 1px 24px),
-      repeating-linear-gradient(90deg,rgba(199,155,255,.07) 0 1px,transparent 1px 24px),
-      linear-gradient(180deg,#1e1142,#0f0822)}
-  .scene::after{content:"";position:absolute;inset:0;pointer-events:none;
-    background:repeating-linear-gradient(0deg,rgba(0,0,0,.18) 0 1px,transparent 1px 3px)}
+      radial-gradient(60% 18% at 18% 0%,rgba(255,226,170,.16),transparent 70%),
+      radial-gradient(60% 18% at 82% 0%,rgba(255,226,170,.16),transparent 70%),
+      linear-gradient(180deg,#140a2e 0,#1d1046 150px,#241457 151px,#1a0f3d 55%,#120a2b 100%);
+    box-shadow:0 18px 50px rgba(0,0,0,.45),0 0 0 1px rgba(199,155,255,.08) inset}
+  .room{position:absolute;left:0;right:0;top:0;height:150px;width:100%;z-index:0;pointer-events:none;opacity:.75;
+    -webkit-mask-image:linear-gradient(180deg,#000 70%,transparent);mask-image:linear-gradient(180deg,#000 70%,transparent)}
+  .room .win{fill:#ffd98a}
+  .room .tw{animation:tw 3.5s ease-in-out infinite}
+  @keyframes tw{50%{opacity:.15}}
+  .scene::before{content:"";position:absolute;left:-30%;right:-30%;top:150px;bottom:-20%;z-index:-1;pointer-events:none;
+    background:
+      repeating-linear-gradient(90deg,rgba(199,155,255,.10) 0 1px,transparent 1px 44px),
+      repeating-linear-gradient(0deg,rgba(199,155,255,.08) 0 1px,transparent 1px 44px),
+      radial-gradient(70% 60% at 50% 20%,rgba(150,95,255,.18),transparent 70%);
+    transform:perspective(420px) rotateX(58deg);transform-origin:top center}
+  .scene::after{content:"";position:absolute;inset:0;pointer-events:none;z-index:3;
+    background:radial-gradient(120% 90% at 50% 45%,transparent 55%,rgba(5,2,14,.55) 100%),
+      repeating-linear-gradient(0deg,rgba(0,0,0,.10) 0 1px,transparent 1px 3px)}
+  .lamp{position:absolute;top:0;width:46%;height:60%;z-index:0;pointer-events:none;
+    background:conic-gradient(from 160deg at 50% 0%,transparent 0deg,rgba(255,220,160,.10) 15deg,rgba(255,220,160,.04) 30deg,transparent 40deg);filter:blur(2px)}
+  .lamp.l{left:-4%}.lamp.r{right:-4%}
   #flow{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:1}
   #flow path{fill:none;stroke-width:1.5;stroke-dasharray:2 6;opacity:.35}
   .grid{position:relative;z-index:2;display:grid;grid-template-columns:repeat(3,1fr);gap:10px 6px}
   .desk{position:relative;text-align:center;cursor:pointer;padding-top:30px;min-width:0}
+  .desk::before{content:"";position:absolute;left:8%;right:8%;top:62px;height:70px;border-radius:50%;z-index:-1;
+    background:radial-gradient(closest-side,var(--halo,rgba(150,110,255,.28)),transparent);filter:blur(4px)}
+  .desk .sprite{filter:drop-shadow(0 6px 6px rgba(0,0,0,.55)) drop-shadow(0 0 10px var(--halo,rgba(150,110,255,.25)))}
+  .desk.on{--halo:rgba(62,240,138,.32)}.desk.down{--halo:rgba(255,77,109,.30)}
   .desk:active{transform:scale(.97)}
   .bubble{position:absolute;top:0;left:50%;transform:translateX(-50%);white-space:nowrap;font:800 12px/1 var(--px);
     padding:5px 7px;border-radius:7px;background:var(--panel);border:1px solid var(--line);animation:bob 3s ease-in-out infinite}
@@ -180,6 +200,8 @@
   <div class="err" id="err">Δεν φόρτωσαν τα δεδομένα. Δοκίμασε ξανά σε λίγο.</div>
 
   <div class="scene" id="scene">
+    <svg class="room" id="room" viewBox="0 0 400 120" preserveAspectRatio="none" aria-hidden="true"></svg>
+    <div class="lamp l"></div><div class="lamp r"></div>
     <svg id="flow"></svg>
     <div class="grid" id="grid"></div>
   </div>
@@ -292,7 +314,10 @@ function sprite(k,{mood=0,busy=false,boss=false,lid="#3e2e6e",glasses=false}={})
       <rect x="6" y="10" width="8" height="5" fill="#c9cde8"/><rect x="6.5" y="10.5" width="7" height="4" fill="${lid}"${busy?' class="glow"':""}/>
       <rect x="9.5" y="12" width="1" height="1" fill="#fff" opacity=".85"/>
       <rect class="hand" x="4" y="13" width="2" height="1.4" fill="${P.s}"/><rect class="hand b" x="14" y="13" width="2" height="1.4" fill="${P.s}"/>
-      <rect x="16" y="11" width="2" height="3" fill="#e8ecff" opacity=".8"/><rect x="18" y="12" width="1" height="1" fill="#e8ecff" opacity=".8"/>`;
+      ${boss?`<rect x="16" y="11" width="2" height="3" fill="#ffd23f"/><rect x="16" y="11" width="2" height=".6" fill="#fff6c8"/>`
+        :([...k].reduce((a,c)=>a+c.charCodeAt(0),0)%3===0? `<rect x="16.5" y="10" width="2" height="2" fill="#3fbf7f"/><rect x="17" y="9" width="1" height="1" fill="#5cff9d"/><rect x="16" y="12" width="3" height="2" fill="#b0743c"/>`
+                    : `<rect x="16" y="11" width="2" height="3" fill="#e8ecff" opacity=".85"/><rect x="18" y="12" width="1" height="1" fill="#e8ecff" opacity=".85"/><rect x="16.5" y="10" width=".6" height=".8" fill="#fff" opacity=".4"/>`)}
+      <rect x="1" y="9" width="1" height="5" fill="#8c7ad6"/><rect x="0" y="8" width="3" height="1.2" fill="#c7b8ff"/><rect x="0.5" y="9.2" width="2" height="1.4" fill="#ffe7a8" opacity=".35"/>`;
   if(!busy) r+=`<text class="zz" x="15.5" y="3">z</text><text class="zz" x="17" y="1.6" style="animation-delay:1.2s">z</text>`;
   return `<svg class="sprite${busy?"":" idle"}" viewBox="0 0 20 22" shape-rendering="crispEdges" aria-hidden="true">${r}</svg>`;
 }
@@ -370,13 +395,29 @@ function openResearch(f="all"){
   $("sheet").classList.add("on"); $("x").onclick=closeDetail;
   $("pane").querySelectorAll(".filt button").forEach(b=>b.onclick=()=>openResearch(b.dataset.f));
 }
+function drawRoom(){
+  const el=$("room"); if(!el||el.dataset.done) return; el.dataset.done=1;
+  const R=rng("skyline"); let b="", w="";
+  // παράθυρα-πλαίσια του γραφείου
+  b+=`<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b0620"/><stop offset="1" stop-color="#2c1660"/></linearGradient></defs>
+      <rect width="400" height="120" fill="url(#sky)"/><circle cx="330" cy="26" r="11" fill="#f3e6ff" opacity=".85"/><circle cx="334" cy="23" r="10" fill="#160c35" opacity=".9"/>`;
+  let x=0; while(x<400){ const bw=14+R()*26, bh=30+R()*72, y=120-bh; const c=["#1b1140","#21154d","#170e38"][Math.floor(R()*3)];
+    b+=`<rect x="${x.toFixed(1)}" y="${y.toFixed(1)}" width="${bw.toFixed(1)}" height="${bh.toFixed(1)}" fill="${c}"/>`;
+    for(let wy=y+5; wy<116; wy+=7) for(let wx=x+3; wx<x+bw-4; wx+=6) if(R()<.32)
+      w+=`<rect class="win${R()<.25?" tw":""}" x="${wx.toFixed(1)}" y="${wy.toFixed(1)}" width="2.4" height="3" opacity="${(.35+R()*.6).toFixed(2)}" style="animation-delay:${(R()*3).toFixed(2)}s"/>`;
+    x+=bw+1+R()*3; }
+  const frames=[0,100,200,300,400].map(fx=>`<rect x="${fx-2}" y="0" width="4" height="120" fill="#2e1d63"/>`).join("")+
+    `<rect x="0" y="0" width="400" height="5" fill="#2e1d63"/><rect x="0" y="116" width="400" height="4" fill="#3b2878"/>`;
+  el.innerHTML=b+w+frames+`<rect width="400" height="120" fill="url(#sky)" opacity=".12"/>`;
+}
 function drawScene(){
+  drawRoom();
   const tot=ROWS.reduce((s,r)=>s+r.equity,0), start=ROWS.reduce((s,r)=>s+r.start,0)||1;
   const open=ROWS.reduce((s,r)=>s+(r.open||0),0), trades=ROWS.reduce((s,r)=>s+(r.trades||0),0);
   const desk=r=>{ const pc=100*(r.equity/r.start-1), I=info(r.key);
     const busy=(r.open||0)>0, stale=r.last_run&&(Date.now()-new Date(r.last_run))/60000>30;
     const st=stale?"εκτός σύνδεσης":busy?`${r.open} ${r.open===1?"θέση":"θέσεις"} ανοιχτ${r.open===1?"ή":"ές"}`:"περιμένει σήμα";
-    return `<div class="desk" data-k="${esc(r.key)}"><div class="bubble ${cls(pc)}">${sgnUsd(r.equity-r.start)}</div>
+    return `<div class="desk ${busy?(pc>=0?"on":"down"):""}" data-k="${esc(r.key)}"><div class="bubble ${cls(pc)}">${sgnUsd(r.equity-r.start)}</div>
       ${sprite(r.key,{mood:pc>0.5?1:pc<-3?-1:0,busy,lid:busy?(pc>=0?"#1f9d5b":"#b3264a"):"#3e2e6e"})}
       <div class="plate" style="color:${I.col}">${esc(I.nick)}<i class="job">${esc(I.job||"")}</i><i>${esc(st)}</i></div></div>`; };
   const bossPc=100*(tot/start-1);
