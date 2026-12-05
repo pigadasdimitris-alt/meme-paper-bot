@@ -28,10 +28,10 @@
    },
    "cluster_pct": 0.0,
    "peak_pct": 6.9,
-   "low_pct": -38.4,
-   "value": -4.2325,
+   "low_pct": -39.0,
+   "value": -4.2201,
    "missing": 0,
-   "last_pct": -37.52
+   "last_pct": -37.38
   },
   {
    "id": 1114,
@@ -8163,21 +8163,13 @@
   "entries": 0
  },
  "stats": {
-  "scans": 10365,
+  "scans": 10367,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 48,
   "bubbles_ok": 187
  },
  "equity_history": [
-  [
-   "2026-12-01T19:36:57Z",
-   -33.7072
-  ],
-  [
-   "2026-12-01T19:38:19Z",
-   -33.6498
-  ],
   [
    "2026-12-01T19:38:57Z",
    -34.1404
@@ -28169,6 +28161,14 @@
   [
    "2026-12-05T13:28:03Z",
    178786.0169
+  ],
+  [
+   "2026-12-05T13:29:27Z",
+   178785.8844
+  ],
+  [
+   "2026-12-05T13:30:03Z",
+   178786.0293
   ]
  ],
  "log": [
@@ -29373,43 +29373,11 @@
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα BOBO [SpyDefiLiveSol] — φούσκωσε ήδη πριν το call, οι πρώτοι αγοραστές πουλάνε ήδη, ρηχό pool"
   }
  ],
- "last_run": "2026-12-05T13:28:03Z",
+ "last_run": "2026-12-05T13:30:03Z",
  "next_id": 1118,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
- "shadow": [
-  {
-   "id": 1116,
-   "kind": "call",
-   "mint": "7hj4zs4Tbp8cwtwDpe9i4kxuXgRPiCWp35en5jQx4QyJ",
-   "name": "BFC",
-   "channel": "SpyDefiLive",
-   "entry_market": 4.203607894e-05,
-   "entry": 4.37175220976e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-05T13:23:27Z",
-   "entry_ts": 1796477007,
-   "pool": "9BpdGmWtdvqGY3AXUppchYH8p1Pp7tgrx6x2CtVobuJJ",
-   "flags": [
-    "φούσκωσε ήδη πριν το call",
-    "οι πρώτοι αγοραστές πουλάνε ήδη",
-    "ολοκαίνουριο pool"
-   ],
-   "insiders": {
-    "C1o9Q1hLRaszqyPmEPaPCm6cY5Pgtq8bQ5UCAmpw9sRz": 395.58,
-    "FHpcNSe6tb2n15bAdq4BkeYWGyZKFD7yLYrH92ng7wCT": 236.89,
-    "kEFiAX3jo5NmemysQov342TZ9mGh6yp92GDRjhA8XDf": 183.73,
-    "7hBJtd155gDcmmZxC3H3Kc2F571ewYNsAwqs3BPb8vRC": 152.86,
-    "72Bkn1M3UyNhpHdQqzeCpuvhWLdsmHCDV6V3BdX2bUZ9": 123.85
-   },
-   "cluster_pct": null,
-   "peak_pct": 3.9,
-   "low_pct": -27.2,
-   "value": -3.2783,
-   "missing": 0,
-   "last_pct": -27.18
-  }
- ],
+ "shadow": [],
  "events": [],
  "seen_mints": {
   "65iH8k736QNhuUHm1tt8X7yJXpJ517HPPq8BrVdwring": 1796227777,
@@ -29901,12 +29869,12 @@
   "7hj4zs4Tbp8cwtwDpe9i4kxuXgRPiCWp35en5jQx4QyJ": 1796477007,
   "7pYXZoSNhNauk7dj3xfeimnkf7bponBh9eB3NNupump": 1796477128
  },
- "last_dump_check": 1796477283,
+ "last_dump_check": 1796477403,
  "shield": {
   "taken": 365,
   "taken_pnl": 178686.1659,
-  "blocked": 749,
-  "blocked_pnl": 1990.4498,
+  "blocked": 750,
+  "blocked_pnl": 1985.8891,
   "cluster_n": 1,
   "cluster_pnl": 15.5024
  },
@@ -48011,6 +47979,31 @@
    "pnl_pct": -54.25,
    "reason": "rug (έφυγε η ρευστότητα)",
    "hold_min": 0.0
+  },
+  {
+   "id": 1116,
+   "kind": "call",
+   "mint": "7hj4zs4Tbp8cwtwDpe9i4kxuXgRPiCWp35en5jQx4QyJ",
+   "name": "BFC",
+   "channel": "SpyDefiLive",
+   "entry_time": "2026-12-05T13:23:27Z",
+   "entry_market": 4.203607894e-05,
+   "flags": [
+    "φούσκωσε ήδη πριν το call",
+    "οι πρώτοι αγοραστές πουλάνε ήδη",
+    "ολοκαίνουριο pool"
+   ],
+   "cluster_pct": null,
+   "peak_pct": 3.9,
+   "low_pct": -41.1,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-05T13:30:03Z",
+   "exit_market": 2.477e-05,
+   "pnl": -4.5607,
+   "pnl_pct": -45.61,
+   "reason": "SL -40%",
+   "hold_min": 6.6
   }
  ],
  "wallets": {
