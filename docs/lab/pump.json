@@ -2,38 +2,8 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 178771.57681140513,
- "positions": [
-  {
-   "id": 1123,
-   "kind": "call",
-   "mint": "CDVkvZLaqTjh78JWBDC8DT1uYdP7zVGFJL5sVJWQpump",
-   "name": "FEAR",
-   "channel": "GemsmineEth",
-   "entry_market": 3.291499057e-05,
-   "entry": 3.42315901928e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-05T15:03:27Z",
-   "entry_ts": 1796483007,
-   "pool": "GcEF2JKdBNk6BfU45gA2WxRTrR4HJi34ky7CVcYoCQ6T",
-   "flags": [
-    "ολοκαίνουριο pool"
-   ],
-   "insiders": {
-    "FHpcNSe6tb2n15bAdq4BkeYWGyZKFD7yLYrH92ng7wCT": 302.66,
-    "4FXHLr8oQgwNtLdFxXPii4WFhRkH9ju2j9uZMa72FbLj": 217.12,
-    "ARJHPXR9bUfdkvoiwYVHehAuszygkGY8T55U7NcPimMm": 163.74,
-    "9T2jRMS2YpR2j3CfTdcMERfY5btT4ovqMwkqryFEd4Zn": 162.69,
-    "FkQ6goGeEsbkwmPwUneML7MpVowzzq8PRphvyRKZ7Zuq": 146.42
-   },
-   "cluster_pct": 0.0,
-   "peak_pct": 68.0,
-   "low_pct": -30.1,
-   "value": 5.0317,
-   "missing": 0,
-   "last_pct": 62.84
-  }
- ],
+ "balance": 178780.35805984784,
+ "positions": [],
  "closed": [
   {
    "id": 3,
@@ -8200,6 +8170,29 @@
    "pnl_pct": -1.94,
    "reason": "κλείδωμα κέρδους (κορυφή +76%)",
    "hold_min": 162.6
+  },
+  {
+   "id": 1123,
+   "kind": "call",
+   "mint": "CDVkvZLaqTjh78JWBDC8DT1uYdP7zVGFJL5sVJWQpump",
+   "name": "FEAR",
+   "channel": "GemsmineEth",
+   "entry_time": "2026-12-05T15:03:27Z",
+   "entry_market": 3.291499057e-05,
+   "flags": [
+    "ολοκαίνουριο pool"
+   ],
+   "cluster_pct": 0.0,
+   "peak_pct": 103.5,
+   "low_pct": -30.1,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-05T15:17:28Z",
+   "exit_market": 6.697e-05,
+   "pnl": 8.7812,
+   "pnl_pct": 87.81,
+   "reason": "TP +100%",
+   "hold_min": 14.0
   }
  ],
  "seen": {},
@@ -8209,21 +8202,13 @@
   "entries": 0
  },
  "stats": {
-  "scans": 10473,
+  "scans": 10475,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 48,
   "bubbles_ok": 189
  },
  "equity_history": [
-  [
-   "2026-12-01T21:26:17Z",
-   -29.1323
-  ],
-  [
-   "2026-12-01T21:26:52Z",
-   -29.2951
-  ],
   [
    "2026-12-01T21:28:17Z",
    -29.7736
@@ -28215,13 +28200,17 @@
   [
    "2026-12-05T15:16:03Z",
    178776.6085
+  ],
+  [
+   "2026-12-05T15:17:28Z",
+   178780.3581
+  ],
+  [
+   "2026-12-05T15:18:03Z",
+   178780.3581
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-03T23:16:14Z",
-   "msg": "ΑΣΠΙΔΑ: δεν αγόρασα QLESS [GemsmineEth] — φούσκωσε ήδη πριν το call, ολοκαίνουριο pool"
-  },
   {
    "t": "2026-12-03T23:31:56Z",
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα HOPE [GemsmineEth] — φούσκωσε ήδη πριν το call, ολοκαίνουριο pool"
@@ -29417,9 +29406,13 @@
   {
    "t": "2026-12-05T15:03:27Z",
    "msg": "ΑΓΟΡΑ FEAR [GemsmineEth] — call @ 3.2915e-05 · σημάδια: ολοκαίνουριο pool"
+  },
+  {
+   "t": "2026-12-05T15:17:28Z",
+   "msg": "ΚΛΕΙΣΙΜΟ FEAR — TP +100% — +8.78$ (κορυφή +104%)"
   }
  ],
- "last_run": "2026-12-05T15:16:03Z",
+ "last_run": "2026-12-05T15:18:03Z",
  "next_id": 1124,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -29935,8 +29928,8 @@
  },
  "last_dump_check": 1796483763,
  "shield": {
-  "taken": 368,
-  "taken_pnl": 178671.5769,
+  "taken": 369,
+  "taken_pnl": 178680.3581,
   "blocked": 753,
   "blocked_pnl": 1986.0606,
   "cluster_n": 1,
