@@ -926,7 +926,8 @@ def test_kol_follows_buy_and_exits_when_kol_sells():
             return state["tx"].get(params[0])
 
     def tx(pre, post):
-        return {"meta": {"err": None,
+        return {"transaction": {"message": {"accountKeys": [{"pubkey": W}]}},
+                "meta": {"err": None, "preBalances": [5_000_000_000], "postBalances": [4_000_000_000 if post > pre else 6_000_000_000],
                          "preTokenBalances": [{"owner": W, "mint": M, "uiTokenAmount": {"uiAmount": pre}}] if pre else [],
                          "postTokenBalances": [{"owner": W, "mint": M, "uiTokenAmount": {"uiAmount": post}}]}}
     pf = lambda ms: {m: (1.0, 20000.0, "ABC") for m in ms}
@@ -942,3 +943,12 @@ def test_kol_follows_buy_and_exits_when_kol_sells():
     kol.cycle(st, t + timedelta(minutes=4), call=call, price_fn=pf, wallets={W: "boss"})
     assert not st["positions"] and st["closed"][0]["reason"] == "πούλησε ο boss"
     assert st["kols"]["boss"]["trades"] == 1
+
+
+def test_kol_ignores_airdrop_without_sol_spent():
+    from bot import kol
+    W, M = "W", "M"
+    tx = {"transaction": {"message": {"accountKeys": [{"pubkey": "SENDER"}, {"pubkey": W}]}},
+          "meta": {"err": None, "preBalances": [10, 5], "postBalances": [9, 5], "preTokenBalances": [],
+                   "postTokenBalances": [{"owner": W, "mint": M, "uiTokenAmount": {"uiAmount": 10}}]}}
+    assert kol.token_deltas(tx, W) == {M: (0.0, 10.0)} and kol.sol_change(tx, W) == 0.0

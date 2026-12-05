@@ -56,6 +56,23 @@ def token_deltas(tx, wallet):
     return {m: (pre.get(m, 0.0), post.get(m, 0.0)) for m in set(pre) | set(post) if m not in QUOTE}
 
 
+def sol_change(tx, wallet):
+    """Αλλαγή SOL του πορτοφολιού στη συναλλαγή (αρνητικό = πλήρωσε)."""
+    meta = (tx or {}).get("meta") or {}
+    keys = (((tx or {}).get("transaction") or {}).get("message") or {}).get("accountKeys") or []
+    for i, k in enumerate(keys):
+        pk = k.get("pubkey") if isinstance(k, dict) else k
+        if pk == wallet:
+            try:
+                return (meta["postBalances"][i] - meta["preBalances"][i]) / 1e9
+            except (KeyError, IndexError, TypeError):
+                return 0.0
+    return 0.0
+
+
+MIN_SOL_BUY = 0.05      # κάτω από αυτό = airdrop/spam, όχι αγορά
+
+
 def new_txs(st, wallet, call=bubbles.rpc):
     """Οι νέες (μετά την τελευταία που είδαμε) επιτυχημένες συναλλαγές, παλαιότερη πρώτη."""
     seen = st.setdefault("last_sig", {})
@@ -109,9 +126,11 @@ def cycle(st, now=None, call=bubbles.rpc, price_fn=calls.ds_tokens, wallets=None
                 continue
             ok += 1
             for tx in txs:
+                spent = -sol_change(tx, w)
                 for mint, (a, b) in token_deltas(tx, w).items():
-                    if b > a * 1.01:
+                    if b > a * 1.01 and spent >= MIN_SOL_BUY:
                         buys.append((name, mint))
+                        st["stats"]["kol_buys"] = st["stats"].get("kol_buys", 0) + 1
                     elif a > 0 and (a - b) / a >= KOL_SOLD:
                         sells.append((name, mint))
         if ok == 0:
