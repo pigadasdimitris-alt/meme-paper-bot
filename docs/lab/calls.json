@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 176191.65594329464,
+ "balance": 176186.82195090488,
  "positions": [
   {
    "id": 577,
@@ -114,28 +114,9 @@
    "entry_liq": 24950,
    "peak_pct": 30.0,
    "low_pct": -25.3,
-   "value": -2.2942,
+   "value": -2.0506,
    "missing": 0,
-   "last_pct": -16.52
-  },
-  {
-   "id": 617,
-   "mint": "Eb5rocqi7uKpfyNckxxLSmSrknRJsBbBeL65Dht2pump",
-   "name": "i=nu",
-   "channel": "SpyDefiLive",
-   "msg": 47251,
-   "entry_market": 2.062e-05,
-   "entry": 2.14448e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-05T03:26:36Z",
-   "entry_ts": 1796441196,
-   "delay_min": 1.1,
-   "entry_liq": 8355,
-   "peak_pct": 44.6,
-   "low_pct": -39.5,
-   "value": -4.3908,
-   "missing": 0,
-   "last_pct": -39.23
+   "last_pct": -13.88
   }
  ],
  "closed": [
@@ -11172,6 +11153,24 @@
    "peak_pct": 53.1,
    "low_pct": -19.4,
    "reason": "κλείδωμα κέρδους (κορυφή +53%)"
+  },
+  {
+   "id": 617,
+   "name": "i=nu",
+   "mint": "Eb5rocqi7uKpfyNckxxLSmSrknRJsBbBeL65Dht2pump",
+   "channel": "SpyDefiLive",
+   "msg": 47251,
+   "entry_time": "2026-12-05T03:26:36Z",
+   "exit_time": "2026-12-05T04:12:37Z",
+   "delay_min": 1.1,
+   "entry_market": 2.062e-05,
+   "exit_market": 1.154e-05,
+   "hold_min": 46.0,
+   "pnl": -4.834,
+   "pnl_pct": -48.34,
+   "peak_pct": 44.6,
+   "low_pct": -44.0,
+   "reason": "SL -40%"
   }
  ],
  "seen": {},
@@ -11181,19 +11180,11 @@
   "entries": 0
  },
  "stats": {
-  "scans": 9814,
+  "scans": 9816,
   "pools_checked": 0,
   "rejects": {}
  },
  "equity_history": [
-  [
-   "2026-12-01T10:23:47Z",
-   -337.4431
-  ],
-  [
-   "2026-12-01T10:24:48Z",
-   -337.6775
-  ],
   [
    "2026-12-01T10:25:48Z",
    -338.3062
@@ -31185,13 +31176,17 @@
   [
    "2026-12-05T04:11:37Z",
    176175.7098
+  ],
+  [
+   "2026-12-05T04:12:37Z",
+   176175.2146
+  ],
+  [
+   "2026-12-05T04:13:36Z",
+   176175.5103
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-03T13:46:08Z",
-   "msg": "ΚΛΕΙΣΙΜΟ goldcoin [SpyDefiLive] — κλείδωμα κέρδους (κορυφή +83%) — +0.12$ (κορυφή +83%)"
-  },
   {
    "t": "2026-12-03T13:51:08Z",
    "msg": "ΚΛΕΙΣΙΜΟ BPAD [SpyDefiLive] — SL -40% — -4.89$ (κορυφή +31%)"
@@ -32387,9 +32382,13 @@
   {
    "t": "2026-12-05T04:11:37Z",
    "msg": "ΚΛΕΙΣΙΜΟ PQSB [SpyDefiLive] — κλείδωμα κέρδους (κορυφή +53%) — -0.18$ (κορυφή +53%)"
+  },
+  {
+   "t": "2026-12-05T04:12:37Z",
+   "msg": "ΚΛΕΙΣΙΜΟ i=nu [SpyDefiLive] — SL -40% — -4.83$ (κορυφή +45%)"
   }
  ],
- "last_run": "2026-12-05T04:11:37Z",
+ "last_run": "2026-12-05T04:13:36Z",
  "next_id": 621,
  "epoch": "2026-11-28-calls",
  "mode": "calls",
@@ -32422,8 +32421,8 @@
    "last_id": 47259,
    "posts": 1949,
    "calls": 1664,
-   "pnl": 176328.3967,
-   "trades": 442,
+   "pnl": 176323.5627,
+   "trades": 443,
    "wins": 116,
    "dupes": 417
   },
