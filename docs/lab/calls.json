@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 176091.31145456654,
+ "balance": 176102.87678879563,
  "positions": [
   {
    "id": 641,
@@ -57,9 +57,9 @@
    "entry_liq": 31385,
    "peak_pct": 88.9,
    "low_pct": -3.7,
-   "value": 3.7167,
+   "value": 3.2132,
    "missing": 0,
-   "last_pct": 48.6
+   "last_pct": 43.14
   },
   {
    "id": 658,
@@ -93,11 +93,11 @@
    "entry_ts": 1796492702,
    "delay_min": 2.0,
    "entry_liq": 16312,
-   "peak_pct": 22.0,
+   "peak_pct": 24.0,
    "low_pct": -9.4,
-   "value": 0.8553,
+   "value": 1.4416,
    "missing": 0,
-   "last_pct": 17.6
+   "last_pct": 23.95
   },
   {
    "id": 666,
@@ -112,11 +112,11 @@
    "entry_ts": 1796498905,
    "delay_min": 2.0,
    "entry_liq": 32422,
-   "peak_pct": 26.5,
+   "peak_pct": 37.4,
    "low_pct": -35.9,
-   "value": 1.6766,
+   "value": 1.8736,
    "missing": 0,
-   "last_pct": 26.5
+   "last_pct": 28.63
   },
   {
    "id": 667,
@@ -133,9 +133,9 @@
    "entry_liq": 42889,
    "peak_pct": 49.4,
    "low_pct": 0.0,
-   "value": 2.4854,
+   "value": 1.9835,
    "missing": 0,
-   "last_pct": 35.26
+   "last_pct": 29.82
   },
   {
    "id": 671,
@@ -150,30 +150,11 @@
    "entry_ts": 1796499489,
    "delay_min": 1.7,
    "entry_liq": 7191,
-   "peak_pct": 64.1,
+   "peak_pct": 67.0,
    "low_pct": -37.2,
-   "value": 2.2167,
+   "value": 4.43,
    "missing": 0,
-   "last_pct": 32.35
-  },
-  {
-   "id": 672,
-   "mint": "4UvjtgjaukR7gnD6d74sxtnEjzrf3Nf7Y5RVfGTXYMzX",
-   "name": "Fluffball",
-   "channel": "SpyDefiLive",
-   "msg": 47414,
-   "entry_market": 4.58e-05,
-   "entry": 4.7632e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-05T19:44:13Z",
-   "entry_ts": 1796499853,
-   "delay_min": 1.8,
-   "entry_liq": 12605,
-   "peak_pct": 47.7,
-   "low_pct": 0.0,
-   "value": 2.3144,
-   "missing": 0,
-   "last_pct": 33.41
+   "last_pct": 56.32
   }
  ],
  "closed": [
@@ -12110,6 +12091,24 @@
    "peak_pct": 31.3,
    "low_pct": -54.0,
    "reason": "SL -40%"
+  },
+  {
+   "id": 672,
+   "name": "Fluffball",
+   "mint": "4UvjtgjaukR7gnD6d74sxtnEjzrf3Nf7Y5RVfGTXYMzX",
+   "channel": "SpyDefiLive",
+   "msg": 47414,
+   "entry_time": "2026-12-05T19:44:13Z",
+   "exit_time": "2026-12-05T19:57:59Z",
+   "delay_min": 1.8,
+   "entry_market": 4.58e-05,
+   "exit_market": 0.000107,
+   "hold_min": 13.8,
+   "pnl": 11.5653,
+   "pnl_pct": 115.65,
+   "peak_pct": 133.6,
+   "low_pct": 0.0,
+   "reason": "TP +100%"
   }
  ],
  "seen": {},
@@ -12119,19 +12118,11 @@
   "entries": 0
  },
  "stats": {
-  "scans": 10749,
+  "scans": 10751,
   "pools_checked": 0,
   "rejects": {}
  },
  "equity_history": [
-  [
-   "2026-12-02T02:06:18Z",
-   -476.0719
-  ],
-  [
-   "2026-12-02T02:07:18Z",
-   -475.6461
-  ],
   [
    "2026-12-02T02:08:18Z",
    -474.9462
@@ -32123,13 +32114,17 @@
   [
    "2026-12-05T19:56:39Z",
    176094.4511
+  ],
+  [
+   "2026-12-05T19:57:59Z",
+   176107.4008
+  ],
+  [
+   "2026-12-05T19:58:38Z",
+   176105.6932
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-03T23:47:39Z",
-   "msg": "ΚΛΕΙΣΙΜΟ TENEX [SpyDefiLive] — 12 ώρες — +0.31$ (κορυφή +25%)"
-  },
   {
    "t": "2026-12-03T23:49:39Z",
    "msg": "ΚΛΕΙΣΙΜΟ FALQ [GemsmineEth] — κλείδωμα κέρδους (κορυφή +61%) — -1.86$ (κορυφή +61%)"
@@ -33325,9 +33320,13 @@
   {
    "t": "2026-12-05T19:44:13Z",
    "msg": "ΑΓΟΡΑ Fluffball — call από SpyDefiLive (πριν 2′) @ 4.58e-05, ρευστ. 12,605$"
+  },
+  {
+   "t": "2026-12-05T19:57:59Z",
+   "msg": "ΚΛΕΙΣΙΜΟ Fluffball [SpyDefiLive] — TP +100% — +11.57$ (κορυφή +134%)"
   }
  ],
- "last_run": "2026-12-05T19:56:39Z",
+ "last_run": "2026-12-05T19:58:38Z",
  "next_id": 673,
  "epoch": "2026-11-28-calls",
  "mode": "calls",
@@ -33362,9 +33361,9 @@
    "last_id": 47416,
    "posts": 2106,
    "calls": 1788,
-   "pnl": 176250.9202,
-   "trades": 484,
-   "wins": 126,
+   "pnl": 176262.4855,
+   "trades": 485,
+   "wins": 127,
    "dupes": 451
   },
   "Doraemon_Call": {
