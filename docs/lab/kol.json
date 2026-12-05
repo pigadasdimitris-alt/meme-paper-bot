@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-12-05T16:44:51Z",
  "start_balance": 100.0,
- "balance": 93.24407494561244,
+ "balance": 87.85216251022175,
  "positions": [
   {
    "id": 5,
@@ -17,9 +17,9 @@
    "entry_ts": 1796492964,
    "peak_pct": 2.8,
    "low_pct": -5.2,
-   "value": -0.6937,
+   "value": -0.7491,
    "missing": 0,
-   "last_pct": 0.82
+   "last_pct": 0.22
   },
   {
    "id": 6,
@@ -34,9 +34,9 @@
    "entry_ts": 1796494164,
    "peak_pct": 0.6,
    "low_pct": -13.4,
-   "value": -0.7832,
+   "value": -0.8168,
    "missing": 0,
-   "last_pct": -0.15
+   "last_pct": -0.52
   },
   {
    "id": 10,
@@ -52,23 +52,24 @@
    "peak_pct": 0.0,
    "low_pct": 0.0,
    "value": 0.0,
-   "missing": 20
+   "missing": 22
   },
   {
-   "id": 12,
-   "mint": "Ew2FFQdW5u7KU619m1vqVhv2NaBuL5ULRceipa69pump",
-   "name": "QNEKO",
-   "kol": "MAMBA",
+   "id": 13,
+   "mint": "WXMRyRZhsa19ety5erZhHg4N3xj3EVN92u94422teJp",
+   "name": "wXMR",
+   "kol": "Sheep",
    "kols": 1,
-   "entry_market": 2.53e-05,
-   "entry": 2.6311999999999998e-05,
+   "entry_market": 257.14,
+   "entry": 267.4256,
    "notional": 10.0,
-   "entry_time": "2026-12-05T19:49:37Z",
-   "entry_ts": 1796500177,
+   "entry_time": "2026-12-05T19:51:37Z",
+   "entry_ts": 1796500297,
    "peak_pct": 0.0,
    "low_pct": 0.0,
-   "value": 0.0,
-   "missing": 2
+   "value": -0.7692,
+   "missing": 0,
+   "last_pct": 0.0
   }
  ],
  "closed": [
@@ -207,6 +208,23 @@
    "low_pct": 0.0,
    "reason": "χάθηκε η τιμή (rug;)",
    "hold_min": 31.2
+  },
+  {
+   "id": 12,
+   "name": "QNEKO",
+   "mint": "Ew2FFQdW5u7KU619m1vqVhv2NaBuL5ULRceipa69pump",
+   "kol": "MAMBA",
+   "kols": 1,
+   "entry_time": "2026-12-05T19:49:37Z",
+   "exit_time": "2026-12-05T19:51:37Z",
+   "entry_market": 2.53e-05,
+   "exit_market": 1.263e-05,
+   "pnl": -5.3919,
+   "pnl_pct": -53.92,
+   "peak_pct": 0.0,
+   "low_pct": 0.0,
+   "reason": "πούλησε ο MAMBA",
+   "hold_min": 2.0
   }
  ],
  "seen": {},
@@ -216,10 +234,10 @@
   "entries": 0
  },
  "stats": {
-  "scans": 182,
+  "scans": 184,
   "pools_checked": 0,
   "rejects": {},
-  "kol_buys": 228
+  "kol_buys": 237
  },
  "equity_history": [
   [
@@ -949,6 +967,14 @@
   [
    "2026-12-05T19:50:37Z",
    91.7672
+  ],
+  [
+   "2026-12-05T19:51:37Z",
+   85.5171
+  ],
+  [
+   "2026-12-05T19:52:37Z",
+   85.5171
   ]
  ],
  "log": [
@@ -1031,32 +1057,40 @@
   {
    "t": "2026-12-05T19:49:37Z",
    "msg": "ΑΓΟΡΑ QNEKO — αγόρασε ο MAMBA @ 2.53e-05, ρευστ. 10,437$"
+  },
+  {
+   "t": "2026-12-05T19:51:37Z",
+   "msg": "ΚΛΕΙΣΙΜΟ QNEKO [MAMBA] — πούλησε ο MAMBA — -5.39$"
+  },
+  {
+   "t": "2026-12-05T19:51:37Z",
+   "msg": "ΑΓΟΡΑ wXMR — αγόρασε ο Sheep @ 257.14, ρευστ. 154,656$"
   }
  ],
- "last_run": "2026-12-05T19:50:37Z",
- "next_id": 13,
+ "last_run": "2026-12-05T19:52:37Z",
+ "next_id": 14,
  "epoch": "2026-12-05-kol",
  "mode": "kol",
- "last_poll": 1796500177,
+ "last_poll": 1796500297,
  "last_sig": {
-  "5YRgrP3mjGzrzirYYN5HAQH19cTYREYwGxW6XRJQUzij": "44G9jeJ5whBxCBcQp3krPdY3Vcs1CKzUNKcWftBYL8stRAhgdMYhgvNPgJXXgXKZJFD4AciHuvdWwrFk3BPDPFoq",
+  "5YRgrP3mjGzrzirYYN5HAQH19cTYREYwGxW6XRJQUzij": "2fB71ooxt22ktgtPseyKnwNnEr3jaCSnGD92Bva3WUWWP7VY4uCD2oWJctnLAbQgcRWdS7vHEjBpRNVc3saAYZgp",
   "ApRnQN2HkbCn7W2WWiT2FEKvuKJp9LugRyAE1a9Hdz1": "24oh2BdTgKtZVy9bKB668PBX8CVTzEsMFAY8c7sngaoHCqzBkCL5UXedS8QWiRBvXuEnUwCJxRGBaut942q6nE5t",
   "88e2kBDJoN7eQCBj2sxT15etUZ3jPNzD4ijCs1TNySWJ": "2SfTgqFFMowtb7A4RJRfaiLGHmWqY8AiY4wj6mwsJjuq5vbYVDr8KEiRtoCBCgCpnF8H6bz6ptyyvAPi2zng21CS",
-  "5hAgYC8TJCcEZV7LTXAzkTrm7YL29YXyQQJPCNrG84zM": "4KpgvMzf9W24ZwQb8kteuVb74b6Zvd7wR2As6RcYyV2NeQ2mESUsvRhydUe5bPiMTqfk6nmPmVpS3qmo47JRv3BE",
-  "BAr5csYtpWoNpwhUjixX7ZPHXkUciFZzjBp9uNxZXJPh": "4ytRMPee94SK2af5ia7DChW4ZwDVuUvV19nZ8HZSS5RvhANyBTnZg4ynNU2kdL1cS7ocp2LkTqJSoFXxE3mTGyHE",
+  "5hAgYC8TJCcEZV7LTXAzkTrm7YL29YXyQQJPCNrG84zM": "2D1rsqvX6Su41bqd9uYCJRxPB8Ew6c3JVX3UYsnBhTfhiPQEguaVPunLobtNQPjU5omvPjUbWktsEciGS4mawY7P",
+  "BAr5csYtpWoNpwhUjixX7ZPHXkUciFZzjBp9uNxZXJPh": "3WPg7mDG8wEabuohPHpB2YFLhLrSE7qk6JEZCpKVbsptB3D5zA5oMSMKHqVAnciPmiiVUizs4kTb8wGBouGmK5xN",
   "6HJetMbdHBuk3mLUainxAPpBpWzDgYbHGTS2TqDAUSX2": "wELWSGG53cMqFXfTEYfVAqYn2CL5L9p6fEWTBpuZg6ZetTQnpiZFw7XDWAZgJVdNrLVks6s1GKVASzLdNkD2ASH",
   "AuPp4YTMTyqxYXQnHc5KUc6pUuCSsHQpBJhgnD45yqrf": "2NCy4cT9Z77Bk5S8XK8ixfLm4hnS4apvdJiAq6sER3zuhke2ULt72GbLa93d1gyReRsD9qzXZXUYCDDGbSc2VW2n",
-  "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9": "BBRCqbzWxYZxiGHtMNTooATdCBUoU54Ztymk9qgwneEpD6137DkkxPBMNpuNvWR78c7s9S5DZETiNmG8an3tbB7",
-  "78N177fzNJpp8pG49xDv1efYcTMSzo9tPTKEA9mAVkh2": "49mqZXMGtdoQ8T6CKQ6RU22pWW9bBAecFobAKfNkDToJEPeAiphiTwm5ic92jEbJ12urd7JmMA2aPoNSMv9LytHK",
+  "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9": "3BFXhsBNsUf8V5uKyurWSj4hmdvRPHLGnyCzLpm5K1e76huGe56Z2QMttqR5BULuEvEPdwogFfwW9d5F6hFkQ7oz",
+  "78N177fzNJpp8pG49xDv1efYcTMSzo9tPTKEA9mAVkh2": "3XfzVFxj8qEYtDmN7qiYeucysqJFDbr5v1nr8Uv7aS2kxjvxPf1SyMMXXTAKFMJRYcHdyyjRBfWpLMXon5QRAyZf",
   "FqojC24nUn3x6oMQC2ypBHmtH7rFAnKS6DvwsJoCMaiv": "3UebKZL4yd3unS85zh91XcKGAisCCvyXYS97xEWMZniUt2knX9sTFjns4Gbxa9bkT6fiYzwgR2KPTU4UujvqewcQ",
-  "7QBQLNXfCHNhuCsvzBWH3kMMh6NAiKyZSfb1NYjfVXNi": "8CASZoHw9N9U6JpTupAFG13xmGgocEjjNiK48n2WkBCE3vNU5bbBAAa4rN81faHH75YfxBB4WLjqnNsbRNce3fC",
-  "BnfiHRDpHQ5yQevvwnzTmxtaB1Ek276fV5oTY9bi71EA": "mJBi8KEA86dybjx8qFtEYs2izT3joCW83peQX4UGx5UotgM35cJ3oMiY4b7uvBmodhKE5m3G6m8dYRmD67vb8Qv",
+  "7QBQLNXfCHNhuCsvzBWH3kMMh6NAiKyZSfb1NYjfVXNi": "5r6U6324Wyj2xb4qQmiqT6Fs8M1u98jaJkaS2xqLQGCEY3HKtS9xMGjCUyur7q83yx3XDUbcEqPLpUxaQFnfAMQa",
+  "BnfiHRDpHQ5yQevvwnzTmxtaB1Ek276fV5oTY9bi71EA": "4Nvr7YY8owpEjZ4tBHobe3SygjYHDVC7aNmZfryeWTmcaPQw3j33aS2fQmk4mdTT6PYz1M6LJp4ZQnMujU83nJiC",
   "387FRwow6MKDhSwuMULhKjqeXuxoBY4BbbaSntdk9LaH": "2YZAage1Bja3ohTSYcmSjLNzTceqxziWMYHNBEdYw116qRsWVzEMh3cfUXm8exg8R61FURrifSkrUoQCht7KXPMP",
-  "FAicXNV5FVqtfbpn4Zccs71XcfGeyxBSGbqLDyDJZjke": "3VbUU9UNcBgJoTwMNne8qpdcEBpMed9oqn1Rc95kGd7ADJi8WW2XpsvwdeMXJ7FEshTuViUvfrFeFZhBxQ5oR7fm",
+  "FAicXNV5FVqtfbpn4Zccs71XcfGeyxBSGbqLDyDJZjke": "KMAi7bbqj1dJfjshmCX4UMLwdUid3dGRV3k2j9oZTi7Mo9uA6i9NHysXdnA1A27i6p2GfBWAekkvbkwHzR8TKfZ",
   "71PCu3E4JP5RDBoY6wJteqzxkKNXLyE1byg5BTAL9UtQ": "3EVCXA4ExoHuJ9eufE3TLJFagtZP56u731fPzFLTjJoziiRbWWcqmGVzfrBPZZ1yDPHzNjEspLMQsGpFE43TQT3t",
   "CXnf4Tt7qFz3KZNwn3Yve5MKaRyxGoAy2eDX3QT8e99m": "4NgFy9a48y3pZ5RQVeLzsQtHpNideWbsjZ2Uvm1xwHqVHZTf8wbc7rkdKMd24vFJqGGoV5p6KjAM3VT8oiwEiAjG",
   "2net6etAtTe3Rbq2gKECmQwnzcKVXRaLcHy2Zy1iCiWz": "2b8HNqUrbhXtQS3P5vYFkAwzQQpehrs75D9AVgTVzb1N8VLmC28s6KS3vP5aiEuJzzrLccCnGsGRhFJwuTXBNygg",
-  "CAPn1yH4oSywsxGU456jfgTrSSUidf9jgeAnHceNUJdw": "5dH5MCo7t8YmWWHSF5fZWHBy7axhnSh6w3uWqikJc9tfXfF7mrgzR7FwPsf9sH1NTw6ug3eepCzXL7QyxBtKt8vH",
+  "CAPn1yH4oSywsxGU456jfgTrSSUidf9jgeAnHceNUJdw": "3cKxjC9MMuYpWx6oZaDCHRe3bAwjoP3JTUYEmZCraJLGDJapdN5dBMRqDRJKBydFre7ghwYXwnkQfpbrLfVT4LpR",
   "EqiFgyNw6kgrmYstWyrP8VjKhka7XEmKTZzHSmwpr1Zb": "3S4K1of66e8vqzkoJDCb4ubjStSCB1R7XCKXBGm5Yszdk9MWme7ek1THDyREPAnw5k92rzj5N3h4B4vZrP7h7NT4"
  },
  "bought": {
@@ -1071,7 +1105,8 @@
   "J5Y3uF8nAvWesuStpJrA25L5YUCAe4YywRcfd2oWpump": 1796498244,
   "FgW5h66fLCs9zEpga3FGt5Tb6ZeSDRbbJyLH6xhrijNE": 1796498964,
   "8c62WBM3tiPLAHA5opCoFwFiFMvrEvoEDwAzqqhLTHiC": 1796499329,
-  "Ew2FFQdW5u7KU619m1vqVhv2NaBuL5ULRceipa69pump": 1796500177
+  "Ew2FFQdW5u7KU619m1vqVhv2NaBuL5ULRceipa69pump": 1796500177,
+  "WXMRyRZhsa19ety5erZhHg4N3xj3EVN92u94422teJp": 1796500297
  },
  "kol_buys": {
   "5xpFkGq6bQ7YdBu55UNcqv75XUH3KMA5FqqtMgSupump": {
@@ -1438,13 +1473,37 @@
     "MAMBA"
    ],
    "first": "2026-12-05T19:49:37Z"
+  },
+  "WXMRyRZhsa19ety5erZhHg4N3xj3EVN92u94422teJp": {
+   "kols": [
+    "Sheep"
+   ],
+   "first": "2026-12-05T19:51:37Z"
+  },
+  "Gc7nhZxhYQJaHGc4N6gpxgUPZ9e8rgTRFJAnkMSppump": {
+   "kols": [
+    "Sheep"
+   ],
+   "first": "2026-12-05T19:51:37Z"
+  },
+  "skeweXGL2rigTXPVq4KQWMLBNYedkMQjewkreSwfYqS": {
+   "kols": [
+    "Emmyk"
+   ],
+   "first": "2026-12-05T19:51:37Z"
+  },
+  "AK9qr3XZDjpoWrhThdEE55VemoKNhS6PjqoFLxPQpump": {
+   "kols": [
+    "MAMBA"
+   ],
+   "first": "2026-12-05T19:51:37Z"
   }
  },
  "kols": {
   "MAMBA": {
-   "trades": 2,
+   "trades": 3,
    "wins": 1,
-   "pnl": 3.1705
+   "pnl": -2.2214
   },
   "ban": {
    "trades": 3,
