@@ -1,12 +1,60 @@
 {
- "updated": "2026-12-05T19:13:56Z",
+ "updated": "2026-12-05T19:17:31Z",
  "now": {
-  "topic": "Crypto 4h/1h: Bollinger/z-score mean reversion σε ανοδική τάση και volatility breakout",
-  "detail": "Ουρά άδεια. Έλεγχος αποσύρσεων και δοκιμή 2–3 νέων ιδεών με αρκετά trades την εβδομάδα."
+  "topic": "Σε αναμονή μέχρι αύριο",
+  "detail": "Νέο υψηλό 20 ημερών (crypto) ΥΠΟΣΧΟΜΕΝΗ → νέος paper agent «newhigh» (περιμένει BTC>SMA100). Donchian 4h και Bollinger 1h ΑΠΕΤΥΧΑΝ. Καμία απόσυρση."
  },
- "next": "2026-12-05",
+ "next": "2026-12-06",
  "criteria": "ΥΠΟΣΧΟΜΕΝΗ: out-of-sample PF ≥ 1,2, ≥ 50 trades, θετική στα περισσότερα έτη, σταθερή σε γειτονικές ρυθμίσεις.",
  "ideas": [
+  {
+   "id": "newhigh-20d-crypto",
+   "date": "2026-12-05",
+   "name": "Νέο υψηλό 20 ημερών σε 11 coins (κράτημα όσο κλείνει σε μέγιστο, φίλτρο BTC>SMA100)",
+   "verdict": "ΥΠΟΣΧΟΜΕΝΗ",
+   "source": "Quantpedia, «Trend-following and Mean-reversion in Bitcoin» (BTC at MAX)· https://quantpedia.com/trend-following-and-mean-reversion-in-bitcoin/",
+   "file": "bot/newhigh.py",
+   "oos": {
+    "period": "2025-01 – 2026-11",
+    "pf": 1.5,
+    "trades": 232,
+    "max_dd_pct": -15.2,
+    "cagr_pct": 9.3
+   },
+   "note": "Μπήκε ως paper agent 2026-12-05. IS 2021–24 PF 1,71 (729 trades). Γείτονες N 10–50 × SMA 50/100/200: OOS PF 1,26–1,85. Έτη: 2021 +39%, 2022 −4%, 2023 +13%, 2024 +39%, 2025 +10%, 2026 +7% (ίσο βάρος 11 coins B&H 2025–26: −63%). Slippage ×2: PF 1,39. Καθυστέρηση εκτέλεσης 1–8 ώρες: PF 1,40–1,57, αλλά 1 ολόκληρη μέρα: PF 0,93. ΕΠΙΦΥΛΑΞΗ: τα κέρδη OOS έρχονται κυρίως από 2 μήνες (7/2025, 8/2026)· χωρίς αυτούς αρνητικό. Μόνο 6/23 μήνες θετικοί. Κόστη: fee 0,045% + slip 0,03/0,10% + funding ~10%/έτος."
+  },
+  {
+   "id": "donchian-ensemble-4h",
+   "date": "2026-12-05",
+   "name": "Donchian ensemble 4h σε 11 coins (Zarattini–Pagani–Barbon, Catching Crypto Trends)",
+   "verdict": "ΑΠΕΤΥΧΕ",
+   "source": "Zarattini, Pagani, Barbon (2025), SSRN / https://concretumgroup.com/catching-crypto-trends-a-tactical-approach-for-bitcoin-and-altcoins/",
+   "file": null,
+   "oos": {
+    "period": "2025-01 – 2026-11",
+    "pf": 0.54,
+    "trades": 417,
+    "max_dd_pct": -42.9,
+    "cagr_pct": -19.3
+   },
+   "note": "Μεταφορά σε 4h (το paper είναι ημερήσιο): IS 2021–24 PF 2,5 αλλά OOS PF 0,53–0,59 σε όλα τα σετ lookback (10–320 bars). Ψεύτικα σπασίματα σε 4h τρώνε την τάση."
+  },
+  {
+   "id": "bollinger-1h-dip",
+   "date": "2026-12-05",
+   "name": "Bollinger 1h: αγορά σε z<−2/−2,5/−3 μέσα σε ανοδική τάση (11 coins)",
+   "verdict": "ΑΠΕΤΥΧΕ",
+   "source": "Ιδέα mean reversion (Pitt Ledger «On the Intraday Behavior of Bitcoin»)· https://ledger.pitt.edu/ojs/ledger/article/view/213",
+   "file": null,
+   "oos": {
+    "period": "2025-01 – 2026-11",
+    "pf": 0.67,
+    "trades": 1072,
+    "max_dd_pct": -36.2,
+    "cagr_pct": -18.6
+   },
+   "note": "IS PF ~1,04 (≈μηδέν μετά τα κόστη), OOS PF 0,56–0,67 σε όλα τα κατώφλια. Η ημερήσια RSI(2) δουλεύει, η ωριαία βουτιά όχι."
+  },
   {
    "id": "rsi2-crypto",
    "date": "2026-12-04",
