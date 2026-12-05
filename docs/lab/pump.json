@@ -2,32 +2,8 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 178771.77048486253,
- "positions": [
-  {
-   "id": 1114,
-   "kind": "call",
-   "mint": "4nkt66kA2SyRyVoRc3XjChAkH1kZ9uMEe7esNSaupump",
-   "name": "B=LLS",
-   "channel": "SpyDefiLive",
-   "entry_market": 1.025083924e-05,
-   "entry": 1.06608728096e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-05T12:03:27Z",
-   "entry_ts": 1796472207,
-   "pool": "GVzJyPjTXYLaxdNaAzmSFbNpvcn17J9hpDboVPriJVNV",
-   "flags": [
-    "ρηχό pool"
-   ],
-   "insiders": {},
-   "cluster_pct": 0.0,
-   "peak_pct": 76.2,
-   "low_pct": 0.0,
-   "value": 1.8775,
-   "missing": 0,
-   "last_pct": 28.67
-  }
- ],
+ "balance": 178771.57681140513,
+ "positions": [],
  "closed": [
   {
    "id": 3,
@@ -8171,6 +8147,29 @@
    "pnl_pct": -98.73,
    "reason": "SL -40%",
    "hold_min": 0.0
+  },
+  {
+   "id": 1114,
+   "kind": "call",
+   "mint": "4nkt66kA2SyRyVoRc3XjChAkH1kZ9uMEe7esNSaupump",
+   "name": "B=LLS",
+   "channel": "SpyDefiLive",
+   "entry_time": "2026-12-05T12:03:27Z",
+   "entry_market": 1.025083924e-05,
+   "flags": [
+    "ρηχό pool"
+   ],
+   "cluster_pct": 0.0,
+   "peak_pct": 76.2,
+   "low_pct": 0.0,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-05T14:46:03Z",
+   "exit_market": 1.089e-05,
+   "pnl": -0.1937,
+   "pnl_pct": -1.94,
+   "reason": "κλείδωμα κέρδους (κορυφή +76%)",
+   "hold_min": 162.6
   }
  ],
  "seen": {},
@@ -8180,21 +8179,13 @@
   "entries": 0
  },
  "stats": {
-  "scans": 10441,
+  "scans": 10443,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 48,
   "bubbles_ok": 188
  },
  "equity_history": [
-  [
-   "2026-12-01T20:54:05Z",
-   -28.8705
-  ],
-  [
-   "2026-12-01T20:54:37Z",
-   -28.8705
-  ],
   [
    "2026-12-01T20:56:03Z",
    -28.9907
@@ -28186,13 +28177,17 @@
   [
    "2026-12-05T14:44:04Z",
    178773.648
+  ],
+  [
+   "2026-12-05T14:45:27Z",
+   178773.648
+  ],
+  [
+   "2026-12-05T14:46:03Z",
+   178771.5768
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-03T22:40:51Z",
-   "msg": "ΑΓΟΡΑ FALQ [GemsmineEth] — call @ 4.38088e-05 · σημάδια: ολοκαίνουριο pool"
-  },
   {
    "t": "2026-12-03T22:43:39Z",
    "msg": "ΚΛΕΙΣΙΜΟ FALQ — dump: οι insiders πούλησαν 69% — -1.34$ (κορυφή +0%)"
@@ -29388,9 +29383,13 @@
   {
    "t": "2026-12-05T14:25:28Z",
    "msg": "ΚΛΕΙΣΙΜΟ P=U55Y — SL -40% — -9.87$ (κορυφή +0%)"
+  },
+  {
+   "t": "2026-12-05T14:46:03Z",
+   "msg": "ΚΛΕΙΣΙΜΟ B=LLS — κλείδωμα κέρδους (κορυφή +76%) — -0.19$ (κορυφή +76%)"
   }
  ],
- "last_run": "2026-12-05T14:44:04Z",
+ "last_run": "2026-12-05T14:46:03Z",
  "next_id": 1121,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -29421,9 +29420,9 @@
    "cluster_pct": null,
    "peak_pct": 15.9,
    "low_pct": 0.0,
-   "value": -0.0681,
+   "value": 0.3039,
    "missing": 0,
-   "last_pct": 7.6
+   "last_pct": 11.63
   }
  ],
  "events": [],
@@ -29904,10 +29903,10 @@
   "EgrWay6HeQV7VeZ6CiKuLaMJDESZa1woKuznhyTEpump": 1796479648,
   "44Rq1vPmT6whoPMnAqjMtxAD3RU8NJjuG4SBciPppump": 1796480728
  },
- "last_dump_check": 1796481807,
+ "last_dump_check": 1796481927,
  "shield": {
-  "taken": 367,
-  "taken_pnl": 178671.7706,
+  "taken": 368,
+  "taken_pnl": 178671.5769,
   "blocked": 751,
   "blocked_pnl": 1995.6872,
   "cluster_n": 1,
