@@ -910,3 +910,35 @@ def test_pump_risk_blocks_on_wallet_cluster():
     pump.cycle(st, t, feed=feed, price_fn=lambda ms: {m: (1.0, 50000.0, "X") for m in ms},
                risk_fn=lambda m, n: info, trades_fn=lambda p: [])
     assert not st["positions"] and len(st["shadow"]) == 1 and st["bubbles"][0]["cluster_pct"] == 40.0
+
+
+def test_kol_follows_buy_and_exits_when_kol_sells():
+    from datetime import timedelta
+    from bot import kol, majors
+    t = engine.now_utc()
+    W, M = "Wallet1", "MINTabc"
+    state = {"sigs": [{"signature": "s0"}], "tx": {}}
+
+    def call(method, params):
+        if method == "getSignaturesForAddress":
+            return state["sigs"]
+        if method == "getTransaction":
+            return state["tx"].get(params[0])
+
+    def tx(pre, post):
+        return {"meta": {"err": None,
+                         "preTokenBalances": [{"owner": W, "mint": M, "uiTokenAmount": {"uiAmount": pre}}] if pre else [],
+                         "postTokenBalances": [{"owner": W, "mint": M, "uiTokenAmount": {"uiAmount": post}}]}}
+    pf = lambda ms: {m: (1.0, 20000.0, "ABC") for m in ms}
+    st = majors.new_state(t, kol.EPOCH, "kol")
+    kol.cycle(st, t, call=call, price_fn=pf, wallets={W: "boss"})              # warmup
+    assert not st["positions"]
+    state["sigs"] = [{"signature": "s1"}, {"signature": "s0"}]
+    state["tx"]["s1"] = tx(0, 1000)
+    kol.cycle(st, t + timedelta(minutes=2), call=call, price_fn=pf, wallets={W: "boss"})
+    assert len(st["positions"]) == 1 and st["positions"][0]["kol"] == "boss"
+    state["sigs"] = [{"signature": "s2"}, {"signature": "s1"}]
+    state["tx"]["s2"] = tx(1000, 100)
+    kol.cycle(st, t + timedelta(minutes=4), call=call, price_fn=pf, wallets={W: "boss"})
+    assert not st["positions"] and st["closed"][0]["reason"] == "πούλησε ο boss"
+    assert st["kols"]["boss"]["trades"] == 1

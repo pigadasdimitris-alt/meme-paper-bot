@@ -35,3 +35,18 @@ for m in mints:
 print(json.dumps(res, indent=1))
 out["analyze"] = res
 json.dump(out, open("docs/rpc_probe.json", "w"), indent=1)
+
+# KOL: ζωντανή δοκιμή ανάγνωσης συναλλαγών 3 πορτοφολιών
+from bot import kol
+st2 = {}
+kres = {}
+for w, name in list(kol.WALLETS.items())[:3]:
+    t = time.time()
+    kol.new_txs(st2, w)                                   # warmup
+    st2["last_sig"][w] = (bubbles.rpc("getSignaturesForAddress", [w, {"limit": 4}]) or [{}])[-1].get("signature", "x")
+    txs = kol.new_txs(st2, w) or []
+    kres[name] = {"sec": round(time.time() - t, 1), "txs": len(txs),
+                  "deltas": [list(kol.token_deltas(x, w).items())[:2] for x in txs][:3], "err": bubbles.LAST_ERR.get("msg")}
+print(json.dumps(kres, indent=1, default=str))
+out["kol"] = kres
+json.dump(out, open("docs/rpc_probe.json", "w"), indent=1, default=str)
