@@ -34,9 +34,9 @@
    "entry_ts": 1796494164,
    "peak_pct": 0.6,
    "low_pct": -13.4,
-   "value": -0.7717,
+   "value": -0.7742,
    "missing": 0,
-   "last_pct": -0.03
+   "last_pct": -0.05
   },
   {
    "id": 13,
@@ -51,9 +51,25 @@
    "entry_ts": 1796500297,
    "peak_pct": 0.1,
    "low_pct": -0.9,
-   "value": -0.7782,
+   "value": -0.8435,
    "missing": 0,
-   "last_pct": -0.1
+   "last_pct": -0.8
+  },
+  {
+   "id": 14,
+   "mint": "bWGv3zLhwsoz7EK892gAjtkc1xXTVRp7CLAHDTzpump",
+   "name": "Entropy",
+   "kol": "ban",
+   "kols": 2,
+   "entry_market": 1.504e-05,
+   "entry": 1.56416e-05,
+   "notional": 10.0,
+   "entry_time": "2026-12-05T20:05:37Z",
+   "entry_ts": 1796501137,
+   "peak_pct": 0.0,
+   "low_pct": 0.0,
+   "value": 0.0,
+   "missing": 2
   }
  ],
  "closed": [
@@ -235,10 +251,10 @@
   "entries": 0
  },
  "stats": {
-  "scans": 196,
+  "scans": 198,
   "pools_checked": 0,
   "rejects": {},
-  "kol_buys": 255
+  "kol_buys": 257
  },
  "equity_history": [
   [
@@ -1024,6 +1040,14 @@
   [
    "2026-12-05T20:04:37Z",
    76.4531
+  ],
+  [
+   "2026-12-05T20:05:37Z",
+   76.4054
+  ],
+  [
+   "2026-12-05T20:06:37Z",
+   76.3853
   ]
  ],
  "log": [
@@ -1118,33 +1142,37 @@
   {
    "t": "2026-12-05T20:00:37Z",
    "msg": "ΚΛΕΙΣΙΜΟ IR [Emmyk] — χάθηκε η τιμή (rug;) — -9.54$"
+  },
+  {
+   "t": "2026-12-05T20:05:37Z",
+   "msg": "ΑΓΟΡΑ Entropy — αγόρασε ο ban @ 1.504e-05, ρευστ. 6,780$"
   }
  ],
- "last_run": "2026-12-05T20:04:37Z",
- "next_id": 14,
+ "last_run": "2026-12-05T20:06:37Z",
+ "next_id": 15,
  "epoch": "2026-12-05-kol",
  "mode": "kol",
- "last_poll": 1796501017,
+ "last_poll": 1796501137,
  "last_sig": {
-  "5YRgrP3mjGzrzirYYN5HAQH19cTYREYwGxW6XRJQUzij": "Q9ZooU7uoBieDQYAYqWmrY95YxmeFVpuvLq6TEsf4Ua8WH8BXRbUb63EK6L6kGUZCUKTY2GDZ4zJZATQLiGJtsG",
-  "ApRnQN2HkbCn7W2WWiT2FEKvuKJp9LugRyAE1a9Hdz1": "5NXseSKZV6CxzhtoMt2B7DrtnCS92DaRYLSf7voPuHTQKj1uEzit1ZT1akg7VZ7fJxKwheQaU6vRDnhtNdhGu2i6",
+  "5YRgrP3mjGzrzirYYN5HAQH19cTYREYwGxW6XRJQUzij": "5dNzYQyxZA6T1WV7NpPxJ1iuzZpFCr147Kz9fpAy6k4kvfZHZaCQCtBgMJeHNJXd5KmHGJAjMess15wnbHhxRAaQ",
+  "ApRnQN2HkbCn7W2WWiT2FEKvuKJp9LugRyAE1a9Hdz1": "5rfXUV31vd266sxLzqaQjNA7cVZ1Ctq5pN5hMJtXT9YdWTa8BVmuRvZikxM9eMm4Xe1SsDKW7PAsLQUM8nC7kGYo",
   "88e2kBDJoN7eQCBj2sxT15etUZ3jPNzD4ijCs1TNySWJ": "2SfTgqFFMowtb7A4RJRfaiLGHmWqY8AiY4wj6mwsJjuq5vbYVDr8KEiRtoCBCgCpnF8H6bz6ptyyvAPi2zng21CS",
-  "5hAgYC8TJCcEZV7LTXAzkTrm7YL29YXyQQJPCNrG84zM": "5ik8vu2fTbAVR9YgsBwXM6NVjEpFQeqa6mBSd7Q8CCsxkT8NicBWKt11uA3mBduwNztK3P39kQNkLfaB8joEFgbL",
-  "BAr5csYtpWoNpwhUjixX7ZPHXkUciFZzjBp9uNxZXJPh": "59Dj3NLYXK9rE5fPxve3qeLRPXqosxBwpwHwGrfkksaSXAsVHGUnKxYdr5spKuKGbybxPeVewAQ9hYPkhktnjgoX",
+  "5hAgYC8TJCcEZV7LTXAzkTrm7YL29YXyQQJPCNrG84zM": "2HktZKCbjTxKvQZgQ4wFfKKvvQTnuQL11wjRbqAvXAqp18qrn6QWaSx4pxq4nPASgeZFKg1wg94f2MiuRek4q2YA",
+  "BAr5csYtpWoNpwhUjixX7ZPHXkUciFZzjBp9uNxZXJPh": "4LMRmFnRWSRR1DPUyaMQjS1rbak5nqSKQxL5RMkv674CcdkiXRsUSZ4xCHYWYquDk1LqzHEENKSQ4Wpuj12BNoEM",
   "6HJetMbdHBuk3mLUainxAPpBpWzDgYbHGTS2TqDAUSX2": "eNHt5WSBGztFKgFLqZysnBGAnZWaHjc4G1zTM69efk226AiGVRru6DaYnYB1Bvyyb4JoCcqhp48NZBFGYLMqU6z",
   "AuPp4YTMTyqxYXQnHc5KUc6pUuCSsHQpBJhgnD45yqrf": "2NCy4cT9Z77Bk5S8XK8ixfLm4hnS4apvdJiAq6sER3zuhke2ULt72GbLa93d1gyReRsD9qzXZXUYCDDGbSc2VW2n",
-  "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9": "4niK4LVeZYBhUjcZpp3s5JCXSt5rF51DSA52zsbnVsXR9YgBbKKiMQ74qyEht7RFThjhVKUeWjVLCPR2dsnLG7PK",
+  "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9": "5R4cxvGWoYK5SNLj9JUMVv8DeqgSzHfj2ZKV4k2N6y3wuGd3p4h9BWdMFzoXMWsx7qAbgY84aFfLN6QiJnHXQs4K",
   "78N177fzNJpp8pG49xDv1efYcTMSzo9tPTKEA9mAVkh2": "451GfamcxaVSNEY2AGced31mW3fkXXasVXdwHZwTfs5bZkiGFoRhDVCAfQDjDGgFpCrUK8e22sCHF9RkxwUyU1wt",
   "FqojC24nUn3x6oMQC2ypBHmtH7rFAnKS6DvwsJoCMaiv": "3UebKZL4yd3unS85zh91XcKGAisCCvyXYS97xEWMZniUt2knX9sTFjns4Gbxa9bkT6fiYzwgR2KPTU4UujvqewcQ",
-  "7QBQLNXfCHNhuCsvzBWH3kMMh6NAiKyZSfb1NYjfVXNi": "4XZi9HdCYAvRxqDkbDFnJt8MZ9byMUw3mpJje3R2NEPm4WBom6bbrJAx58mQzsbXPzRS1yRwqecMLKCDF6Xg4HXD",
+  "7QBQLNXfCHNhuCsvzBWH3kMMh6NAiKyZSfb1NYjfVXNi": "5PxsnbkwDHP4NLHpTg751tEVSyEHGZh1qj6sZckNN8EUee9CmkLSNndgKXcFToA4wXTusu44GqqeSKRvtpD6faVF",
   "BnfiHRDpHQ5yQevvwnzTmxtaB1Ek276fV5oTY9bi71EA": "5DgD631mVtmH9oeqc7bTX5VGsL1fqsnSc7thmugufC1Xp2dKLrTUn3KJUwxcSNgibZA14eCYNWsWXycXFeMuxF7Y",
   "387FRwow6MKDhSwuMULhKjqeXuxoBY4BbbaSntdk9LaH": "26TkZ3EcahYDKGvDRtvQpENio4dc8kiBT8TQ1Wp7WkaevRZT5RmaRmxRxRib4Sst1EVkeRcpv7PngK7LXJSC16tw",
-  "FAicXNV5FVqtfbpn4Zccs71XcfGeyxBSGbqLDyDJZjke": "323xfdBRkq987tCDZfg8D4ERK91fcd77mqYdRvHfoCuPigSRJLuoU2BcdkP53PEqpgUWopnVLUe6DD5V6aMVegHe",
+  "FAicXNV5FVqtfbpn4Zccs71XcfGeyxBSGbqLDyDJZjke": "2en3jYZKfEzvSuJtwJSZdTC6QoD32gdJ7tfiweQNv9yWgEvXPUKdGunKCZpqPbmFfbTU9zCBuTZzYXGYkLHewQbL",
   "71PCu3E4JP5RDBoY6wJteqzxkKNXLyE1byg5BTAL9UtQ": "3EVCXA4ExoHuJ9eufE3TLJFagtZP56u731fPzFLTjJoziiRbWWcqmGVzfrBPZZ1yDPHzNjEspLMQsGpFE43TQT3t",
   "CXnf4Tt7qFz3KZNwn3Yve5MKaRyxGoAy2eDX3QT8e99m": "4NgFy9a48y3pZ5RQVeLzsQtHpNideWbsjZ2Uvm1xwHqVHZTf8wbc7rkdKMd24vFJqGGoV5p6KjAM3VT8oiwEiAjG",
   "2net6etAtTe3Rbq2gKECmQwnzcKVXRaLcHy2Zy1iCiWz": "2b8HNqUrbhXtQS3P5vYFkAwzQQpehrs75D9AVgTVzb1N8VLmC28s6KS3vP5aiEuJzzrLccCnGsGRhFJwuTXBNygg",
   "CAPn1yH4oSywsxGU456jfgTrSSUidf9jgeAnHceNUJdw": "3cKxjC9MMuYpWx6oZaDCHRe3bAwjoP3JTUYEmZCraJLGDJapdN5dBMRqDRJKBydFre7ghwYXwnkQfpbrLfVT4LpR",
-  "EqiFgyNw6kgrmYstWyrP8VjKhka7XEmKTZzHSmwpr1Zb": "5fHndLYH7ZUUXba6Mo18DyJPewaXvA57wYeGZdjBiG483p7BJ4TsQFW9iKLMnzG9vfKgvKsRptt79C4C43EG7SLo"
+  "EqiFgyNw6kgrmYstWyrP8VjKhka7XEmKTZzHSmwpr1Zb": "44QZTHsxGdJdY4pvcRLn7Euhx7GLHD2ery9KZt8aSQcVWZhzhhuRTEy8dt5VeSzxaAXmNuDE2mu9FXqbGDtiSwCP"
  },
  "bought": {
   "GBQFgn3aJSmsG78wd1JYhhe5Nu2AdLiJqXQYeZeipump": 1796489211,
@@ -1159,7 +1187,8 @@
   "FgW5h66fLCs9zEpga3FGt5Tb6ZeSDRbbJyLH6xhrijNE": 1796498964,
   "8c62WBM3tiPLAHA5opCoFwFiFMvrEvoEDwAzqqhLTHiC": 1796499329,
   "Ew2FFQdW5u7KU619m1vqVhv2NaBuL5ULRceipa69pump": 1796500177,
-  "WXMRyRZhsa19ety5erZhHg4N3xj3EVN92u94422teJp": 1796500297
+  "WXMRyRZhsa19ety5erZhHg4N3xj3EVN92u94422teJp": 1796500297,
+  "bWGv3zLhwsoz7EK892gAjtkc1xXTVRp7CLAHDTzpump": 1796501137
  },
  "kol_buys": {
   "5xpFkGq6bQ7YdBu55UNcqv75XUH3KMA5FqqtMgSupump": {
@@ -1570,6 +1599,12 @@
     "Emmyk"
    ],
    "first": "2026-12-05T20:03:37Z"
+  },
+  "E7sYzx47FNNy1qutFZqG1qpXWMMVCnVruEJD8GPV3Xqq": {
+   "kols": [
+    "ban"
+   ],
+   "first": "2026-12-05T20:05:37Z"
   }
  },
  "kols": {
