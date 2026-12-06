@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 176026.20318289092,
+ "balance": 176019.33727483448,
  "positions": [
   {
    "id": 715,
@@ -38,9 +38,9 @@
    "entry_liq": 16491,
    "peak_pct": 11.6,
    "low_pct": -27.1,
-   "value": -1.3837,
+   "value": -0.7349,
    "missing": 0,
-   "last_pct": -6.66
+   "last_pct": 0.37
   },
   {
    "id": 720,
@@ -57,9 +57,9 @@
    "entry_liq": 12986,
    "peak_pct": 7.1,
    "low_pct": -33.0,
-   "value": -3.3429,
+   "value": -3.2137,
    "missing": 0,
-   "last_pct": -27.88
+   "last_pct": -26.48
   },
   {
    "id": 730,
@@ -93,11 +93,11 @@
    "entry_ts": 1796572539,
    "delay_min": 2.3,
    "entry_liq": 15651,
-   "peak_pct": 19.4,
+   "peak_pct": 23.0,
    "low_pct": -20.8,
-   "value": 0.2211,
+   "value": 1.354,
    "missing": 0,
-   "last_pct": 10.73
+   "last_pct": 23.0
   },
   {
    "id": 739,
@@ -113,29 +113,10 @@
    "delay_min": 1.2,
    "entry_liq": 29421,
    "peak_pct": 2.9,
-   "low_pct": -17.8,
-   "value": -1.5618,
+   "low_pct": -19.6,
+   "value": -2.2843,
    "missing": 0,
-   "last_pct": -8.59
-  },
-  {
-   "id": 740,
-   "mint": "4L2D34icuv3METF8jViBrmPB4Smd15sJzZiqjrqopump",
-   "name": "SIMBA",
-   "channel": "SpyDefiLive",
-   "msg": 47612,
-   "entry_market": 1.69e-05,
-   "entry": 1.7576000000000002e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-06T16:14:25Z",
-   "entry_ts": 1796573665,
-   "delay_min": 1.2,
-   "entry_liq": 7780,
-   "peak_pct": 13.4,
-   "low_pct": -9.8,
-   "value": -1.6705,
-   "missing": 0,
-   "last_pct": -9.76
+   "last_pct": -16.41
   },
   {
    "id": 741,
@@ -152,7 +133,8 @@
    "entry_liq": 18552,
    "peak_pct": 0.0,
    "low_pct": 0.0,
-   "value": 0.0
+   "value": 0.0,
+   "missing": 2
   }
  ],
  "closed": [
@@ -13349,6 +13331,24 @@
    "peak_pct": 4.3,
    "low_pct": -41.0,
    "reason": "SL -40%"
+  },
+  {
+   "id": 740,
+   "name": "SIMBA",
+   "mint": "4L2D34icuv3METF8jViBrmPB4Smd15sJzZiqjrqopump",
+   "channel": "SpyDefiLive",
+   "msg": 47612,
+   "entry_time": "2026-12-06T16:14:25Z",
+   "exit_time": "2026-12-06T16:17:54Z",
+   "delay_min": 1.2,
+   "entry_market": 1.69e-05,
+   "exit_market": 5.738e-06,
+   "hold_min": 3.5,
+   "pnl": -6.8659,
+   "pnl_pct": -68.66,
+   "peak_pct": 13.4,
+   "low_pct": -66.0,
+   "reason": "SL -40%"
   }
  ],
  "seen": {},
@@ -13358,19 +13358,11 @@
   "entries": 0
  },
  "stats": {
-  "scans": 11927,
+  "scans": 11929,
   "pools_checked": 0,
   "rejects": {}
  },
  "equity_history": [
-  [
-   "2026-12-02T22:29:39Z",
-   176557.008
-  ],
-  [
-   "2026-12-02T22:30:38Z",
-   176557.3339
-  ],
   [
    "2026-12-02T22:31:38Z",
    176556.4317
@@ -33362,13 +33354,17 @@
   [
    "2026-12-06T16:16:25Z",
    176015.381
+  ],
+  [
+   "2026-12-06T16:17:54Z",
+   176011.0259
+  ],
+  [
+   "2026-12-06T16:18:24Z",
+   176011.374
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-04T21:22:08Z",
-   "msg": "ΑΓΟΡΑ MQIM — call από SpyDefiLive (πριν 3′) @ 4.02e-05, ρευστ. 12,640$"
-  },
   {
    "t": "2026-12-04T21:22:08Z",
    "msg": "ΑΓΟΡΑ BLOCK0 — call από SpyDefiLive (πριν 2′) @ 1.829e-05, ρευστ. 7,936$"
@@ -34564,9 +34560,13 @@
   {
    "t": "2026-12-06T16:16:25Z",
    "msg": "ΑΓΟΡΑ TEST — call από GemsmineEth (πριν 0′) @ 8.166e-05, ρευστ. 18,552$"
+  },
+  {
+   "t": "2026-12-06T16:17:54Z",
+   "msg": "ΚΛΕΙΣΙΜΟ SIMBA [SpyDefiLive] — SL -40% — -6.87$ (κορυφή +13%)"
   }
  ],
- "last_run": "2026-12-06T16:16:25Z",
+ "last_run": "2026-12-06T16:18:24Z",
  "next_id": 742,
  "epoch": "2026-11-28-calls",
  "mode": "calls",
@@ -34602,8 +34602,8 @@
    "last_id": 47613,
    "posts": 2303,
    "calls": 1963,
-   "pnl": 176208.223,
-   "trades": 545,
+   "pnl": 176201.3571,
+   "trades": 546,
    "wins": 144,
    "dupes": 498
   },
