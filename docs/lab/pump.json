@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 178677.43389370863,
+ "balance": 178681.25049046447,
  "positions": [
   {
    "id": 1217,
@@ -53,9 +53,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 16.0,
    "low_pct": -2.5,
-   "value": -0.5814,
+   "value": -0.6729,
    "missing": 0,
-   "last_pct": 2.04
+   "last_pct": 1.04
   },
   {
    "id": 1233,
@@ -81,39 +81,10 @@
    },
    "cluster_pct": 0.0,
    "peak_pct": 2.8,
-   "low_pct": -2.7,
-   "value": -1.0157,
+   "low_pct": -3.5,
+   "value": -1.0916,
    "missing": 0,
-   "last_pct": -2.67
-  },
-  {
-   "id": 1234,
-   "kind": "call",
-   "mint": "GSrW8amyk3opdYM9WYSVQBiNuPK5NFV88BvqTZC8pump",
-   "name": "ELFONT",
-   "channel": "SpyDefiLive",
-   "entry_market": 4.557061195e-05,
-   "entry": 4.7393436428e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-06T08:21:13Z",
-   "entry_ts": 1796545273,
-   "pool": "8xBpWTC7XmwxPDDBV2QYKWzA1NEAV8z5DNzVgT21TeD3",
-   "flags": [
-    "ολοκαίνουριο pool"
-   ],
-   "insiders": {
-    "nnnBBfAqeTnJgxMjNgUGquNFSYnw5CbcpemU89tznUj": 242.6,
-    "89NZbBPyfuBrYt1v7wNKWh3ZZShX1SD3sm7A4HRbei4b": 214.52,
-    "5ZBQgjAsRYuk1eQTzJQSLCg7WBQndjQgou2ZMVMaaZBe": 211.55,
-    "7XQ9cZC7xydpiKPLh6HqYGxXPTP9M6Jau7xos3mdx9D5": 197.42,
-    "2yDEStr5muT5f11k8PUZTgbpMt77LQ8CVf4DEzSNA4ia": 132.78
-   },
-   "cluster_pct": 0.0,
-   "peak_pct": 45.7,
-   "low_pct": -11.5,
-   "value": 1.3535,
-   "missing": 0,
-   "last_pct": 23.0
+   "last_pct": -3.49
   }
  ],
  "closed": [
@@ -9037,6 +9008,29 @@
    "pnl_pct": -68.3,
    "reason": "SL -40%",
    "hold_min": 7.1
+  },
+  {
+   "id": 1234,
+   "kind": "call",
+   "mint": "GSrW8amyk3opdYM9WYSVQBiNuPK5NFV88BvqTZC8pump",
+   "name": "ELFONT",
+   "channel": "SpyDefiLive",
+   "entry_time": "2026-12-06T08:21:13Z",
+   "entry_market": 4.557061195e-05,
+   "flags": [
+    "ολοκαίνουριο pool"
+   ],
+   "cluster_pct": 0.0,
+   "peak_pct": 49.7,
+   "low_pct": -11.5,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-06T08:29:09Z",
+   "exit_market": 6.821e-05,
+   "pnl": 3.8166,
+   "pnl_pct": 38.17,
+   "reason": "dump: οι insiders πούλησαν 61%",
+   "hold_min": 7.9
   }
  ],
  "seen": {},
@@ -9046,21 +9040,13 @@
   "entries": 0
  },
  "stats": {
-  "scans": 11464,
+  "scans": 11466,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 48,
   "bubbles_ok": 227
  },
  "equity_history": [
-  [
-   "2026-12-02T14:19:27Z",
-   178896.3652
-  ],
-  [
-   "2026-12-02T14:20:12Z",
-   178896.3652
-  ],
   [
    "2026-12-02T14:21:29Z",
    178896.4125
@@ -29052,13 +29038,17 @@
   [
    "2026-12-06T08:26:54Z",
    178676.0805
+  ],
+  [
+   "2026-12-06T08:27:31Z",
+   178675.5735
+  ],
+  [
+   "2026-12-06T08:29:09Z",
+   178678.3762
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-04T18:32:10Z",
-   "msg": "ΑΣΠΙΔΑ: δεν αγόρασα HANUKKOIN [SpyDefiLive] — φούσκωσε ήδη πριν το call, οι πρώτοι αγοραστές πουλάνε ήδη, ολοκαίνουριο pool"
-  },
   {
    "t": "2026-12-04T18:45:01Z",
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα Falcon [SpyDefiLive] — φούσκωσε ήδη πριν το call, οι πρώτοι αγοραστές πουλάνε ήδη, ρηχό pool, ολοκαίνουριο pool"
@@ -30254,9 +30244,13 @@
   {
    "t": "2026-12-06T08:21:13Z",
    "msg": "ΑΓΟΡΑ ELFONT [SpyDefiLive] — call @ 4.55706e-05 · σημάδια: ολοκαίνουριο pool"
+  },
+  {
+   "t": "2026-12-06T08:29:09Z",
+   "msg": "ΚΛΕΙΣΙΜΟ ELFONT — dump: οι insiders πούλησαν 61% — +3.82$ (κορυφή +50%)"
   }
  ],
- "last_run": "2026-12-06T08:26:54Z",
+ "last_run": "2026-12-06T08:29:09Z",
  "next_id": 1235,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -30285,9 +30279,9 @@
    "cluster_pct": null,
    "peak_pct": 1.1,
    "low_pct": 0.0,
-   "value": -0.6711,
+   "value": -0.6645,
    "missing": 0,
-   "last_pct": 1.06
+   "last_pct": 1.13
   }
  ],
  "events": [],
@@ -30306,7 +30300,6 @@
   "EFXC6P572dNJgN8heXwd2uDcF5wn2fgA124jLhVspump": 1796407432,
   "h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump": 1796508528,
   "7K52aYQW9rWGjwZmQ7o2d1P6E7bji6hSMsqaLy5EcxLh": 1796439530,
-  "EdAN6VRQKZ5AgBokhSTDwuFB4XtAbNfXGS17cRjzpump": 1796286502,
   "PQCmeGt3sd4cLMJVDFdjG667V2Fja2Z7FLCzTjVmine": 1796286622,
   "DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP": 1796286862,
   "3QS7ujjZbsGo9gi5YjZG2UFUML6xwEfujiSMsuus5xn8": 1796287151,
@@ -30738,10 +30731,10 @@
   "HSjStsku3vmfsW3coezpkb3B2vHXNYSYQzymX4Zmpump": 1796545151,
   "GSrW8amyk3opdYM9WYSVQBiNuPK5NFV88BvqTZC8pump": 1796545273
  },
- "last_dump_check": 1796545614,
+ "last_dump_check": 1796545749,
  "shield": {
-  "taken": 401,
-  "taken_pnl": 178577.4337,
+  "taken": 402,
+  "taken_pnl": 178581.2503,
   "blocked": 828,
   "blocked_pnl": 1807.6212,
   "cluster_n": 3,
