@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-12-05T16:44:51Z",
  "start_balance": 100.0,
- "balance": -19.945871650302713,
+ "balance": -29.484333188764253,
  "positions": [
   {
    "id": 5,
@@ -17,9 +17,9 @@
    "entry_ts": 1796492964,
    "peak_pct": 6.2,
    "low_pct": -5.2,
-   "value": -0.3863,
+   "value": -0.3913,
    "missing": 0,
-   "last_pct": 4.15
+   "last_pct": 4.09
   },
   {
    "id": 6,
@@ -51,26 +51,9 @@
    "entry_ts": 1796500297,
    "peak_pct": 0.2,
    "low_pct": -6.9,
-   "value": -0.9155,
+   "value": -0.9064,
    "missing": 0,
-   "last_pct": -1.58
-  },
-  {
-   "id": 30,
-   "mint": "A48KeWUuiDSdRQBqAFssgyYATDuBv7cer54V2JSDpump",
-   "name": "CALLOOOR",
-   "kol": "trav",
-   "kols": 1,
-   "entry_market": 1.777e-05,
-   "entry": 1.84808e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-06T01:16:32Z",
-   "entry_ts": 1796519792,
-   "peak_pct": 14.6,
-   "low_pct": -30.2,
-   "value": -3.5587,
-   "missing": 29,
-   "last_pct": -30.22
+   "last_pct": -1.49
   }
  ],
  "closed": [
@@ -515,6 +498,23 @@
    "low_pct": 0.0,
    "reason": "χάθηκε η τιμή (rug;)",
    "hold_min": 30.9
+  },
+  {
+   "id": 30,
+   "name": "CALLOOOR",
+   "mint": "A48KeWUuiDSdRQBqAFssgyYATDuBv7cer54V2JSDpump",
+   "kol": "trav",
+   "kols": 1,
+   "entry_time": "2026-12-06T01:16:32Z",
+   "exit_time": "2026-12-06T02:20:55Z",
+   "entry_market": 1.777e-05,
+   "exit_market": 8.885e-07,
+   "pnl": -9.5385,
+   "pnl_pct": -95.38,
+   "peak_pct": 14.6,
+   "low_pct": -30.2,
+   "reason": "χάθηκε η τιμή (rug;)",
+   "hold_min": 64.4
   }
  ],
  "seen": {},
@@ -524,7 +524,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 546,
+  "scans": 548,
   "pools_checked": 0,
   "rejects": {},
   "kol_buys": 586
@@ -2713,6 +2713,14 @@
   [
    "2026-12-06T02:19:55Z",
    -25.7846
+  ],
+  [
+   "2026-12-06T02:20:55Z",
+   -31.7824
+  ],
+  [
+   "2026-12-06T02:21:55Z",
+   -31.7602
   ]
  ],
  "log": [
@@ -2939,29 +2947,33 @@
   {
    "t": "2026-12-06T01:16:32Z",
    "msg": "ΑΓΟΡΑ CALLOOOR — αγόρασε ο trav @ 1.777e-05, ρευστ. 12,436$"
+  },
+  {
+   "t": "2026-12-06T02:20:55Z",
+   "msg": "ΚΛΕΙΣΙΜΟ CALLOOOR [trav] — χάθηκε η τιμή (rug;) — -9.54$"
   }
  ],
- "last_run": "2026-12-06T02:19:55Z",
+ "last_run": "2026-12-06T02:21:55Z",
  "next_id": 31,
  "epoch": "2026-12-05-kol",
  "mode": "kol",
- "last_poll": 1796523535,
+ "last_poll": 1796523655,
  "last_sig": {
-  "5YRgrP3mjGzrzirYYN5HAQH19cTYREYwGxW6XRJQUzij": "3SZ4CM3FBAi1eNSW9UaFqqGaW4j8QBzLNrqabFqQTs1y8Gs92VxYoitPMjS1TxPqtQvxoSip7258RY5AnQuU8QKh",
+  "5YRgrP3mjGzrzirYYN5HAQH19cTYREYwGxW6XRJQUzij": "3NanoKkczbdKw88KbFLGaitMhzpjQ5gMksPW5FsYN2K6Gemz6XGYQUmmjGHf9mkMJ1xZG8nf2WXVwZyBqkQQcVmJ",
   "ApRnQN2HkbCn7W2WWiT2FEKvuKJp9LugRyAE1a9Hdz1": "5fyvgcZtLrLrHQes4PYkENhB2zLLCB1s3jQ7tFPkXSKHnaTfLpp2p9tAv7BPbdUtZ4ZwxoJahxUTwFsaY774GbgY",
   "88e2kBDJoN7eQCBj2sxT15etUZ3jPNzD4ijCs1TNySWJ": "2SfTgqFFMowtb7A4RJRfaiLGHmWqY8AiY4wj6mwsJjuq5vbYVDr8KEiRtoCBCgCpnF8H6bz6ptyyvAPi2zng21CS",
-  "5hAgYC8TJCcEZV7LTXAzkTrm7YL29YXyQQJPCNrG84zM": "5q9uvXVBC9HH7mFjktVqUATTpjYrWbh7FzXRRR4x4JXbRDohRtriA6LV9pa7rmqoHdzxG618xcVbUpNTfSS3pdtK",
+  "5hAgYC8TJCcEZV7LTXAzkTrm7YL29YXyQQJPCNrG84zM": "39tKYKDyn5GsYno3cc7aD9k8uZqC66UhMQ3svjzBS5j3LgNafgaGALiSiecrXPdyYpAT48tW1jdipk3QGcpWUJXt",
   "BAr5csYtpWoNpwhUjixX7ZPHXkUciFZzjBp9uNxZXJPh": "4W6D1acoGcimujR7g5sRKFpXEs4w9d4Xo1xD2YQpvySv2WsYfD5HEjF3YWUybXZLgzygutQczogevCe9Q4SZGCdS",
   "6HJetMbdHBuk3mLUainxAPpBpWzDgYbHGTS2TqDAUSX2": "y1hXHgn6TMM855KoHNoqy9kx6vRHXK3bnZhrmUArKU47Y2TKk5F6VkYpnc5PYrPuE4tzH6EtphREDKhVKGeWbj8",
   "AuPp4YTMTyqxYXQnHc5KUc6pUuCSsHQpBJhgnD45yqrf": "2NCy4cT9Z77Bk5S8XK8ixfLm4hnS4apvdJiAq6sER3zuhke2ULt72GbLa93d1gyReRsD9qzXZXUYCDDGbSc2VW2n",
-  "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9": "5q9uvXVBC9HH7mFjktVqUATTpjYrWbh7FzXRRR4x4JXbRDohRtriA6LV9pa7rmqoHdzxG618xcVbUpNTfSS3pdtK",
+  "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9": "YNfTYbzYDvFAA254DgDiQ9doRDYS2t59nmDS35ddyFaMNgjjgjdeNqoNBf3qwZJqGsJGtgLJipHxiYwCgry8ewU",
   "78N177fzNJpp8pG49xDv1efYcTMSzo9tPTKEA9mAVkh2": "9hVqboCXcQfXYs9mF3aN6Ftam9TVBQpCoezsbxwrRAnDgwbj6t1G3ngZJBgzz8psbr26F6apFptZhdCc2WHrq8n",
   "FqojC24nUn3x6oMQC2ypBHmtH7rFAnKS6DvwsJoCMaiv": "25hp9CPEYbTZXzooGtB63gGFL7ritsPCw3L4kAPCg6FJeRBYuXEtvybMjvnBWQeyUtz4YKqGQZGf3btN1ydjJvfp",
   "7QBQLNXfCHNhuCsvzBWH3kMMh6NAiKyZSfb1NYjfVXNi": "5tJ9vXQx3UAK7f7yDD26ugGGQna2VHxvfBCKdi7Lxt8oKzWJZNjz4uz8Bvcvsfw3gSMpbcfc6SfZg1JxipCTQ429",
   "BnfiHRDpHQ5yQevvwnzTmxtaB1Ek276fV5oTY9bi71EA": "3m6L8SerbyGpAxmQrQXiLTbRRFRRsoqfjgTZHeWn6P1CTtQfNt39qbosdvGf3UeqDWBnY2RJhCLDkNvZEtKJZWnw",
   "387FRwow6MKDhSwuMULhKjqeXuxoBY4BbbaSntdk9LaH": "3YpnXqACZYvCY9hBJfydG5HWM9pZxedUxEvhmLvkeRe3Vg4wi26L4oJr9G7Vbc235oYm5cdJzeqtSvJeCq5Qb962",
-  "FAicXNV5FVqtfbpn4Zccs71XcfGeyxBSGbqLDyDJZjke": "3hwna6GinUG63tU8hP44ogo24G3yPJ5gMyob9W4uxKYFH95JVbbwu9PRRhL4cG7ZYDuxkmRGkruUUBcbWKJDLCYY",
-  "71PCu3E4JP5RDBoY6wJteqzxkKNXLyE1byg5BTAL9UtQ": "3GTtVnVPARJ4vBzssstzN4r6VbKTSYA7e9bBuHxH2MAzUKfPyNcm7MobqyFt9XnjaxWiKs8tXJxY8tD2Sesx3ngU",
+  "FAicXNV5FVqtfbpn4Zccs71XcfGeyxBSGbqLDyDJZjke": "2SCn9DeTL1qbpv2uzCZkzLzsmsM36kNXasuPYnk67r4MMbewDphnD3nq8kxJbXgcA3mWL8EJXbVMLCy7EbHjT8ZM",
+  "71PCu3E4JP5RDBoY6wJteqzxkKNXLyE1byg5BTAL9UtQ": "4VyEMHocKtc4VPGYsWW41TEb5WZLCxVTyAYDwYnovmcdFhCpm5JzSCzjf4Pm9oHoWbhRpoDK3NWnYrS7bU5EzBCp",
   "CXnf4Tt7qFz3KZNwn3Yve5MKaRyxGoAy2eDX3QT8e99m": "F1rAzDKj9UWEF5fnvws2V4JiqHV7gqmSBHS2fxMcg3j7xh8rT2xbBb1U9Ubb7kZgJYwwPCr6Khavd4sKBJimyCY",
   "2net6etAtTe3Rbq2gKECmQwnzcKVXRaLcHy2Zy1iCiWz": "61YyfCVJWZHrLoxQwL9JtBbBmyKW6A3wX1q61DL5Q567dj5iZrauSGAwfGQcB3o66cALu52ZwRkbBQ5zdv8GGgxs",
   "CAPn1yH4oSywsxGU456jfgTrSSUidf9jgeAnHceNUJdw": "2eCosULXUqcoDwEgcPwz1vfPpxrHD4xakKEEcWdazyhajU4T1qbSrC1NgeZGzEm4adwDYZ8sN1GZb5WtBaGweX5",
@@ -4144,9 +4156,9 @@
    "pnl": 5.1157
   },
   "trav": {
-   "trades": 7,
+   "trades": 8,
    "wins": 2,
-   "pnl": -28.1346
+   "pnl": -37.6731
   },
   "Sheep": {
    "trades": 2,
