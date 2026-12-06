@@ -2,37 +2,8 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 178694.90246426762,
+ "balance": 178694.79235218005,
  "positions": [
-  {
-   "id": 1182,
-   "kind": "call",
-   "mint": "BB843oCDKgqZyQXiGfF5RAHF1ZYsEBQx8oxGq5dPZqHq",
-   "name": "BB84",
-   "channel": "SpyDefiLive",
-   "entry_market": 0.0002002978289,
-   "entry": 0.000208309742056,
-   "notional": 10.0,
-   "entry_time": "2026-12-05T23:12:26Z",
-   "entry_ts": 1796512346,
-   "pool": "JDr2NLW1FArFFxUGpz39xiz7mfWiVqZd8zgxWD4gHEry",
-   "flags": [
-    "λίγα πορτοφόλια μάζεψαν πριν το call"
-   ],
-   "insiders": {
-    "HnxKKffU93zyw7gBJAEb3duTYq159QRdXBynoUyKKsFW": 2567.2,
-    "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51": 460.28,
-    "73fyXcB8WZ65GvHgvdV2Z947NToc89ojg6e9eVFzeK9": 172.3,
-    "F2qG43R8TWiMkSYrr6nGHYjQi4NyF8XedngCE4B5EqvX": 168.36,
-    "BqBcbXcewcdnxmpYrBFH6SgAwp59PcJqkEsNLpKLkfKN": 100.06
-   },
-   "cluster_pct": 9.89,
-   "peak_pct": 44.0,
-   "low_pct": -5.0,
-   "value": -0.1101,
-   "missing": 0,
-   "last_pct": 7.14
-  },
   {
    "id": 1183,
    "kind": "call",
@@ -87,9 +58,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 7.4,
    "low_pct": -10.7,
-   "value": -0.4357,
+   "value": -0.4127,
    "missing": 0,
-   "last_pct": 3.61
+   "last_pct": 3.86
   },
   {
    "id": 1217,
@@ -142,9 +113,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 86.1,
    "low_pct": 0.0,
-   "value": 4.0131,
+   "value": 5.889,
    "missing": 0,
-   "last_pct": 51.81
+   "last_pct": 72.13
   }
  ],
  "closed": [
@@ -8907,6 +8878,29 @@
    "pnl_pct": -53.82,
    "reason": "SL -40%",
    "hold_min": 0.0
+  },
+  {
+   "id": 1182,
+   "kind": "call",
+   "mint": "BB843oCDKgqZyQXiGfF5RAHF1ZYsEBQx8oxGq5dPZqHq",
+   "name": "BB84",
+   "channel": "SpyDefiLive",
+   "entry_time": "2026-12-05T23:12:26Z",
+   "entry_market": 0.0002002978289,
+   "flags": [
+    "λίγα πορτοφόλια μάζεψαν πριν το call"
+   ],
+   "cluster_pct": 9.89,
+   "peak_pct": 44.0,
+   "low_pct": -5.0,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-06T05:12:55Z",
+   "exit_market": 0.0002146,
+   "pnl": -0.1101,
+   "pnl_pct": -1.1,
+   "reason": "χρόνος",
+   "hold_min": 360.5
   }
  ],
  "seen": {},
@@ -8916,21 +8910,13 @@
   "entries": 0
  },
  "stats": {
-  "scans": 11272,
+  "scans": 11274,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 48,
   "bubbles_ok": 221
  },
  "equity_history": [
-  [
-   "2026-12-02T11:00:52Z",
-   178853.1869
-  ],
-  [
-   "2026-12-02T11:01:35Z",
-   178853.2349
-  ],
   [
    "2026-12-02T11:02:34Z",
    178853.2648
@@ -28922,13 +28908,17 @@
   [
    "2026-12-06T05:11:15Z",
    178693.8136
+  ],
+  [
+   "2026-12-06T05:12:13Z",
+   178695.969
+  ],
+  [
+   "2026-12-06T05:12:55Z",
+   178695.7125
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-04T17:21:50Z",
-   "msg": "ΑΣΠΙΔΑ: δεν αγόρασα Falcon [SpyDefiLive] — φούσκωσε ήδη πριν το call, οι πρώτοι αγοραστές πουλάνε ήδη, ολοκαίνουριο pool"
-  },
   {
    "t": "2026-12-04T17:25:50Z",
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα ARC [SpyDefiLive] — οι πρώτοι αγοραστές πουλάνε ήδη, ρηχό pool, ολοκαίνουριο pool"
@@ -30124,9 +30114,13 @@
   {
    "t": "2026-12-06T05:08:50Z",
    "msg": "ΑΓΟΡΑ Pinu [SpyDefiLive] — call @ 4.11372e-05 · σημάδια: ολοκαίνουριο pool"
+  },
+  {
+   "t": "2026-12-06T05:12:55Z",
+   "msg": "ΚΛΕΙΣΙΜΟ BB84 — χρόνος — -0.11$ (κορυφή +44%)"
   }
  ],
- "last_run": "2026-12-06T05:11:15Z",
+ "last_run": "2026-12-06T05:12:55Z",
  "next_id": 1220,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -30158,9 +30152,9 @@
    "cluster_pct": null,
    "peak_pct": 17.4,
    "low_pct": -21.8,
-   "value": -0.8754,
+   "value": -0.4333,
    "missing": 0,
-   "last_pct": -1.15
+   "last_pct": 3.64
   },
   {
    "id": 1218,
@@ -30190,7 +30184,7 @@
    "peak_pct": 0.0,
    "low_pct": 0.0,
    "value": 0.0,
-   "missing": 5
+   "missing": 7
   }
  ],
  "events": [],
@@ -30651,8 +30645,8 @@
  },
  "last_dump_check": 1796533875,
  "shield": {
-  "taken": 394,
-  "taken_pnl": 178594.9024,
+  "taken": 395,
+  "taken_pnl": 178594.7923,
   "blocked": 818,
   "blocked_pnl": 1831.3972,
   "cluster_n": 3,
