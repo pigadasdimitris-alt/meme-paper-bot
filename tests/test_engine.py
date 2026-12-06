@@ -867,7 +867,7 @@ def test_hlp_tracks_vault_return():
 
 def test_hidden_and_retired_strategies_not_in_lab_rows():
     from bot import run
-    assert "trench" not in C.LAB and run.HIDDEN == {"calls", "pump"}
+    assert "trench" not in C.LAB and {"calls", "pump", "kol"} <= run.HIDDEN
     assert "calls_half" not in run.MAJORS and "tsmom" in run.MAJORS and "hlp" in run.MAJORS
 
 

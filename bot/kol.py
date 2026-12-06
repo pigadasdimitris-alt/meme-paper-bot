@@ -113,9 +113,25 @@ def _close(st, p, px, now, reason):
     engine.log(st, now, f"ΚΛΕΙΣΙΜΟ {p['name']} [{p['kol']}] — {reason} — {pnl:+.2f}$")
 
 
+JUMP_MAX = 20.0          # τιμή που πήδηξε > 20× από την προηγούμενη μέτρηση = λάθος δεδομένων, όχι κέρδος
+
+
+def fix_bad_trades(st):
+    """Μία φορά: ακυρώνει trades που έκλεισαν σε ψεύτικη τιμή (π.χ. wXMR 5/12: 257$ → 2,4 εκ.$)."""
+    for t in st.get("closed", []):
+        if t.get("pnl", 0) > 100 and not t.get("voided"):
+            st["balance"] -= t["pnl"]
+            k = st.setdefault("kols", {}).get(t.get("kol"), {})
+            if k:
+                k["pnl"] = round(k.get("pnl", 0) - t["pnl"], 4)
+                k["wins"] = max(0, k.get("wins", 0) - 1)
+            t.update({"voided": True, "pnl_bad": t["pnl"], "pnl": 0.0, "pnl_pct": 0.0, "reason": "ακυρώθηκε: λάθος τιμής"})
+
+
 def cycle(st, now=None, call=bubbles.rpc, price_fn=calls.ds_tokens, wallets=None):
     now = now or engine.now_utc()
     now_s = int(now.timestamp())
+    fix_bad_trades(st)
     wallets = wallets or WALLETS
     if now_s - st.get("last_poll", 0) >= POLL:
         st["last_poll"] = now_s
@@ -186,8 +202,15 @@ def cycle(st, now=None, call=bubbles.rpc, price_fn=calls.ds_tokens, wallets=None
                 if p["missing"] >= 30:
                     _close(st, p, p["entry_market"] * 0.05, now, "χάθηκε η τιμή (rug;)")
                 continue
-            p["missing"] = 0
             price, liq, _ = q
+            prev = p.get("last_px") or p["entry_market"]
+            if price > prev * JUMP_MAX or price < prev / JUMP_MAX:        # ψεύτικη τιμή: αγνόησε αυτή τη μέτρηση
+                p["bad_ticks"] = p.get("bad_ticks", 0) + 1
+                if p["bad_ticks"] < 10:
+                    continue
+            p["bad_ticks"] = 0
+            p["last_px"] = price
+            p["missing"] = 0
             move = price / p["entry_market"] - 1
             p["peak_pct"] = round(max(p["peak_pct"], 100 * move), 1)
             p["low_pct"] = round(min(p["low_pct"], 100 * move), 1)

@@ -250,7 +250,7 @@ MAJORS = {"orb": ("ORB Nasdaq (QQQ)", orb.EPOCH, orb.cycle),
           "pump": ("Pump & Dump", pump.EPOCH, pump.cycle)}
 # 28/11 βράδυ: τα meme bots σταμάτησαν να «μετράνε» — calls και pump τρέχουν κρυφά μόνο για δεδομένα
 # (στατιστικά καναλιών, ασπίδα, πορτοφόλια insiders)· calls_half/calls_tp50 και trench σταμάτησαν τελείως.
-HIDDEN = {"calls", "pump"}
+HIDDEN = {"calls", "pump", "kol"}   # kol: 6/12 κρυφό — −144$ σε 42 trades· μένει για στατιστικά ανά KOL
 for _k, _lbl in (("compress_vol2", "Compression · όγκος 2×"), ("compress_calm_t2", "Compression · ήρεμη αγορά + trail 2")):
     MAJORS[_k] = (_lbl, "2026-11-27-" + _k,
                   (lambda P: (lambda st: compress.cycle(st, P=P, shared=_CSH)))(compress.VARIANTS[_k]))
