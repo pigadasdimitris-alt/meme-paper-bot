@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 176082.44225887457,
+ "balance": 176077.85212381877,
  "positions": [
   {
    "id": 689,
@@ -76,9 +76,9 @@
    "entry_liq": 23793,
    "peak_pct": 27.0,
    "low_pct": -22.6,
-   "value": -1.5039,
+   "value": -1.5149,
    "missing": 0,
-   "last_pct": -7.96
+   "last_pct": -8.08
   },
   {
    "id": 716,
@@ -95,9 +95,9 @@
    "entry_liq": 15234,
    "peak_pct": 4.3,
    "low_pct": -20.6,
-   "value": -1.7236,
+   "value": -1.8762,
    "missing": 0,
-   "last_pct": -10.34
+   "last_pct": -11.99
   },
   {
    "id": 718,
@@ -114,9 +114,9 @@
    "entry_liq": 16491,
    "peak_pct": 6.6,
    "low_pct": -9.7,
-   "value": -1.0467,
+   "value": -1.0415,
    "missing": 0,
-   "last_pct": -3.01
+   "last_pct": -2.95
   },
   {
    "id": 720,
@@ -136,25 +136,6 @@
    "value": -0.8746,
    "missing": 0,
    "last_pct": -1.14
-  },
-  {
-   "id": 722,
-   "mint": "21Xeb6AaeknrBuQxL72QtK6foWxAmxtiB9Bjagonpump",
-   "name": "クマ",
-   "channel": "SpyDefiLive",
-   "msg": 47558,
-   "entry_market": 0.0001572,
-   "entry": 0.00016348800000000002,
-   "notional": 10.0,
-   "entry_time": "2026-12-06T10:13:17Z",
-   "entry_ts": 1796551997,
-   "delay_min": 0.7,
-   "entry_liq": 26110,
-   "peak_pct": 13.7,
-   "low_pct": -38.7,
-   "value": -4.2167,
-   "missing": 0,
-   "last_pct": -37.35
   }
  ],
  "closed": [
@@ -13027,6 +13008,24 @@
    "peak_pct": 36.5,
    "low_pct": -26.9,
    "reason": "12 ώρες"
+  },
+  {
+   "id": 722,
+   "name": "クマ",
+   "mint": "21Xeb6AaeknrBuQxL72QtK6foWxAmxtiB9Bjagonpump",
+   "channel": "SpyDefiLive",
+   "msg": 47558,
+   "entry_time": "2026-12-06T10:13:17Z",
+   "exit_time": "2026-12-06T11:17:12Z",
+   "delay_min": 0.7,
+   "entry_market": 0.0001572,
+   "exit_market": 9.213e-05,
+   "hold_min": 63.9,
+   "pnl": -4.5901,
+   "pnl_pct": -45.9,
+   "peak_pct": 13.7,
+   "low_pct": -41.4,
+   "reason": "SL -40%"
   }
  ],
  "seen": {},
@@ -13036,19 +13035,11 @@
   "entries": 0
  },
  "stats": {
-  "scans": 11628,
+  "scans": 11630,
   "pools_checked": 0,
   "rejects": {}
  },
  "equity_history": [
-  [
-   "2026-12-02T17:08:49Z",
-   176588.8703
-  ],
-  [
-   "2026-12-02T17:09:49Z",
-   176589.1681
-  ],
   [
    "2026-12-02T17:10:49Z",
    176589.7362
@@ -33040,13 +33031,17 @@
   [
    "2026-12-06T11:16:31Z",
    176070.2669
+  ],
+  [
+   "2026-12-06T11:17:12Z",
+   176070.0884
+  ],
+  [
+   "2026-12-06T11:18:30Z",
+   176069.735
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-04T15:49:46Z",
-   "msg": "ΑΓΟΡΑ BPAD — call από SpyDefiLive (πριν 2′) @ 4.209e-05, ρευστ. 14,462$"
-  },
   {
    "t": "2026-12-04T15:49:46Z",
    "msg": "ΑΓΟΡΑ wANON — call από SpyDefiLive (πριν 1′) @ 0.003403, ρευστ. 25,938$"
@@ -34242,9 +34237,13 @@
   {
    "t": "2026-12-06T11:12:30Z",
    "msg": "ΚΛΕΙΣΙΜΟ BB84 [SpyDefiLive] — 12 ώρες — -1.76$ (κορυφή +36%)"
+  },
+  {
+   "t": "2026-12-06T11:17:12Z",
+   "msg": "ΚΛΕΙΣΙΜΟ クマ [SpyDefiLive] — SL -40% — -4.59$ (κορυφή +14%)"
   }
  ],
- "last_run": "2026-12-06T11:16:31Z",
+ "last_run": "2026-12-06T11:18:30Z",
  "next_id": 724,
  "epoch": "2026-11-28-calls",
  "mode": "calls",
@@ -34279,8 +34278,8 @@
    "last_id": 47565,
    "posts": 2255,
    "calls": 1919,
-   "pnl": 176254.6935,
-   "trades": 528,
+   "pnl": 176250.1034,
+   "trades": 529,
    "wins": 140,
    "dupes": 487
   },
