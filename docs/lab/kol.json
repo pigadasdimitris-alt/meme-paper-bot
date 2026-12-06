@@ -22,6 +22,25 @@
    "last_px": 659.86,
    "missing": 0,
    "last_pct": -0.22
+  },
+  {
+   "id": 74,
+   "mint": "3emTFwvSzn8EQ2SyjBUFNteSvsoSBiXXQHTrAJWwpump",
+   "name": "s/acc",
+   "kol": "ban",
+   "kols": 1,
+   "entry_market": 4.54e-05,
+   "entry": 4.7216e-05,
+   "notional": 10.0,
+   "entry_time": "2026-12-06T21:36:26Z",
+   "entry_ts": 1796592986,
+   "peak_pct": 0.0,
+   "low_pct": 0.0,
+   "value": -0.7692,
+   "bad_ticks": 0,
+   "last_px": 4.54e-05,
+   "missing": 0,
+   "last_pct": 0.0
   }
  ],
  "closed": [
@@ -1259,10 +1278,10 @@
   "entries": 0
  },
  "stats": {
-  "scans": 1669,
+  "scans": 1671,
   "pools_checked": 0,
   "rejects": {},
-  "kol_buys": 1654
+  "kol_buys": 1657
  },
  "equity_history": [
   [
@@ -7940,6 +7959,14 @@
   [
    "2026-12-06T21:34:26Z",
    -47.6489
+  ],
+  [
+   "2026-12-06T21:35:26Z",
+   -47.6489
+  ],
+  [
+   "2026-12-06T21:36:26Z",
+   -48.4181
   ]
  ],
  "log": [
@@ -8522,33 +8549,37 @@
   {
    "t": "2026-12-06T21:20:13Z",
    "msg": "ΚΛΕΙΣΙΜΟ Picolas [ban] — πούλησε ο ban — -2.82$"
+  },
+  {
+   "t": "2026-12-06T21:36:26Z",
+   "msg": "ΑΓΟΡΑ s/acc — αγόρασε ο ban @ 4.54e-05, ρευστ. 14,680$"
   }
  ],
- "last_run": "2026-12-06T21:34:26Z",
- "next_id": 74,
+ "last_run": "2026-12-06T21:36:26Z",
+ "next_id": 75,
  "epoch": "2026-12-05-kol",
  "mode": "kol",
- "last_poll": 1796592866,
+ "last_poll": 1796592986,
  "last_sig": {
-  "5YRgrP3mjGzrzirYYN5HAQH19cTYREYwGxW6XRJQUzij": "664pYxErKqUsWjn2HdsZ8isVWEFx8xiva4nKy88YSD1UpZwVJ35xBkgQ3etcjmnwEgwrphm56Ru8uGCtd9uz6paa",
+  "5YRgrP3mjGzrzirYYN5HAQH19cTYREYwGxW6XRJQUzij": "5mR6cJ6KybdBiiqpruuj2kMpFmziuLBHVQscj9cE8mkdcVboo7F9iKXJkvjSW3GPZPDez2DSEUuJh99WnuRm22wy",
   "ApRnQN2HkbCn7W2WWiT2FEKvuKJp9LugRyAE1a9Hdz1": "4aGLU4ZUevVt6S4mMNShVYrf7NNvQwj49nXfWRn5vqANWR2dhtCSxrpfJM36G4F9bCsCsqRU6yY1S6ZE95D8GkMf",
   "88e2kBDJoN7eQCBj2sxT15etUZ3jPNzD4ijCs1TNySWJ": "2SfTgqFFMowtb7A4RJRfaiLGHmWqY8AiY4wj6mwsJjuq5vbYVDr8KEiRtoCBCgCpnF8H6bz6ptyyvAPi2zng21CS",
-  "5hAgYC8TJCcEZV7LTXAzkTrm7YL29YXyQQJPCNrG84zM": "54tVNv7GFDBRZzXcn1jiK97zGRjacAQh37fudNcYDqGsT3fjGQvT8Np1Tk74Er8b9YTS8xMshJhGs9ogDRSQq2BN",
+  "5hAgYC8TJCcEZV7LTXAzkTrm7YL29YXyQQJPCNrG84zM": "5fn2KUN1XTNufBh2aokzpR2A4s6Y4iNJaPXBJpSH1PRUsohfEi58XEHppbS5i1MZaiQNKZufmtMzhLGTktLGX39r",
   "BAr5csYtpWoNpwhUjixX7ZPHXkUciFZzjBp9uNxZXJPh": "2UxN7AmNGEPDTvQmK9Z3Xq39Zjgkngx3ezfb4KUtv5fp6eScUZFaFLzg9YjFcjGoCBzvMPhMFNxZ3xh4Kz69QA6f",
   "6HJetMbdHBuk3mLUainxAPpBpWzDgYbHGTS2TqDAUSX2": "675JSkRMr8k9Ug8FJk1UbHiSZ9C2ZNNwMC3S6wEKGdXqSv2cUbrkpZzFaqQtWxuw75xcYEMURiBujCPBTVcTGjUe",
   "AuPp4YTMTyqxYXQnHc5KUc6pUuCSsHQpBJhgnD45yqrf": "4xVejNryGsbGqTqdtZNNduv5de4aXBHViq4Jmd8NPuC2JHEQbyirpUjM7c1Abmdd62GZ3cN77UHamNq7U3sv1uYi",
-  "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9": "4QB6fwiQweSQ6HzzJd24ynBw4kJLmEoPHqiM6z4tGajy7kydMwnpURuQDG5rL3DciKVukZFA1YvpLhSnYSAXgvUa",
+  "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9": "4f9rNtPZbJZ6DtuCYxcMCCXAWdbTtj3r9X2kkZD2f5fwpJuLjyPecTjKobiPTW3pyjd5DeLZErofMzAjBvhwgHA9",
   "78N177fzNJpp8pG49xDv1efYcTMSzo9tPTKEA9mAVkh2": "3vnRoMqfdj3yrAdN9iZbcYyHJGuGMYgWsMNskd8MeipiYhqD1Hf4hsYS8zY7Q9EQBHYMuMWX8rYyed9C1my2Zrcj",
-  "FqojC24nUn3x6oMQC2ypBHmtH7rFAnKS6DvwsJoCMaiv": "zaENiH4SX4dKMWRAweJwqDcvn5dvXoM3o5Fk7qMTiABpu9dq8LTqUa1MEqRxrqzCs4M9sS8AyePoC6FLa54e7TJ",
+  "FqojC24nUn3x6oMQC2ypBHmtH7rFAnKS6DvwsJoCMaiv": "4a8XPWwZ6YZ1Pc13c8t19nWWvkMnkxyDti5seNbSLW8YxgX5GPjfCJv15EUPBKjctK2wB7YJGDYxmbrQ6UNfHFu8",
   "7QBQLNXfCHNhuCsvzBWH3kMMh6NAiKyZSfb1NYjfVXNi": "4f6p8RScnWhdTYC9mJDQ9RQm1ap3xUCd9xQVxRBW3gXJXwJowQATdMXFWrqRrwPNqsFcSgEKbDV6p5s5FgYx5bAC",
   "BnfiHRDpHQ5yQevvwnzTmxtaB1Ek276fV5oTY9bi71EA": "4vvjotxYXkwC82NoYPe5imWNq8tikq3DDYnC8s9Jtp4TVQxUgCyAhMdMWkT8GK8XYhRH1tq5Hc1giXVnSzq1gJk7",
   "387FRwow6MKDhSwuMULhKjqeXuxoBY4BbbaSntdk9LaH": "2quUQbL8mQ4mw8cAUwNzb5saUuvebfKHzuSHt971w9XQ26TXrazcmqXhrMX7wJbfAB2CDJSBdgE9mFodW378aMbj",
-  "FAicXNV5FVqtfbpn4Zccs71XcfGeyxBSGbqLDyDJZjke": "2JwHR6TL2u4aLTi2gZE7pdwx4q6LpMyEpFtRCxHg3tRgCrP1CiGVfYFi2tyJvyZmU7kRHUs6w9QXMUc94ruMnRhD",
+  "FAicXNV5FVqtfbpn4Zccs71XcfGeyxBSGbqLDyDJZjke": "5KLTv6VeGQMeuKDv5o8LzXTTzhxa73UFpk7DG217K4WxevdAKoaxgCmvKXyAQQ7WwJGmgBMe13PYkdhHLSZV8RmK",
   "71PCu3E4JP5RDBoY6wJteqzxkKNXLyE1byg5BTAL9UtQ": "4LRpGLpMEaVJvzjUuz4gZ219Q25LubadnxF144aLpAmraiyMWpwRr3qXkZqeNK1DL66RRU4gUFiVEsFrnwpWGVVq",
-  "CXnf4Tt7qFz3KZNwn3Yve5MKaRyxGoAy2eDX3QT8e99m": "4YYKKU3b9r8zmKbpHzFeoqZhMgJqUWn4wkrVjpr5rBmRXSVKjcBjnQv4msVA72CPijgbTz3onWPjddKVXiofmFHp",
+  "CXnf4Tt7qFz3KZNwn3Yve5MKaRyxGoAy2eDX3QT8e99m": "41g79tLyowKbZJ1pJ6rm4pEjbtvNzRpFViujgviHMo5hP2RaCKQCek27R2Ukk96MfAzPwf4kDTQnt5Lo6EA9YBq6",
   "2net6etAtTe3Rbq2gKECmQwnzcKVXRaLcHy2Zy1iCiWz": "5EBWuVSJjhVKwEJ7VaD8KpHBx5nD897Q2CMGSRFRd8p1edKJbetuENJiJH73gaFEyrViE6PHKctSDYEsgHpMc1e7",
-  "CAPn1yH4oSywsxGU456jfgTrSSUidf9jgeAnHceNUJdw": "3VBiHuYfX4BA93Wh5UnFJb8EfHTXEwuftem13B8NUAaNUmnhRCQMKcsFvWVmLdcvxf5AAywG7XM4wFpZS2VcauU2",
-  "EqiFgyNw6kgrmYstWyrP8VjKhka7XEmKTZzHSmwpr1Zb": "z5fAPijw6jZVGGAtWVAkH8sSFofE6bP7VGsY1XNUocomK6u8KgGLhKwDobKguVAZEFhHtDoUst1MuwbzWaAEEPz"
+  "CAPn1yH4oSywsxGU456jfgTrSSUidf9jgeAnHceNUJdw": "2PvWMpv2dV9Bwcybk4MMzC4nRawiyBk5ups3r3zbmnr1Q3uC4cWZm6ppB7gnSz5cqkKWHCuz4JZGb1SSjr6N7Djv",
+  "EqiFgyNw6kgrmYstWyrP8VjKhka7XEmKTZzHSmwpr1Zb": "3H6X9mpdZQat3VAkT47K4iAbUd8acVXw7d9yxZmhjaM7nS5B54uJXtpiXxp5GqwtkiPtiDGsKB3dPycWy8HRyae4"
  },
  "bought": {
   "GBQFgn3aJSmsG78wd1JYhhe5Nu2AdLiJqXQYeZeipump": 1796489211,
@@ -8623,15 +8654,10 @@
   "ENJWvWhje5rgKTpuQQZQq1zQG8QKVmr7mWbZSH6npump": 1796590130,
   "7QUQmPxBi4FkoRJELZUbn58bZ1MEbRuJakb3HCyqpump": 1796590689,
   "G4KhpgDDT2B9SzqKGRkbKEPDJ3AEb5y6sht68Ji2pump": 1796591409,
-  "DiW28kFHUuDKuWZ9NRKkVdTaDJwEBPXy7RZcwx1YhyEj": 1796591533
+  "DiW28kFHUuDKuWZ9NRKkVdTaDJwEBPXy7RZcwx1YhyEj": 1796591533,
+  "3emTFwvSzn8EQ2SyjBUFNteSvsoSBiXXQHTrAJWwpump": 1796592986
  },
  "kol_buys": {
-  "CBg8H7U9MjMmfam36KpS9WiA4sBYjLFnkxzbnR6Apump": {
-   "kols": [
-    "Sheep"
-   ],
-   "first": "2026-12-05T21:23:31Z"
-  },
   "G52682UfdLNDm7syS8cayArqRJQv2DbzqFykDf3zWtJ6": {
    "kols": [
     "Shawty"
@@ -11081,6 +11107,12 @@
     "Emmyk"
    ],
    "first": "2026-12-06T21:34:26Z"
+  },
+  "3emTFwvSzn8EQ2SyjBUFNteSvsoSBiXXQHTrAJWwpump": {
+   "kols": [
+    "ban"
+   ],
+   "first": "2026-12-06T21:36:26Z"
   }
  },
  "kols": {
