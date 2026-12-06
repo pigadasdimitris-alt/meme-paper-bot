@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-12-05T16:44:51Z",
  "start_balance": 100.0,
- "balance": 87062.96130474223,
+ "balance": 87071.91465599013,
  "positions": [
   {
    "id": 32,
@@ -17,9 +17,9 @@
    "entry_ts": 1796531971,
    "peak_pct": 7.0,
    "low_pct": -11.7,
-   "value": -0.4713,
+   "value": -0.4369,
    "missing": 0,
-   "last_pct": 3.23
+   "last_pct": 3.6
   },
   {
    "id": 39,
@@ -34,26 +34,9 @@
    "entry_ts": 1796542948,
    "peak_pct": 1.4,
    "low_pct": -27.8,
-   "value": -2.9324,
+   "value": -3.1932,
    "missing": 0,
-   "last_pct": -23.43
-  },
-  {
-   "id": 44,
-   "mint": "FgjohwWmi6884vRkefupLFr4UJ8zMsJMaZHz747apump",
-   "name": "SI",
-   "kol": "Jack Duval",
-   "kols": 1,
-   "entry_market": 3.979e-05,
-   "entry": 4.13816e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-06T08:44:30Z",
-   "entry_ts": 1796546670,
-   "peak_pct": 98.2,
-   "low_pct": 0.0,
-   "value": 6.9374,
-   "missing": 0,
-   "last_pct": 83.49
+   "last_pct": -26.26
   }
  ],
  "closed": [
@@ -753,6 +736,23 @@
    "low_pct": -14.8,
    "reason": "πούλησε ο ban",
    "hold_min": 2.0
+  },
+  {
+   "id": 44,
+   "name": "SI",
+   "mint": "FgjohwWmi6884vRkefupLFr4UJ8zMsJMaZHz747apump",
+   "kol": "Jack Duval",
+   "kols": 1,
+   "entry_time": "2026-12-06T08:44:30Z",
+   "exit_time": "2026-12-06T09:06:27Z",
+   "entry_market": 3.979e-05,
+   "exit_market": 8.17e-05,
+   "pnl": 8.9534,
+   "pnl_pct": 89.53,
+   "peak_pct": 105.3,
+   "low_pct": 0.0,
+   "reason": "TP +100%",
+   "hold_min": 22.0
   }
  ],
  "seen": {},
@@ -762,10 +762,10 @@
   "entries": 0
  },
  "stats": {
-  "scans": 941,
+  "scans": 943,
   "pools_checked": 0,
   "rejects": {},
-  "kol_buys": 934
+  "kol_buys": 935
  },
  "equity_history": [
   [
@@ -4531,6 +4531,14 @@
   [
    "2026-12-06T09:05:27Z",
    87066.495
+  ],
+  [
+   "2026-12-06T09:06:27Z",
+   87068.2846
+  ],
+  [
+   "2026-12-06T09:07:27Z",
+   87068.2846
   ]
  ],
  "log": [
@@ -4873,33 +4881,37 @@
   {
    "t": "2026-12-06T08:44:30Z",
    "msg": "ΑΓΟΡΑ SI — αγόρασε ο Jack Duval @ 3.979e-05, ρευστ. 14,614$"
+  },
+  {
+   "t": "2026-12-06T09:06:27Z",
+   "msg": "ΚΛΕΙΣΙΜΟ SI [Jack Duval] — TP +100% — +8.95$"
   }
  ],
- "last_run": "2026-12-06T09:05:27Z",
+ "last_run": "2026-12-06T09:07:27Z",
  "next_id": 45,
  "epoch": "2026-12-05-kol",
  "mode": "kol",
- "last_poll": 1796547867,
+ "last_poll": 1796547987,
  "last_sig": {
-  "5YRgrP3mjGzrzirYYN5HAQH19cTYREYwGxW6XRJQUzij": "3Fy9YtnN4UD9osv9P8JFKoydPEnByQ6Rc8QmjJbENddYrPyLPYDn2ttEwDZDYe8BvGnuTMRfy5Auj5S1cGyLQYam",
+  "5YRgrP3mjGzrzirYYN5HAQH19cTYREYwGxW6XRJQUzij": "kmtDPYUTK5e4kfc6ZJZsCLHtqBgTvXQSu7jM4VuUfZ8PPaaj7hxovsZYuwKH2K2mS31jUGJGBDZZsVB1RRB4hBG",
   "ApRnQN2HkbCn7W2WWiT2FEKvuKJp9LugRyAE1a9Hdz1": "56GeBaFgtSG5mH7zTS2p8NUeszajtP4uaxcsJSaSxuvnEUpXkHgDngsE8eDod5wyA2mqsRTrPzEewYs5U4hPevEy",
   "88e2kBDJoN7eQCBj2sxT15etUZ3jPNzD4ijCs1TNySWJ": "2SfTgqFFMowtb7A4RJRfaiLGHmWqY8AiY4wj6mwsJjuq5vbYVDr8KEiRtoCBCgCpnF8H6bz6ptyyvAPi2zng21CS",
-  "5hAgYC8TJCcEZV7LTXAzkTrm7YL29YXyQQJPCNrG84zM": "3UV21qfSYFgCWAo2PCp7MVTTp6mWmSxMCBT7dFMjboAKktwRqUU4LjWVs2tTp2816kfHoonRawfHuT2rq2LgZyMK",
-  "BAr5csYtpWoNpwhUjixX7ZPHXkUciFZzjBp9uNxZXJPh": "4g9bf2WGRok2PX8QMxgHkHCCsJykpn7qXnngBK2nAsTmztRaH5ooh63VhLkLZaLGDCxUKBHt5KCx7bZAXhjGFc8e",
+  "5hAgYC8TJCcEZV7LTXAzkTrm7YL29YXyQQJPCNrG84zM": "52GV62w99tk5pWyHxUGQK3y41gH6CNJkDPoJF3mec1Ls8zD4TX5UZdgz9B5rQXYhiGrdoFusgsDtCEy2dwuMG6Mz",
+  "BAr5csYtpWoNpwhUjixX7ZPHXkUciFZzjBp9uNxZXJPh": "4jymMutzuTesVoQDbmGnyxZPhNWgZiWaWweZrvr3mj6HeKS3BLkdBSTbbszRACHmVeDrTJiENq4kYVtmcySxzH6g",
   "6HJetMbdHBuk3mLUainxAPpBpWzDgYbHGTS2TqDAUSX2": "5PkaktEHb7aox6mLT5XkThYnhvmbHs9rcpDKLw66uuLqMoE6QpNHYJ6XpGCkHRxKmXs78F2SkrS2128qeRFs1pEM",
   "AuPp4YTMTyqxYXQnHc5KUc6pUuCSsHQpBJhgnD45yqrf": "L7A8FL5ErEemUDinMMqfTAckjdWTrQJA7YihWpEghqDytthtvGLMLYnJthkw2XqqSQyN7BBBXrwB6gcg2FZQxdC",
-  "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9": "4KacdHamKkEwj3dgkVJyMveMA2Vzh9Z6LQTBmUqFiXHVi4bSBFNhxRo1z5zQa8H9DxqMKUGewTeQF3s2igzNeiKq",
+  "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9": "2X8WmTJqtBJvYQkbZ8ui6Dniu4J743jz4ZK4AaVRLgsqr4RpTY8tWHbiPEPzzoZ5mT6jcDfNmTUK1RBZHF6tdT7",
   "78N177fzNJpp8pG49xDv1efYcTMSzo9tPTKEA9mAVkh2": "2j8NakxS1xuQiMcT36s2Dq9K2g8icV2iT5kJzPQrsVvDJHpyL22UphbkwJe8QRsxMTPBN3oTQFB5Q2PvJM1pfBZ8",
   "FqojC24nUn3x6oMQC2ypBHmtH7rFAnKS6DvwsJoCMaiv": "3bFRtW8YR4QAYMUXtUzrJNoWSs8u1fhuahK1MciLzKmZPd5Tzi5RUmUmanFD3fhEQfwEvoAXUD3ywDBM9RnnPwca",
   "7QBQLNXfCHNhuCsvzBWH3kMMh6NAiKyZSfb1NYjfVXNi": "3cFTAVRSkVQDRbzo2pvLkzAchGEjKa2FhcYud6uaaz3ttD2qBMwpidbXNzzFPCyqPXR7mVTeVyVCZ7KPa9TPiA1x",
   "BnfiHRDpHQ5yQevvwnzTmxtaB1Ek276fV5oTY9bi71EA": "3DTeoE17Gar9oo2dS8xdaqFbK4QcLstp6svseeBYEBHjfLu8VXFnS1m4dGxmU9m326pso13adWFpUMAixzXxDyZT",
-  "387FRwow6MKDhSwuMULhKjqeXuxoBY4BbbaSntdk9LaH": "3e4BfGzGZCqedKkei9QF4ppEwm4gnr5uCZ1JvJn439Wqwf4utPQa1cLYuT3u2Y13PH9MsYbiVSXVYE6UTengRbRy",
-  "FAicXNV5FVqtfbpn4Zccs71XcfGeyxBSGbqLDyDJZjke": "4KacdHamKkEwj3dgkVJyMveMA2Vzh9Z6LQTBmUqFiXHVi4bSBFNhxRo1z5zQa8H9DxqMKUGewTeQF3s2igzNeiKq",
+  "387FRwow6MKDhSwuMULhKjqeXuxoBY4BbbaSntdk9LaH": "4GZxhbj9efayHSmpEWWYtuCFyJ9ZLJKPENG7chvNEHsKv1sUT5tQptfA5sUsJtMGG3ahaNGbsu6phjx4DuxZkqKS",
+  "FAicXNV5FVqtfbpn4Zccs71XcfGeyxBSGbqLDyDJZjke": "52GV62w99tk5pWyHxUGQK3y41gH6CNJkDPoJF3mec1Ls8zD4TX5UZdgz9B5rQXYhiGrdoFusgsDtCEy2dwuMG6Mz",
   "71PCu3E4JP5RDBoY6wJteqzxkKNXLyE1byg5BTAL9UtQ": "4HR4EKT7VXPYK2whLjpv4wd5tvvKqXgv5pVvR9kguEFXVZCn27bdEmxSHKAMgc2xZvKA3qrjCT5MuR82AxAtRU2p",
   "CXnf4Tt7qFz3KZNwn3Yve5MKaRyxGoAy2eDX3QT8e99m": "5qC45ZjG3ugueYbUEVqvK51zzBAvJysB3a8D6CNWpPb7fwNenTooRnMNKQybUmr5LaqN2Ufgu6EsTA7249xx7qP5",
   "2net6etAtTe3Rbq2gKECmQwnzcKVXRaLcHy2Zy1iCiWz": "1gS28BSYDmZfSbs8vDjqh3ymfi4RxHPhJaTXNkLbnRRt8BymK1mrwPFU5HHZWZhGLbKG7gZXMMizYZEAWGvjnpK",
   "CAPn1yH4oSywsxGU456jfgTrSSUidf9jgeAnHceNUJdw": "5AULxVZtSBZDrTPYrjxehe3qnf5QPANmyqUU5rqyJGNiDQ9WkiRirZ8wicnGwo6eH8tMnoGHZXxuAxUXupkzR6sM",
-  "EqiFgyNw6kgrmYstWyrP8VjKhka7XEmKTZzHSmwpr1Zb": "2DTjHUnhQDS5GZ7hiiMqcN9hs5m9GMgKQVb65iDxGjdq7ZuYjnS65rQyFjja6k2f7FsANxiAFimJ5MzUZnojXUkg"
+  "EqiFgyNw6kgrmYstWyrP8VjKhka7XEmKTZzHSmwpr1Zb": "3qHHb355ZVMd3dSMGArYnm8Va7TujAZqtDLz4qYjEho6fu2y8z4nv8YwkgXWxjx9HZepC63bDd6Jm45azfRWYq3t"
  },
  "bought": {
   "GBQFgn3aJSmsG78wd1JYhhe5Nu2AdLiJqXQYeZeipump": 1796489211,
@@ -6704,6 +6716,12 @@
     "Shawty"
    ],
    "first": "2026-12-06T09:02:27Z"
+  },
+  "4Jm39CnybtgZqBZK6BNfpDPE6Ska6SnNV4EYrs84pump": {
+   "kols": [
+    "Shawty"
+   ],
+   "first": "2026-12-06T09:06:27Z"
   }
  },
  "kols": {
@@ -6746,6 +6764,11 @@
    "trades": 1,
    "wins": 0,
    "pnl": -9.5385
+  },
+  "Jack Duval": {
+   "trades": 1,
+   "wins": 1,
+   "pnl": 8.9534
   }
  }
 }
