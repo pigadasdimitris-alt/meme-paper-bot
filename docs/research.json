@@ -1,12 +1,60 @@
 {
- "updated": "2026-12-06T19:13:54Z",
+ "updated": "2026-12-06T19:17:20Z",
  "now": {
-  "topic": "Crypto: εποχικότητα σαββατοκύριακου/ημέρας και reversal μετά από ακραία ημερήσια κίνηση",
-  "detail": "Έλεγχος ιδεών από SSRN/arXiv σε 1h δεδομένα Binance (13 coins), με κόστη, IS 2021–24 / OOS 2025–26."
+  "topic": "Σε αναμονή μέχρι αύριο",
+  "detail": "Ακραία ημερήσια άνοδος → 2 μέρες (crypto) ΥΠΟΣΧΟΜΕΝΗ → νέος paper agent «surge». VWAP Nasdaq και lead-lag BTC→alts ΑΠΕΤΥΧΑΝ (τα κόστη τρώνε το μικρό πλεονέκτημα). Καμία απόσυρση."
  },
- "next": "2026-12-06",
+ "next": "2026-12-07",
  "criteria": "ΥΠΟΣΧΟΜΕΝΗ: out-of-sample PF ≥ 1,2, ≥ 50 trades, θετική στα περισσότερα έτη, σταθερή σε γειτονικές ρυθμίσεις.",
  "ideas": [
+  {
+   "id": "surge-2d-crypto",
+   "date": "2026-12-06",
+   "name": "Ακραία ημερήσια άνοδος (z>2 έναντι 30 ημερών) → long 2 ημερών σε 11 coins, φίλτρο BTC>SMA100",
+   "verdict": "ΥΠΟΣΧΟΜΕΝΗ",
+   "source": "Caporale & Plastun, Price overreactions in the cryptocurrency market (Quantpedia) — στρατηγική «αδράνειας»",
+   "file": "bot/surge.py",
+   "oos": {
+    "period": "2025-01 – 2026-11",
+    "pf": 1.79,
+    "trades": 165,
+    "max_dd_pct": -10.9,
+    "cagr_pct": 11.2
+   },
+   "note": "Μπήκε ως paper agent 2026-12-06. IS 2021–24 PF 2,1 (380 trades, CAGR 19%, DD −14%). OOS: 50% επιτυχία, Sharpe 0,79, PF χωρίς τα 5 καλύτερα 1,36. Γείτονες k 1,5–2,5 × κράτημα 1–3 μέρες × SMA 50/100: OOS PF 1,13–2,99 (οι περισσότεροι >1,3)· με SMA200 χειρότερα (0,95–1,48). Παράθυρο 20/60 ημερών: PF 1,85/2,18. Έτη: 2021 +43%, 2022 −8%, 2023 +8%, 2024 +42%, 2025 +3%, 2026 +18%. BTC buy&hold OOS −36% (DD −53%). Αδυναμίες: μόνο 6/23 μήνες OOS θετικοί (10 αρνητικοί), 71% των σημάτων είναι και νέα υψηλά 20 ημερών (επικάλυψη με «newhigh»), ~1,7 trades/εβδομάδα. Η αντίθετη (reversal) εκδοχή ΑΠΕΤΥΧΕ (OOS PF 0,27–1,14)."
+  },
+  {
+   "id": "btc-alt-leadlag-1h",
+   "date": "2026-12-06",
+   "name": "Lead-lag BTC → altcoins (1h): αγορά/πώληση alt που έμεινε πίσω από μεγάλη ωριαία κίνηση του BTC",
+   "verdict": "ΑΠΕΤΥΧΕ",
+   "source": "Lead-lag BTC/ETH σε ωριαία δεδομένα (Research in International Business and Finance 2019· arXiv 2205.00974)",
+   "file": "",
+   "oos": {
+    "period": "2025-01 – 2026-11",
+    "pf": null,
+    "trades": 1029,
+    "max_dd_pct": null,
+    "cagr_pct": null
+   },
+   "note": "Σήμα: BTC 1h >±1% ή ±2% και alt πίσω κατά >μισό. Ακαθάριστο ανά trade: κατώφλι 1% → IS +0,2 bp / OOS −2,9 bp (1h), χειρότερα σε 2–4h· κατώφλι 2% → +7 έως +39 bp αλλά μόνο 102 OOS trades και ασταθές. Κόστος ~29 bp ανά γύρο στα alts → αρνητικό σε όλες τις παραλλαγές."
+  },
+  {
+   "id": "vwap-trend-nq",
+   "date": "2026-12-06",
+   "name": "VWAP trend intraday στο Nasdaq (long πάνω από VWAP, short κάτω, κλείσιμο 16:00)",
+   "verdict": "ΑΠΕΤΥΧΕ",
+   "source": "Zarattini & Aziz, VWAP: The Holy Grail for Day Trading Systems (SSRN/Concretum 2023)· QuantConnect αναπαραγωγή «not so fast»",
+   "file": "",
+   "oos": {
+    "period": "2022-01 – 2026-11",
+    "pf": 0.86,
+    "trades": 2395,
+    "max_dd_pct": -58.5,
+    "cagr_pct": -15.4
+   },
+   "note": "Τα δεδομένα NQ 5′ δεν έχουν όγκο → χρήση μέσης τιμής συνεδρίασης (TWAP) ως υποκατάστατο. Νεκρή ζώνη 0–0,4%, long/short και μόνο long, κόστος 0,03%/πλευρά: OOS PF 0,42–1,00 σε όλες. Χωρίς κόστη υπάρχει πλεονέκτημα (OOS PF 1,21–1,22, CAGR ~18–20%), αλλά με 1 bp/πλευρά πέφτει σε PF 1,08–1,10 και με 3 bp χάνεται. Τιμή OOS για νεκρή ζώνη 0,2%."
+  },
   {
    "id": "newhigh-20d-crypto",
    "date": "2026-12-05",

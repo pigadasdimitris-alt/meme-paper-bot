@@ -10,7 +10,7 @@ from pathlib import Path
 import contextlib
 import urllib.request
 
-from . import kol, attention, calls, compress, hlp, ibs, newhigh, orb, pump, rsi2, rsi2c, tsmom, config as C
+from . import kol, attention, calls, compress, hlp, ibs, newhigh, orb, pump, rsi2, rsi2c, surge, tsmom, config as C
 from . import copybot, data, engine, live, majors
 from .report import write_readme
 
@@ -244,6 +244,8 @@ MAJORS = {"orb": ("ORB Nasdaq (QQQ)", orb.EPOCH, orb.cycle),
           "rsi2c": ("RSI(2) crypto", rsi2c.EPOCH, rsi2c.cycle),
           # 5/12/2026: προστέθηκε από τον ερευνητή (νέο υψηλό 20 ημερών, εκτός δείγματος PF 1,5, 232 trades)
           "newhigh": ("Νέο υψηλό 20 ημερών (crypto)", newhigh.EPOCH, newhigh.cycle),
+          # 6/12/2026: προστέθηκε από τον ερευνητή (ακραία άνοδος → 2 μέρες, εκτός δείγματος PF 1,79, 165 trades)
+          "surge": ("Ακραία άνοδος 2 ημερών (crypto)", surge.EPOCH, surge.cycle),
           "tsmom": ("Τάση ανά coin", tsmom.EPOCH, tsmom.cycle),
           "hlp": ("HLP vault", hlp.EPOCH, hlp.cycle),
           "calls": ("Telegram calls", calls.EPOCH, calls.cycle),
