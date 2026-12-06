@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-12-05T16:44:51Z",
  "start_balance": 100.0,
- "balance": -50.245524622269514,
+ "balance": -51.84176776726983,
  "positions": [
   {
    "id": 46,
@@ -17,30 +17,11 @@
    "entry_ts": 1796571015,
    "peak_pct": 0.0,
    "low_pct": -23.4,
-   "value": -0.9735,
+   "value": -0.9224,
    "bad_ticks": 0,
-   "last_px": 1.414e-05,
+   "last_px": 1.422e-05,
    "missing": 0,
-   "last_pct": -2.21
-  },
-  {
-   "id": 47,
-   "mint": "7yvWTmLJjV7UXqaAK3csGYVAwNJj3LrZBU86Qk1Wpump",
-   "name": "GNOCCHI",
-   "kol": "Sheep",
-   "kols": 1,
-   "entry_market": 3.661e-05,
-   "entry": 3.8074399999999996e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-06T15:34:15Z",
-   "entry_ts": 1796571255,
-   "peak_pct": 87.0,
-   "low_pct": -7.1,
-   "value": 3.7314,
-   "bad_ticks": 0,
-   "last_px": 5.446e-05,
-   "missing": 0,
-   "last_pct": 48.76
+   "last_pct": -1.66
   }
  ],
  "closed": [
@@ -810,6 +791,23 @@
    "low_pct": -40.7,
    "reason": "SL −40%",
    "hold_min": 307.3
+  },
+  {
+   "id": 47,
+   "name": "GNOCCHI",
+   "mint": "7yvWTmLJjV7UXqaAK3csGYVAwNJj3LrZBU86Qk1Wpump",
+   "kol": "Sheep",
+   "kols": 1,
+   "entry_time": "2026-12-06T15:34:15Z",
+   "exit_time": "2026-12-06T15:41:39Z",
+   "entry_market": 3.661e-05,
+   "exit_market": 3.333e-05,
+   "pnl": -1.5962,
+   "pnl_pct": -15.96,
+   "peak_pct": 87.0,
+   "low_pct": -9.0,
+   "reason": "κλείδωμα κέρδους (κορυφή +87%)",
+   "hold_min": 7.4
   }
  ],
  "seen": {},
@@ -819,10 +817,10 @@
   "entries": 0
  },
  "stats": {
-  "scans": 1330,
+  "scans": 1332,
   "pools_checked": 0,
   "rejects": {},
-  "kol_buys": 1142
+  "kol_buys": 1143
  },
  "equity_history": [
   [
@@ -6144,6 +6142,14 @@
   [
    "2026-12-06T15:39:39Z",
    -47.4876
+  ],
+  [
+   "2026-12-06T15:40:39Z",
+   -45.9681
+  ],
+  [
+   "2026-12-06T15:41:39Z",
+   -52.7642
   ]
  ],
  "log": [
@@ -6514,28 +6520,32 @@
   {
    "t": "2026-12-06T15:34:15Z",
    "msg": "ΑΓΟΡΑ GNOCCHI — αγόρασε ο Sheep @ 3.661e-05, ρευστ. 12,131$"
+  },
+  {
+   "t": "2026-12-06T15:41:39Z",
+   "msg": "ΚΛΕΙΣΙΜΟ GNOCCHI [Sheep] — κλείδωμα κέρδους (κορυφή +87%) — -1.60$"
   }
  ],
- "last_run": "2026-12-06T15:39:39Z",
+ "last_run": "2026-12-06T15:41:39Z",
  "next_id": 48,
  "epoch": "2026-12-05-kol",
  "mode": "kol",
- "last_poll": 1796571519,
+ "last_poll": 1796571639,
  "last_sig": {
-  "5YRgrP3mjGzrzirYYN5HAQH19cTYREYwGxW6XRJQUzij": "2H9Z7tfRB1q9aoCWPe8Ea3w5QwnEXY7oo3zv6FCxzmDEHtc3t418KLhaSBiWeAkMpgyuCA7ktcyMLAwLhoRcyUX5",
-  "ApRnQN2HkbCn7W2WWiT2FEKvuKJp9LugRyAE1a9Hdz1": "LzCj9AusHmMRQ1WmzYzvo2Z4ueYidoM3ehKpFF1c1qn8LZuzJX3EWeK6hU1XVM1NgHSwZeCgiwvYM2i2zywsgjN",
+  "5YRgrP3mjGzrzirYYN5HAQH19cTYREYwGxW6XRJQUzij": "ck8TaMjrkrhFHjDGyENPTiHk1d2qQ5D3NXH3DvMYSPQNt2NNYNYBKENUpfDz2A1ab67STwafqKFfGSWojnPFh23",
+  "ApRnQN2HkbCn7W2WWiT2FEKvuKJp9LugRyAE1a9Hdz1": "2ZpNjVcUgzfSLtVPwXrvVdQSw3rZgt9KpFdSgB2pYkydYeU5fvbe4YihFeKjAHZXC4F4snNq9EoZnhCRdcsySv1s",
   "88e2kBDJoN7eQCBj2sxT15etUZ3jPNzD4ijCs1TNySWJ": "2SfTgqFFMowtb7A4RJRfaiLGHmWqY8AiY4wj6mwsJjuq5vbYVDr8KEiRtoCBCgCpnF8H6bz6ptyyvAPi2zng21CS",
-  "5hAgYC8TJCcEZV7LTXAzkTrm7YL29YXyQQJPCNrG84zM": "3W7tuWNDKzU73xJuvHKjM2Tp36eXV7tCaCMeW6p81EcAcFPXimMi7ZKuC3XDVhHdaoJWxWsx5TkCsx3qizdY4uh7",
-  "BAr5csYtpWoNpwhUjixX7ZPHXkUciFZzjBp9uNxZXJPh": "32WmfP229BTnwxJiYsTyjQCmSXcgEyLPe1WJ4jAsMayDpWtucRKbsVKCvSeQEz7rbYxmhUEcusukrPmXXS1siYpz",
+  "5hAgYC8TJCcEZV7LTXAzkTrm7YL29YXyQQJPCNrG84zM": "giR6DU3VRTYiFFxqdXAcxjPTSgrvKcKjNZRP3bs77N9uuDDTwAbvzobt3hKGopjaozGGYRXsrhZvbko8X3e84Nr",
+  "BAr5csYtpWoNpwhUjixX7ZPHXkUciFZzjBp9uNxZXJPh": "3mHvXFWyyqqek7YCKFiNcvDuAFwaSMzqG7AkrquCPW9pHtpDxXuzpC2Ehf1VNST9KyDqeptZKKe76NWVCdyxKuky",
   "6HJetMbdHBuk3mLUainxAPpBpWzDgYbHGTS2TqDAUSX2": "5q8WrRPe7CyvMLsJqtjfgzHqiH5VtTgWhQzCQZ5vfiCVu39NK5QLsooTonb24sGryaj7Q6BujASzHk8MhvtMfkfE",
   "AuPp4YTMTyqxYXQnHc5KUc6pUuCSsHQpBJhgnD45yqrf": "5753McUSV1rw8YbndfpP1RBeMaNqXHJfnM7c2WvfeFCJpKyekt5JYnRu7mmcme27tAwC5mx5VYm3JQNhD6PMUHFd",
-  "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9": "2sB3pdswCu4Pnkiz3Fjzmew8paCQq2LS64UXfs2T5zpEXRXPSXXzcQbfYrbaPchtgD59xNSoXFtwwZ7udHvGs39D",
-  "78N177fzNJpp8pG49xDv1efYcTMSzo9tPTKEA9mAVkh2": "2DioeXaq9uKdzMmuF1YdxN27Abhyksh3HphtDtCFBrXupuiuNm14xLnJNe4qojRuFHbNNXRPDUEVkFEfyvLXi1f8",
+  "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9": "55nMzMVC8eDWm8gPzre9mMi3egqBUefc58iKXzKLSytKMk36WBe1k1yncSf7tpEcJF36h2HswUEYUQ9Qwnpwh3RA",
+  "78N177fzNJpp8pG49xDv1efYcTMSzo9tPTKEA9mAVkh2": "2Xr6i9ieTiqpfBNbixhar3Hu2qppSPmYfsuDqggEGAEGMo7X9CHJ5nV4va8QHGQmBcRJz4AZHp8S2k9uUxQXjAyA",
   "FqojC24nUn3x6oMQC2ypBHmtH7rFAnKS6DvwsJoCMaiv": "L99VYdKQCGGiTEvSohMymrwA1Wn1nxU2jPWMdF1NLAVSwnWZxnVcHBje73weFNyEfaV4zA3XncoTWyGg5LNfA1k",
-  "7QBQLNXfCHNhuCsvzBWH3kMMh6NAiKyZSfb1NYjfVXNi": "4gKE86SdgoTPKqR51Sg8gzqaS5wjfkqLQuhJkvuwB1d9sjurdAeNDeA29D1iDzpcLjAiV2F98yZfiXgbNZvii5NV",
+  "7QBQLNXfCHNhuCsvzBWH3kMMh6NAiKyZSfb1NYjfVXNi": "iMMSb1MbDzRpHW9zB3tGGiANsRZc6ohmeNVfcfVDehQA3Cn7g4GC8Ecj513mMumF3X2mHzKZg7dTic8z9v7uYGn",
   "BnfiHRDpHQ5yQevvwnzTmxtaB1Ek276fV5oTY9bi71EA": "2nMo3tibPsxzn61HLZZ4kkSfV6c1KeKqRtWimJdUBSkUYEViaSFPo7PRA3WGzzGLrALZ5R9PpouoV8owM61gABeY",
   "387FRwow6MKDhSwuMULhKjqeXuxoBY4BbbaSntdk9LaH": "YxAGknZovCUEj9zx6RHt3acz6XZhwSWnopTDJ7n1vzBVwhNYpSGRJuWTvfjqSNV6kGE19EiUHZSWcS9ZDRDBW8N",
-  "FAicXNV5FVqtfbpn4Zccs71XcfGeyxBSGbqLDyDJZjke": "2mSpzsYgf7nUGwimty5yjqJNqUfPMxdBqH5Qo8TEVKoVVEweRZHeavz9M6RzU1DjSoqoQaLSb3AMd3HDYMnbkHwE",
+  "FAicXNV5FVqtfbpn4Zccs71XcfGeyxBSGbqLDyDJZjke": "48V54ghkGCE2rjxMvw5cvqhM5QGSnzxB7yJgzhLYT8LgawM7fC18WZAagUwA57ATEBNPo6f79Zoa2VQPaq59pxir",
   "71PCu3E4JP5RDBoY6wJteqzxkKNXLyE1byg5BTAL9UtQ": "2vjJbryXZXFzRtZBQJP8kNeYgb9hZN6ktDd3e2q6wKfEkSEFpfuT4xeCVLLxt5HmQ1ZVab1ZUtWUNLwog1kamxzG",
   "CXnf4Tt7qFz3KZNwn3Yve5MKaRyxGoAy2eDX3QT8e99m": "fYNu3VFvbXk3YAAc5UWzDzfhHF3SKAKvHw1ZNxHSQenkTdEXxCCmXBsYRCuY7jFyHzBmg6u46Nmw3aS61VozDGh",
   "2net6etAtTe3Rbq2gKECmQwnzcKVXRaLcHy2Zy1iCiWz": "1gS28BSYDmZfSbs8vDjqh3ymfi4RxHPhJaTXNkLbnRRt8BymK1mrwPFU5HHZWZhGLbKG7gZXMMizYZEAWGvjnpK",
@@ -8695,9 +8705,9 @@
    "pnl": -51.3737
   },
   "Sheep": {
-   "trades": 3,
+   "trades": 4,
    "wins": 0,
-   "pnl": -19.077
+   "pnl": -20.6732
   },
   "slingoor": {
    "trades": 1,
