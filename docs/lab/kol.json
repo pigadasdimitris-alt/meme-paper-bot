@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-12-05T16:44:51Z",
  "start_balance": 100.0,
- "balance": -46.318958944079526,
+ "balance": -52.11199671786008,
  "positions": [
   {
    "id": 54,
@@ -17,30 +17,11 @@
    "entry_ts": 1796577191,
    "peak_pct": 0.0,
    "low_pct": -0.2,
-   "value": -0.7674,
+   "value": -0.7662,
    "bad_ticks": 0,
-   "last_px": 661.44,
+   "last_px": 661.53,
    "missing": 0,
-   "last_pct": 0.02
-  },
-  {
-   "id": 62,
-   "mint": "EckU4xwxeQ6cmsoQ8QQ52hoVm1XgogjaUbvZV8jgpump",
-   "name": "abcdef",
-   "kol": "ban",
-   "kols": 2,
-   "entry_market": 4.362e-05,
-   "entry": 4.53648e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-06T18:36:22Z",
-   "entry_ts": 1796582182,
-   "peak_pct": 21.7,
-   "low_pct": -18.4,
-   "value": -1.6559,
-   "bad_ticks": 0,
-   "last_px": 3.943e-05,
-   "missing": 0,
-   "last_pct": -9.61
+   "last_pct": 0.03
   }
  ],
  "closed": [
@@ -1065,6 +1046,23 @@
    "low_pct": 0.0,
    "reason": "πούλησε ο Sheep",
    "hold_min": 41.8
+  },
+  {
+   "id": 62,
+   "name": "abcdef",
+   "mint": "EckU4xwxeQ6cmsoQ8QQ52hoVm1XgogjaUbvZV8jgpump",
+   "kol": "ban",
+   "kols": 2,
+   "entry_time": "2026-12-06T18:36:22Z",
+   "exit_time": "2026-12-06T18:49:13Z",
+   "entry_market": 4.362e-05,
+   "exit_market": 1.988e-05,
+   "pnl": -5.793,
+   "pnl_pct": -57.93,
+   "peak_pct": 21.7,
+   "low_pct": -54.4,
+   "reason": "SL −40%",
+   "hold_min": 12.9
   }
  ],
  "seen": {},
@@ -1074,10 +1072,10 @@
   "entries": 0
  },
  "stats": {
-  "scans": 1506,
+  "scans": 1508,
   "pools_checked": 0,
   "rejects": {},
-  "kol_buys": 1423
+  "kol_buys": 1428
  },
  "equity_history": [
   [
@@ -7103,6 +7101,14 @@
   [
    "2026-12-06T18:48:13Z",
    -48.7423
+  ],
+  [
+   "2026-12-06T18:49:13Z",
+   -52.8782
+  ],
+  [
+   "2026-12-06T18:50:37Z",
+   -52.8782
   ]
  ],
  "log": [
@@ -7593,33 +7599,37 @@
   {
    "t": "2026-12-06T18:40:57Z",
    "msg": "ΚΛΕΙΣΙΜΟ SPCX [Sheep] — πούλησε ο Sheep — -0.77$"
+  },
+  {
+   "t": "2026-12-06T18:49:13Z",
+   "msg": "ΚΛΕΙΣΙΜΟ abcdef [ban] — SL −40% — -5.79$"
   }
  ],
- "last_run": "2026-12-06T18:48:13Z",
+ "last_run": "2026-12-06T18:50:37Z",
  "next_id": 63,
  "epoch": "2026-12-05-kol",
  "mode": "kol",
- "last_poll": 1796582824,
+ "last_poll": 1796582953,
  "last_sig": {
-  "5YRgrP3mjGzrzirYYN5HAQH19cTYREYwGxW6XRJQUzij": "3E8B1e8tGCezUAaSCEcVUobnMWvNTMqXiWc9hXq26k2jLxPfWmkU15GKJ8YuS56wSi28fJgPLfeEWhBbhPwX7a6v",
-  "ApRnQN2HkbCn7W2WWiT2FEKvuKJp9LugRyAE1a9Hdz1": "Q94EQZE9rRnRyw2BwmewTd1Y1wjGBJhmpZy2qUY53Gx98eyopYRxK7WoGYP5indNg5JgEx7zjaCq9ui9py7subG",
+  "5YRgrP3mjGzrzirYYN5HAQH19cTYREYwGxW6XRJQUzij": "2siCfbpqtCJRVZrDNt9MetRkECknk767mTSdJARe7fKhK1Mdd9WRBeyRTqTFHKHfJqTv2vApsToRroLJeoUu1o7H",
+  "ApRnQN2HkbCn7W2WWiT2FEKvuKJp9LugRyAE1a9Hdz1": "5W4FjMJ52gdr8VB4oPasbczwXQ9Zqf2aMAWpgGYUYCrA6UYRH8swxCmtzqsnB1A2xa8uBmo2vugrHvnS7S9Hoig2",
   "88e2kBDJoN7eQCBj2sxT15etUZ3jPNzD4ijCs1TNySWJ": "2SfTgqFFMowtb7A4RJRfaiLGHmWqY8AiY4wj6mwsJjuq5vbYVDr8KEiRtoCBCgCpnF8H6bz6ptyyvAPi2zng21CS",
-  "5hAgYC8TJCcEZV7LTXAzkTrm7YL29YXyQQJPCNrG84zM": "2isTA1eTSafkgeUKzLAzHxd7tFa8f1XLHmM3eamBCcfYCn6g4CTvWMTJmGQkuRYcYbdDJ4sbi8UjLbg93QcuUhKx",
+  "5hAgYC8TJCcEZV7LTXAzkTrm7YL29YXyQQJPCNrG84zM": "4nB9F182EU9cQq5tt34B7CXj8R6JpJMD9sA3TCqN77uJ6EyJQAadhnre2Beo5b4DxjxH6Md6HW2Z2QKHiCYdQs3K",
   "BAr5csYtpWoNpwhUjixX7ZPHXkUciFZzjBp9uNxZXJPh": "5xgNES5PDtbnTogMgPdMEx7GZxnvL8SXT1eGbkN1Ad3spoZrd5j9tBcRvrjzd2PZ8prxD5ykyFeQro3uYuAou7zh",
   "6HJetMbdHBuk3mLUainxAPpBpWzDgYbHGTS2TqDAUSX2": "35zob8XRCDiz2nmc47HJ5EPKfbvvAuWqyafd6E9qb3x1GErtniQYEVWMnDdMju2tDqYofkcGk376ExNh4aP4WEun",
   "AuPp4YTMTyqxYXQnHc5KUc6pUuCSsHQpBJhgnD45yqrf": "3LyA9n9WkYb7YXVXWkkEqB2tRtA3SBCJcVsouLXDjXErgznrExB9cQoNTYzMjfa9MkutxXTYJq3V4rgsAVsnBhUk",
-  "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9": "42kxgVMJq9Wy3bYQf9Ut49s3RgP2CE8ut6UAMCBGxSgL7fcPAbbHup9PH3Pv3p5uUNgL5z4qZozb7sQASN5qGen6",
-  "78N177fzNJpp8pG49xDv1efYcTMSzo9tPTKEA9mAVkh2": "7jJhKPPKttVHXTs5cDqaztJUUE5vwAEUEiiGRN8KqXDmoDrXHVFym4ooqhqN5T4p9gxaAxhJsDGYfxsPm4QBTVc",
+  "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9": "2NnGxUnK9Uwm5sLYbJM5FJ2ZCfgNSUK91Hzi1LMYz9ZBTke3c1L3a73WTRgwp5dXTiiUy1fKWD5mWWnZ9Xvu5V3d",
+  "78N177fzNJpp8pG49xDv1efYcTMSzo9tPTKEA9mAVkh2": "2BAdq3eiuj1LW2635rCSiKRqhccevyFyu76H1s2PBAVekujYDTbgTDmXe5DTDDqpyCYcPhKrmtFUkXtx4yTiToYh",
   "FqojC24nUn3x6oMQC2ypBHmtH7rFAnKS6DvwsJoCMaiv": "2vPSTV3G5NTckXePnbMMNzYzDiJgpdUqcEzLE9H7aeczUUFgHAo9AtbUBcUaBEeboiaDEv8B1BBVVhRL8ZJDgegB",
-  "7QBQLNXfCHNhuCsvzBWH3kMMh6NAiKyZSfb1NYjfVXNi": "38Ri5hArDh8jAAinEdxCBqRcAQU5onSbhWthwhA8uMcx1ytJkTRVTmb9bkyiWY1RBSTUwuMfgL8QYUb9zCLFCv4p",
+  "7QBQLNXfCHNhuCsvzBWH3kMMh6NAiKyZSfb1NYjfVXNi": "4V4Zwi7V813aTaJgVAVJCNJV4r1ZDbdnxvvuBLg4HE5QKmJsZQPNfLnWgEMGik6B4xpyLdnebcsZRv5ksRJjdj2D",
   "BnfiHRDpHQ5yQevvwnzTmxtaB1Ek276fV5oTY9bi71EA": "65jZGEsNdaw5QjjEHuj5h8HuY6Fh5xF7DVV8ex1HTAC8GriAdqhMbDEowXnmr9LmnpTx3REd5iFhryQ74f9XLRkG",
   "387FRwow6MKDhSwuMULhKjqeXuxoBY4BbbaSntdk9LaH": "2Wn36JenjmCmiGZumvBTLniBChStseh9YARyju5ELiaLXPCk24FJjmB46nTEg4aBE3SrCw2K5tRM6T5JnbMApCqq",
-  "FAicXNV5FVqtfbpn4Zccs71XcfGeyxBSGbqLDyDJZjke": "3qELbhBtkjgk58PGTtD878SSU9bAcxwgjRUfei7R8bghPjebLFxAnhBzqJGT958J6fhYcgp86b2aemksXirdgEJV",
+  "FAicXNV5FVqtfbpn4Zccs71XcfGeyxBSGbqLDyDJZjke": "DCAznZndzANsGMsaADnTZ4dK6j8jWY4owecT34Vabg71JYbRTW8qFByNuHNP1Fsp96nhCriP3mAyCy9X4ZZJHLJ",
   "71PCu3E4JP5RDBoY6wJteqzxkKNXLyE1byg5BTAL9UtQ": "ugLe2F6azLiLmYmGyUYDQKxo4RkjpxaoiTvehS9P8WwaKPrPpch6wDBrmGEXpkJ85bLvhiGV6p4Am7fhb3h6J3g",
   "CXnf4Tt7qFz3KZNwn3Yve5MKaRyxGoAy2eDX3QT8e99m": "kF3pPNM2XhCHxWcYYG39g6EXndKZiDH4QUY5uxXVrPTpyYhk2g3F9PHHx4oKmB1Rp3jRZtYZgZSTCBaFNFJgSQk",
   "2net6etAtTe3Rbq2gKECmQwnzcKVXRaLcHy2Zy1iCiWz": "4rTnggPjufUMwYXu6hZjrAqwkEJQekvhNLsi2BK6SQr34hbLMs4Mm6FHhRLte6aWiYn2d19xguoDEmkx6jqfAtPX",
-  "CAPn1yH4oSywsxGU456jfgTrSSUidf9jgeAnHceNUJdw": "5nR5reikWzArHkv8TeY4vuWZzzQfP8qctX6kPCQKaYNNSToFe3H5obZJJv5gd8BpEUbVYzGWfMA2t3nv8BtPjGK8",
-  "EqiFgyNw6kgrmYstWyrP8VjKhka7XEmKTZzHSmwpr1Zb": "2vYAxVUCEmJyKXYeEnCTgk6CEzTBBYPtZENnQqSkW2pQi93txD7VNXBa9TnS4NyJX51qahrPWgtUWt9qqgRBupqG"
+  "CAPn1yH4oSywsxGU456jfgTrSSUidf9jgeAnHceNUJdw": "4V4qcCJn9kgRVbobG5KSxWn6k8ssbT9fFPK86XEfwYMaw4FffhFw472yTRTXv5KDU9oKJbRgKRT8reBGQpbidv9M",
+  "EqiFgyNw6kgrmYstWyrP8VjKhka7XEmKTZzHSmwpr1Zb": "5LR2A4tXJLgneEXyov83xsn35pnYZexdbbvE6wAMhv6UCjUzAuKKJpWiKyWPYprrd2rQUuFr5kcmHxaCSAVUpWCt"
  },
  "bought": {
   "GBQFgn3aJSmsG78wd1JYhhe5Nu2AdLiJqXQYeZeipump": 1796489211,
@@ -7686,19 +7696,6 @@
   "EckU4xwxeQ6cmsoQ8QQ52hoVm1XgogjaUbvZV8jgpump": 1796582182
  },
  "kol_buys": {
-  "8n2yxxoQFBKZWc1Cvwb7q7R6ThL9NmEn6DonLFgVpump": {
-   "kols": [
-    "Sheep"
-   ],
-   "first": "2026-12-05T18:07:24Z"
-  },
-  "Pre8AREmFPtoJFT8mQSXQLh56cwJmM7CFDRuoGBZiUP": {
-   "kols": [
-    "rambo",
-    "ban"
-   ],
-   "first": "2026-12-05T18:09:24Z"
-  },
   "4LWpS4ojjNSpQMCw5egCmJon4hL98Ph3VZXTeHHSD9Fh": {
    "kols": [
     "rambo",
@@ -10138,6 +10135,18 @@
     "ban"
    ],
    "first": "2026-12-06T18:40:57Z"
+  },
+  "5BXzq3czRoRMoR7xo1Ref4DuYFziZNpGL47LvRMwpump": {
+   "kols": [
+    "Sheep"
+   ],
+   "first": "2026-12-06T18:49:13Z"
+  },
+  "9hrjmnLrou72rEkAHfxTbwybGEw9APmJ2t56hegYpump": {
+   "kols": [
+    "ban"
+   ],
+   "first": "2026-12-06T18:49:13Z"
   }
  },
  "kols": {
@@ -10147,9 +10156,9 @@
    "pnl": -7.1717
   },
   "ban": {
-   "trades": 20,
+   "trades": 21,
    "wins": 6,
-   "pnl": -19.9713
+   "pnl": -25.7643
   },
   "Emmyk": {
    "trades": 5,
