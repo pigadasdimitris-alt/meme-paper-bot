@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-12-05T16:44:51Z",
  "start_balance": 100.0,
- "balance": -70.20706265404496,
+ "balance": -59.74194637497519,
  "positions": [
   {
    "id": 54,
@@ -17,11 +17,11 @@
    "entry_ts": 1796577191,
    "peak_pct": 0.3,
    "low_pct": -0.8,
-   "value": -0.8429,
+   "value": -0.842,
    "bad_ticks": 0,
-   "last_px": 656.032,
+   "last_px": 656.095,
    "missing": 0,
-   "last_pct": -0.8
+   "last_pct": -0.79
   },
   {
    "id": 79,
@@ -34,32 +34,13 @@
    "notional": 10.0,
    "entry_time": "2026-12-07T00:03:06Z",
    "entry_ts": 1796601786,
-   "peak_pct": 20.6,
+   "peak_pct": 21.6,
    "low_pct": -2.0,
-   "value": 0.3497,
+   "value": 1.2224,
    "bad_ticks": 0,
-   "last_px": 9.25e-05,
+   "last_px": 0.0001003,
    "missing": 0,
-   "last_pct": 12.12
-  },
-  {
-   "id": 84,
-   "mint": "6vUw5SMFvCsXWB59C8u9jREDqptV435XLjnFFkJpump",
-   "name": "LILPUMP",
-   "kol": "ban",
-   "kols": 1,
-   "entry_market": 1.29e-05,
-   "entry": 1.3416e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-07T00:48:47Z",
-   "entry_ts": 1796604527,
-   "peak_pct": 84.8,
-   "low_pct": 0.0,
-   "value": 7.059,
-   "bad_ticks": 0,
-   "last_px": 2.384e-05,
-   "missing": 0,
-   "last_pct": 84.81
+   "last_pct": 21.58
   }
  ],
  "closed": [
@@ -1441,6 +1422,23 @@
    "low_pct": -62.2,
    "reason": "SL −40%",
    "hold_min": 3.0
+  },
+  {
+   "id": 84,
+   "name": "LILPUMP",
+   "mint": "6vUw5SMFvCsXWB59C8u9jREDqptV435XLjnFFkJpump",
+   "kol": "ban",
+   "kols": 1,
+   "entry_time": "2026-12-07T00:48:47Z",
+   "exit_time": "2026-12-07T00:50:52Z",
+   "entry_market": 1.29e-05,
+   "exit_market": 2.86e-05,
+   "pnl": 10.4651,
+   "pnl_pct": 104.65,
+   "peak_pct": 121.7,
+   "low_pct": 0.0,
+   "reason": "TP +100%",
+   "hold_min": 2.1
   }
  ],
  "seen": {},
@@ -1450,10 +1448,10 @@
   "entries": 0
  },
  "stats": {
-  "scans": 1855,
+  "scans": 1857,
   "pools_checked": 0,
   "rejects": {},
-  "kol_buys": 1865
+  "kol_buys": 1870
  },
  "equity_history": [
   [
@@ -8875,6 +8873,14 @@
   [
    "2026-12-07T00:49:52Z",
    -63.6413
+  ],
+  [
+   "2026-12-07T00:50:52Z",
+   -59.7005
+  ],
+  [
+   "2026-12-07T00:51:52Z",
+   -59.3615
   ]
  ],
  "log": [
@@ -9537,33 +9543,37 @@
   {
    "t": "2026-12-07T00:48:47Z",
    "msg": "ΑΓΟΡΑ LILPUMP — αγόρασε ο ban @ 1.29e-05, ρευστ. 7,514$"
+  },
+  {
+   "t": "2026-12-07T00:50:52Z",
+   "msg": "ΚΛΕΙΣΙΜΟ LILPUMP [ban] — TP +100% — +10.47$"
   }
  ],
- "last_run": "2026-12-07T00:49:52Z",
+ "last_run": "2026-12-07T00:51:52Z",
  "next_id": 85,
  "epoch": "2026-12-05-kol",
  "mode": "kol",
- "last_poll": 1796604527,
+ "last_poll": 1796604652,
  "last_sig": {
-  "5YRgrP3mjGzrzirYYN5HAQH19cTYREYwGxW6XRJQUzij": "4odvxMPvYNRxkwdnxhnMJMvr5TtXCCxsi3fHiyb6UN5EFxtW5w5FZRxJfxrMm9akqZiV3Y7zjz8iNZbU4pAd3Xnu",
+  "5YRgrP3mjGzrzirYYN5HAQH19cTYREYwGxW6XRJQUzij": "5pfW3zmY8Ea89cbn4Pmhh4NVoiMiSw1Z1sDoBtqbaZsK3A5xVyxPHr2DYoecQ9eJPUcjyVZGLJHvm2YaTo9Cy5aK",
   "ApRnQN2HkbCn7W2WWiT2FEKvuKJp9LugRyAE1a9Hdz1": "645bdmF5k7fMtHSFsKWhznTJqdUny51su5rz68dBdrWKAcMgz2uEC8Tzb4dfoLkA45FoWgxoBcoFq92B3Nv7WYwd",
   "88e2kBDJoN7eQCBj2sxT15etUZ3jPNzD4ijCs1TNySWJ": "2SfTgqFFMowtb7A4RJRfaiLGHmWqY8AiY4wj6mwsJjuq5vbYVDr8KEiRtoCBCgCpnF8H6bz6ptyyvAPi2zng21CS",
-  "5hAgYC8TJCcEZV7LTXAzkTrm7YL29YXyQQJPCNrG84zM": "3Zn3xrPSx6MD2ESvDEVt2C8drDfpUAT7RdTCRdaFrEQeLN9j9LdfG2Yo1Mry6EpUKT7b98ztPzzCgnUbQs6oDYHf",
-  "BAr5csYtpWoNpwhUjixX7ZPHXkUciFZzjBp9uNxZXJPh": "2agkVsXt8Ez123H3aFxbeDD84oWujU8afw8ASwK9cH5PwBSZhUpnhCwp9oQdugCn7kbtDYtAkwKroiWtM6cuiu54",
-  "6HJetMbdHBuk3mLUainxAPpBpWzDgYbHGTS2TqDAUSX2": "S6jxzirx4aBJHYFXSucoBa1xo3NM96CAcfCVrG5kqwtEUoabXd8Wf1DagFPd19JrF1haVzdSKj4w6MgkU9CXmvt",
+  "5hAgYC8TJCcEZV7LTXAzkTrm7YL29YXyQQJPCNrG84zM": "556xbH864eXn6bqjv3H8kvni7iHd7dfKRDLLHzUuuY8FiFTAza7fz5pZoqrgAHQxvSZwqCxnXYYRuv4ScEiU9moS",
+  "BAr5csYtpWoNpwhUjixX7ZPHXkUciFZzjBp9uNxZXJPh": "5isaV4ty5okafRjDwmkhZg6tUNcLNJsFji5ehcbBvBQmGQyVgXQhZjHQ7ULxFp9UFgNF8Ax52Hh5TjABCGhCGi5H",
+  "6HJetMbdHBuk3mLUainxAPpBpWzDgYbHGTS2TqDAUSX2": "3WgyyiUTfNWyvpAKmrXJ822aYMswvjJNcLD6TBRKQ4y6t2RHsPJGFozptcarfEP3C7CyHgibVdQqVpgwFQcjB121",
   "AuPp4YTMTyqxYXQnHc5KUc6pUuCSsHQpBJhgnD45yqrf": "4xVejNryGsbGqTqdtZNNduv5de4aXBHViq4Jmd8NPuC2JHEQbyirpUjM7c1Abmdd62GZ3cN77UHamNq7U3sv1uYi",
-  "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9": "4p8sho2Cf6rTz1XLQGK9sMPDSqSzYQurCCG6qGZdbJwUVE9Ve1AS4yQTKqfEFrtVgYiuT4WJ6fbLe813nWdxvxZM",
+  "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9": "2me9CwJrG5e58yMbdGbc12jLZZTSHCKSfKjWugYFC6Lf8sUKQ4ZAVW5U9AVEGAwrTkw4KKjK74WfyDc3updATchd",
   "78N177fzNJpp8pG49xDv1efYcTMSzo9tPTKEA9mAVkh2": "2xA8X57LiL96isLesJBRnyetuPs13YCBmxRaUs637t9q9aUwsfv7zXht3od7BRnRx5jx1ANYdK1bxwSqpU2E2AZ",
   "FqojC24nUn3x6oMQC2ypBHmtH7rFAnKS6DvwsJoCMaiv": "3oHhdaCGQbrFHPkcpnMzVRLNpg9mZKNUt2FNvMHKDQS2bej4qSS39bGVHKRiHAs9ogrBgY8n5uAP65ScGYiTL5Nz",
-  "7QBQLNXfCHNhuCsvzBWH3kMMh6NAiKyZSfb1NYjfVXNi": "4NPBQtnoxX3RpY67SLMo1CcE8YgJ6Kip8hxau9EEhTowooGhQs7dCoh7bbiaj8h4ZzPpomsfoqG4r6PwodU3xwHs",
+  "7QBQLNXfCHNhuCsvzBWH3kMMh6NAiKyZSfb1NYjfVXNi": "47XpJp7ncWeUkguFqUGpSW76PNAsRVVVXT7y93bM91vbfWgF3iC8eeDhYpZwq6sGqFyPut8yNe2ufVD3XGceqrSF",
   "BnfiHRDpHQ5yQevvwnzTmxtaB1Ek276fV5oTY9bi71EA": "7qdTSEJhcePaL8SneNvtuQaSdWxWoa4j9si4VazzW7zg7kUHksiNYquuMwCPAvKvLupve4joEHXwoKyCmxLdGrf",
   "387FRwow6MKDhSwuMULhKjqeXuxoBY4BbbaSntdk9LaH": "4L21Mt69gvFadRYWKjiV5ec2SWdEket3ojsuZ1tcnMZ9QwcWrTJV9wEvaK1xanNK9AFBTNvAn73LeMBNS9qj6StA",
-  "FAicXNV5FVqtfbpn4Zccs71XcfGeyxBSGbqLDyDJZjke": "5TBagZCufqFFbNtuwXfUVz5QQWGBtmr1cs8cYKkLTteAecHWmwQJLjnBAjQ4DzaLQgwQcwpJEy9HstRUBX6nKmjR",
-  "71PCu3E4JP5RDBoY6wJteqzxkKNXLyE1byg5BTAL9UtQ": "zVe857wRyVWHRoHKDzfYwSYULzyLzAutca99YY1QhKBgVjf81A9RZ9wcaSi13wBGJ637iiVpBDnn3dfqmNTKFa2",
+  "FAicXNV5FVqtfbpn4Zccs71XcfGeyxBSGbqLDyDJZjke": "3HFzuE35efqdUqGGojHqNKwuaRP9WvvGL5YtmCN65uJkVTHuQkJzvqZmCW6TYtsuFSzTtGTh2AhHTucfQqeU3hkC",
+  "71PCu3E4JP5RDBoY6wJteqzxkKNXLyE1byg5BTAL9UtQ": "5VQ9P1bXzTm22kKoPyTc5rCLG1u5C1hFsn6VpWsLh3dhnXRB3enUZnX4ZWPfDMaXzgCvwwr5qrX2XP4JvKqnbygw",
   "CXnf4Tt7qFz3KZNwn3Yve5MKaRyxGoAy2eDX3QT8e99m": "5RSrs6FDEKdn6uebDpsT9ynS9xS8E3eCxujYtfKHsJVvri9AN3BizGVULo7Mg5285rCcY1V5SXbWCJ5kqEeUpZmo",
   "2net6etAtTe3Rbq2gKECmQwnzcKVXRaLcHy2Zy1iCiWz": "4o2es3aAW92B27HBwe2ubpFJtjDKWq8RRVoHDvUX8Ne6LJ3UvvscKDtMBNTTjJTHfNB9BpPYtrcjdzeqgZ4uoGh8",
-  "CAPn1yH4oSywsxGU456jfgTrSSUidf9jgeAnHceNUJdw": "3qnUDJTFVdMWuuj4texFDMMBsABNAR7yn9WXwQMAjsrkQNMZdwuH6Jcx3frdUzbL3rZr7yrXwyZ4r4DYQTPwrZtj",
-  "EqiFgyNw6kgrmYstWyrP8VjKhka7XEmKTZzHSmwpr1Zb": "4c3doQcRZ8VbAy3MfXZeLHh6pt29nKjMuaNHMTc7oX54qq1N2TgQfDjJCrM1kzmz7634pDteVvnaFnrm49AZPtnY"
+  "CAPn1yH4oSywsxGU456jfgTrSSUidf9jgeAnHceNUJdw": "5oy7QFE3Y6ARzmii7Dqcy7RoY8UHHwoYisnk7uGLDRxgBJhrfXu9c6dZAez3THfLhUvpkmzbneJTg11JwQ3oCF2z",
+  "EqiFgyNw6kgrmYstWyrP8VjKhka7XEmKTZzHSmwpr1Zb": "24dv5TNLSFg8dcQqzcTXHFbCmYmEHazRdCntPtiePHanaACUrEPu8pXrASrSx6PaUEiC62CKNqyf6T5qvceY6veV"
  },
  "bought": {
   "GBQFgn3aJSmsG78wd1JYhhe5Nu2AdLiJqXQYeZeipump": 1796489211,
@@ -12120,9 +12130,9 @@
    "pnl": -27.0318
   },
   "ban": {
-   "trades": 29,
-   "wins": 7,
-   "pnl": -31.4195
+   "trades": 30,
+   "wins": 8,
+   "pnl": -20.9544
   },
   "Emmyk": {
    "trades": 6,
