@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-12-05T16:44:51Z",
  "start_balance": 100.0,
- "balance": -187.38484159961948,
+ "balance": -186.12145698423487,
  "positions": [
   {
    "id": 106,
@@ -17,11 +17,11 @@
    "entry_ts": 1796648946,
    "peak_pct": 30.1,
    "low_pct": -12.3,
-   "value": 0.7861,
+   "value": 1.0773,
    "bad_ticks": 0,
-   "last_px": 0.001111,
+   "last_px": 0.001141,
    "missing": 0,
-   "last_pct": 16.85
+   "last_pct": 20.0
   },
   {
    "id": 113,
@@ -36,11 +36,11 @@
    "entry_ts": 1796663758,
    "peak_pct": 0.6,
    "low_pct": -3.6,
-   "value": -0.7931,
+   "value": -0.7831,
    "bad_ticks": 0,
-   "last_px": 748.9,
+   "last_px": 749.71,
    "missing": 0,
-   "last_pct": -0.26
+   "last_pct": -0.15
   },
   {
    "id": 120,
@@ -74,11 +74,11 @@
    "entry_ts": 1796671478,
    "peak_pct": 4.0,
    "low_pct": -3.3,
-   "value": -0.7409,
+   "value": -0.5452,
    "bad_ticks": 0,
-   "last_px": 0.0003926,
+   "last_px": 0.0004009,
    "missing": 0,
-   "last_pct": 0.31
+   "last_pct": 2.43
   },
   {
    "id": 125,
@@ -93,27 +93,27 @@
    "entry_ts": 1796679295,
    "peak_pct": 11.4,
    "low_pct": -35.0,
-   "value": -3.3682,
+   "value": -3.7127,
    "bad_ticks": 0,
-   "last_px": 3.33e-05,
+   "last_px": 3.157e-05,
    "missing": 0,
-   "last_pct": -28.16
+   "last_pct": -31.89
   },
   {
-   "id": 130,
-   "mint": "H5Lv5o6WQ2mb1Km2hyiBYzoRQYXFqe94e1rm4Ju9pump",
-   "name": "washington",
+   "id": 131,
+   "mint": "J81mDhSJxr4kQoye67aZ5sDosQgVQXMjbi95CXDUw5eX",
+   "name": "Washington",
    "kol": "ban",
    "kols": 1,
-   "entry_market": 5e-05,
-   "entry": 5.2000000000000004e-05,
+   "entry_market": 2.285e-05,
+   "entry": 2.3764e-05,
    "notional": 10.0,
-   "entry_time": "2026-12-07T22:52:10Z",
-   "entry_ts": 1796683930,
+   "entry_time": "2026-12-07T23:04:10Z",
+   "entry_ts": 1796684650,
    "peak_pct": 0.0,
    "low_pct": 0.0,
    "value": 0.0,
-   "missing": 10
+   "missing": 1
   }
  ],
  "closed": [
@@ -2226,6 +2226,23 @@
    "low_pct": 0.0,
    "reason": "πούλησε ο MAMBA",
    "hold_min": 10.0
+  },
+  {
+   "id": 130,
+   "name": "washington",
+   "mint": "H5Lv5o6WQ2mb1Km2hyiBYzoRQYXFqe94e1rm4Ju9pump",
+   "kol": "ban",
+   "kols": 1,
+   "entry_time": "2026-12-07T22:52:10Z",
+   "exit_time": "2026-12-07T23:02:10Z",
+   "entry_market": 5e-05,
+   "exit_market": 6.101e-05,
+   "pnl": 1.2634,
+   "pnl_pct": 12.63,
+   "peak_pct": 0.0,
+   "low_pct": 0.0,
+   "reason": "πούλησε ο ban",
+   "hold_min": 10.0
   }
  ],
  "seen": {},
@@ -2235,10 +2252,10 @@
   "entries": 0
  },
  "stats": {
-  "scans": 3085,
+  "scans": 3087,
   "pools_checked": 0,
   "rejects": {},
-  "kol_buys": 3174
+  "kol_buys": 3176
  },
  "equity_history": [
   [
@@ -14580,6 +14597,14 @@
   [
    "2026-12-07T23:01:10Z",
    -192.272
+  ],
+  [
+   "2026-12-07T23:02:10Z",
+   -191.2187
+  ],
+  [
+   "2026-12-07T23:04:10Z",
+   -190.8563
   ]
  ],
  "log": [
@@ -15598,33 +15623,41 @@
   {
    "t": "2026-12-07T23:00:10Z",
    "msg": "ΚΛΕΙΣΙΜΟ Washington [MAMBA] — πούλησε ο MAMBA — +8.25$"
+  },
+  {
+   "t": "2026-12-07T23:02:10Z",
+   "msg": "ΚΛΕΙΣΙΜΟ washington [ban] — πούλησε ο ban — +1.26$"
+  },
+  {
+   "t": "2026-12-07T23:04:10Z",
+   "msg": "ΑΓΟΡΑ Washington — αγόρασε ο ban @ 2.285e-05, ρευστ. 9,095$"
   }
  ],
- "last_run": "2026-12-07T23:01:10Z",
- "next_id": 131,
+ "last_run": "2026-12-07T23:04:10Z",
+ "next_id": 132,
  "epoch": "2026-12-05-kol",
  "mode": "kol",
- "last_poll": 1796684410,
+ "last_poll": 1796684650,
  "last_sig": {
-  "5YRgrP3mjGzrzirYYN5HAQH19cTYREYwGxW6XRJQUzij": "3uQi1fg1A6tidSpnffXjDPxf2h1bcRkydrADTJsRkkHgXH5sNzr366Ju9A5A66SHWvHWcvoo6i1XyymBEvkScF2m",
+  "5YRgrP3mjGzrzirYYN5HAQH19cTYREYwGxW6XRJQUzij": "5NADeus7DSAn8RNveVLqFcGauf8kqYPTnxSirXwWvz53zs2qgX6cZQmvqQRdywu8PseWg8gA41RPEwBsXKGje1Wp",
   "ApRnQN2HkbCn7W2WWiT2FEKvuKJp9LugRyAE1a9Hdz1": "3f81vqZgmW1ZEWJn8n8HcCy2Q6zwwhjr3dBiAtKmpAjYjQgtJai6HTFJSnTeAtSpMXi9yUAVJFexwRWTZSY3a9cB",
   "88e2kBDJoN7eQCBj2sxT15etUZ3jPNzD4ijCs1TNySWJ": "2SfTgqFFMowtb7A4RJRfaiLGHmWqY8AiY4wj6mwsJjuq5vbYVDr8KEiRtoCBCgCpnF8H6bz6ptyyvAPi2zng21CS",
-  "5hAgYC8TJCcEZV7LTXAzkTrm7YL29YXyQQJPCNrG84zM": "kT5Tk57SZ8VnuFZhiApKMpkuwa1pPLwYCEoB4ED5okLKDp8j2cu4Yhd4eXHEkJxqLqZUou88YSQuNbquVf97vZZ",
-  "BAr5csYtpWoNpwhUjixX7ZPHXkUciFZzjBp9uNxZXJPh": "4gv8V5E3U78KM2Be2oc71aG98cmLpuzkffii5ym2BZpJeSCzCt1n5hHqPhKUKPkWYQehPy5UAidyk6WTGzvZPuFv",
+  "5hAgYC8TJCcEZV7LTXAzkTrm7YL29YXyQQJPCNrG84zM": "3FPwWV78opHFRd78ettCFFqmm9DNNtx7NoqwfEf5ESU9gpUB6ueTE4p8akzsVhQQsRmQqE8zfwV4mk9fmr7Mb7W9",
+  "BAr5csYtpWoNpwhUjixX7ZPHXkUciFZzjBp9uNxZXJPh": "2uwBwntbWfdBHFgoAyYARLJXUVyGL737oKQkm3QPivLLHS1VqcQUrfeEQ4Ef64vMw3wh84K4w2LYfDK78BNatEJu",
   "6HJetMbdHBuk3mLUainxAPpBpWzDgYbHGTS2TqDAUSX2": "2mYVUdjHn1YvvxVQ4wSHUvYkmsa7R94E2g26hwLTxf1JxQGW2trCi4YekbWHZYsern8MiHjvSQJGpp3LkKcv5JXG",
   "AuPp4YTMTyqxYXQnHc5KUc6pUuCSsHQpBJhgnD45yqrf": "2Es9rYC1CDTah4FqsZjeQVjpwVaFHGpXdbQXu9wuXj95HE1FHkwdJoGkWj76DD74pSzX8ixqG2qN56CQDxD1BXcP",
-  "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9": "LXCD318RAH5k7PSFNoD4Fsyv3AEnmuhv5SbD4sxnQb7gPRWjnUncotRL8XJWnNSfYiBGF8xpu9STKdV3QsmF99n",
+  "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9": "zN9QtZs92aX3eHZq3sTs9qCBgrVLoVH6pdJwLWkRwfhyj6krqHd4q4crVxhA5k6qSQuLTDm254A7SeBKHjfeSzw",
   "78N177fzNJpp8pG49xDv1efYcTMSzo9tPTKEA9mAVkh2": "62VRpakjvjmfEvCq9aZK9m5mPzG57Q7e1rwMX2XTdRYpEtKjpKvG75Db1GF6UhFcBrygpaACvyGxtxnFonaoLkdZ",
   "FqojC24nUn3x6oMQC2ypBHmtH7rFAnKS6DvwsJoCMaiv": "5cbphG8mcrfSfckSuU44wEDNu4emafhuDW3ayoJcXzHtXzNoKYFG4d5WXh1fwWPCh76W9vfx7zVWxqPuCd9tziCf",
-  "7QBQLNXfCHNhuCsvzBWH3kMMh6NAiKyZSfb1NYjfVXNi": "etpK9fSxVY63RipJeBf1CZZp45QrFB5cF2GmGCUMrvJW2PsLF9GRtAepRWYrrjUMDn3fNr2YDJmuBvmfRCZL1rS",
+  "7QBQLNXfCHNhuCsvzBWH3kMMh6NAiKyZSfb1NYjfVXNi": "2JB6UUoUqbPzNXHQhX3UZ2A5PtD5zw3rTyQEreGdnrv2sGbGcAoKHqmnmx8bgVQ9MXWPhbc9JcUryisk72R1edJQ",
   "BnfiHRDpHQ5yQevvwnzTmxtaB1Ek276fV5oTY9bi71EA": "4dzhndfZ3MEpQQGx3GjnVjrGFVoszUhHt8PxrmAk8XRJeUAJtrzBtmX5XKPLPxcyganQwdrYkpUF9r3oAYyMdbC",
   "387FRwow6MKDhSwuMULhKjqeXuxoBY4BbbaSntdk9LaH": "N1yNCA199m9RL9ddmgne9rw8xikFx7ZUbP16cmWNXhVNhTSW3AKTBLgwuGJUS6CjV8ExNZZRsHnwzGx4xqHgeeU",
-  "FAicXNV5FVqtfbpn4Zccs71XcfGeyxBSGbqLDyDJZjke": "V21hNHbEDAdvaTEHNA8WqUGyqXHvqt2NEdHPtNtSsveuAist2Ee8ZCCxvEfSYWwpu1ik2EpWVAQUqRbid4EGb4B",
+  "FAicXNV5FVqtfbpn4Zccs71XcfGeyxBSGbqLDyDJZjke": "FciNycmskdzPBUGXV7japjm9CNhaU2GoQdiqWGyR4oTfTe7C5kdsWVagWhCPjZrGw4mFyay9A8SBdJpYbmPjkod",
   "71PCu3E4JP5RDBoY6wJteqzxkKNXLyE1byg5BTAL9UtQ": "B5EVzQBkpPzybfPDmUFmqYaRT5cJwHBRJqMvcQTbQdkbG5dW3VrwknEqLUGc289NxsporoVi3ydPF3vjbE9khj8",
   "CXnf4Tt7qFz3KZNwn3Yve5MKaRyxGoAy2eDX3QT8e99m": "MDtEDydktQ3YRXY1bCA6S36tT6RUEXUNop5EgueXmRM9Qu5YgkxnYehadyoWyy7Zr2Sm1kgwqmD8CyhKTRMLsdT",
   "2net6etAtTe3Rbq2gKECmQwnzcKVXRaLcHy2Zy1iCiWz": "2394Xs6z9k1aJu2ngdZvaSG6dv2JNzZz64GHkp7VSYbnfmv2pa6MKHYpK4gnoSEhZFN2TDmrmyXhTt4XdrzrE8AG",
-  "CAPn1yH4oSywsxGU456jfgTrSSUidf9jgeAnHceNUJdw": "3i5fNJrTHdNp8EmvGMJz9RcP16KcaSBLRhK8mA7ot1AFs2k45Jss9R2KNGZ1vZ7u5osBDiViVdo9cpzzjqkuVP7G",
-  "EqiFgyNw6kgrmYstWyrP8VjKhka7XEmKTZzHSmwpr1Zb": "5JrhLH2G5VyVtoa6YyRrR2MoUxN2WjsiiHmarxhQyPZ8ho2HsibqX5mihxVZ8utQiVkMUBsgqAWStQVwsYgXXWrh"
+  "CAPn1yH4oSywsxGU456jfgTrSSUidf9jgeAnHceNUJdw": "3GW7SG5SWX5gDEV7wqdk3FMZCtcGpkhi2s7wnRd9XXjwbmQJP8kHTCvsc6hzk2YFAVJ2LXBjcC86oKdDHTKrvxmv",
+  "EqiFgyNw6kgrmYstWyrP8VjKhka7XEmKTZzHSmwpr1Zb": "2h4xyPp5HvDZrsEZRpcrL1RqWMFtbs5fs23qbR1KMdwBf6AMBhMFaKrJsnKHTt3LH3jyv1fAG2iW1P7de8WakLF3"
  },
  "bought": {
   "GBQFgn3aJSmsG78wd1JYhhe5Nu2AdLiJqXQYeZeipump": 1796489211,
@@ -15754,15 +15787,10 @@
   "7KZoWj7uvDTh5VUHux5AtdbJsGQmEWc8hrJt2zBbpump": 1796680375,
   "53D5FAJcNPECYRs8Zm1N5x8K9msqARBvAsawjaacpump": 1796683690,
   "DK5XELbryz684piv7n67b54Dv4kSC4vDdeY65j8k6qTu": 1796683810,
-  "H5Lv5o6WQ2mb1Km2hyiBYzoRQYXFqe94e1rm4Ju9pump": 1796683930
+  "H5Lv5o6WQ2mb1Km2hyiBYzoRQYXFqe94e1rm4Ju9pump": 1796683930,
+  "J81mDhSJxr4kQoye67aZ5sDosQgVQXMjbi95CXDUw5eX": 1796684650
  },
  "kol_buys": {
-  "GJH5vKdabxKf75hTtZbWv9adsFdzZShiE6aExUpErcUi": {
-   "kols": [
-    "Shawty"
-   ],
-   "first": "2026-12-06T23:30:21Z"
-  },
   "ACCcavLyjGmsgmrYJzbqpSVUr9smHxwZkGcgNBsKpump": {
    "kols": [
     "MAMBA",
@@ -18189,6 +18217,12 @@
     "Emmyk"
    ],
    "first": "2026-12-07T22:58:10Z"
+  },
+  "J81mDhSJxr4kQoye67aZ5sDosQgVQXMjbi95CXDUw5eX": {
+   "kols": [
+    "ban"
+   ],
+   "first": "2026-12-07T23:04:10Z"
   }
  },
  "kols": {
@@ -18198,9 +18232,9 @@
    "pnl": -33.8945
   },
   "ban": {
-   "trades": 47,
-   "wins": 11,
-   "pnl": -81.905
+   "trades": 48,
+   "wins": 12,
+   "pnl": -80.6416
   },
   "Emmyk": {
    "trades": 7,
