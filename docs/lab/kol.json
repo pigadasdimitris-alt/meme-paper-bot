@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-12-05T16:44:51Z",
  "start_balance": 100.0,
- "balance": -108.20909537977833,
+ "balance": -109.838534049217,
  "positions": [
   {
    "id": 93,
@@ -22,25 +22,6 @@
    "last_px": 561.28,
    "missing": 0,
    "last_pct": -0.2
-  },
-  {
-   "id": 101,
-   "mint": "C39jyGXQ2xxFhBDDALYKFGa4h6vDEeH4fKNeXhjXpump",
-   "name": "Popdog",
-   "kol": "ban",
-   "kols": 1,
-   "entry_market": 4.625e-05,
-   "entry": 4.8100000000000004e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-07T08:48:09Z",
-   "entry_ts": 1796633289,
-   "peak_pct": 0.0,
-   "low_pct": 0.0,
-   "value": -0.7692,
-   "bad_ticks": 0,
-   "last_px": 4.625e-05,
-   "missing": 0,
-   "last_pct": 0.0
   }
  ],
  "closed": [
@@ -1728,6 +1709,23 @@
    "low_pct": -30.3,
    "reason": "πούλησε ο rambo",
    "hold_min": 485.1
+  },
+  {
+   "id": 101,
+   "name": "Popdog",
+   "mint": "C39jyGXQ2xxFhBDDALYKFGa4h6vDEeH4fKNeXhjXpump",
+   "kol": "ban",
+   "kols": 1,
+   "entry_time": "2026-12-07T08:48:09Z",
+   "exit_time": "2026-12-07T08:50:09Z",
+   "entry_market": 4.625e-05,
+   "exit_market": 4.194e-05,
+   "pnl": -1.6294,
+   "pnl_pct": -16.29,
+   "peak_pct": 0.6,
+   "low_pct": 0.0,
+   "reason": "πούλησε ο ban",
+   "hold_min": 2.0
   }
  ],
  "seen": {},
@@ -1737,10 +1735,10 @@
   "entries": 0
  },
  "stats": {
-  "scans": 2317,
+  "scans": 2319,
   "pools_checked": 0,
   "rejects": {},
-  "kol_buys": 2288
+  "kol_buys": 2291
  },
  "equity_history": [
   [
@@ -11010,6 +11008,14 @@
   [
    "2026-12-07T08:48:09Z",
    -109.7662
+  ],
+  [
+   "2026-12-07T08:49:09Z",
+   -109.7143
+  ],
+  [
+   "2026-12-07T08:50:09Z",
+   -110.6264
   ]
  ],
  "log": [
@@ -11812,33 +11818,37 @@
   {
    "t": "2026-12-07T08:48:09Z",
    "msg": "ΑΓΟΡΑ Popdog — αγόρασε ο ban @ 4.625e-05, ρευστ. 13,621$"
+  },
+  {
+   "t": "2026-12-07T08:50:09Z",
+   "msg": "ΚΛΕΙΣΙΜΟ Popdog [ban] — πούλησε ο ban — -1.63$"
   }
  ],
- "last_run": "2026-12-07T08:48:09Z",
+ "last_run": "2026-12-07T08:50:09Z",
  "next_id": 102,
  "epoch": "2026-12-05-kol",
  "mode": "kol",
- "last_poll": 1796633289,
+ "last_poll": 1796633409,
  "last_sig": {
-  "5YRgrP3mjGzrzirYYN5HAQH19cTYREYwGxW6XRJQUzij": "5L11PCCAoyoACWPBBwnXp8zeJSmqaYyRXhmD5S833pyo4NQemftMy3XTeHbAdTBJvTz4tzhVaxEW7aUwaCNjbT5h",
+  "5YRgrP3mjGzrzirYYN5HAQH19cTYREYwGxW6XRJQUzij": "5RQJMjpaT9moiGFMVchdsWuz8tSszetHgmNE2KcXcGpA7uBKR7AhvVHYSBcWAV1Z9VjVnL7pDra4HPxKcAmeEcBz",
   "ApRnQN2HkbCn7W2WWiT2FEKvuKJp9LugRyAE1a9Hdz1": "49wV7CRkRJdJkd61FXfjE5umYTktDmQipGpQMa7gv3stzbchCKjccAGyHWoT2gWWspU5iJQ676J9Qrt5uMmWDRx9",
   "88e2kBDJoN7eQCBj2sxT15etUZ3jPNzD4ijCs1TNySWJ": "2SfTgqFFMowtb7A4RJRfaiLGHmWqY8AiY4wj6mwsJjuq5vbYVDr8KEiRtoCBCgCpnF8H6bz6ptyyvAPi2zng21CS",
-  "5hAgYC8TJCcEZV7LTXAzkTrm7YL29YXyQQJPCNrG84zM": "5ELtgR4KeHKXHEmWBRgvsVyRDi3AqsmyuYMGgEcZ84i3swt8FQfy7MWakHhhF6XFsXMEB6oY2mQS7XcutBxzHic",
-  "BAr5csYtpWoNpwhUjixX7ZPHXkUciFZzjBp9uNxZXJPh": "3uP1jDfpXs7H5MBqxLDKSjVrMbyURdJKnn1WTWhqEiWnKyUohENqcAHN6L8HknKtW4SFikQLSBdGCGQT89UP4WfX",
+  "5hAgYC8TJCcEZV7LTXAzkTrm7YL29YXyQQJPCNrG84zM": "4vYoGz7VbnRh6xx8yd5nTnF3B6ZWo3rjCPJRsfmqXfMWFcG9sqap5aofYVzzavQTkXL7Y8eACmaqLh9qWD6qCiuX",
+  "BAr5csYtpWoNpwhUjixX7ZPHXkUciFZzjBp9uNxZXJPh": "33oBmvdkv5jxwgComR9nk3BK2mqwq5EpDdbXptWduucKJibWeRf9ZS42rG1HoLdWtPpbfrUmiZNoJTnPhtEmuqsn",
   "6HJetMbdHBuk3mLUainxAPpBpWzDgYbHGTS2TqDAUSX2": "3RVj5JDxDqwCKsASgFetQHpEgeEhNCKUYRchLDJaTJTe3DvLntMjZsr8ZRLmu2yAbFSLSdkDDqRSBhAoJzE5GnFN",
   "AuPp4YTMTyqxYXQnHc5KUc6pUuCSsHQpBJhgnD45yqrf": "4xVejNryGsbGqTqdtZNNduv5de4aXBHViq4Jmd8NPuC2JHEQbyirpUjM7c1Abmdd62GZ3cN77UHamNq7U3sv1uYi",
-  "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9": "673MACkHv2pnB6M1H3EYZxCxkocxWZJpubdUQWgQQqwD5Rmv5cGBbBXovbu7TABW6u9KxUJKrPfcihLrouAY9jL2",
+  "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9": "3FguMvWNiiRwQKNZrjtCXe9hDL3McAkA8CfKsyLLyHsAbVBxMXMV12Sgb1457qDDnWiNzj9ASUgXAZaCACLkm3qp",
   "78N177fzNJpp8pG49xDv1efYcTMSzo9tPTKEA9mAVkh2": "NQKUzVopiv533Vzg1Ufz84yaW64NNiToxYgbQuzBtAZeuQGvsP6mMZCD4SyYUWw3spEX3Mp87MzrrFPHCfMLHPR",
   "FqojC24nUn3x6oMQC2ypBHmtH7rFAnKS6DvwsJoCMaiv": "3rTYAKCYi82pcD7zxHcNbvbN2PVyZS3ZWCJct9pmQ28unnCSReAjVvMSkxD4JheHio7ekFQPivoS149WfqpqZQwq",
   "7QBQLNXfCHNhuCsvzBWH3kMMh6NAiKyZSfb1NYjfVXNi": "2wf7Fi5QQVRwmNs5YG1iXLnzDkYdrektQqE82F5DfDZ2P1LPyPoGw2BKduHQpZG3M1aNYKxwWyRKxokpXe7PLTY2",
   "BnfiHRDpHQ5yQevvwnzTmxtaB1Ek276fV5oTY9bi71EA": "5j94s9QDnENB9PCNEjyawUU31GFCBJ5soNuSmYPjTpdYWJq5YGELYWrLYLFqRt78wdCQqfr9cDxuqvnMHS5YyPLx",
   "387FRwow6MKDhSwuMULhKjqeXuxoBY4BbbaSntdk9LaH": "4eoVkAiCqK4RaMzKf96JRsYNayYAcyJV9f2hS6VYxooEEp9tCYQbzqTk9A4KVeoAf9dDwhD7GzW6ZUs9A2n9SMNj",
-  "FAicXNV5FVqtfbpn4Zccs71XcfGeyxBSGbqLDyDJZjke": "5UxDjHznqBY7ZWXEBeumuM6jU43HNWzz1TbgkVWzPPFSMgXrPKixJ5kCNUyPzsVegTiSs62f2rYhBCBS7DAfN7NX",
-  "71PCu3E4JP5RDBoY6wJteqzxkKNXLyE1byg5BTAL9UtQ": "2v3k3NZ3zjFoW1K7fs2ZVbZQU4TBRCbYnj7B8ErCZpkKWT4joXLZo75aUMZStLjrsu77vgd3kCdHN1DZWTNpemmF",
+  "FAicXNV5FVqtfbpn4Zccs71XcfGeyxBSGbqLDyDJZjke": "a4N9o2BsSRchxufKAtiLNcN6TcSiVZWZxZiQvt3CA4G3Dsrgiz5HpKjMtSbjdXdXBYgz8Ptcb2VCGwaRb61bDnx",
+  "71PCu3E4JP5RDBoY6wJteqzxkKNXLyE1byg5BTAL9UtQ": "5MiwWgvfVFNcbogjxaW6xrZFb4fVn1Tso5btK1mNMdWwEKEjgS1qfDHGMSMAP3mL4FrLdzP3dGLp2MmNoKvQCdmx",
   "CXnf4Tt7qFz3KZNwn3Yve5MKaRyxGoAy2eDX3QT8e99m": "Di8xNU2rHZUzkr5kYBLzfpQTZcJeSPNP414iSUENeWjz15SCk7usaV8eTdWV9UvcM9Bre8PoRysJHYNwd5Pm7LZ",
   "2net6etAtTe3Rbq2gKECmQwnzcKVXRaLcHy2Zy1iCiWz": "2C3kj8oLmuVWFeBukUjcbbPJ6dKfEg54eTuGFmksHGvwrcQWymRDxDjjp9gEKZXJq1jvsdTR91wF1seo8chfp4Cb",
-  "CAPn1yH4oSywsxGU456jfgTrSSUidf9jgeAnHceNUJdw": "3cjnbR6qFZLyF72BFSydBGHJMyh6aea6NcrF7hMd6d6RHZFisFpoCHBPyJnZMVFnMgjduo98WpZ2FPDF3Bgh66vg",
-  "EqiFgyNw6kgrmYstWyrP8VjKhka7XEmKTZzHSmwpr1Zb": "GLUV1tvfhKB62Dr6jDsKAxy8BGTVrqyxVvNYVXj2cpstnXs5Kmt2cXJQ5jTKVnXXPZGDwKJCVG7E3b5kqXAw8ty"
+  "CAPn1yH4oSywsxGU456jfgTrSSUidf9jgeAnHceNUJdw": "4Mymz6PQHkaMAiCuFENU1ysksSKmG8ie8vJWmg23XS27dmzoqgrCC8UXgy84EVv1C5T1wwQEDJizaepyC5HsJJBX",
+  "EqiFgyNw6kgrmYstWyrP8VjKhka7XEmKTZzHSmwpr1Zb": "L8z7SBJCn2x4gUFNFQFAjCdaX7JCCpro4ENwqwHSEKGDVWpcNmzrLbaHNjwCZgJhVkfQRSd47YN5m1FzCJvvMWk"
  },
  "bought": {
   "GBQFgn3aJSmsG78wd1JYhhe5Nu2AdLiJqXQYeZeipump": 1796489211,
@@ -14402,9 +14412,9 @@
    "pnl": -26.6148
   },
   "ban": {
-   "trades": 39,
+   "trades": 40,
    "wins": 10,
-   "pnl": -52.2044
+   "pnl": -53.8338
   },
   "Emmyk": {
    "trades": 6,
