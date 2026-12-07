@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 175636.62666625073,
+ "balance": 175627.08820471226,
  "positions": [
   {
    "id": 759,
@@ -19,9 +19,9 @@
    "entry_liq": 14422802,
    "peak_pct": 0.1,
    "low_pct": -2.9,
-   "value": -0.8968,
+   "value": -0.8894,
    "missing": 0,
-   "last_pct": -1.38
+   "last_pct": -1.3
   },
   {
    "id": 770,
@@ -43,24 +43,6 @@
    "last_pct": -3.02
   },
   {
-   "id": 800,
-   "mint": "h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump",
-   "name": "LIANG",
-   "channel": "GemsmineEth",
-   "msg": 29094,
-   "entry_market": 0.0001089,
-   "entry": 0.00011325600000000001,
-   "notional": 10.0,
-   "entry_time": "2026-12-07T05:17:23Z",
-   "entry_ts": 1796620643,
-   "delay_min": 1.1,
-   "entry_liq": 22288,
-   "peak_pct": 0.0,
-   "low_pct": 0.0,
-   "value": 0.0,
-   "missing": 29
-  },
-  {
    "id": 801,
    "mint": "wjtfbqJa2fGybxjmL7gqft2fW8S7mBRnx6aXDNTpump",
    "name": "SATINU",
@@ -76,7 +58,7 @@
    "peak_pct": 0.0,
    "low_pct": 0.0,
    "value": 0.0,
-   "missing": 15
+   "missing": 17
   },
   {
    "id": 802,
@@ -93,9 +75,9 @@
    "entry_liq": 21517,
    "peak_pct": 4.2,
    "low_pct": -13.3,
-   "value": -1.2034,
+   "value": -1.0686,
    "missing": 0,
-   "last_pct": -4.7
+   "last_pct": -3.24
   },
   {
    "id": 803,
@@ -113,7 +95,7 @@
    "peak_pct": 0.0,
    "low_pct": 0.0,
    "value": 0.0,
-   "missing": 11
+   "missing": 13
   }
  ],
  "closed": [
@@ -14462,6 +14444,24 @@
    "peak_pct": 0.0,
    "low_pct": 0.0,
    "reason": "χάθηκε η τιμή (rug;)"
+  },
+  {
+   "id": 800,
+   "name": "LIANG",
+   "mint": "h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump",
+   "channel": "GemsmineEth",
+   "msg": 29094,
+   "entry_time": "2026-12-07T05:17:23Z",
+   "exit_time": "2026-12-07T05:48:17Z",
+   "delay_min": 1.1,
+   "entry_market": 0.0001089,
+   "exit_market": 5.445e-06,
+   "hold_min": 30.9,
+   "pnl": -9.5385,
+   "pnl_pct": -95.38,
+   "peak_pct": 0.0,
+   "low_pct": 0.0,
+   "reason": "χάθηκε η τιμή (rug;)"
   }
  ],
  "seen": {},
@@ -14471,19 +14471,11 @@
   "entries": 0
  },
  "stats": {
-  "scans": 12704,
+  "scans": 12706,
   "pools_checked": 0,
   "rejects": {}
  },
  "equity_history": [
-  [
-   "2026-12-03T12:17:31Z",
-   176493.3748
-  ],
-  [
-   "2026-12-03T12:18:30Z",
-   176493.3486
-  ],
   [
    "2026-12-03T12:19:30Z",
    176493.5739
@@ -34475,13 +34467,17 @@
   [
    "2026-12-07T05:47:45Z",
    175633.4788
+  ],
+  [
+   "2026-12-07T05:48:17Z",
+   175624.1445
+  ],
+  [
+   "2026-12-07T05:49:39Z",
+   175624.0825
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-05T16:51:52Z",
-   "msg": "ΑΓΟΡΑ Blep — call από SpyDefiLive (πριν 2′) @ 4.436e-05, ρευστ. 13,288$"
-  },
   {
    "t": "2026-12-05T16:57:30Z",
    "msg": "ΚΛΕΙΣΙΜΟ Blep [SpyDefiLive] — SL -40% — -6.64$ (κορυφή +20%)"
@@ -35677,9 +35673,13 @@
   {
    "t": "2026-12-07T05:35:46Z",
    "msg": "ΑΓΟΡΑ FISHBILL — call από SpyDefiLive (πριν 2′) @ 5.777e-05, ρευστ. 15,389$"
+  },
+  {
+   "t": "2026-12-07T05:48:17Z",
+   "msg": "ΚΛΕΙΣΙΜΟ LIANG [GemsmineEth] — χάθηκε η τιμή (rug;) — -9.54$ (κορυφή +0%)"
   }
  ],
- "last_run": "2026-12-07T05:47:45Z",
+ "last_run": "2026-12-07T05:49:39Z",
  "next_id": 804,
  "epoch": "2026-11-28-calls",
  "mode": "calls",
@@ -35743,8 +35743,8 @@
    "posts": 1250,
    "calls": 996,
    "dupes": 652,
-   "pnl": -153.2944,
-   "trades": 124,
+   "pnl": -162.8329,
+   "trades": 125,
    "wins": 36
   },
   "TOXICgambols": {
