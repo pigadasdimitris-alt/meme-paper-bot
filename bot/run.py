@@ -10,7 +10,7 @@ from pathlib import Path
 import contextlib
 import urllib.request
 
-from . import kol, attention, calls, compress, hlp, ibs, newhigh, orb, pump, rsi2, rsi2c, surge, tsmom, config as C
+from . import rsi2etf, kol, attention, calls, compress, hlp, ibs, newhigh, orb, pump, rsi2, rsi2c, surge, tsmom, config as C
 from . import copybot, data, engine, live, majors
 from .report import write_readme
 
@@ -234,6 +234,7 @@ _CSH = {}   # κοινά κεριά/τιμές για όλες τις παραλ
 #   trend (1 trade / εβδομάδες), funding (κανένα trade, ~3%/χρόνο· μένει ως πήχης από το backtest),
 #   compress baseline (αρνητικό 2024–2026 στο backtest) και compress_vol2_t2 (ίδια σήματα με το vol2).
 MAJORS = {"orb": ("ORB Nasdaq (QQQ)", orb.EPOCH, orb.cycle),
+          "rsi2etf": ("RSI(2) σε 25 αγορές", rsi2etf.EPOCH, rsi2etf.cycle),
           "kol": ("KOL πορτοφόλια", kol.EPOCH, kol.cycle),
           # 2/12/2026: προστέθηκε από τον ερευνητή (backtest εκτός δείγματος PF 2,0, 69 trades)
           "rsi2": ("RSI(2) Nasdaq (QQQ)", rsi2.EPOCH, rsi2.cycle),

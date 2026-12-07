@@ -952,3 +952,22 @@ def test_kol_ignores_airdrop_without_sol_spent():
           "meta": {"err": None, "preBalances": [10, 5], "postBalances": [9, 5], "preTokenBalances": [],
                    "postTokenBalances": [{"owner": W, "mint": M, "uiTokenAmount": {"uiAmount": 10}}]}}
     assert kol.token_deltas(tx, W) == {M: (0.0, 10.0)} and kol.sol_change(tx, W) == 0.0
+
+
+def test_rsi2etf_enters_dip_in_uptrend_and_exits_on_recovery():
+    from datetime import datetime, timedelta, timezone
+    from bot import majors, rsi2etf
+    t = datetime(2026, 12, 7, 20, 45, tzinfo=timezone.utc)          # 15:45 Νέα Υόρκη, Δευτέρα
+    up = [100 + i * 0.5 for i in range(240)]
+    dip = up[:-2] + [up[-3] - 6, up[-3] - 9]                         # απότομη πτώση 2 ημερών σε ανοδική τάση
+    def mk(series, day):
+        return [(f"d{i}", v) for i, v in enumerate(series[:-1])] + [(day, series[-1])]
+    prices = {"GLD": dip}
+    fn = lambda s: mk(prices.get(s, up), "2026-12-07")
+    st = majors.new_state(t, rsi2etf.EPOCH, "rsi2etf")
+    rsi2etf.cycle(st, t, daily_fn=fn)
+    assert [p["name"] for p in st["positions"]] == ["GLD"] and abs(majors.equity(st) - 100) < 0.1
+    prices["GLD"] = dip + [dip[-1] + 12]
+    fn2 = lambda s: mk(prices.get(s, up + [up[-1]]), "2026-12-08")
+    rsi2etf.cycle(st, t + timedelta(days=1), daily_fn=fn2)
+    assert not st["positions"] and st["closed"][0]["pnl"] > 0
