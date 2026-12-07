@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 175569.01466179744,
+ "balance": 175569.16256069407,
  "positions": [
   {
    "id": 811,
@@ -19,9 +19,9 @@
    "entry_liq": 9676,
    "peak_pct": 49.4,
    "low_pct": -21.3,
-   "value": -1.3143,
+   "value": -1.2603,
    "missing": 0,
-   "last_pct": -5.91
+   "last_pct": -5.32
   },
   {
    "id": 815,
@@ -76,28 +76,9 @@
    "entry_liq": 15556,
    "peak_pct": 54.6,
    "low_pct": -6.4,
-   "value": 4.2693,
+   "value": 2.7563,
    "missing": 0,
-   "last_pct": 54.58
-  },
-  {
-   "id": 820,
-   "mint": "BxYf3ivtN4kxxQdK2rCbUqzgcucQLXQmrdNu9JaDpump",
-   "name": "Schröders",
-   "channel": "GemsmineEth",
-   "msg": 29139,
-   "entry_market": 2.949e-05,
-   "entry": 3.06696e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-07T13:42:15Z",
-   "entry_ts": 1796650935,
-   "delay_min": 0.0,
-   "entry_liq": 10308,
-   "peak_pct": 58.9,
-   "low_pct": -24.7,
-   "value": 0.9367,
-   "missing": 0,
-   "last_pct": 18.48
+   "last_pct": 38.19
   }
  ],
  "closed": [
@@ -14770,6 +14751,24 @@
    "peak_pct": 48.8,
    "low_pct": -40.3,
    "reason": "SL -40%"
+  },
+  {
+   "id": 820,
+   "name": "Schröders",
+   "mint": "BxYf3ivtN4kxxQdK2rCbUqzgcucQLXQmrdNu9JaDpump",
+   "channel": "GemsmineEth",
+   "msg": 29139,
+   "entry_time": "2026-12-07T13:42:15Z",
+   "exit_time": "2026-12-07T14:04:43Z",
+   "delay_min": 0.0,
+   "entry_market": 2.949e-05,
+   "exit_market": 3.242e-05,
+   "hold_min": 22.5,
+   "pnl": 0.1479,
+   "pnl_pct": 1.48,
+   "peak_pct": 58.9,
+   "low_pct": -24.7,
+   "reason": "κλείδωμα κέρδους (κορυφή +59%)"
   }
  ],
  "seen": {},
@@ -14779,19 +14778,11 @@
   "entries": 0
  },
  "stats": {
-  "scans": 13189,
+  "scans": 13191,
   "pools_checked": 0,
   "rejects": {}
  },
  "equity_history": [
-  [
-   "2026-12-03T20:40:35Z",
-   176412.4329
-  ],
-  [
-   "2026-12-03T20:41:35Z",
-   176412.9056
-  ],
   [
    "2026-12-03T20:42:35Z",
    176413.4338
@@ -34783,13 +34774,17 @@
   [
    "2026-12-07T14:02:44Z",
    175571.9926
+  ],
+  [
+   "2026-12-07T14:04:09Z",
+   175569.6405
+  ],
+  [
+   "2026-12-07T14:04:43Z",
+   175569.7448
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-05T19:57:59Z",
-   "msg": "ΚΛΕΙΣΙΜΟ Fluffball [SpyDefiLive] — TP +100% — +11.57$ (κορυφή +134%)"
-  },
   {
    "t": "2026-12-05T20:08:01Z",
    "msg": "ΚΛΕΙΣΙΜΟ A=NUS [SpyDefiLive] — SL -40% — -8.08$ (κορυφή +37%)"
@@ -35985,9 +35980,13 @@
   {
    "t": "2026-12-07T13:42:15Z",
    "msg": "ΑΓΟΡΑ Schröders — call από GemsmineEth (πριν 0′) @ 2.949e-05, ρευστ. 10,308$"
+  },
+  {
+   "t": "2026-12-07T14:04:43Z",
+   "msg": "ΚΛΕΙΣΙΜΟ Schröders [GemsmineEth] — κλείδωμα κέρδους (κορυφή +59%) — +0.15$ (κορυφή +59%)"
   }
  ],
- "last_run": "2026-12-07T14:02:44Z",
+ "last_run": "2026-12-07T14:04:43Z",
  "next_id": 821,
  "epoch": "2026-11-28-calls",
  "mode": "calls",
@@ -36051,9 +36050,9 @@
    "posts": 1288,
    "calls": 1021,
    "dupes": 675,
-   "pnl": -171.2796,
-   "trades": 126,
-   "wins": 36
+   "pnl": -171.1317,
+   "trades": 127,
+   "wins": 37
   },
   "TOXICgambols": {
    "last_post": "2026-12-06T19:57:43Z",
