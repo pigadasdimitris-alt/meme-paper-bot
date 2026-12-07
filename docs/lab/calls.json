@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 175539.71896951395,
+ "balance": 175529.94806307912,
  "positions": [
   {
    "id": 815,
@@ -19,9 +19,9 @@
    "entry_liq": 49973,
    "peak_pct": 13.8,
    "low_pct": -22.2,
-   "value": -2.2815,
+   "value": -2.3395,
    "missing": 0,
-   "last_pct": -16.38
+   "last_pct": -17.01
   },
   {
    "id": 818,
@@ -57,9 +57,9 @@
    "entry_liq": 22630,
    "peak_pct": 25.6,
    "low_pct": -15.5,
-   "value": -1.5624,
+   "value": -1.5371,
    "missing": 0,
-   "last_pct": -8.59
+   "last_pct": -8.32
   },
   {
    "id": 826,
@@ -76,9 +76,9 @@
    "entry_liq": 2153344,
    "peak_pct": 3.1,
    "low_pct": -2.2,
-   "value": -0.8676,
+   "value": -0.8569,
    "missing": 0,
-   "last_pct": -1.07
+   "last_pct": -0.95
   },
   {
    "id": 829,
@@ -95,9 +95,9 @@
    "entry_liq": 59626,
    "peak_pct": 2.2,
    "low_pct": -16.7,
-   "value": -1.2135,
+   "value": -1.1208,
    "missing": 0,
-   "last_pct": -4.81
+   "last_pct": -3.81
   },
   {
    "id": 841,
@@ -133,28 +133,9 @@
    "entry_liq": 24757,
    "peak_pct": 31.7,
    "low_pct": -9.3,
-   "value": -0.5678,
+   "value": -0.6166,
    "missing": 0,
-   "last_pct": 2.18
-  },
-  {
-   "id": 852,
-   "mint": "4a1LmSyc6jKDSuBscXR637LusJV8iYRY8DXKoGHopump",
-   "name": "Pikku",
-   "channel": "SpyDefiLive",
-   "msg": 47931,
-   "entry_market": 5.371e-05,
-   "entry": 5.58584e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-07T20:03:21Z",
-   "entry_ts": 1796673801,
-   "delay_min": 2.7,
-   "entry_liq": 14733,
-   "peak_pct": 37.5,
-   "low_pct": -13.9,
-   "value": -1.4257,
-   "missing": 0,
-   "last_pct": -7.11
+   "last_pct": 1.65
   }
  ],
  "closed": [
@@ -15403,6 +15384,24 @@
    "peak_pct": 0.0,
    "low_pct": 0.0,
    "reason": "χάθηκε η τιμή (rug;)"
+  },
+  {
+   "id": 852,
+   "name": "Pikku",
+   "mint": "4a1LmSyc6jKDSuBscXR637LusJV8iYRY8DXKoGHopump",
+   "channel": "SpyDefiLive",
+   "msg": 47931,
+   "entry_time": "2026-12-07T20:03:21Z",
+   "exit_time": "2026-12-07T21:45:57Z",
+   "delay_min": 2.7,
+   "entry_market": 5.371e-05,
+   "exit_market": 1.333e-06,
+   "hold_min": 102.6,
+   "pnl": -9.7709,
+   "pnl_pct": -97.71,
+   "peak_pct": 37.5,
+   "low_pct": -97.5,
+   "reason": "SL -40%"
   }
  ],
  "seen": {},
@@ -15412,19 +15411,11 @@
   "entries": 0
  },
  "stats": {
-  "scans": 13574,
+  "scans": 13576,
   "pools_checked": 0,
   "rejects": {}
  },
  "equity_history": [
-  [
-   "2026-12-04T03:07:53Z",
-   176333.3494
-  ],
-  [
-   "2026-12-04T03:08:53Z",
-   176334.5316
-  ],
   [
    "2026-12-04T03:09:53Z",
    176334.4459
@@ -35416,13 +35407,17 @@
   [
    "2026-12-07T21:45:22Z",
    175527.0025
+  ],
+  [
+   "2026-12-07T21:45:57Z",
+   175518.6409
+  ],
+  [
+   "2026-12-07T21:47:19Z",
+   175518.6792
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-06T05:20:39Z",
-   "msg": "ΚΛΕΙΣΙΜΟ Pinu [SpyDefiLive] — TP +100% — +12.91$ (κορυφή +148%)"
-  },
   {
    "t": "2026-12-06T05:29:15Z",
    "msg": "ΑΓΟΡΑ POGE — call από SpyDefiLive (πριν 1′) @ 5.155e-05, ρευστ. 14,193$"
@@ -36618,9 +36613,13 @@
   {
    "t": "2026-12-07T21:37:20Z",
    "msg": "ΚΛΕΙΣΙΜΟ MIAOMIAO [SpyDefiLive] — χάθηκε η τιμή (rug;) — -9.54$ (κορυφή +0%)"
+  },
+  {
+   "t": "2026-12-07T21:45:57Z",
+   "msg": "ΚΛΕΙΣΙΜΟ Pikku [SpyDefiLive] — SL -40% — -9.77$ (κορυφή +38%)"
   }
  ],
- "last_run": "2026-12-07T21:45:22Z",
+ "last_run": "2026-12-07T21:47:19Z",
  "next_id": 856,
  "epoch": "2026-11-28-calls",
  "mode": "calls",
@@ -36656,8 +36655,8 @@
    "last_id": 47953,
    "posts": 2643,
    "calls": 2248,
-   "pnl": 175862.9665,
-   "trades": 632,
+   "pnl": 175853.1956,
+   "trades": 633,
    "wins": 161,
    "dupes": 597
   },
