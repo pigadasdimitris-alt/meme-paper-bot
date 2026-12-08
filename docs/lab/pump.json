@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 178672.63296201103,
+ "balance": 178669.74003078067,
  "positions": [
   {
    "id": 1542,
@@ -58,9 +58,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 1.0,
    "low_pct": -1.3,
-   "value": -0.7248,
+   "value": -0.6738,
    "missing": 0,
-   "last_pct": 0.48
+   "last_pct": 1.03
   },
   {
    "id": 1549,
@@ -88,35 +88,6 @@
    "value": -1.8348,
    "missing": 0,
    "last_pct": -11.54
-  },
-  {
-   "id": 1551,
-   "kind": "call",
-   "mint": "5qnuj7HXauamAKQfKmNDhRz6DUMn168ixZzXDnaJpump",
-   "name": "pippin",
-   "channel": "SpyDefiLive",
-   "entry_market": 2.834014854e-05,
-   "entry": 2.94737544816e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-08T11:16:37Z",
-   "entry_ts": 1796728597,
-   "pool": "6cGmNWdhYqLXvBYWVMa8KvtcwSbJifDRb7sRWK2JrBhf",
-   "flags": [
-    "οι πρώτοι αγοραστές πουλάνε ήδη"
-   ],
-   "insiders": {
-    "FHpcNSe6tb2n15bAdq4BkeYWGyZKFD7yLYrH92ng7wCT": 608.68,
-    "A7QQmsxq6a59xve7EXRf5aBGZ3aUraqNBxDnJutgfzmL": 316.71,
-    "EqiFgyNw6kgrmYstWyrP8VjKhka7XEmKTZzHSmwpr1Zb": 191.51,
-    "9VHHmcBGgKtAxRfYBeenNZB6SaNNFuPsKQnurgAg5h4B": 182.45,
-    "Phhrg6oXPVmShUJdz2tnsidrAgwpHpYKauuGKbPVjEV": 150.05
-   },
-   "cluster_pct": 0.0,
-   "peak_pct": 0.0,
-   "low_pct": -0.0,
-   "value": -0.7725,
-   "missing": 0,
-   "last_pct": -0.04
   }
  ],
  "closed": [
@@ -11248,6 +11219,29 @@
    "pnl_pct": -6.21,
    "reason": "dump: οι insiders πούλησαν 63%",
    "hold_min": 54.2
+  },
+  {
+   "id": 1551,
+   "kind": "call",
+   "mint": "5qnuj7HXauamAKQfKmNDhRz6DUMn168ixZzXDnaJpump",
+   "name": "pippin",
+   "channel": "SpyDefiLive",
+   "entry_time": "2026-12-08T11:16:37Z",
+   "entry_market": 2.834014854e-05,
+   "flags": [
+    "οι πρώτοι αγοραστές πουλάνε ήδη"
+   ],
+   "cluster_pct": 0.0,
+   "peak_pct": 0.0,
+   "low_pct": -23.0,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-08T11:19:01Z",
+   "exit_market": 2.182e-05,
+   "pnl": -2.8929,
+   "pnl_pct": -28.93,
+   "reason": "dump: οι insiders πούλησαν 59%",
+   "hold_min": 2.4
   }
  ],
  "seen": {},
@@ -11257,21 +11251,13 @@
   "entries": 0
  },
  "stats": {
-  "scans": 14348,
+  "scans": 14350,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 48,
   "bubbles_ok": 327
  },
  "equity_history": [
-  [
-   "2026-12-04T20:07:48Z",
-   178776.8685
-  ],
-  [
-   "2026-12-04T20:08:24Z",
-   178776.8619
-  ],
   [
    "2026-12-04T20:09:48Z",
    178776.9919
@@ -31263,13 +31249,17 @@
   [
    "2026-12-08T11:17:21Z",
    178668.7645
+  ],
+  [
+   "2026-12-08T11:19:01Z",
+   178666.695
+  ],
+  [
+   "2026-12-08T11:19:22Z",
+   178666.695
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-06T23:17:47Z",
-   "msg": "ΑΣΠΙΔΑ: δεν αγόρασα Iro [SpyDefiLive] — οι πρώτοι αγοραστές πουλάνε ήδη, ρηχό pool, ολοκαίνουριο pool"
-  },
   {
    "t": "2026-12-06T23:29:09Z",
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα SATS [SpyDefiLive] — φούσκωσε ήδη πριν το call, οι πρώτοι αγοραστές πουλάνε ήδη, ρηχό pool, ολοκαίνουριο pool"
@@ -32465,9 +32455,13 @@
   {
    "t": "2026-12-08T11:16:37Z",
    "msg": "ΑΓΟΡΑ pippin [SpyDefiLive] — call @ 2.83401e-05 · σημάδια: οι πρώτοι αγοραστές πουλάνε ήδη"
+  },
+  {
+   "t": "2026-12-08T11:19:01Z",
+   "msg": "ΚΛΕΙΣΙΜΟ pippin — dump: οι insiders πούλησαν 59% — -2.89$ (κορυφή +0%)"
   }
  ],
- "last_run": "2026-12-08T11:17:21Z",
+ "last_run": "2026-12-08T11:19:22Z",
  "next_id": 1552,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -32498,9 +32492,9 @@
    "cluster_pct": null,
    "peak_pct": 12.2,
    "low_pct": 0.0,
-   "value": 0.0986,
+   "value": 0.2518,
    "missing": 0,
-   "last_pct": 9.4
+   "last_pct": 11.06
   }
  ],
  "events": [],
@@ -32932,10 +32926,10 @@
   "H23JNBNuqta89icum8DBu7m6LYwMj6xqosEQqywhjxQF": 1796728150,
   "5qnuj7HXauamAKQfKmNDhRz6DUMn168ixZzXDnaJpump": 1796728597
  },
- "last_dump_check": 1796728597,
+ "last_dump_check": 1796728741,
  "shield": {
-  "taken": 499,
-  "taken_pnl": 178572.6328,
+  "taken": 500,
+  "taken_pnl": 178569.7399,
   "blocked": 1047,
   "blocked_pnl": 1067.5643,
   "cluster_n": 4,
