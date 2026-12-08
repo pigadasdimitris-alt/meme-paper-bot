@@ -1,12 +1,92 @@
 {
- "updated": "2026-12-08T19:13:55Z",
+ "updated": "2026-12-08T19:25:57Z",
  "now": {
-  "topic": "Πτωτική αγορά (short/μετρητά όταν BTC<SMA100) + OpenBB + mean reversion μετοχών Nasdaq-100",
-  "detail": "Δοκιμές short σε σπάσιμο προς τα κάτω / αποτυχημένο rebound / αδύναμα coins έναντι BTC, κυρίως σε 2022 και 2025–2026· έλεγχος αν το OpenBB δίνει δωρεάν ημερήσια μετοχών."
+  "topic": "Σε αναμονή μέχρι αύριο",
+  "detail": "Μετοχές Nasdaq-100 (ουρά): ΥΠΟΣΧΟΜΕΝΗ, μπήκε ως paper agent ndxmr (OOS PF 1,85, 865 trades, θετική και το 2022). Πτωτική αγορά crypto: short σε αποτυχημένο rebound ΟΡΙΑΚΗ (OOS PF 2,7 αλλά χάνει σε 2023–24)· breakdown, κραχ, αδύναμα coins ΑΠΕΤΥΧΑΝ. OpenBB: δεν χρειάζεται."
  },
- "next": "Αύριο: τρόπος να βρεθούν ημερήσια μετοχών Nasdaq-100 (data branch) για το mean reversion μετοχών· αλλιώς νέα ιδέα crypto 1h.",
+ "next": "Αύριο: πτωτική αγορά — short rebound με καλύτερο διαχωρισμό φάσης (π.χ. funding/OI ή 12μηνη απόδοση BTC) και long/short ζεύγη· έλεγχος αν οι βουτιές μετοχών δουλεύουν και στο S&P 500.",
  "criteria": "ΥΠΟΣΧΟΜΕΝΗ: out-of-sample PF ≥ 1,2, ≥ 50 trades, θετική στα περισσότερα έτη, σταθερή σε γειτονικές ρυθμίσεις.",
  "ideas": [
+  {
+   "id": "x_meanrev_ndx_stocks",
+   "date": "2026-12-08",
+   "name": "Mean reversion σε 100 μετοχές του Nasdaq-100 (ATRP πάνω μισό, RSI(3)<10, limit −1%, έξοδος +1,75%)",
+   "verdict": "ΥΠΟΣΧΟΜΕΝΗ",
+   "source": "backtest.substack.com «Buying Weakness on the Nasdaq 100» (ουρά: X @SystematicPeter)",
+   "file": "bot/ndxmr.py",
+   "oos": {
+    "period": "2022–2026",
+    "pf": 1.85,
+    "trades": 865,
+    "max_dd_pct": -9.1,
+    "cagr_pct": 20.0
+   },
+   "note": "Μπήκε ως paper agent 2026-12-08. IS 2012–2021 PF 1,84 (1.070 trades, DD −6%). Θετική ΚΑΘΕ χρονιά 2012–2026· 2022 (πτωτική) +61%. Σταθερή: RSI<5/15/20 OOS PF 2,24/1,49/1,39, όριο 0/0,5/2% → 1,61/1,69/1,86, στόχος 1/2,5/3,5% → 1,81/1,61/1,50, διπλή ολίσθηση 1,75, χωρίς τα 2 καλύτερα 1,78. 63% επιτυχία, ~3,4 trades/εβδ., Sharpe 1,42. Χειρότερο trade −28% (χωρίς stop). Προσοχή: σημερινές μετοχές (survivorship bias)· το άρθρο χωρίς bias δίνει PF 1,69. Ο κώδικας του agent σε replay 2025–2026: 368 trades, PF 1,47 (backtest 369, 1,51). Δεδομένα Yahoo με User-Agent browser δούλεψαν από εδώ."
+  },
+  {
+   "id": "bear_short_failed_rebound",
+   "date": "2026-12-08",
+   "name": "Πτωτική αγορά: short σε αποτυχημένο rebound (BTC<SMA100, coin<SMA50, RSI(2)>80 → short, κάλυψη κάτω από SMA5 ή 10 μέρες)",
+   "verdict": "ΟΡΙΑΚΗ",
+   "source": "Αίτημα Δημήτρη 8/12 (καθρέφτης του Connors RSI(2)· Quantpedia «Revisiting trend-following and mean-reversion in Bitcoin»)",
+   "file": "docs/bear_bt.json",
+   "oos": {
+    "period": "2025–2026",
+    "pf": 2.72,
+    "trades": 233,
+    "max_dd_pct": -8.2,
+    "cagr_pct": 23.3
+   },
+   "note": "OOS εξαιρετικό και σταθερό (RSI>70/80/90: PF 2,1/2,7/2,7), αλλά IS 2021–2024 PF 0,95. Ανά έτος: 2021 −1%, 2022 +20% (PF 1,46), 2023 −12%, 2024 −12%, 2025 +41%, 2026 +5,5%. Κερδίζει στις πραγματικές πτωτικές χρονιές (2022, 2025–26) και χάνει στις διορθώσεις μέσα σε ανοδική αγορά (2023–24). Φίλτρα BTC<SMA200 / SMA100 με κλίση / coin<SMA200 ΔΕΝ το διόρθωσαν. Σε ανοδική αγορά (χωρίς φίλτρο) PF 0,77. Υποψήφιο αν θέλουμε agent ειδικά για πτώση."
+  },
+  {
+   "id": "bear_short_breakdown",
+   "date": "2026-12-08",
+   "name": "Πτωτική αγορά: short σε σπάσιμο χαμηλού 10/20/30 ημερών (BTC<SMA100), κάλυψη σε υψηλό 5/10/20 ημερών",
+   "verdict": "ΑΠΕΤΥΧΕ",
+   "source": "Αίτημα Δημήτρη 8/12 (καθρέφτης «BTC at MAX», Quantpedia)",
+   "file": "docs/bear_bt.json",
+   "oos": {
+    "period": "2025–2026",
+    "pf": 1.12,
+    "trades": 178,
+    "max_dd_pct": -31.4,
+    "cagr_pct": 1.6
+   },
+   "note": "IS 2021–2024 PF 0,46–0,75 σε όλες τις 9 ρυθμίσεις, DD −51% έως −58%. OOS μόνο οι αργές καλύψεις (υψηλό 20 ημερών) PF ~1,5 με DD −30%. Χάνει από τα βίαια short squeezes."
+  },
+  {
+   "id": "bear_short_crash_continuation",
+   "date": "2026-12-08",
+   "name": "Πτωτική αγορά: short 1–3 μέρες μετά από ακραία ημερήσια πτώση (z<−1,5/−2/−2,5, BTC<SMA100)",
+   "verdict": "ΑΠΕΤΥΧΕ",
+   "source": "Caporale & Plastun, «Momentum effect in the cryptocurrency market after one-day abnormal returns» (Brunel)",
+   "file": "docs/bear_bt.json",
+   "oos": {
+    "period": "2025–2026",
+    "pf": 0.59,
+    "trades": 153,
+    "max_dd_pct": -13.3,
+    "cagr_pct": -6.7
+   },
+   "note": "Όλες οι 9 ρυθμίσεις PF 0,37–0,87 σε IS και OOS: μετά από κραχ ακολουθεί αναπήδηση, όχι συνέχεια (μετά από κόστη)."
+  },
+  {
+   "id": "bear_short_weakest_vs_btc",
+   "date": "2026-12-08",
+   "name": "Πτωτική αγορά: short στα 2–4 πιο αδύναμα coins έναντι BTC (10/20/30 ημέρες), εβδομαδιαία, BTC<SMA100",
+   "verdict": "ΑΠΕΤΥΧΕ",
+   "source": "Αίτημα Δημήτρη 8/12· Zarattini et al. / AdaptiveTrend (arXiv 2602.11708)",
+   "file": "docs/bear_bt.json",
+   "oos": {
+    "period": "2025–2026",
+    "pf": 1.61,
+    "trades": 104,
+    "max_dd_pct": -14.9,
+    "cagr_pct": 11.4
+   },
+   "note": "IS PF 0,78–0,90 σε όλες τις ρυθμίσεις· OOS 1,04–1,61 αλλά χωρίς τα 2 καλύτερα trades ~1,0–1,26. 2022 θετικό, 2021/23/24 αρνητικά. Σε ανοδική αγορά PF ~0,6."
+  },
   {
    "id": "x_monday_short_nq",
    "date": "2026-12-07",
@@ -683,14 +763,12 @@
    "note": "Η καλύτερη ρύθμιση: εκπαίδευση +2.0%/trade, holdout -2.6%/trade. Τυπικό overfitting."
   }
  ],
- "queue": [
+ "queue": [],
+ "tools_checked": [
   {
-   "id": "x_meanrev_ndx_stocks",
-   "added": "2026-12-07",
-   "name": "Long mean reversion σε μετοχές του Nasdaq-100 (όχι μόνο QQQ)",
-   "source": "X @SystematicPeter (14/10/2026): OOS +35% CAGR, DD −10,6%, κανόνες δημόσιοι",
-   "ask": "Βρες τους δημόσιους κανόνες του (π.χ. RSI/IBS/βουτιά πάνω από SMA200) και δοκίμασε σε μετοχές του Nasdaq-100 με Yahoo ημερήσια (προσοχή survivorship: σημείωσέ το). Περισσότερα trades από το RSI(2) στο QQQ.",
-   "status": "7/12: βρέθηκαν οι κανόνες (backtest.substack: top μισό ATRP 63, RSI(3)<10, limit −1% κάτω από το χαμηλό, έξοδος +1,75% πάνω από το κλείσιμο, χωρίς stop, PF 1,69, 1.668 trades 2016–2026)· δεν δοκιμάστηκε: ο ερευνητής δεν έχει πρόσβαση σε ημερήσια μετοχών (Yahoo μπλοκαρισμένο εδώ)."
+   "date": "2026-12-08",
+   "name": "OpenBB 5.0 (pip install openbb)",
+   "note": "Εγκαθίσταται (χρειάζεται και openbb-yfinance). Χωρίς κλειδί: yfinance (μετοχές/ETF/futures/crypto ημερήσια), CBOE, TMX, Nasdaq, Fama-French, Federal Reserve, ECB/OECD/IMF μακροοικονομικά. Από το περιβάλλον του ερευνητή όλα μπλοκάρονται (proxy/DNS) — αλλά το Yahoo απευθείας με User-Agent browser δουλεύει, άρα το OpenBB δεν προσθέτει κάτι απαραίτητο προς το παρόν."
   }
  ]
 }
