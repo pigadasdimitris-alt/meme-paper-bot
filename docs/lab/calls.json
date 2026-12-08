@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 175503.39228168168,
+ "balance": 175513.22757167643,
  "positions": [
   {
    "id": 815,
@@ -57,9 +57,9 @@
    "entry_liq": 2153344,
    "peak_pct": 3.1,
    "low_pct": -2.2,
-   "value": -0.8888,
+   "value": -0.8841,
    "missing": 0,
-   "last_pct": -1.3
+   "last_pct": -1.24
   },
   {
    "id": 829,
@@ -76,9 +76,9 @@
    "entry_liq": 59626,
    "peak_pct": 2.2,
    "low_pct": -16.7,
-   "value": -1.8953,
+   "value": -1.9101,
    "missing": 0,
-   "last_pct": -12.2
+   "last_pct": -12.36
   },
   {
    "id": 850,
@@ -114,9 +114,9 @@
    "entry_liq": 23192,
    "peak_pct": 48.3,
    "low_pct": 0.0,
-   "value": 1.3927,
+   "value": 1.0738,
    "missing": 0,
-   "last_pct": 23.42
+   "last_pct": 19.97
   },
   {
    "id": 862,
@@ -138,25 +138,6 @@
    "last_pct": -1.89
   },
   {
-   "id": 866,
-   "mint": "56733LasX2RKjoS17w9db3WKVF82PAb1DMTgV3HGkvPQ",
-   "name": "ARS",
-   "channel": "GemsmineEth",
-   "msg": 29212,
-   "entry_market": 7.902e-05,
-   "entry": 8.21808e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-07T23:50:45Z",
-   "entry_ts": 1796687445,
-   "delay_min": 0.5,
-   "entry_liq": 20198,
-   "peak_pct": 92.4,
-   "low_pct": 0.0,
-   "value": 7.756,
-   "missing": 0,
-   "last_pct": 92.36
-  },
-  {
    "id": 867,
    "mint": "ES6yxEFnwSY7bB37wwdDVhFQmyJhw39FHYLSoY6ypump",
    "name": "SANTAPEPE",
@@ -169,10 +150,11 @@
    "entry_ts": 1796688338,
    "delay_min": 0.7,
    "entry_liq": 30437,
-   "peak_pct": 0.0,
+   "peak_pct": 27.0,
    "low_pct": 0.0,
-   "value": 0.0,
-   "missing": 5
+   "value": 1.7224,
+   "missing": 0,
+   "last_pct": 26.99
   }
  ],
  "closed": [
@@ -15619,6 +15601,24 @@
    "peak_pct": 37.5,
    "low_pct": -46.4,
    "reason": "SL -40%"
+  },
+  {
+   "id": 866,
+   "name": "ARS",
+   "mint": "56733LasX2RKjoS17w9db3WKVF82PAb1DMTgV3HGkvPQ",
+   "channel": "GemsmineEth",
+   "msg": 29212,
+   "entry_time": "2026-12-07T23:50:45Z",
+   "exit_time": "2026-12-08T00:12:46Z",
+   "delay_min": 0.5,
+   "entry_market": 7.902e-05,
+   "exit_market": 0.0001698,
+   "hold_min": 22.0,
+   "pnl": 9.8353,
+   "pnl_pct": 98.35,
+   "peak_pct": 114.9,
+   "low_pct": 0.0,
+   "reason": "TP +100%"
   }
  ],
  "seen": {},
@@ -15628,19 +15628,11 @@
   "entries": 0
  },
  "stats": {
-  "scans": 13713,
+  "scans": 13715,
   "pools_checked": 0,
   "rejects": {}
  },
  "equity_history": [
-  [
-   "2026-12-04T05:27:15Z",
-   176349.6744
-  ],
-  [
-   "2026-12-04T05:28:15Z",
-   176349.6527
-  ],
   [
    "2026-12-04T05:29:15Z",
    176349.8152
@@ -35632,13 +35624,17 @@
   [
    "2026-12-08T00:10:53Z",
    175506.7343
+  ],
+  [
+   "2026-12-08T00:11:26Z",
+   175506.4589
+  ],
+  [
+   "2026-12-08T00:12:46Z",
+   175510.207
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-06T08:43:32Z",
-   "msg": "ΚΛΕΙΣΙΜΟ ELFONT [SpyDefiLive] — κλείδωμα κέρδους (κορυφή +95%) — -2.79$ (κορυφή +95%)"
-  },
   {
    "t": "2026-12-06T08:48:50Z",
    "msg": "ΑΓΟΡΑ LPQC — call από SpyDefiLive (πριν 3′) @ 6.985e-05, ρευστ. 16,491$"
@@ -36834,9 +36830,13 @@
   {
    "t": "2026-12-08T00:05:38Z",
    "msg": "ΑΓΟΡΑ SANTAPEPE — call από SpyDefiLive (πριν 1′) @ 0.0002334, ρευστ. 30,437$"
+  },
+  {
+   "t": "2026-12-08T00:12:46Z",
+   "msg": "ΚΛΕΙΣΙΜΟ ARS [GemsmineEth] — TP +100% — +9.84$ (κορυφή +115%)"
   }
  ],
- "last_run": "2026-12-08T00:10:53Z",
+ "last_run": "2026-12-08T00:12:46Z",
  "next_id": 868,
  "epoch": "2026-11-28-calls",
  "mode": "calls",
@@ -36900,9 +36900,9 @@
    "posts": 1362,
    "calls": 1089,
    "dupes": 733,
-   "pnl": -186.631,
-   "trades": 129,
-   "wins": 37
+   "pnl": -176.7957,
+   "trades": 130,
+   "wins": 38
   },
   "TOXICgambols": {
    "last_post": "2026-12-07T23:26:39Z",
