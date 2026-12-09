@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 356773.52144955087,
+ "balance": 356767.8833206365,
  "positions": [
   {
    "id": 920,
@@ -57,9 +57,9 @@
    "entry_liq": 45817,
    "peak_pct": 74.5,
    "low_pct": 0.0,
-   "value": 2.4223,
+   "value": 2.132,
    "missing": 0,
-   "last_pct": 34.58
+   "last_pct": 31.43
   },
   {
    "id": 953,
@@ -76,9 +76,9 @@
    "entry_liq": 6799,
    "peak_pct": 42.2,
    "low_pct": -21.9,
-   "value": -0.4766,
+   "value": -0.4639,
    "missing": 0,
-   "last_pct": 3.17
+   "last_pct": 3.31
   },
   {
    "id": 958,
@@ -95,28 +95,9 @@
    "entry_liq": 49979,
    "peak_pct": 81.9,
    "low_pct": -23.4,
-   "value": 4.9353,
+   "value": 5.1187,
    "missing": 0,
-   "last_pct": 61.8
-  },
-  {
-   "id": 964,
-   "mint": "7xLJKG4af4PhXat2KRok1DP4xvvFL2vn5VrnLouEcTbV",
-   "name": "CARRY",
-   "channel": "SpyDefiLive",
-   "msg": 48402,
-   "entry_market": 2.567e-05,
-   "entry": 2.66968e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-09T03:24:21Z",
-   "entry_ts": 1796786661,
-   "delay_min": 1.4,
-   "entry_liq": 11108,
-   "peak_pct": 0.0,
-   "low_pct": -34.7,
-   "value": -3.9696,
-   "missing": 0,
-   "last_pct": -34.67
+   "last_pct": 63.79
   }
  ],
  "closed": [
@@ -17363,6 +17344,24 @@
    "peak_pct": 13.7,
    "low_pct": -49.7,
    "reason": "SL -40%"
+  },
+  {
+   "id": 964,
+   "name": "CARRY",
+   "mint": "7xLJKG4af4PhXat2KRok1DP4xvvFL2vn5VrnLouEcTbV",
+   "channel": "SpyDefiLive",
+   "msg": 48402,
+   "entry_time": "2026-12-09T03:24:21Z",
+   "exit_time": "2026-12-09T03:28:34Z",
+   "delay_min": 1.4,
+   "entry_market": 2.567e-05,
+   "exit_market": 1.213e-05,
+   "hold_min": 4.2,
+   "pnl": -5.6381,
+   "pnl_pct": -56.38,
+   "peak_pct": 5.5,
+   "low_pct": -52.7,
+   "reason": "SL -40%"
   }
  ],
  "seen": {},
@@ -17372,19 +17371,11 @@
   "entries": 0
  },
  "stats": {
-  "scans": 15153,
+  "scans": 15155,
   "pools_checked": 0,
   "rejects": {}
  },
  "equity_history": [
-  [
-   "2026-12-05T09:57:15Z",
-   176198.7027
-  ],
-  [
-   "2026-12-05T09:58:15Z",
-   176198.373
-  ],
   [
    "2026-12-05T09:59:15Z",
    176198.4095
@@ -37376,13 +37367,17 @@
   [
    "2026-12-09T03:26:36Z",
    356773.2282
+  ],
+  [
+   "2026-12-09T03:27:15Z",
+   356776.87
+  ],
+  [
+   "2026-12-09T03:28:34Z",
+   356771.4655
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-07T12:06:56Z",
-   "msg": "ΚΛΕΙΣΙΜΟ Bobo [SpyDefiLiveSol] — κλείδωμα κέρδους (κορυφή +77%) — -0.70$ (κορυφή +77%)"
-  },
   {
    "t": "2026-12-07T12:33:37Z",
    "msg": "ΚΛΕΙΣΙΜΟ CALLOOOR [SpyDefiLiveSol] — SL -40% — -5.04$ (κορυφή +41%)"
@@ -38578,9 +38573,13 @@
   {
    "t": "2026-12-09T03:24:21Z",
    "msg": "ΑΓΟΡΑ CARRY — call από SpyDefiLive (πριν 1′) @ 2.567e-05, ρευστ. 11,108$"
+  },
+  {
+   "t": "2026-12-09T03:28:34Z",
+   "msg": "ΚΛΕΙΣΙΜΟ CARRY [SpyDefiLive] — SL -40% — -5.64$ (κορυφή +6%)"
   }
  ],
- "last_run": "2026-12-09T03:26:36Z",
+ "last_run": "2026-12-09T03:28:34Z",
  "next_id": 965,
  "epoch": "2026-11-28-calls",
  "mode": "calls",
@@ -38616,8 +38615,8 @@
    "last_id": 48402,
    "posts": 3092,
    "calls": 2603,
-   "pnl": 357152.5256,
-   "trades": 721,
+   "pnl": 357146.8875,
+   "trades": 722,
    "wins": 178,
    "dupes": 674
   },
