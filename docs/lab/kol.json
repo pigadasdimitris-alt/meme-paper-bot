@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-12-05T16:44:51Z",
  "start_balance": 100.0,
- "balance": -326.48385232144363,
+ "balance": -331.67132816218583,
  "positions": [
   {
    "id": 177,
@@ -98,25 +98,6 @@
    "last_px": 9.71e-05,
    "missing": 0,
    "last_pct": -7.17
-  },
-  {
-   "id": 217,
-   "mint": "CddDnKfzyKqS8bEnbe6MtXcRfwifK41Y8zw5hv4Wpump",
-   "name": "Cupsey",
-   "kol": "Jack Duval",
-   "kols": 1,
-   "entry_market": 2.388e-05,
-   "entry": 2.48352e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-09T05:32:19Z",
-   "entry_ts": 1796794339,
-   "peak_pct": 17.5,
-   "low_pct": -39.5,
-   "value": -4.4182,
-   "bad_ticks": 0,
-   "last_px": 1.444e-05,
-   "missing": 0,
-   "last_pct": -39.53
   }
  ],
  "closed": [
@@ -3708,6 +3689,23 @@
    "low_pct": -84.1,
    "reason": "SL −40%",
    "hold_min": 1.0
+  },
+  {
+   "id": 217,
+   "name": "Cupsey",
+   "mint": "CddDnKfzyKqS8bEnbe6MtXcRfwifK41Y8zw5hv4Wpump",
+   "kol": "Jack Duval",
+   "kols": 1,
+   "entry_time": "2026-12-09T05:32:19Z",
+   "exit_time": "2026-12-09T05:37:19Z",
+   "entry_market": 2.388e-05,
+   "exit_market": 1.245e-05,
+   "pnl": -5.1875,
+   "pnl_pct": -51.87,
+   "peak_pct": 17.5,
+   "low_pct": -47.9,
+   "reason": "SL −40%",
+   "hold_min": 5.0
   }
  ],
  "seen": {},
@@ -3717,10 +3715,10 @@
   "entries": 0
  },
  "stats": {
-  "scans": 4722,
+  "scans": 4724,
   "pools_checked": 0,
   "rejects": {},
-  "kol_buys": 4821
+  "kol_buys": 4826
  },
  "equity_history": [
   [
@@ -22610,13 +22608,17 @@
   [
    "2026-12-09T05:36:19Z",
    -336.8512
+  ],
+  [
+   "2026-12-09T05:37:19Z",
+   -337.6204
+  ],
+  [
+   "2026-12-09T05:38:19Z",
+   -337.6204
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-06T19:42:41Z",
-   "msg": "ΚΛΕΙΣΙΜΟ maxxxing [MAMBA] — πούλησε ο MAMBA — -2.96$"
-  },
   {
    "t": "2026-12-06T19:46:41Z",
    "msg": "ΑΓΟΡΑ LAURA — αγόρασε ο MAMBA @ 8.406e-05, ρευστ. 24,309$"
@@ -23812,32 +23814,36 @@
   {
    "t": "2026-12-09T05:32:19Z",
    "msg": "ΑΓΟΡΑ Cupsey — αγόρασε ο Jack Duval @ 2.388e-05, ρευστ. 8,143$"
+  },
+  {
+   "t": "2026-12-09T05:37:19Z",
+   "msg": "ΚΛΕΙΣΙΜΟ Cupsey [Jack Duval] — SL −40% — -5.19$"
   }
  ],
- "last_run": "2026-12-09T05:36:19Z",
+ "last_run": "2026-12-09T05:38:19Z",
  "next_id": 218,
  "epoch": "2026-12-05-kol",
  "mode": "kol",
- "last_poll": 1796794579,
+ "last_poll": 1796794699,
  "last_sig": {
-  "5YRgrP3mjGzrzirYYN5HAQH19cTYREYwGxW6XRJQUzij": "65fzAA8pT1LqYWefuoLne9whsJzCvNuPaBEZHsFgM15R7WNqb7Dc9jaLSeEogX3oZQbU9Z2q6uYEoM9hWJdYPfY9",
+  "5YRgrP3mjGzrzirYYN5HAQH19cTYREYwGxW6XRJQUzij": "66fTHA4tRJo2qszNfh3rsbtkYaGbR5GiPiFSH8GUsBjn6X49E3okQqMZdf9ZpAewBoxuMNfeLWknCPURqzb5JVS7",
   "ApRnQN2HkbCn7W2WWiT2FEKvuKJp9LugRyAE1a9Hdz1": "5uM2WeP7MdCub4ff7G7wDCNkXR1W6HnUaHr5PTRDNL4dcQj97LqjbaDg4MBJ15zfe1CvvTiY6imyTCxsvYoNsJst",
   "88e2kBDJoN7eQCBj2sxT15etUZ3jPNzD4ijCs1TNySWJ": "mVjNg9xTEnBTmauiV5EH7nPrExpZ6JeUeMp4o5mWur4iEimp9KpMfJCY5pSCpFtT8KDx3StyxgPtCpHSbe5JhiF",
-  "5hAgYC8TJCcEZV7LTXAzkTrm7YL29YXyQQJPCNrG84zM": "3qiChdjkyqCpCo65HcPZAEs9wA3QoqBDnah2MXVhK6qQm9ufmgqJYEdNQHRaLJ17TBgurCF7UY5bKSjzwGFa7n6K",
-  "BAr5csYtpWoNpwhUjixX7ZPHXkUciFZzjBp9uNxZXJPh": "42oFyBodvfcqKvdGRTRjxB8yUHz8qLPH8sq5SzTc4Hxi3Wyfz4C1hmVfJ5JkNpYysdLufoyrbBQQzj459yjKEKPU",
+  "5hAgYC8TJCcEZV7LTXAzkTrm7YL29YXyQQJPCNrG84zM": "3f8174FkQc5RLXmgv41s4vuKAypdGhW1ZfWu3WRKNR5DVFsWuwghXVB9GTjX5AWfMq6p8oHUEKaD1SCyaWBBW66D",
+  "BAr5csYtpWoNpwhUjixX7ZPHXkUciFZzjBp9uNxZXJPh": "4oLWzqroq213a8pnbuwe2ZVVZsxLpkStwJHDn9ELknZV2aSdKBioccv9sVz3gN1x9x2muJStivr47zJuMvj2PGJE",
   "6HJetMbdHBuk3mLUainxAPpBpWzDgYbHGTS2TqDAUSX2": "2tyK6Q8fPP9sXHHJYFzeYMRAuBhw4VqthL3m2ZwZmgq8msPobBaQDM26m3ENBMTXWx3Z7vcanBbKMA6Dm7a8uEsv",
   "AuPp4YTMTyqxYXQnHc5KUc6pUuCSsHQpBJhgnD45yqrf": "4vB3kTTA4cz9qtN23WoBgxncw9WeWSjhDrYg9XtoLbBWeqAXx6Th1NxXgtcRsas4Hd9tHw8T1ejZf98mrNko98QU",
-  "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9": "9uevw9YpwgKoYe26efqo74xuDptLa1ApBbB5kwA3Y25YGM6HX5eCiZvjV7pqoPhgZ7PaNXGoHmbgC3hq1jXXxx9",
+  "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9": "3f8174FkQc5RLXmgv41s4vuKAypdGhW1ZfWu3WRKNR5DVFsWuwghXVB9GTjX5AWfMq6p8oHUEKaD1SCyaWBBW66D",
   "78N177fzNJpp8pG49xDv1efYcTMSzo9tPTKEA9mAVkh2": "3SASGp7CUmAfavYtHE8UYLCNEjeNmpPBKhjse8YnqY6snkwLeHzG12v2kodBa9AFfcr1K9YRQddJW1jg19Cy2Hw5",
-  "FqojC24nUn3x6oMQC2ypBHmtH7rFAnKS6DvwsJoCMaiv": "ZaqSFSxzFy6cyYk18VwofZj38g44QbQVJMrSzYFxbdERBZtBwJFrj44atav4zwkAT2Mwuk8TDKAUk76suuFhs6w",
-  "7QBQLNXfCHNhuCsvzBWH3kMMh6NAiKyZSfb1NYjfVXNi": "2uWksNRCPYDA5q6Lk7ry4Sj95ASgaYUDEByAcDgkRaQDtzY22BHogWJD8LqVtrpsAAgMaXjCgJ9QYJcu3VbUipJy",
-  "BnfiHRDpHQ5yQevvwnzTmxtaB1Ek276fV5oTY9bi71EA": "2LeTyq8wtMASpskt9BgoM8wrMwGzPHUbcMnjyzNXopJuUUBQRuAFiASpKNnaybgdYkZkiqpeG8FyS8VxzzLxVvPb",
+  "FqojC24nUn3x6oMQC2ypBHmtH7rFAnKS6DvwsJoCMaiv": "58fmTtugHooa28uTGnADehhF1wABgK43i4cQ1ACVhiNgUA2uQABSQRSMwPitERvoNGXqGu85Lr58S7kPEZmhDy8z",
+  "7QBQLNXfCHNhuCsvzBWH3kMMh6NAiKyZSfb1NYjfVXNi": "22v7Ds3fuZUsVT3PX7zFLLBmGzNzcSjj2fQorNWMGEqaNdTkqJdV86GYy1ArgV6HvcDGXtV8h7kTfMQ35Kgy34uY",
+  "BnfiHRDpHQ5yQevvwnzTmxtaB1Ek276fV5oTY9bi71EA": "3mETFRsaij59V3e8EQDvHjtSzsQwmQyyEM7CCFUfm1wUMzHsxdP1p4DCDd2thXtJN14b9efzsQvuySyyjW1pm8zK",
   "387FRwow6MKDhSwuMULhKjqeXuxoBY4BbbaSntdk9LaH": "5ivB54Emh7JM2cDRZPCEock6WkuSf1pmgD4k3tPD4556cpzvLt1d7DdJkn33jecTyPf7cUYNoE4tenki9eRSHhvV",
   "FAicXNV5FVqtfbpn4Zccs71XcfGeyxBSGbqLDyDJZjke": "5ivB54Emh7JM2cDRZPCEock6WkuSf1pmgD4k3tPD4556cpzvLt1d7DdJkn33jecTyPf7cUYNoE4tenki9eRSHhvV",
-  "71PCu3E4JP5RDBoY6wJteqzxkKNXLyE1byg5BTAL9UtQ": "K9NACw3dJEtHp15Jh8JYRdtkU9GWtvCqNuuXa69BT6tPJyeeQarB7RMc9dUoRaKNXjX7HxMN41Kn7Fc5BGDnB9h",
-  "CXnf4Tt7qFz3KZNwn3Yve5MKaRyxGoAy2eDX3QT8e99m": "4o6fTjZQyZMCSd6qzNkLJPY3VoqTvcLtv8opo1j8xf8cLBX5vjfHbCSTAe58zMWV2w1aLq6K9VicDSrp41oyGV5L",
-  "2net6etAtTe3Rbq2gKECmQwnzcKVXRaLcHy2Zy1iCiWz": "2jVdWg5ckSYGp3Ptm6Hvcihj92JMjUZuYD9zPgyDsvHD41hoeRy7ZT2vbuza9v69mDEMJSaczeQD9MxxE3tc2cbh",
-  "CAPn1yH4oSywsxGU456jfgTrSSUidf9jgeAnHceNUJdw": "2ybfVfsJBLa664L34HLTaa5JWxvDzgbw5Wz7sETJW2y3GMsX8QdjhtW6bhcKmRjLEwnmQABn9zj5oKZ2RB5nuT7S",
+  "71PCu3E4JP5RDBoY6wJteqzxkKNXLyE1byg5BTAL9UtQ": "ArvmdRAe49zsUJPmno3CyhDn1SP9hywqViMhJwXP5G2WLbDjfuwPYNKfXrxM8PweGGjZB3Dy96LDY3Cg6K7rPkg",
+  "CXnf4Tt7qFz3KZNwn3Yve5MKaRyxGoAy2eDX3QT8e99m": "5t3RXEKKWcUtP1w1p2MisEoB4eepgn3sbhVU6YUj1qDGrijfjvU9AqAVP961pg2VQ4V5S1U3kfAwgFLpdTEKKcj6",
+  "2net6etAtTe3Rbq2gKECmQwnzcKVXRaLcHy2Zy1iCiWz": "2AVXakBw1FQ67J9nn8ZykyQsxfw7FRssbYBxb628iuMqTgDNAEnW79FZNvMMcwjuVA3bKU1QPvtHW9Rp7oh8hyqH",
+  "CAPn1yH4oSywsxGU456jfgTrSSUidf9jgeAnHceNUJdw": "KRDqttL8amWeJB8Jve1JYfGxNnSPy1UnjPEfGKPe9Td9Pm94hhHEWwmogmGTrFS7dkxb23vsTnaRJD2PorvpMsa",
   "EqiFgyNw6kgrmYstWyrP8VjKhka7XEmKTZzHSmwpr1Zb": "2JGc1vgphBzUqKPmfK5T8UGTEG3dGh6TyAvx1SrA2SYRfVNwa6B1kZ6gxETMTHrWBA8LzC999Q3cmZj42Trq3Hpu"
  },
  "bought": {
@@ -24025,12 +24031,6 @@
   "CddDnKfzyKqS8bEnbe6MtXcRfwifK41Y8zw5hv4Wpump": 1796794339
  },
  "kol_buys": {
-  "QKtE5ZpMccnTrxjRSvsmSGgaLcKicVrhcwrVxakpump": {
-   "kols": [
-    "Shawty"
-   ],
-   "first": "2026-12-08T06:31:24Z"
-  },
   "Ht681E9S72zfUPcFiM4qe78nvoyMpZ6ZhMPB2uwKpump": {
    "kols": [
     "Shawty"
@@ -26470,6 +26470,12 @@
     "ban"
    ],
    "first": "2026-12-09T05:34:19Z"
+  },
+  "A8NWwqXAYdCAPeDkSA8MD3dSLQxrYjqVe4CyGVF3pump": {
+   "kols": [
+    "Jack Duval"
+   ],
+   "first": "2026-12-09T05:38:19Z"
   }
  },
  "kols": {
@@ -26514,9 +26520,9 @@
    "pnl": -13.8995
   },
   "Jack Duval": {
-   "trades": 6,
+   "trades": 7,
    "wins": 2,
-   "pnl": -7.8604
+   "pnl": -13.0479
   },
   "Shawty": {
    "trades": 2,
