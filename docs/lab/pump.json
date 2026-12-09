@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 360305.7015753417,
+ "balance": 360305.44714890403,
  "positions": [
   {
    "id": 1635,
@@ -29,9 +29,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 72.0,
    "low_pct": 0.0,
-   "value": 1.6805,
+   "value": 1.9345,
    "missing": 0,
-   "last_pct": 26.54
+   "last_pct": 29.29
   },
   {
    "id": 1639,
@@ -58,36 +58,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 45.9,
    "low_pct": -34.5,
-   "value": -0.4471,
+   "value": 0.1249,
    "missing": 0,
-   "last_pct": 3.49
-  },
-  {
-   "id": 1668,
-   "kind": "call",
-   "mint": "CiYjMv6g6QvsAExDtdpcHPraCcZPRNu28Fad4ekEETCH",
-   "name": "BITCOINER",
-   "channel": "SpyDefiLive",
-   "entry_market": 0.0001835626262,
-   "entry": 0.000190905131248,
-   "notional": 10.0,
-   "entry_time": "2026-12-09T02:20:17Z",
-   "entry_ts": 1796782817,
-   "pool": "GjEKrkpqLEyWAH8spViksbdXsQBJA3tBsihwih4MEbNn",
-   "flags": [],
-   "insiders": {
-    "5sbaaATZBTUMey8oq2KVuGQn85fqsng7RADFP853Fc3B": 235.38,
-    "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51": 224.39,
-    "FHpcNSe6tb2n15bAdq4BkeYWGyZKFD7yLYrH92ng7wCT": 186.63,
-    "GL1NNcZNNyvoDfUdtBpwGfAU4oAMCK1voNmDJe3jEGhi": 147.04,
-    "FerNyL7REw95AqeoAqvQLk98k2ZnfN8zUH1fevumYs5t": 132.97
-   },
-   "cluster_pct": 0.0,
-   "peak_pct": 16.0,
-   "low_pct": -4.0,
-   "value": -0.2544,
-   "missing": 0,
-   "last_pct": 5.58
+   "last_pct": 9.69
   },
   {
    "id": 1669,
@@ -144,7 +117,7 @@
    "peak_pct": 28.0,
    "low_pct": -3.1,
    "value": -1.0564,
-   "missing": 6,
+   "missing": 8,
    "last_pct": -3.11
   }
  ],
@@ -12116,6 +12089,27 @@
    "pnl_pct": 92.25,
    "reason": "TP +100%",
    "hold_min": 57.5
+  },
+  {
+   "id": 1668,
+   "kind": "call",
+   "mint": "CiYjMv6g6QvsAExDtdpcHPraCcZPRNu28Fad4ekEETCH",
+   "name": "BITCOINER",
+   "channel": "SpyDefiLive",
+   "entry_time": "2026-12-09T02:20:17Z",
+   "entry_market": 0.0001835626262,
+   "flags": [],
+   "cluster_pct": 0.0,
+   "peak_pct": 16.0,
+   "low_pct": -4.0,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-09T03:20:35Z",
+   "exit_market": 0.0001938,
+   "pnl": -0.2544,
+   "pnl_pct": -2.54,
+   "reason": "dump: οι insiders πούλησαν 55%",
+   "hold_min": 60.3
   }
  ],
  "seen": {},
@@ -12125,21 +12119,13 @@
   "entries": 0
  },
  "stats": {
-  "scans": 15145,
+  "scans": 15147,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 48,
   "bubbles_ok": 367
  },
  "equity_history": [
-  [
-   "2026-12-05T09:49:38Z",
-   178784.9173
-  ],
-  [
-   "2026-12-05T09:50:15Z",
-   178784.6275
-  ],
   [
    "2026-12-05T09:51:38Z",
    178784.646
@@ -32131,13 +32117,17 @@
   [
    "2026-12-09T03:18:27Z",
    360304.7766
+  ],
+  [
+   "2026-12-09T03:19:01Z",
+   360304.9025
+  ],
+  [
+   "2026-12-09T03:20:35Z",
+   360305.6025
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-07T19:44:05Z",
-   "msg": "ΑΓΟΡΑ MIAOMIAO [SpyDefiLive] — call @ 3.33754e-05 · σημάδια: ολοκαίνουριο pool"
-  },
   {
    "t": "2026-12-07T19:44:05Z",
    "msg": "ΑΓΟΡΑ STARKD [SpyDefiLive] — call @ 3.24553e-05 · σημάδια: ολοκαίνουριο pool"
@@ -33333,9 +33323,13 @@
   {
    "t": "2026-12-09T03:08:57Z",
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα Shitcoin [SpyDefiLive] — οι πρώτοι αγοραστές πουλάνε ήδη, ολοκαίνουριο pool"
+  },
+  {
+   "t": "2026-12-09T03:20:35Z",
+   "msg": "ΚΛΕΙΣΙΜΟ BITCOINER — dump: οι insiders πούλησαν 55% — -0.25$ (κορυφή +16%)"
   }
  ],
- "last_run": "2026-12-09T03:18:27Z",
+ "last_run": "2026-12-09T03:20:35Z",
  "next_id": 1674,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -33366,9 +33360,9 @@
    "cluster_pct": null,
    "peak_pct": 40.6,
    "low_pct": -22.8,
-   "value": -1.2112,
+   "value": -0.8277,
    "missing": 0,
-   "last_pct": -4.79
+   "last_pct": -0.63
   },
   {
    "id": 1666,
@@ -33427,39 +33421,9 @@
    "cluster_pct": null,
    "peak_pct": 16.3,
    "low_pct": -37.0,
-   "value": 0.5695,
+   "value": -0.0101,
    "missing": 0,
-   "last_pct": 14.5
-  },
-  {
-   "id": 1673,
-   "kind": "call",
-   "mint": "4iJEkZ4Pr91UTJWh3sCC7awVFTr32LLgWW9Phh9dpump",
-   "name": "Shitcoin",
-   "channel": "SpyDefiLive",
-   "entry_market": 2.249626347e-05,
-   "entry": 2.33961140088e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-09T03:08:57Z",
-   "entry_ts": 1796785737,
-   "pool": "8wQ7Qexhnqa8P29mCNdgaAhWWUh75mpSxRwAq2ibWgez",
-   "flags": [
-    "οι πρώτοι αγοραστές πουλάνε ήδη",
-    "ολοκαίνουριο pool"
-   ],
-   "insiders": {
-    "FHpcNSe6tb2n15bAdq4BkeYWGyZKFD7yLYrH92ng7wCT": 435.89,
-    "GUVH3b5VAWuGjUyyd6Kk5riRagxaav2vFiHYQv2odhqe": 422.84,
-    "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51": 365.62,
-    "3CEXe7ZGZ7RKPi6ZhK13nRK2XfqmHWcwdKahugPxRXAF": 243.23,
-    "7vevLRYtobXuoFGEnP2ESwKf7wVQwnNC3GMfYN1BAM8m": 203.12
-   },
-   "cluster_pct": null,
-   "peak_pct": 13.6,
-   "low_pct": -36.3,
-   "value": -4.1159,
-   "missing": 0,
-   "last_pct": -36.26
+   "last_pct": 8.22
   }
  ],
  "events": [],
@@ -33915,12 +33879,12 @@
   "3E3mvb6eCgJHuQSp6iZJ1nejivQJDr3cU7QhSmtG9VPa": 1796785465,
   "4iJEkZ4Pr91UTJWh3sCC7awVFTr32LLgWW9Phh9dpump": 1796785737
  },
- "last_dump_check": 1796786307,
+ "last_dump_check": 1796786435,
  "shield": {
-  "taken": 536,
-  "taken_pnl": 360205.7014,
-  "blocked": 1128,
-  "blocked_pnl": 765.2851,
+  "taken": 537,
+  "taken_pnl": 360205.447,
+  "blocked": 1129,
+  "blocked_pnl": 759.9259,
   "cluster_n": 4,
   "cluster_pnl": -3.4199
  },
@@ -61351,6 +61315,30 @@
    "pnl_pct": -52.48,
    "reason": "rug (έφυγε η ρευστότητα)",
    "hold_min": 0.0
+  },
+  {
+   "id": 1673,
+   "kind": "call",
+   "mint": "4iJEkZ4Pr91UTJWh3sCC7awVFTr32LLgWW9Phh9dpump",
+   "name": "Shitcoin",
+   "channel": "SpyDefiLive",
+   "entry_time": "2026-12-09T03:08:57Z",
+   "entry_market": 2.249626347e-05,
+   "flags": [
+    "οι πρώτοι αγοραστές πουλάνε ήδη",
+    "ολοκαίνουριο pool"
+   ],
+   "cluster_pct": null,
+   "peak_pct": 13.6,
+   "low_pct": -49.7,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-09T03:19:01Z",
+   "exit_market": 1.131e-05,
+   "pnl": -5.3592,
+   "pnl_pct": -53.59,
+   "reason": "SL -40%",
+   "hold_min": 10.1
   }
  ],
  "wallets": {
