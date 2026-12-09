@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 360293.6046408389,
+ "balance": 360293.08778049855,
  "positions": [
   {
    "id": 1681,
@@ -58,9 +58,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 55.3,
    "low_pct": -6.4,
-   "value": 0.8531,
+   "value": 0.875,
    "missing": 0,
-   "last_pct": 17.58
+   "last_pct": 17.81
   },
   {
    "id": 1692,
@@ -90,35 +90,6 @@
    "value": 0.0489,
    "missing": 0,
    "last_pct": 8.86
-  },
-  {
-   "id": 1693,
-   "kind": "call",
-   "mint": "SH5PRNv1NctVQKnYN29jryi9XXALur4G5eouqC5pump",
-   "name": "der",
-   "channel": "GemsmineEth",
-   "entry_market": 3.005820478e-05,
-   "entry": 3.12605329712e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-09T07:43:52Z",
-   "entry_ts": 1796802232,
-   "pool": "Hj1iQKyo6Z9kLGM5jxd2yQEjGCFh2CWtMPrR1sSJEUDa",
-   "flags": [
-    "ολοκαίνουριο pool"
-   ],
-   "insiders": {
-    "2mcP4U7PBSHiiz3W5vp9UVWUaiADjb66NqNy2wvK1oqj": 274.62,
-    "5u75HCNRkq9yn7wyU9bRW3TEt7d52X63AFwsbzXgGnF7": 264.29,
-    "FGFFaDv7Dgp8gPrcvgfseMjAWtgCfht19mMCqPHzi8uH": 259.5,
-    "55cYugctVGbBUbkjKsFoyeDaBuyRUGHD7xaEN6LhEQ4P": 247.6,
-    "EMh3JPiYkgVNW8rpUJbBC8HeDQLzCZZG2JLZiiSCg2Am": 245.39
-   },
-   "cluster_pct": 0.0,
-   "peak_pct": 83.3,
-   "low_pct": 0.0,
-   "value": 0.3584,
-   "missing": 0,
-   "last_pct": 12.22
   }
  ],
  "closed": [
@@ -12340,6 +12311,29 @@
    "pnl_pct": -7.14,
    "reason": "dump: οι insiders πούλησαν 52%",
    "hold_min": 294.3
+  },
+  {
+   "id": 1693,
+   "kind": "call",
+   "mint": "SH5PRNv1NctVQKnYN29jryi9XXALur4G5eouqC5pump",
+   "name": "der",
+   "channel": "GemsmineEth",
+   "entry_time": "2026-12-09T07:43:52Z",
+   "entry_market": 3.005820478e-05,
+   "flags": [
+    "ολοκαίνουριο pool"
+   ],
+   "cluster_pct": 0.0,
+   "peak_pct": 83.3,
+   "low_pct": 0.0,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-09T07:53:01Z",
+   "exit_market": 3.088e-05,
+   "pnl": -0.5169,
+   "pnl_pct": -5.17,
+   "reason": "κλείδωμα κέρδους (κορυφή +83%)",
+   "hold_min": 9.2
   }
  ],
  "seen": {},
@@ -12349,21 +12343,13 @@
   "entries": 0
  },
  "stats": {
-  "scans": 15417,
+  "scans": 15419,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 48,
   "bubbles_ok": 377
  },
  "equity_history": [
-  [
-   "2026-12-05T14:21:27Z",
-   178784.8178
-  ],
-  [
-   "2026-12-05T14:22:03Z",
-   178784.8178
-  ],
   [
    "2026-12-05T14:23:27Z",
    178784.8178
@@ -32355,13 +32341,17 @@
   [
    "2026-12-09T07:51:02Z",
    360297.1
+  ],
+  [
+   "2026-12-09T07:51:58Z",
+   360296.9925
+  ],
+  [
+   "2026-12-09T07:53:01Z",
+   360296.2467
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-07T22:20:01Z",
-   "msg": "ΑΣΠΙΔΑ: δεν αγόρασα BUDDY [SpyDefiLive] — οι πρώτοι αγοραστές πουλάνε ήδη, ρηχό pool"
-  },
   {
    "t": "2026-12-07T22:29:22Z",
    "msg": "ΑΓΟΡΑ ZAP [SpyDefiLive] — call @ 9.80827e-05 · σημάδια: φούσκωσε ήδη πριν το call"
@@ -33557,9 +33547,13 @@
   {
    "t": "2026-12-09T07:43:52Z",
    "msg": "ΑΓΟΡΑ der [GemsmineEth] — call @ 3.00582e-05 · σημάδια: ολοκαίνουριο pool"
+  },
+  {
+   "t": "2026-12-09T07:53:01Z",
+   "msg": "ΚΛΕΙΣΙΜΟ der — κλείδωμα κέρδους (κορυφή +83%) — -0.52$ (κορυφή +83%)"
   }
  ],
- "last_run": "2026-12-09T07:51:02Z",
+ "last_run": "2026-12-09T07:53:01Z",
  "next_id": 1694,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -33590,9 +33584,9 @@
    "cluster_pct": null,
    "peak_pct": 19.6,
    "low_pct": -16.0,
-   "value": -0.5023,
+   "value": -0.5282,
    "missing": 0,
-   "last_pct": 2.89
+   "last_pct": 2.61
   }
  ],
  "events": [],
@@ -34050,10 +34044,10 @@
   "6tydp7SbMdCXC2WbBHHBwhoP4x76YdwBwu4PypVdpump": 1796801138,
   "SH5PRNv1NctVQKnYN29jryi9XXALur4G5eouqC5pump": 1796802232
  },
- "last_dump_check": 1796802598,
+ "last_dump_check": 1796802718,
  "shield": {
-  "taken": 547,
-  "taken_pnl": 360193.6043,
+  "taken": 548,
+  "taken_pnl": 360193.0874,
   "blocked": 1141,
   "blocked_pnl": 734.8717,
   "cluster_n": 4,
