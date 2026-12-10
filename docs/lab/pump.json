@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 375754.72893017385,
+ "balance": 375752.64480528235,
  "positions": [
   {
    "id": 1764,
@@ -51,9 +51,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 1.8,
    "low_pct": -5.4,
-   "value": -0.6017,
+   "value": -0.8091,
    "missing": 0,
-   "last_pct": 1.82
+   "last_pct": -0.43
   },
   {
    "id": 1799,
@@ -80,38 +80,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 49.9,
    "low_pct": -14.7,
-   "value": 2.8371,
+   "value": 0.2472,
    "missing": 0,
-   "last_pct": 39.07
-  },
-  {
-   "id": 1800,
-   "kind": "call",
-   "mint": "7MBPgGTfE5nMY5fEujQaoCqyVeRSNCnE3Co6Et71ETCH",
-   "name": "RUNES",
-   "channel": "SpyDefiLive",
-   "entry_market": 0.0004051060921,
-   "entry": 0.00042131033578400004,
-   "notional": 10.0,
-   "entry_time": "2026-12-10T01:15:27Z",
-   "entry_ts": 1796865327,
-   "pool": "4iXxs5GVgoxxpfbX8XcDwG1je9D5xmg1CRwVxKBdSEeN",
-   "flags": [
-    "φούσκωσε ήδη πριν το call"
-   ],
-   "insiders": {
-    "FHpcNSe6tb2n15bAdq4BkeYWGyZKFD7yLYrH92ng7wCT": 3258.05,
-    "C3cUs9GXfHtTry4tqnb225RmKKeKDLW9iReC2n3R8nr8": 972.19,
-    "CEtc9Yn2U6Kgm5wTctd6kgarHMgCsE4MRGNm9ko3k7n7": 789.59,
-    "D7jEcJGCMDDdJG6bSzFW3pM52pBB8KjFj3dVyKN1K3ao": 755.22,
-    "8xSeTaWg4m2nSG7L2yRRGh2jAgfwSjzgNxGBatdT2rpf": 599.48
-   },
-   "cluster_pct": 0.0,
-   "peak_pct": 0.0,
-   "low_pct": -7.1,
-   "value": -1.0998,
-   "missing": 0,
-   "last_pct": -3.58
+   "last_pct": 11.01
   }
  ],
  "closed": [
@@ -12992,6 +12963,29 @@
    "pnl_pct": 178.57,
    "reason": "TP +100%",
    "hold_min": 9.4
+  },
+  {
+   "id": 1800,
+   "kind": "call",
+   "mint": "7MBPgGTfE5nMY5fEujQaoCqyVeRSNCnE3Co6Et71ETCH",
+   "name": "RUNES",
+   "channel": "SpyDefiLive",
+   "entry_time": "2026-12-10T01:15:27Z",
+   "entry_market": 0.0004051060921,
+   "flags": [
+    "φούσκωσε ήδη πριν το call"
+   ],
+   "cluster_pct": 0.0,
+   "peak_pct": 0.0,
+   "low_pct": -14.2,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-10T01:29:25Z",
+   "exit_market": 0.0003474,
+   "pnl": -2.0841,
+   "pnl_pct": -20.84,
+   "reason": "dump: οι insiders πούλησαν 53%",
+   "hold_min": 14.0
   }
  ],
  "seen": {},
@@ -13001,21 +12995,13 @@
   "entries": 0
  },
  "stats": {
-  "scans": 16251,
+  "scans": 16253,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 48,
   "bubbles_ok": 407
  },
  "equity_history": [
-  [
-   "2026-12-06T04:49:50Z",
-   178691.8928
-  ],
-  [
-   "2026-12-06T04:50:32Z",
-   178691.7701
-  ],
   [
    "2026-12-06T04:52:07Z",
    178691.9695
@@ -33007,13 +32993,17 @@
   [
    "2026-12-10T01:27:22Z",
    375755.545
+  ],
+  [
+   "2026-12-10T01:29:21Z",
+   375751.7634
+  ],
+  [
+   "2026-12-10T01:29:25Z",
+   375751.7634
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-08T15:50:05Z",
-   "msg": "ΑΣΠΙΔΑ: δεν αγόρασα SANTA [SpyDefiLive] — φούσκωσε ήδη πριν το call, οι πρώτοι αγοραστές πουλάνε ήδη, ρηχό pool, ολοκαίνουριο pool"
-  },
   {
    "t": "2026-12-08T16:08:16Z",
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα hug [SpyDefiLive] — οι πρώτοι αγοραστές πουλάνε ήδη, ρηχό pool, ολοκαίνουριο pool"
@@ -34209,9 +34199,13 @@
   {
    "t": "2026-12-10T01:15:27Z",
    "msg": "ΑΓΟΡΑ RUNES [SpyDefiLive] — call @ 0.000405106 · σημάδια: φούσκωσε ήδη πριν το call"
+  },
+  {
+   "t": "2026-12-10T01:29:25Z",
+   "msg": "ΚΛΕΙΣΙΜΟ RUNES — dump: οι insiders πούλησαν 53% — -2.08$ (κορυφή +0%)"
   }
  ],
- "last_run": "2026-12-10T01:27:22Z",
+ "last_run": "2026-12-10T01:29:25Z",
  "next_id": 1801,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -34272,9 +34266,9 @@
    "cluster_pct": null,
    "peak_pct": 51.6,
    "low_pct": -2.8,
-   "value": 0.9304,
+   "value": 1.0614,
    "missing": 0,
-   "last_pct": 18.41
+   "last_pct": 19.83
   },
   {
    "id": 1791,
@@ -34774,10 +34768,10 @@
   "4r4ohWwRwi4hnb69BbKuE3yH7P63RtVCywA6CrARpump": 1796864830,
   "7MBPgGTfE5nMY5fEujQaoCqyVeRSNCnE3Co6Et71ETCH": 1796865327
  },
- "last_dump_check": 1796866042,
+ "last_dump_check": 1796866165,
  "shield": {
-  "taken": 576,
-  "taken_pnl": 375654.7286,
+  "taken": 577,
+  "taken_pnl": 375652.6445,
   "blocked": 1217,
   "blocked_pnl": 1141.2102,
   "cluster_n": 5,
