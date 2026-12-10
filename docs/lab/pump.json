@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 375630.2073897667,
+ "balance": 375624.131822198,
  "positions": [
   {
    "id": 1918,
@@ -58,9 +58,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 27.7,
    "low_pct": -19.2,
-   "value": -1.6738,
+   "value": -1.452,
    "missing": 0,
-   "last_pct": -9.8
+   "last_pct": -7.4
   },
   {
    "id": 1935,
@@ -87,38 +87,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 2.0,
    "low_pct": -38.2,
-   "value": -3.4852,
+   "value": -3.5257,
    "missing": 0,
-   "last_pct": -29.42
-  },
-  {
-   "id": 1947,
-   "kind": "call",
-   "mint": "J82Gf7svJUuaZDuSMDF8WdHpcPhZQJdntAW9KgAppump",
-   "name": "LARPCOIN",
-   "channel": "SpyDefiLive",
-   "entry_market": 3.702250204e-05,
-   "entry": 3.85034021216e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-10T21:40:13Z",
-   "entry_ts": 1796938813,
-   "pool": "G2twgF2suh2bRgTsdrrPiCfn6syoKASj2WHT3PEHwCqL",
-   "flags": [
-    "ολοκαίνουριο pool"
-   ],
-   "insiders": {
-    "FS31s4sRvZLCKpWztmLFFjpvZduc51AFLAGzW8ZRFm1A": 288.95,
-    "CbsDF2pH4NoWPFJVh5uUGWEyHupJvjChgfDMYuy82s5y": 80.19,
-    "7hBJtd155gDcmmZxC3H3Kc2F571ewYNsAwqs3BPb8vRC": 80.06,
-    "4iBbavcJ5jV3Z6BE6zfxzNQaT7fwZMpFwz21nxjtQAKH": 79.94,
-    "9Qax7f5M8cmGZ2cG43tFkjVA9zAXc2T4xoqy5PtD12r1": 69.08
-   },
-   "cluster_pct": 0.0,
-   "peak_pct": 90.7,
-   "low_pct": -1.6,
-   "value": 7.6026,
-   "missing": 0,
-   "last_pct": 90.69
+   "last_pct": -29.86
   }
  ],
  "closed": [
@@ -14042,6 +14013,29 @@
    "pnl_pct": -55.65,
    "reason": "SL -40%",
    "hold_min": 0.0
+  },
+  {
+   "id": 1947,
+   "kind": "call",
+   "mint": "J82Gf7svJUuaZDuSMDF8WdHpcPhZQJdntAW9KgAppump",
+   "name": "LARPCOIN",
+   "channel": "SpyDefiLive",
+   "entry_time": "2026-12-10T21:40:13Z",
+   "entry_market": 3.702250204e-05,
+   "flags": [
+    "ολοκαίνουριο pool"
+   ],
+   "cluster_pct": 0.0,
+   "peak_pct": 90.7,
+   "low_pct": -57.5,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-10T21:55:42Z",
+   "exit_market": 1.574e-05,
+   "pnl": -6.0756,
+   "pnl_pct": -60.76,
+   "reason": "κλείδωμα κέρδους (κορυφή +91%)",
+   "hold_min": 15.5
   }
  ],
  "seen": {},
@@ -14051,21 +14045,13 @@
   "entries": 0
  },
  "stats": {
-  "scans": 17351,
+  "scans": 17353,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 48,
   "bubbles_ok": 447
  },
  "equity_history": [
-  [
-   "2026-12-06T23:39:46Z",
-   178647.0639
-  ],
-  [
-   "2026-12-06T23:40:49Z",
-   178647.0743
-  ],
   [
    "2026-12-06T23:41:48Z",
    178647.1464
@@ -34057,13 +34043,17 @@
   [
    "2026-12-10T21:53:37Z",
    375634.7573
+  ],
+  [
+   "2026-12-10T21:55:42Z",
+   375621.2224
+  ],
+  [
+   "2026-12-10T21:55:46Z",
+   375621.2604
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-09T13:26:55Z",
-   "msg": "ΑΓΟΡΑ TESSTNO-2 [SpyDefiLive] — call @ 2.0344e-05 · σημάδια: οι πρώτοι αγοραστές πουλάνε ήδη"
-  },
   {
    "t": "2026-12-09T13:26:55Z",
    "msg": "ΚΛΕΙΣΙΜΟ TESSTNO-2 — rug (έφυγε η ρευστότητα) — -1.47$ (κορυφή +85%)"
@@ -35259,9 +35249,13 @@
   {
    "t": "2026-12-10T21:48:59Z",
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα DonateGG [SpyDefiLive] — φούσκωσε ήδη πριν το call, ολοκαίνουριο pool"
+  },
+  {
+   "t": "2026-12-10T21:55:42Z",
+   "msg": "ΚΛΕΙΣΙΜΟ LARPCOIN — κλείδωμα κέρδους (κορυφή +91%) — -6.08$ (κορυφή +91%)"
   }
  ],
- "last_run": "2026-12-10T21:53:37Z",
+ "last_run": "2026-12-10T21:55:46Z",
  "next_id": 1950,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -35292,9 +35286,9 @@
    "cluster_pct": null,
    "peak_pct": 46.8,
    "low_pct": -1.5,
-   "value": 0.5022,
+   "value": 0.7421,
    "missing": 0,
-   "last_pct": 13.77
+   "last_pct": 16.37
   },
   {
    "id": 1901,
@@ -35382,9 +35376,9 @@
    "cluster_pct": null,
    "peak_pct": 61.0,
    "low_pct": -30.2,
-   "value": 4.8579,
+   "value": 3.3022,
    "missing": 0,
-   "last_pct": 60.96
+   "last_pct": 44.11
   },
   {
    "id": 1941,
@@ -35441,10 +35435,10 @@
    },
    "cluster_pct": null,
    "peak_pct": 45.9,
-   "low_pct": 0.0,
-   "value": 0.8181,
+   "low_pct": -26.8,
+   "value": -3.2471,
    "missing": 0,
-   "last_pct": 17.2
+   "last_pct": -26.84
   },
   {
    "id": 1949,
@@ -35470,11 +35464,11 @@
     "ajnHpNYg7TK6q6YrgpQG6ofQGyqXEJhGsmuWBPRM5Gd": 276.05
    },
    "cluster_pct": null,
-   "peak_pct": 54.9,
+   "peak_pct": 55.7,
    "low_pct": 0.0,
-   "value": 2.4998,
+   "value": 4.3745,
    "missing": 0,
-   "last_pct": 35.41
+   "last_pct": 55.72
   }
  ],
  "events": [
@@ -35505,8 +35499,6 @@
   "5Bca3oUBDCawrf5WCShW25d2jLJ6hVLXXTn9kpLspump": 1796925692,
   "BnSiNQxikda3qpEpJ2D4jbo4cBpPC9isDcmDtXWgpump": 1796748499,
   "AsSWrJhrrRLMcU6F2KgUxWmWBNfnSM6CVuWWVDp6pump": 1796766274,
-  "J3FV5XWzqd2m2e3eddUzitnzgZGcovtvwN4APwgZpump": 1796680453,
-  "2qUpHCqHpzA96zXhiW5zTakztUzGGfAUTQ9CxBMopump": 1796680453,
   "3DuN1KoUwu3tq2YEax5ohh41aPZtXpeczT4V3HQtpump": 1796680715,
   "5TBMvmkTM9wFMrRiEu6f26jAaf2AZtLrGTxL9NNzpump": 1796681042,
   "2sarCfusyLAuv3naGDz7gPAUMao2y9mbads6Hmqnpump": 1796681162,
@@ -35970,10 +35962,10 @@
   "yQu9tKYHQqeKAXiyvJARzvpbmcZdUHq9KPB3mHGpump": 1796939181,
   "9ZHQdxZdhuKXjsHi4GJehxiFKbetzEzVxRJJj34upump": 1796939339
  },
- "last_dump_check": 1796939612,
+ "last_dump_check": 1796939742,
  "shield": {
-  "taken": 615,
-  "taken_pnl": 375529.7974,
+  "taken": 616,
+  "taken_pnl": 375523.7218,
   "blocked": 1322,
   "blocked_pnl": 798.3924,
   "cluster_n": 5,
