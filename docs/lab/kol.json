@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-12-05T16:44:51Z",
  "start_balance": 100.0,
- "balance": -516.954629755469,
+ "balance": -522.857262719161,
  "positions": [
   {
    "id": 282,
@@ -17,11 +17,11 @@
    "entry_ts": 1796906623,
    "peak_pct": 2.7,
    "low_pct": -4.4,
-   "value": -1.0867,
+   "value": -1.0324,
    "bad_ticks": 0,
-   "last_px": 116.53,
+   "last_px": 117.24,
    "missing": 0,
-   "last_pct": -3.44
+   "last_pct": -2.85
   },
   {
    "id": 283,
@@ -79,25 +79,6 @@
    "last_px": 6.137e-05,
    "missing": 0,
    "last_pct": -2.54
-  },
-  {
-   "id": 292,
-   "mint": "2527fVL4hvH1Qk6PzcYpE899X2Z4Dudw6D5iU9j8pump",
-   "name": "subagent",
-   "kol": "Dani",
-   "kols": 2,
-   "entry_market": 7.894e-06,
-   "entry": 8.20976e-06,
-   "notional": 10.0,
-   "entry_time": "2026-12-10T19:14:33Z",
-   "entry_ts": 1796930073,
-   "peak_pct": 0.2,
-   "low_pct": -30.6,
-   "value": -3.5944,
-   "bad_ticks": 0,
-   "last_px": 5.478e-06,
-   "missing": 0,
-   "last_pct": -30.61
   }
  ],
  "closed": [
@@ -4981,6 +4962,23 @@
    "low_pct": -28.1,
    "reason": "TP +100%",
    "hold_min": 12.7
+  },
+  {
+   "id": 292,
+   "name": "subagent",
+   "mint": "2527fVL4hvH1Qk6PzcYpE899X2Z4Dudw6D5iU9j8pump",
+   "kol": "Dani",
+   "kols": 2,
+   "entry_time": "2026-12-10T19:14:33Z",
+   "exit_time": "2026-12-10T19:22:09Z",
+   "entry_market": 7.894e-06,
+   "exit_market": 3.504e-06,
+   "pnl": -5.9026,
+   "pnl_pct": -59.03,
+   "peak_pct": 0.2,
+   "low_pct": -55.6,
+   "reason": "SL −40%",
+   "hold_min": 7.6
   }
  ],
  "seen": {},
@@ -4990,21 +4988,13 @@
   "entries": 0
  },
  "stats": {
-  "scans": 6676,
+  "scans": 6678,
   "pools_checked": 0,
   "rejects": {},
-  "kol_buys": 6151,
+  "kol_buys": 6154,
   "skipped_full": 6
  },
  "equity_history": [
-  [
-   "2026-12-06T21:42:26Z",
-   -45.1781
-  ],
-  [
-   "2026-12-06T21:43:26Z",
-   -41.5123
-  ],
   [
    "2026-12-06T21:45:06Z",
    -42.3968
@@ -24996,13 +24986,17 @@
   [
    "2026-12-10T19:19:43Z",
    -522.0076
+  ],
+  [
+   "2026-12-10T19:22:09Z",
+   -524.2998
+  ],
+  [
+   "2026-12-10T19:24:23Z",
+   -524.2616
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-08T01:42:49Z",
-   "msg": "ΑΓΟΡΑ ballhog — αγόρασε ο ban @ 7.58e-05, ρευστ. 17,398$"
-  },
   {
    "t": "2026-12-08T01:46:49Z",
    "msg": "ΚΛΕΙΣΙΜΟ ballhog [ban] — TP +100% — +10.63$"
@@ -26198,33 +26192,37 @@
   {
    "t": "2026-12-10T19:14:33Z",
    "msg": "ΑΓΟΡΑ subagent — αγόρασε ο Dani @ 7.894e-06, ρευστ. 5,140$"
+  },
+  {
+   "t": "2026-12-10T19:22:09Z",
+   "msg": "ΚΛΕΙΣΙΜΟ subagent [Dani] — SL −40% — -5.90$"
   }
  ],
- "last_run": "2026-12-10T19:19:43Z",
+ "last_run": "2026-12-10T19:24:23Z",
  "next_id": 293,
  "epoch": "2026-12-05-kol",
  "mode": "kol",
- "last_poll": 1796930383,
+ "last_poll": 1796930663,
  "last_sig": {
-  "5YRgrP3mjGzrzirYYN5HAQH19cTYREYwGxW6XRJQUzij": "4MC2U5pCZ4wf2qBxsmv5TCEGPMTF1rCPMYMPsX69m26847wjbRVSKKJQpLqN8J7RvJH1YCb4zMep5BsK6wBcwjFT",
-  "ApRnQN2HkbCn7W2WWiT2FEKvuKJp9LugRyAE1a9Hdz1": "vD23hZnfeVCCXCGfSyDn4qVyH5Q3ctFdHvVViq5GzjmpPtGBfPNEjoDggMNRQ8rCKKkpwV8PqaPj1EmojeV4MV3",
+  "5YRgrP3mjGzrzirYYN5HAQH19cTYREYwGxW6XRJQUzij": "4NhXSj12MtgC1MvFo5um8saQLZyrxQjykXCywRbzK5cgzqypPPA46ktfLNWVJys4KmHJsTvRuP1zsHwAz2wgsXmT",
+  "ApRnQN2HkbCn7W2WWiT2FEKvuKJp9LugRyAE1a9Hdz1": "5QSnd9imiGqgxM3MKCqiiDUzwmYEr3ed2cp5ANPSuDAvZsqoXYhfE3o8VMML1iUvQgbdCAwwzYRBaweT2qyGXv35",
   "88e2kBDJoN7eQCBj2sxT15etUZ3jPNzD4ijCs1TNySWJ": "2nHu3gHbsUkGZDs4dYVrEnFEoL6y1S21B8g9Bmm6z8an7a7ZymMpXUumQ1snSCiWEN1HTtxisB3WDZYJLkWQ7g94",
-  "5hAgYC8TJCcEZV7LTXAzkTrm7YL29YXyQQJPCNrG84zM": "2Ss42yz3T2DJjyT8KYCX6DqXUNjjfhR3rqvBERDkvXcfUXiyhck9Q4CQSy4cMtwpsyCzrPByezt5HQWL3ei3xGwK",
-  "BAr5csYtpWoNpwhUjixX7ZPHXkUciFZzjBp9uNxZXJPh": "4ED7ZetEzYUNDPTfrSk1UonvHrQ2ZiaCqwdWfB5iriAMtxZsEVYzjiahJXEW55mrxbhpgUiKzC52AvM8AyD5M8WS",
+  "5hAgYC8TJCcEZV7LTXAzkTrm7YL29YXyQQJPCNrG84zM": "3dtZe8g8mfmWt9t4gdS2v5hvDC1sBoddSPJtfRz7FVywpWJTAvgVQTSfwHPfCSwZUWzmqsCxoPg2nd3qDYum71qu",
+  "BAr5csYtpWoNpwhUjixX7ZPHXkUciFZzjBp9uNxZXJPh": "U5BBfDSUWNYrxmcRk84wn2g4eBuqcLjZsR67GjvPETqSAuU3q2AXdEwvRNxWhhcAGna9VKz7XyQLJBLeNRG2ywJ",
   "6HJetMbdHBuk3mLUainxAPpBpWzDgYbHGTS2TqDAUSX2": "jsUnVvTKLQst4KMu9gF37oF9n8qtaztVPew8qVxW372SM2pmVfyVF9k8zYW4V9AmPQ4GmwXaNnvNHvuWkHjyYgo",
   "AuPp4YTMTyqxYXQnHc5KUc6pUuCSsHQpBJhgnD45yqrf": "5b6VguNdD4z51aBSL9R7BUpSxf5XxSLH4c4YbAMuZqmbAyqddpu1eDVwYLE6dRxQYNaqBw4As2tropoNuFj4SkYW",
-  "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9": "4TTPD7FRp3a2mUqkPcuJR4FSvHcxqi5kCKq5pW3ypSLwA4QMxeaGPannFxqpDyLG28gj2rZuhtqwQCefEdaHyW5e",
+  "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9": "3Txrgym2X16Hyrx4t6jwtzzN8uB4p48Uog1sAKWhuqCkcq3q4F47XeGtCyieKRsSZPL4eDLhaLWx6HFma3GBMvVP",
   "78N177fzNJpp8pG49xDv1efYcTMSzo9tPTKEA9mAVkh2": "2AaLotAhYoph8kYCpYKQbuoXjQDTKi36C7bf1YVNDPQU4c5MeVvpKqamVUuRaAf3P8HWc6uf5d4fwdkVAew2tGnp",
   "FqojC24nUn3x6oMQC2ypBHmtH7rFAnKS6DvwsJoCMaiv": "22BhZvMuVY4YfcJgA1gBrUp9Q3ft8D61EZ3Y7U1kvGsiRNRZNKkNDdLMDoiG4zFbx6SSK2h6xzkC66zgH4nrUycJ",
-  "7QBQLNXfCHNhuCsvzBWH3kMMh6NAiKyZSfb1NYjfVXNi": "654kL1HRizyfR7J8uCfUeNFRHNdaBh3ND8nVZuj2QTEkTevxZUnhwya9o2TYAZHfB3FVy2rVSffcXkJ63tcLXauW",
+  "7QBQLNXfCHNhuCsvzBWH3kMMh6NAiKyZSfb1NYjfVXNi": "5Wi7bQLoEudGdZL9oNUBqEti3SdKXPNQmaUG8XPn2Rnbu6gTWp4rXfvRSg9SRZ3PZakmM7hRqi6aDS13apxbKFC2",
   "BnfiHRDpHQ5yQevvwnzTmxtaB1Ek276fV5oTY9bi71EA": "MZGMAPfNpGMVg92XVPPL6SeGTme77nDMmY1NhLCqRsUdA2GbdAC9Sx24WKvYNJRQGwDdyUYntqmHRYQLkQeHbN7",
-  "387FRwow6MKDhSwuMULhKjqeXuxoBY4BbbaSntdk9LaH": "4hU7XAxLDjwWcV2wNeFd656kbJxCGEcPX71EwGurRAiGzVrMW7dT7sGVckcfhyycRoaNfG4s1n3sFmygBdYbJNTA",
-  "FAicXNV5FVqtfbpn4Zccs71XcfGeyxBSGbqLDyDJZjke": "3QEmit3vnGpivzg8hhnh4F9DdELKRazEHRZMnypTWBie7LUPc1m9fHetmyZ79BdKatq9N2L71cPfjGbaRqEhtZA",
+  "387FRwow6MKDhSwuMULhKjqeXuxoBY4BbbaSntdk9LaH": "46cRCk1Z3HXmhNrBbrKz7CVAh9GcR9te6uepzEokWGuicCQDCYJ7rSFB3rdemdVswfpcb87kjMTMAfe4LGPJjPrz",
+  "FAicXNV5FVqtfbpn4Zccs71XcfGeyxBSGbqLDyDJZjke": "2xxYdrbuEG7yBW41UHA41GqQCqabLrwg1wm39qYAmeUKa1bGN9k1MhAdNmZi4nD16oj8UWk22jgZEbijXuFhWTaZ",
   "71PCu3E4JP5RDBoY6wJteqzxkKNXLyE1byg5BTAL9UtQ": "5o5zjmyRALtd5QhmwDqUCEvu2KiXLdgX3bkm2G3TUXRuwKGzyvNTj3yQ3Pw7dcFqY19rpUGjHAQMKv95GMFhH2f8",
   "CXnf4Tt7qFz3KZNwn3Yve5MKaRyxGoAy2eDX3QT8e99m": "4AHEhpSiZdEm6C2Nz7TP4hsPpYP7vuNvQTRVgkMuNU2irAhf8nZmdC44g5hTaCPkR6pKxsHhXSi8HFwyd2qxDfUA",
   "2net6etAtTe3Rbq2gKECmQwnzcKVXRaLcHy2Zy1iCiWz": "2GtyMgdSehSWj5CUzbFSw3cMTd8wzHwQL7XM2yo2MDjgCjr9K52vo1QYYADMGYut2hhVj3MrJxsNtq2Nt1Qtn4ee",
-  "CAPn1yH4oSywsxGU456jfgTrSSUidf9jgeAnHceNUJdw": "4rJ5iBDr8JwWEXDnPPTSy4j1gz9uHaGrexTd3KbpaSyTyAXXanVoHhkZWuhumEruepLNogps5p85TtAGcA1sZWzr",
-  "EqiFgyNw6kgrmYstWyrP8VjKhka7XEmKTZzHSmwpr1Zb": "5mb8yRGVrto7hgPuPqrkPK5YQkk3cc4KEqdevDNVz1gYwrE6a9Wb6FVRzM9EJjVD1N35epkRxX8MUuDx4QL6TmQg"
+  "CAPn1yH4oSywsxGU456jfgTrSSUidf9jgeAnHceNUJdw": "5AYnZ9hc2j2AgEhxeJTmSpapVVKWKN8bFqGDUfEhrwW4DcdGF6tuFEQtVEDosAbEf4vG6cVYpArPd7iUpL8TqkAo",
+  "EqiFgyNw6kgrmYstWyrP8VjKhka7XEmKTZzHSmwpr1Zb": "NSYjr4So4NP1DXDfgcas8WbtvqWbYAxpQJrVf7LdiG5dtLuG8kciXd5xnF5oW3fFkEQ9oQbACLEZ1Qngjdq51XN"
  },
  "bought": {
   "4bQ4iQVCWasX3ARNGDUa9cnndNbXDqyBpZgF2Bn3pump": 1796682043,
@@ -26397,12 +26395,6 @@
   "2527fVL4hvH1Qk6PzcYpE899X2Z4Dudw6D5iU9j8pump": 1796930073
  },
  "kol_buys": {
-  "GcqAptscQjZaiW72Hha5HcM7GndAqJwuA2R9ANWCpump": {
-   "kols": [
-    "ban"
-   ],
-   "first": "2026-12-09T13:09:34Z"
-  },
   "9LNvYtVDauQyy9sCkWRHc51FJ7FVp4kHt7wCiQbVpump": {
    "kols": [
     "ban"
@@ -28821,6 +28813,12 @@
     "Sheep"
    ],
    "first": "2026-12-10T19:17:35Z"
+  },
+  "Ea2XcJCwwozfsvHk8x2K7wCqi97u9hb1kg94tzyapump": {
+   "kols": [
+    "Shawty"
+   ],
+   "first": "2026-12-10T19:24:23Z"
   }
  },
  "kols": {
@@ -28880,9 +28878,9 @@
    "pnl": -26.4854
   },
   "Dani": {
-   "trades": 15,
+   "trades": 16,
    "wins": 5,
-   "pnl": -22.7487
+   "pnl": -28.6513
   },
   "S": {
    "trades": 12,
