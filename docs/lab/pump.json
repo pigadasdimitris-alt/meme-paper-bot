@@ -29,9 +29,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 8.2,
    "low_pct": -7.9,
-   "value": -0.3266,
+   "value": -0.6197,
    "missing": 0,
-   "last_pct": 4.79
+   "last_pct": 1.62
   },
   {
    "id": 1866,
@@ -58,9 +58,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 10.6,
    "low_pct": -0.6,
-   "value": -0.3011,
+   "value": -0.7926,
    "missing": 0,
-   "last_pct": 5.07
+   "last_pct": -0.25
   }
  ],
  "closed": [
@@ -13358,21 +13358,13 @@
   "entries": 0
  },
  "stats": {
-  "scans": 16946,
+  "scans": 16948,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 48,
   "bubbles_ok": 423
  },
  "equity_history": [
-  [
-   "2026-12-06T16:37:39Z",
-   178646.9813
-  ],
-  [
-   "2026-12-06T16:38:37Z",
-   178646.847
-  ],
   [
    "2026-12-06T16:39:31Z",
    178647.5314
@@ -33364,6 +33356,14 @@
   [
    "2026-12-10T13:20:14Z",
    375695.6241
+  ],
+  [
+   "2026-12-10T13:20:48Z",
+   375695.6182
+  ],
+  [
+   "2026-12-10T13:22:15Z",
+   375694.8395
   ]
  ],
  "log": [
@@ -34568,7 +34568,7 @@
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα FREEGRINCH [SpyDefiLive] — φούσκωσε ήδη πριν το call, ολοκαίνουριο pool"
   }
  ],
- "last_run": "2026-12-10T13:20:14Z",
+ "last_run": "2026-12-10T13:22:15Z",
  "next_id": 1870,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -34602,37 +34602,7 @@
    "peak_pct": 0.0,
    "low_pct": 0.0,
    "value": 0.0,
-   "missing": 10
-  },
-  {
-   "id": 1869,
-   "kind": "call",
-   "mint": "mmrXiZ3CN8nDdNtPydcCYdihgLhpaTWQ6Nrumyspump",
-   "name": "FREEGRINCH",
-   "channel": "SpyDefiLive",
-   "entry_market": 7.711036596e-05,
-   "entry": 8.01947805984e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-10T13:16:49Z",
-   "entry_ts": 1796908609,
-   "pool": "7Uxijcer4o4cibxwPEfh56f1YKVS4tf2QpJa9JiQse7r",
-   "flags": [
-    "φούσκωσε ήδη πριν το call",
-    "ολοκαίνουριο pool"
-   ],
-   "insiders": {
-    "DfBF7tfSdGqJi11xrfV8maX5wZWRvyrevAoZJtE5u7CF": 298.53,
-    "FibNMRDZKg61Mx8LLcN7adhSNxF72mEms2232hnP8V3D": 298.45,
-    "HCjFHTaD7HyZ4mtWw3Pg8enGV4V1PN4DMBfK2VgEfx5M": 257.86,
-    "Cms9QTL4MSZaJPu1xdvtdLHFsVCiWHHV54Srx4cFiKRE": 254.87,
-    "5SDtbp3GjPPQdHJzpEkzGs6QxUSAAhKC4zkQGxKY1n5": 245.78
-   },
-   "cluster_pct": null,
-   "peak_pct": 0.0,
-   "low_pct": -10.9,
-   "value": -1.7006,
-   "missing": 0,
-   "last_pct": -10.09
+   "missing": 12
   }
  ],
  "events": [
@@ -35127,12 +35097,12 @@
   "2h8N8nL26n6xPguGUSFENxJ6NyTzpojGTn8JjyD5pump": 1796908489,
   "mmrXiZ3CN8nDdNtPydcCYdihgLhpaTWQ6Nrumyspump": 1796908609
  },
- "last_dump_check": 1796908814,
+ "last_dump_check": 1796908935,
  "shield": {
   "taken": 594,
   "taken_pnl": 375596.2513,
-  "blocked": 1271,
-  "blocked_pnl": 959.6244,
+  "blocked": 1272,
+  "blocked_pnl": 955.1298,
   "cluster_n": 5,
   "cluster_pnl": -13.3321
  },
@@ -66103,6 +66073,30 @@
    "pnl_pct": -68.47,
    "reason": "rug (έφυγε η ρευστότητα)",
    "hold_min": 0.0
+  },
+  {
+   "id": 1869,
+   "kind": "call",
+   "mint": "mmrXiZ3CN8nDdNtPydcCYdihgLhpaTWQ6Nrumyspump",
+   "name": "FREEGRINCH",
+   "channel": "SpyDefiLive",
+   "entry_time": "2026-12-10T13:16:49Z",
+   "entry_market": 7.711036596e-05,
+   "flags": [
+    "φούσκωσε ήδη πριν το call",
+    "ολοκαίνουριο pool"
+   ],
+   "cluster_pct": null,
+   "peak_pct": 0.0,
+   "low_pct": -40.4,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-10T13:22:15Z",
+   "exit_market": 4.599e-05,
+   "pnl": -4.4946,
+   "pnl_pct": -44.95,
+   "reason": "SL -40%",
+   "hold_min": 5.4
   }
  ],
  "wallets": {
