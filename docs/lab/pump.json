@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 375566.3055610989,
+ "balance": 375575.0255485179,
  "positions": [
   {
    "id": 2012,
@@ -34,35 +34,6 @@
    "last_pct": 3.37
   },
   {
-   "id": 2026,
-   "kind": "call",
-   "mint": "ALf4dhw19zX92CtkY3zCJrMwuazmkcenNPPxQNgdpump",
-   "name": "Dune",
-   "channel": "SpyDefiLive",
-   "entry_market": 3.4595684e-05,
-   "entry": 3.597951136e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-11T11:56:41Z",
-   "entry_ts": 1796990201,
-   "pool": "Fbv7cyPBN2ZxUTuCBGjZRmjBSqkqBKVydsteVKmnqFTN",
-   "flags": [
-    "λίγα πορτοφόλια μάζεψαν πριν το call"
-   ],
-   "insiders": {
-    "DVSRjV8erHLdNUZxo8WnQRBCz6UHjkufJZDhSGASjWV1": 103.97,
-    "Gb2bkWYcWMmpBtmJf5VZCh6ZX5U9QHxNUSxnLbVukRtr": 69.07,
-    "BFeFJcSaZguxV6k5dyh4d13kmD48w5ik7qcRMiz9NWx8": 38.9,
-    "EJWMhFYNtVumePoJCmumcmhP1wEnkMGvP7Q4vJjkLuTa": 35.98,
-    "6Xtt25jovCC6HCtWenmx2v7V7r2kxde8fN5upRfgsdzn": 34.03
-   },
-   "cluster_pct": 0.0,
-   "peak_pct": 97.7,
-   "low_pct": 0.0,
-   "value": 8.2477,
-   "missing": 0,
-   "last_pct": 97.68
-  },
-  {
    "id": 2027,
    "kind": "call",
    "mint": "KksaDsKTHhyAGErLWRUehWKyNjYPha2ayB4myVgpump",
@@ -85,11 +56,11 @@
     "FHpcNSe6tb2n15bAdq4BkeYWGyZKFD7yLYrH92ng7wCT": 276.14
    },
    "cluster_pct": 0.0,
-   "peak_pct": 12.1,
+   "peak_pct": 24.5,
    "low_pct": -25.1,
-   "value": 0.3441,
+   "value": 1.4917,
    "missing": 0,
-   "last_pct": 12.06
+   "last_pct": 24.49
   }
  ],
  "closed": [
@@ -14724,6 +14695,29 @@
    "pnl_pct": -10.24,
    "reason": "χρόνος",
    "hold_min": 360.6
+  },
+  {
+   "id": 2026,
+   "kind": "call",
+   "mint": "ALf4dhw19zX92CtkY3zCJrMwuazmkcenNPPxQNgdpump",
+   "name": "Dune",
+   "channel": "SpyDefiLive",
+   "entry_time": "2026-12-11T11:56:41Z",
+   "entry_market": 3.4595684e-05,
+   "flags": [
+    "λίγα πορτοφόλια μάζεψαν πριν το call"
+   ],
+   "cluster_pct": 0.0,
+   "peak_pct": 102.8,
+   "low_pct": 0.0,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-11T12:15:42Z",
+   "exit_market": 7.016e-05,
+   "pnl": 8.72,
+   "pnl_pct": 87.2,
+   "reason": "TP +100%",
+   "hold_min": 19.0
   }
  ],
  "seen": {},
@@ -14733,21 +14727,13 @@
   "entries": 0
  },
  "stats": {
-  "scans": 18181,
+  "scans": 18183,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 48,
   "bubbles_ok": 477
  },
  "equity_history": [
-  [
-   "2026-12-07T13:56:04Z",
-   178596.683
-  ],
-  [
-   "2026-12-07T13:57:05Z",
-   178596.683
-  ],
   [
    "2026-12-07T13:58:05Z",
    178596.3942
@@ -34739,13 +34725,17 @@
   [
    "2026-12-11T12:14:45Z",
    375574.4389
+  ],
+  [
+   "2026-12-11T12:15:42Z",
+   375574.2208
+  ],
+  [
+   "2026-12-11T12:16:45Z",
+   375576.0587
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-10T01:15:27Z",
-   "msg": "ΑΓΟΡΑ RUNES [SpyDefiLive] — call @ 0.000405106 · σημάδια: φούσκωσε ήδη πριν το call"
-  },
   {
    "t": "2026-12-10T01:29:25Z",
    "msg": "ΚΛΕΙΣΙΜΟ RUNES — dump: οι insiders πούλησαν 53% — -2.08$ (κορυφή +0%)"
@@ -35941,9 +35931,13 @@
   {
    "t": "2026-12-11T12:08:44Z",
    "msg": "ΑΓΟΡΑ PETA [GemsmineEth] — call @ 3.99781e-05 · σημάδια: ολοκαίνουριο pool"
+  },
+  {
+   "t": "2026-12-11T12:15:42Z",
+   "msg": "ΚΛΕΙΣΙΜΟ Dune — TP +100% — +8.72$ (κορυφή +103%)"
   }
  ],
- "last_run": "2026-12-11T12:14:45Z",
+ "last_run": "2026-12-11T12:16:45Z",
  "next_id": 2028,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -36455,10 +36449,10 @@
   "ALf4dhw19zX92CtkY3zCJrMwuazmkcenNPPxQNgdpump": 1796990201,
   "KksaDsKTHhyAGErLWRUehWKyNjYPha2ayB4myVgpump": 1796990924
  },
- "last_dump_check": 1796991285,
+ "last_dump_check": 1796991405,
  "shield": {
-  "taken": 646,
-  "taken_pnl": 375465.8957,
+  "taken": 647,
+  "taken_pnl": 375474.6157,
   "blocked": 1376,
   "blocked_pnl": 671.5795,
   "cluster_n": 5,
