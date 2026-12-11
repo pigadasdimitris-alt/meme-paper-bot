@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-12-05T16:44:51Z",
  "start_balance": 100.0,
- "balance": -582.8447836682647,
+ "balance": -586.720162021255,
  "positions": [
   {
    "id": 317,
@@ -36,11 +36,11 @@
    "entry_ts": 1796960548,
    "peak_pct": 22.8,
    "low_pct": -15.7,
-   "value": 0.9579,
+   "value": 0.2786,
    "bad_ticks": 0,
-   "last_px": 2.081e-05,
+   "last_px": 1.952e-05,
    "missing": 0,
-   "last_pct": 18.71
+   "last_pct": 11.35
   },
   {
    "id": 322,
@@ -55,11 +55,11 @@
    "entry_ts": 1796962228,
    "peak_pct": 4.9,
    "low_pct": -31.9,
-   "value": -2.8744,
+   "value": -2.9429,
    "bad_ticks": 0,
-   "last_px": 0.001249,
+   "last_px": 0.001237,
    "missing": 0,
-   "last_pct": -22.81
+   "last_pct": -23.55
   },
   {
    "id": 323,
@@ -74,11 +74,11 @@
    "entry_ts": 1796967613,
    "peak_pct": 25.2,
    "low_pct": -4.6,
-   "value": 1.5385,
+   "value": 1.4891,
    "bad_ticks": 0,
-   "last_px": 0.001169,
+   "last_px": 0.001164,
    "missing": 0,
-   "last_pct": 25.0
+   "last_pct": 24.47
   },
   {
    "id": 324,
@@ -93,30 +93,11 @@
    "entry_ts": 1796967732,
    "peak_pct": 3.6,
    "low_pct": -0.9,
-   "value": -0.7848,
+   "value": -0.7834,
    "bad_ticks": 0,
-   "last_px": 1416.78,
+   "last_px": 1416.99,
    "missing": 0,
-   "last_pct": -0.17
-  },
-  {
-   "id": 335,
-   "mint": "4husYWhLFSDywdANsdRRrytWKC6Li4rUEsWUrQGqpump",
-   "name": "Holodisc",
-   "kol": "rambo",
-   "kols": 1,
-   "entry_market": 2.211e-05,
-   "entry": 2.29944e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-11T10:51:33Z",
-   "entry_ts": 1796986293,
-   "peak_pct": 0.0,
-   "low_pct": -12.9,
-   "value": -1.0114,
-   "bad_ticks": 0,
-   "last_px": 2.153e-05,
-   "missing": 0,
-   "last_pct": -2.62
+   "last_pct": -0.15
   }
  ],
  "closed": [
@@ -5714,6 +5695,23 @@
    "low_pct": -0.3,
    "reason": "TP +100%",
    "hold_min": 10.1
+  },
+  {
+   "id": 335,
+   "name": "Holodisc",
+   "mint": "4husYWhLFSDywdANsdRRrytWKC6Li4rUEsWUrQGqpump",
+   "kol": "rambo",
+   "kols": 1,
+   "entry_time": "2026-12-11T10:51:33Z",
+   "exit_time": "2026-12-11T10:55:33Z",
+   "entry_market": 2.211e-05,
+   "exit_market": 1.467e-05,
+   "pnl": -3.8754,
+   "pnl_pct": -38.75,
+   "peak_pct": 0.0,
+   "low_pct": -16.1,
+   "reason": "πούλησε ο rambo",
+   "hold_min": 4.0
   }
  ],
  "seen": {},
@@ -5723,21 +5721,13 @@
   "entries": 0
  },
  "stats": {
-  "scans": 7540,
+  "scans": 7542,
   "pools_checked": 0,
   "rejects": {},
   "kol_buys": 6810,
   "skipped_full": 6
  },
  "equity_history": [
-  [
-   "2026-12-07T12:33:36Z",
-   -123.7608
-  ],
-  [
-   "2026-12-07T12:34:36Z",
-   -123.7608
-  ],
   [
    "2026-12-07T12:35:36Z",
    -123.7608
@@ -25729,13 +25719,17 @@
   [
    "2026-12-11T10:53:33Z",
    -586.2543
+  ],
+  [
+   "2026-12-11T10:54:33Z",
+   -587.4474
+  ],
+  [
+   "2026-12-11T10:55:33Z",
+   -589.9141
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-08T21:26:30Z",
-   "msg": "ΚΛΕΙΣΙΜΟ MINAJ [ban] — TP +100% — +9.97$"
-  },
   {
    "t": "2026-12-08T21:33:12Z",
    "msg": "ΑΓΟΡΑ callouts — αγόρασε ο ban @ 2.787e-05, ρευστ. 9,796$"
@@ -26931,33 +26925,37 @@
   {
    "t": "2026-12-11T10:51:33Z",
    "msg": "ΑΓΟΡΑ Holodisc — αγόρασε ο rambo @ 2.211e-05, ρευστ. 8,444$"
+  },
+  {
+   "t": "2026-12-11T10:55:33Z",
+   "msg": "ΚΛΕΙΣΙΜΟ Holodisc [rambo] — πούλησε ο rambo — -3.88$"
   }
  ],
- "last_run": "2026-12-11T10:53:33Z",
+ "last_run": "2026-12-11T10:55:33Z",
  "next_id": 336,
  "epoch": "2026-12-05-kol",
  "mode": "kol",
- "last_poll": 1796986413,
+ "last_poll": 1796986533,
  "last_sig": {
-  "5YRgrP3mjGzrzirYYN5HAQH19cTYREYwGxW6XRJQUzij": "87nkhDj94vgwpiHUgCGkB17arfTdNNMQVigosFxpYCqBTFrG3L3F8x2hZY87TxeQ2kmoqyCAZN1Pp4BUSBCc14z",
-  "ApRnQN2HkbCn7W2WWiT2FEKvuKJp9LugRyAE1a9Hdz1": "5yDPgwLfs9MRaCP59hudnhg3b8pQnHNVu3qNVAMexSNkb2DSNtdkBPz2nx6AyJb7PyN8pnw74ur5zx4SbA7k6JPv",
+  "5YRgrP3mjGzrzirYYN5HAQH19cTYREYwGxW6XRJQUzij": "4Tq1JJykLbPNVS42hxb5KY5Uh8dDDkckYVugBEUz3s9TjJxA16eXqqS68vKHzc1MdREd7s3tXbufGon8dwcMmx8r",
+  "ApRnQN2HkbCn7W2WWiT2FEKvuKJp9LugRyAE1a9Hdz1": "5diBXtX5VSPS2hbor2oXoZKS2uzafDyPbdj1AmqYV6rpvkpFgafKivP4TxoTzDrJv38NSzMqnC9ozFdRtCk94eWh",
   "88e2kBDJoN7eQCBj2sxT15etUZ3jPNzD4ijCs1TNySWJ": "SM1oTC6acLh2ntHJPcPXYZEDEBHWgrdeeg41813sHjJHyUhnHUh9eRcb5wYBbXfgyXap4dAXxwnXTwLQP5g5Hrb",
-  "5hAgYC8TJCcEZV7LTXAzkTrm7YL29YXyQQJPCNrG84zM": "Teuipx91yAfveaPRfkfXTgE17TqsRYvYLxe34PqmBaSFi532qMTqvrGepBjPzuC5cbMoyosn8R4FomqLnKsEM5Z",
-  "BAr5csYtpWoNpwhUjixX7ZPHXkUciFZzjBp9uNxZXJPh": "2LZmdAdqYHZrxNXokmaB2RMQjidpbmmArjYbXE3WZznJWY2h3nTRdkWrbJGsCRHrkLfmjH6gYKScqZSkY8ppcQyS",
-  "6HJetMbdHBuk3mLUainxAPpBpWzDgYbHGTS2TqDAUSX2": "53BVLrfU96QrD29dEQpa7irQMmRKYv7FEDHVFzGJcMESwktMNa5pYnGEFN5VobwEjTuUv6dR4pstwrn9sLT3gdD9",
+  "5hAgYC8TJCcEZV7LTXAzkTrm7YL29YXyQQJPCNrG84zM": "4urHJDi3qvQy99N9bwjr3iwgJuFpqboZxiQ6y5DKadhhxG7jFWZci4odBVhFAVud9DTdqw9hfbK5L38RYmKhnn7H",
+  "BAr5csYtpWoNpwhUjixX7ZPHXkUciFZzjBp9uNxZXJPh": "4ZgpksLp4ydsrVFSW5suJjTYDhr7NZyjbHcqvd7RwkFGPw6pXmJxYgtafnirGXLG8ofQt92pSfjLXf7PF8xLBGzY",
+  "6HJetMbdHBuk3mLUainxAPpBpWzDgYbHGTS2TqDAUSX2": "33FbvsxeGbXwjjBdpZUyDmuVZmS2wfc55j4CBcD6LvWpJSpY7w9EeAmHdv4h38UNQcrMQpCpPE9VVkKHEyrbLR7R",
   "AuPp4YTMTyqxYXQnHc5KUc6pUuCSsHQpBJhgnD45yqrf": "31TM5V8hkmaguS9mweKYLWEGwXacX99ZoND7cawyzwj2Gt59p7Q4jVDVNpjDDGffAqsBnMp36koeX2Kk8hqmaeZo",
-  "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9": "jy7eUxEYXQGiWzzSnvMaaKpsJzFaqKx8TcPfwopH2P9P9hXLhn9h6WEDD7Y22Fqa3uMSUoMbewqoiqFJX5zqgTW",
+  "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9": "3QpaSoGCgF7n9MiLdJgr2kNGyWbjM13mHeepyHmQc5q5KWTwq8NQBs2b9LxKAGD4Qh8QaVihYCU5iHrreXNFBtBE",
   "78N177fzNJpp8pG49xDv1efYcTMSzo9tPTKEA9mAVkh2": "52T5EJaMf7pTCweZWHbU7X979TCmVmZV2nPbxFjMgpVHcXhjnF6hU5bZwUG6VMq6PDxAWvsfwUpXC4Avz2i6idg9",
   "FqojC24nUn3x6oMQC2ypBHmtH7rFAnKS6DvwsJoCMaiv": "2Vx5cyVj6p7UZ9waNCdKZa7ueB3Csntd8ZM8djzjebJxAkmfCgKJhgK5uZ1mxUypiXHKAMnMgWpzoKSq4aq752U7",
   "7QBQLNXfCHNhuCsvzBWH3kMMh6NAiKyZSfb1NYjfVXNi": "41DnsYDRbCTnyGnhrRczs9Dpjb28YKyvvvGfAhgmTdJB5WeFLBLMarTpiZy7q3y5LBBrZGSGDXaWNY4SyScbtEXj",
   "BnfiHRDpHQ5yQevvwnzTmxtaB1Ek276fV5oTY9bi71EA": "2JG9ZbAyPVKHP4Tst8rd1uMC2VnDKVnxfXPngXLpivKEQ1Vu52HSQHfmq85VVkSCy2BHeKf4EtmKUSHeKH8TwV3r",
-  "387FRwow6MKDhSwuMULhKjqeXuxoBY4BbbaSntdk9LaH": "2Jo6LNq7VjapP8UuoCb7efSuSekUagCKS39BfaJ4uvTdoZGMrL91q4iQ3fG3ds2hZSTZeuy2F792gWVi4q2yYA6d",
-  "FAicXNV5FVqtfbpn4Zccs71XcfGeyxBSGbqLDyDJZjke": "3HEMQrbVDFUWXXUP3d3z2GALDVSVdMAtw6Qek2wxiEr75DqLRQ5TFHZYakrqfiViZeNEHymMc79P7XV4uMyYxDg2",
-  "71PCu3E4JP5RDBoY6wJteqzxkKNXLyE1byg5BTAL9UtQ": "3ShYURDG7qXYXYPqWmESxjqLkdgCMhw8iuPQJc6fYradXSJ8ym9YwVLqHSF5GLCv9faUXntSZm3W8KbpPpZvH8VZ",
+  "387FRwow6MKDhSwuMULhKjqeXuxoBY4BbbaSntdk9LaH": "2SkBFSfbgnbpinxipN1MNPbJwFmGxa7cVdKoWfAeCsbSrfoYEdaqv6h3zUJiLqrgEgqNb9jzS25t9nJRrRwFiYhF",
+  "FAicXNV5FVqtfbpn4Zccs71XcfGeyxBSGbqLDyDJZjke": "3QpaSoGCgF7n9MiLdJgr2kNGyWbjM13mHeepyHmQc5q5KWTwq8NQBs2b9LxKAGD4Qh8QaVihYCU5iHrreXNFBtBE",
+  "71PCu3E4JP5RDBoY6wJteqzxkKNXLyE1byg5BTAL9UtQ": "3wD8btMWVEw7RLeGiTDiGfE6KkmxRphbiddBj6UBjVC6XCy8AkRiw4tgLCGmq8odtHJHWm8okLHARMSxviYHUTJg",
   "CXnf4Tt7qFz3KZNwn3Yve5MKaRyxGoAy2eDX3QT8e99m": "5JtdTff4bT53c9S7UT6JXNXQR7xTpTkYtNuYdUHntcSJCmTrV9uPmJHgGCxpiQadC7M6DfqtGQSSV7SC5eiLGTgd",
-  "2net6etAtTe3Rbq2gKECmQwnzcKVXRaLcHy2Zy1iCiWz": "5JRwWee3CsHdikPQ43xZnkYfJncdcbYXB9mWy5S82DKik3Ps8P9th6DCSsqRcupNhoo88av8aQWgprv4maLtBw7x",
-  "CAPn1yH4oSywsxGU456jfgTrSSUidf9jgeAnHceNUJdw": "iJtryeoutEVyFNxpKJLT6rjtzYu4HNZyuw987AiHqijWq6uir86WYGhCGBenESKvDXic5Z3bA2pDmVcmBSzqNpw",
-  "EqiFgyNw6kgrmYstWyrP8VjKhka7XEmKTZzHSmwpr1Zb": "3fiPFAfJv5kopb1KrRDACF41Pjnw659ZxswAw51dAthdCx6HjdFcmsogCxbTgb8e8TPkgRkFucpym4URZ4rnJmP7"
+  "2net6etAtTe3Rbq2gKECmQwnzcKVXRaLcHy2Zy1iCiWz": "3Va9pETCNcUD4PxqNEGv4dsAXQZzuDtP1qfhRue2VZ1vUJAicybZuPpJ2G1oQ4FtUkfgWV165z5on69NnQzcfd9h",
+  "CAPn1yH4oSywsxGU456jfgTrSSUidf9jgeAnHceNUJdw": "3QpaSoGCgF7n9MiLdJgr2kNGyWbjM13mHeepyHmQc5q5KWTwq8NQBs2b9LxKAGD4Qh8QaVihYCU5iHrreXNFBtBE",
+  "EqiFgyNw6kgrmYstWyrP8VjKhka7XEmKTZzHSmwpr1Zb": "obJy4xm7HwYd5hZUas9JZqc8uAJakdG2QwbDenmfdURwKHwiYJeDJ6SkS4vQXyWyyqCyQGAtozA8HHd9r5QwKT4"
  },
  "bought": {
   "SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb": 1796803821,
@@ -29582,9 +29580,9 @@
    "pnl": -48.5521
   },
   "rambo": {
-   "trades": 25,
+   "trades": 26,
    "wins": 5,
-   "pnl": -4.6633
+   "pnl": -8.5387
   },
   "cap": {
    "trades": 27,
