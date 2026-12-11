@@ -2,37 +2,8 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 375567.32967711537,
+ "balance": 375566.3055610989,
  "positions": [
-  {
-   "id": 1999,
-   "kind": "call",
-   "mint": "9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump",
-   "name": "ANSEM",
-   "channel": "SpyDefiLive",
-   "entry_market": 0.01745189155,
-   "entry": 0.018149967212,
-   "notional": 10.0,
-   "entry_time": "2026-12-11T06:03:42Z",
-   "entry_ts": 1796969022,
-   "pool": "FnzKY6x7entQ1eR3D225dQyT7ybfka4PskBMQhb8L3CC",
-   "flags": [
-    "λίγα πορτοφόλια μάζεψαν πριν το call"
-   ],
-   "insiders": {
-    "83eq3YsdQNKsUfzVvZAg2FL1yfho4XqYY3W7EDDoxkhH": 998.27,
-    "EEmnuNre3VUtSV3mpLm1p9Ja5ZoC3qUkD3bmTwfuWrEg": 544.82,
-    "4nTHDC2NK6DBkWZkHaPjPC7rhY1rdHb1aVwES2PB28gi": 188.59,
-    "FeAagcEkGFWMJkUTc8m92RPDeXR81MkxuqcfBrLxwMFB": 120.31,
-    "gtagyESa99t49VmUqnnfsuowYnigSNKuYXdXWyXWNdd": 91.42
-   },
-   "cluster_pct": 0.97,
-   "peak_pct": 1.4,
-   "low_pct": -4.1,
-   "value": -1.0241,
-   "missing": 0,
-   "last_pct": -2.76
-  },
   {
    "id": 2012,
    "kind": "call",
@@ -85,11 +56,11 @@
     "6Xtt25jovCC6HCtWenmx2v7V7r2kxde8fN5upRfgsdzn": 34.03
    },
    "cluster_pct": 0.0,
-   "peak_pct": 37.9,
+   "peak_pct": 42.7,
    "low_pct": 0.0,
-   "value": 2.7299,
+   "value": 3.1702,
    "missing": 0,
-   "last_pct": 37.91
+   "last_pct": 42.68
   }
  ],
  "closed": [
@@ -14701,6 +14672,29 @@
    "pnl_pct": -45.28,
    "reason": "rug (έφυγε η ρευστότητα)",
    "hold_min": 0.0
+  },
+  {
+   "id": 1999,
+   "kind": "call",
+   "mint": "9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump",
+   "name": "ANSEM",
+   "channel": "SpyDefiLive",
+   "entry_time": "2026-12-11T06:03:42Z",
+   "entry_market": 0.01745189155,
+   "flags": [
+    "λίγα πορτοφόλια μάζεψαν πριν το call"
+   ],
+   "cluster_pct": 0.97,
+   "peak_pct": 1.4,
+   "low_pct": -4.1,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-11T12:04:17Z",
+   "exit_market": 0.01697,
+   "pnl": -1.0241,
+   "pnl_pct": -10.24,
+   "reason": "χρόνος",
+   "hold_min": 360.6
   }
  ],
  "seen": {},
@@ -14710,21 +14704,13 @@
   "entries": 0
  },
  "stats": {
-  "scans": 18169,
+  "scans": 18171,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 48,
   "bubbles_ok": 476
  },
  "equity_history": [
-  [
-   "2026-12-07T13:44:05Z",
-   178596.7941
-  ],
-  [
-   "2026-12-07T13:45:05Z",
-   178596.9813
-  ],
   [
    "2026-12-07T13:46:05Z",
    178596.9773
@@ -34716,13 +34702,17 @@
   [
    "2026-12-11T12:02:19Z",
    375568.018
+  ],
+  [
+   "2026-12-11T12:04:17Z",
+   375568.3462
+  ],
+  [
+   "2026-12-11T12:04:22Z",
+   375568.4583
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-10T00:40:55Z",
-   "msg": "ΑΣΠΙΔΑ: δεν αγόρασα GABERIL [SpyDefiLive] — φούσκωσε ήδη πριν το call, ρηχό pool, ολοκαίνουριο pool"
-  },
   {
    "t": "2026-12-10T01:07:10Z",
    "msg": "ΑΓΟΡΑ SHRINCS [SpyDefiLive] — call @ 5.10398e-05 · σημάδια: ολοκαίνουριο pool"
@@ -35918,9 +35908,13 @@
   {
    "t": "2026-12-11T11:56:41Z",
    "msg": "ΑΓΟΡΑ Dune [SpyDefiLive] — call @ 3.45957e-05 · σημάδια: λίγα πορτοφόλια μάζεψαν πριν το call"
+  },
+  {
+   "t": "2026-12-11T12:04:17Z",
+   "msg": "ΚΛΕΙΣΙΜΟ ANSEM — χρόνος — -1.02$ (κορυφή +1%)"
   }
  ],
- "last_run": "2026-12-11T12:02:19Z",
+ "last_run": "2026-12-11T12:04:22Z",
  "next_id": 2027,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -36431,10 +36425,10 @@
   "2gdSaSHwoW6Gd2AAzch5kSeFBviN1uJetwEsWmh5xusm": 1796989360,
   "ALf4dhw19zX92CtkY3zCJrMwuazmkcenNPPxQNgdpump": 1796990201
  },
- "last_dump_check": 1796990441,
+ "last_dump_check": 1796990657,
  "shield": {
-  "taken": 645,
-  "taken_pnl": 375466.9198,
+  "taken": 646,
+  "taken_pnl": 375465.8957,
   "blocked": 1376,
   "blocked_pnl": 671.5795,
   "cluster_n": 5,
