@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 356532.9451073734,
+ "balance": 356527.40843772027,
  "positions": [
   {
    "id": 1114,
@@ -19,9 +19,9 @@
    "entry_liq": 21473,
    "peak_pct": 20.0,
    "low_pct": -38.0,
-   "value": -3.1742,
+   "value": -3.1674,
    "missing": 0,
-   "last_pct": -26.05
+   "last_pct": -25.98
   },
   {
    "id": 1137,
@@ -57,9 +57,9 @@
    "entry_liq": 50880,
    "peak_pct": 19.4,
    "low_pct": -17.3,
-   "value": 0.908,
+   "value": 0.8091,
    "missing": 0,
-   "last_pct": 18.17
+   "last_pct": 17.1
   },
   {
    "id": 1148,
@@ -95,9 +95,9 @@
    "entry_liq": 671088,
    "peak_pct": 0.3,
    "low_pct": -2.0,
-   "value": -0.7905,
+   "value": -0.8382,
    "missing": 0,
-   "last_pct": -0.23
+   "last_pct": -0.75
   },
   {
    "id": 1156,
@@ -112,30 +112,11 @@
    "entry_ts": 1796969478,
    "delay_min": 1.5,
    "entry_liq": 8537,
-   "peak_pct": 0.0,
+   "peak_pct": 0.4,
    "low_pct": -9.3,
-   "value": -1.0881,
+   "value": -0.7301,
    "missing": 0,
-   "last_pct": -3.45
-  },
-  {
-   "id": 1158,
-   "mint": "7NPH1sR3ATHjTiwHhdrHVipGLG4Afz7Pqaaqz7rppump",
-   "name": "poteto",
-   "channel": "SpyDefiLive",
-   "msg": 49142,
-   "entry_market": 6.01e-05,
-   "entry": 6.2504e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-11T07:15:06Z",
-   "entry_ts": 1796973306,
-   "delay_min": 2.0,
-   "entry_liq": 19929,
-   "peak_pct": 0.0,
-   "low_pct": -36.0,
-   "value": -3.6767,
-   "missing": 0,
-   "last_pct": -31.5
+   "last_pct": 0.42
   }
  ],
  "closed": [
@@ -20856,6 +20837,24 @@
    "peak_pct": 0.0,
    "low_pct": -57.5,
    "reason": "SL -40%"
+  },
+  {
+   "id": 1158,
+   "name": "poteto",
+   "mint": "7NPH1sR3ATHjTiwHhdrHVipGLG4Afz7Pqaaqz7rppump",
+   "channel": "SpyDefiLive",
+   "msg": 49142,
+   "entry_time": "2026-12-11T07:15:06Z",
+   "exit_time": "2026-12-11T07:21:47Z",
+   "delay_min": 2.0,
+   "entry_market": 6.01e-05,
+   "exit_market": 2.906e-05,
+   "hold_min": 6.7,
+   "pnl": -5.5367,
+   "pnl_pct": -55.37,
+   "peak_pct": 0.0,
+   "low_pct": -51.6,
+   "reason": "SL -40%"
   }
  ],
  "seen": {},
@@ -20865,19 +20864,11 @@
   "entries": 0
  },
  "stats": {
-  "scans": 17897,
+  "scans": 17899,
   "pools_checked": 0,
   "rejects": {}
  },
  "equity_history": [
-  [
-   "2026-12-07T09:09:37Z",
-   175603.8779
-  ],
-  [
-   "2026-12-07T09:10:56Z",
-   175603.9126
-  ],
   [
    "2026-12-07T09:11:37Z",
    175603.734
@@ -40869,13 +40860,17 @@
   [
    "2026-12-11T07:21:13Z",
    356525.1605
+  ],
+  [
+   "2026-12-11T07:21:47Z",
+   356523.6108
+  ],
+  [
+   "2026-12-11T07:23:06Z",
+   356523.5187
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-09T17:21:15Z",
-   "msg": "ΑΓΟΡΑ SAH — call από SpyDefiLive (πριν 1′) @ 3.855e-05, ρευστ. 12,417$"
-  },
   {
    "t": "2026-12-09T17:32:38Z",
    "msg": "ΚΛΕΙΣΙΜΟ SAH [SpyDefiLive] — κλείδωμα κέρδους (κορυφή +54%) — +0.08$ (κορυφή +54%)"
@@ -42071,9 +42066,13 @@
   {
    "t": "2026-12-11T07:15:06Z",
    "msg": "ΑΓΟΡΑ poteto — call από SpyDefiLive (πριν 2′) @ 6.01e-05, ρευστ. 19,929$"
+  },
+  {
+   "t": "2026-12-11T07:21:47Z",
+   "msg": "ΚΛΕΙΣΙΜΟ poteto [SpyDefiLive] — SL -40% — -5.54$ (κορυφή +0%)"
   }
  ],
- "last_run": "2026-12-11T07:21:13Z",
+ "last_run": "2026-12-11T07:23:06Z",
  "next_id": 1159,
  "epoch": "2026-11-28-calls",
  "mode": "calls",
@@ -42109,8 +42108,8 @@
    "last_id": 49145,
    "posts": 3835,
    "calls": 3144,
-   "pnl": 356887.8128,
-   "trades": 884,
+   "pnl": 356882.2761,
+   "trades": 885,
    "wins": 217,
    "dupes": 816
   },
