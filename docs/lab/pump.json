@@ -2,37 +2,8 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 375570.4285116393,
+ "balance": 375569.4194951576,
  "positions": [
-  {
-   "id": 2012,
-   "kind": "call",
-   "mint": "B2HU7PEkoKmhkMhfZa5tFN3YJdwLeLq6Fg85saoo111",
-   "name": "LEAN",
-   "channel": "SpyDefiLive",
-   "entry_market": 0.000541568201,
-   "entry": 0.0005632309290400001,
-   "notional": 10.0,
-   "entry_time": "2026-12-11T08:38:46Z",
-   "entry_ts": 1796978326,
-   "pool": "6VxucyJRTbi6WzX3wSZe4bpW5eHHC4EeJrCcsJXhynPw",
-   "flags": [
-    "λίγα πορτοφόλια μάζεψαν πριν το call"
-   ],
-   "insiders": {
-    "7SLZkAHJfgPhhfMzcB9NGxFtb24x2zpDWFXGny1Emhqi": 571.25,
-    "3pm27UB86Asea6BCLWeVSBuMFdm6rrP31hRKjZLGGXmh": 137.48,
-    "FHpcNSe6tb2n15bAdq4BkeYWGyZKFD7yLYrH92ng7wCT": 99.71,
-    "93mHHYnW8JtSvxkj5nx6x3knNE9E6Qir9yQVPjXqBYU": 91.0,
-    "BVabVxQnsHCEWiapqMUFdatKmPQ6C2buvQ5xbbcBbokP": 50.97
-   },
-   "cluster_pct": 0.0,
-   "peak_pct": 4.2,
-   "low_pct": -16.9,
-   "value": -1.009,
-   "missing": 0,
-   "last_pct": -2.6
-  },
   {
    "id": 2032,
    "kind": "call",
@@ -78,10 +49,10 @@
    },
    "cluster_pct": 0.0,
    "peak_pct": 1.4,
-   "low_pct": -0.9,
-   "value": -0.7408,
+   "low_pct": -1.0,
+   "value": -0.8629,
    "missing": 0,
-   "last_pct": 0.31
+   "last_pct": -1.01
   }
  ],
  "closed": [
@@ -14762,6 +14733,29 @@
    "pnl_pct": -45.97,
    "reason": "SL -40%",
    "hold_min": 31.0
+  },
+  {
+   "id": 2012,
+   "kind": "call",
+   "mint": "B2HU7PEkoKmhkMhfZa5tFN3YJdwLeLq6Fg85saoo111",
+   "name": "LEAN",
+   "channel": "SpyDefiLive",
+   "entry_time": "2026-12-11T08:38:46Z",
+   "entry_market": 0.000541568201,
+   "flags": [
+    "λίγα πορτοφόλια μάζεψαν πριν το call"
+   ],
+   "cluster_pct": 0.0,
+   "peak_pct": 4.2,
+   "low_pct": -16.9,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-11T14:39:40Z",
+   "exit_market": 0.0005275,
+   "pnl": -1.009,
+   "pnl_pct": -10.09,
+   "reason": "χρόνος",
+   "hold_min": 360.9
   }
  ],
  "seen": {},
@@ -14771,21 +14765,13 @@
   "entries": 0
  },
  "stats": {
-  "scans": 18319,
+  "scans": 18321,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 48,
   "bubbles_ok": 479
  },
  "equity_history": [
-  [
-   "2026-12-07T16:45:33Z",
-   178563.3964
-  ],
-  [
-   "2026-12-07T16:45:40Z",
-   178563.3964
-  ],
   [
    "2026-12-07T16:47:32Z",
    178562.7994
@@ -34777,13 +34763,17 @@
   [
    "2026-12-11T14:38:17Z",
    375566.9666
+  ],
+  [
+   "2026-12-11T14:39:40Z",
+   375566.9666
+  ],
+  [
+   "2026-12-11T14:40:16Z",
+   375566.8445
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-10T02:21:27Z",
-   "msg": "ΑΣΠΙΔΑ: δεν αγόρασα sats [SpyDefiLive] — λίγα πορτοφόλια μάζεψαν πριν το call, ρηχό pool"
-  },
   {
    "t": "2026-12-10T02:25:07Z",
    "msg": "ΚΛΕΙΣΙΜΟ DEADFRESH — κλείδωμα κέρδους (κορυφή +91%) — -0.34$ (κορυφή +91%)"
@@ -35979,9 +35969,13 @@
   {
    "t": "2026-12-11T14:23:46Z",
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα Paul [SpyDefiLive] — φούσκωσε ήδη πριν το call, οι πρώτοι αγοραστές πουλάνε ήδη, ρηχό pool, ολοκαίνουριο pool"
+  },
+  {
+   "t": "2026-12-11T14:39:40Z",
+   "msg": "ΚΛΕΙΣΙΜΟ LEAN — χρόνος — -1.01$ (κορυφή +4%)"
   }
  ],
- "last_run": "2026-12-11T14:38:17Z",
+ "last_run": "2026-12-11T14:40:16Z",
  "next_id": 2037,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -36071,10 +36065,10 @@
    },
    "cluster_pct": null,
    "peak_pct": 38.9,
-   "low_pct": -5.3,
-   "value": -0.1066,
+   "low_pct": -5.4,
+   "value": -1.0081,
    "missing": 0,
-   "last_pct": 7.18
+   "last_pct": -2.59
   }
  ],
  "events": [
@@ -36552,8 +36546,8 @@
  },
  "last_dump_check": 1796999897,
  "shield": {
-  "taken": 648,
-  "taken_pnl": 375470.0187,
+  "taken": 649,
+  "taken_pnl": 375469.0097,
   "blocked": 1381,
   "blocked_pnl": 656.1097,
   "cluster_n": 5,
