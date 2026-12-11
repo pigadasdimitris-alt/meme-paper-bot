@@ -27,9 +27,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 22.3,
    "low_pct": -17.0,
-   "value": 0.0106,
+   "value": 0.6501,
    "missing": 0,
-   "last_pct": 8.45
+   "last_pct": 15.38
   },
   {
    "id": 1999,
@@ -56,9 +56,9 @@
    "cluster_pct": 0.97,
    "peak_pct": 0.0,
    "low_pct": -2.9,
-   "value": -0.9501,
+   "value": -1.0241,
    "missing": 0,
-   "last_pct": -1.96
+   "last_pct": -2.76
   },
   {
    "id": 2004,
@@ -14501,21 +14501,13 @@
   "entries": 0
  },
  "stats": {
-  "scans": 17951,
+  "scans": 17953,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 48,
   "bubbles_ok": 467
  },
  "equity_history": [
-  [
-   "2026-12-07T10:04:01Z",
-   178630.2862
-  ],
-  [
-   "2026-12-07T10:04:56Z",
-   178630.2862
-  ],
   [
    "2026-12-07T10:06:06Z",
    178630.2862
@@ -34507,6 +34499,14 @@
   [
    "2026-12-11T08:18:25Z",
    375581.2944
+  ],
+  [
+   "2026-12-11T08:19:26Z",
+   375581.9794
+  ],
+  [
+   "2026-12-11T08:20:25Z",
+   375581.8599
   ]
  ],
  "log": [
@@ -35711,7 +35711,7 @@
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα Punch [GemsmineEth] — φούσκωσε ήδη πριν το call, ολοκαίνουριο pool"
   }
  ],
- "last_run": "2026-12-11T08:18:25Z",
+ "last_run": "2026-12-11T08:20:25Z",
  "next_id": 2009,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -35776,36 +35776,6 @@
    "value": -1.942,
    "missing": 0,
    "last_pct": -12.71
-  },
-  {
-   "id": 2008,
-   "kind": "call",
-   "mint": "FXcYQKqFqH8HXLTvY7o1q8K4GgtpgP8p6tAZUfQEpump",
-   "name": "Punch",
-   "channel": "GemsmineEth",
-   "entry_market": 5.925093698e-05,
-   "entry": 6.16209744592e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-11T08:16:00Z",
-   "entry_ts": 1796976960,
-   "pool": "EyDv6s95HBufjMqLQe4jtowkMXdmFuSp7S6TD5KmksVn",
-   "flags": [
-    "φούσκωσε ήδη πριν το call",
-    "ολοκαίνουριο pool"
-   ],
-   "insiders": {
-    "8DgVVtnNZQRKu4Cx6xeAMTukUHMTE3f2Cqb1wMzJ9beU": 559.91,
-    "ajnHpNYg7TK6q6YrgpQG6ofQGyqXEJhGsmuWBPRM5Gd": 538.63,
-    "FHpcNSe6tb2n15bAdq4BkeYWGyZKFD7yLYrH92ng7wCT": 523.89,
-    "FFF7ggf77484Uox82GGmeLFfwDp3YdNZ3kf6htBKEGMf": 448.0,
-    "5hqZDJQidTDmjCrLLYi1NiwNUuCZYFc4vo9bPPMr3w85": 150.82
-   },
-   "cluster_pct": null,
-   "peak_pct": 79.1,
-   "low_pct": -2.9,
-   "value": 6.5294,
-   "missing": 0,
-   "last_pct": 79.07
   }
  ],
  "events": [
@@ -36283,12 +36253,12 @@
   "23dvPwEZaGZbRgehheAJu2PzM4hk5FFEvAuyBpL1pump": 1796976136,
   "FXcYQKqFqH8HXLTvY7o1q8K4GgtpgP8p6tAZUfQEpump": 1796976960
  },
- "last_dump_check": 1796977105,
+ "last_dump_check": 1796977225,
  "shield": {
   "taken": 636,
   "taken_pnl": 375482.9395,
-  "blocked": 1365,
-  "blocked_pnl": 661.2901,
+  "blocked": 1366,
+  "blocked_pnl": 674.7211,
   "cluster_n": 5,
   "cluster_pnl": -13.3321
  },
@@ -69571,6 +69541,30 @@
    "pnl": -5.6145,
    "pnl_pct": -56.15,
    "reason": "SL -40%",
+   "hold_min": 3.4
+  },
+  {
+   "id": 2008,
+   "kind": "call",
+   "mint": "FXcYQKqFqH8HXLTvY7o1q8K4GgtpgP8p6tAZUfQEpump",
+   "name": "Punch",
+   "channel": "GemsmineEth",
+   "entry_time": "2026-12-11T08:16:00Z",
+   "entry_market": 5.925093698e-05,
+   "flags": [
+    "φούσκωσε ήδη πριν το call",
+    "ολοκαίνουριο pool"
+   ],
+   "cluster_pct": null,
+   "peak_pct": 153.8,
+   "low_pct": -2.9,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-11T08:19:26Z",
+   "exit_market": 0.0001504,
+   "pnl": 13.431,
+   "pnl_pct": 134.31,
+   "reason": "TP +100%",
    "hold_min": 3.4
   }
  ],
