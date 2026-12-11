@@ -1,12 +1,60 @@
 {
- "updated": "2026-12-11T19:14:01Z",
+ "updated": "2026-12-11T19:17:30Z",
  "now": {
-  "topic": "Πτωτική αγορά: ζεύγος long BTC / short αδύναμο alt και short rebound BTC/ETH",
-  "detail": "Backtest 4h/1h σε 13 coins με έμφαση στο 2022 και 2025–2026· έλεγχος OpenBB χωρίς κλειδιά."
+  "topic": "Σε αναμονή μέχρι αύριο",
+  "detail": "Πτωτική αγορά: ζεύγος BTC/alt ΑΠΕΤΥΧΕ (OOS PF 0,76), short rebound 4h ΑΠΕΤΥΧΕ (IS ~1,0), μόνο BTC/ETH σε «βαθιά» πτώση ΟΡΙΑΚΗ (OOS PF 1,46/103 αλλά IS 1,18 και εύθραυστη). Κανένας νέος agent, καμία απόσυρση."
  },
- "next": "Αύριο: πτωτική αγορά — ζεύγος long BTC / short αδύναμο alt με ουδέτερο beta (Hyperliquid 4h), και short rebound μόνο BTC/ETH με stop ATR και εκτέλεση 15′.",
+ "next": "Αύριο: πτωτική αγορά — μετρητά + είσπραξη funding/HLP ως «agent αναμονής» και short μετά από σπάσιμο εύρους 4h μόνο σε BTC/ETH με time-stop· ουρά αν υπάρχει.",
  "criteria": "ΥΠΟΣΧΟΜΕΝΗ: out-of-sample PF ≥ 1,2, ≥ 50 trades, θετική στα περισσότερα έτη, σταθερή σε γειτονικές ρυθμίσεις.",
  "ideas": [
+  {
+   "id": "bear_deep_rebound_btceth_4h",
+   "date": "2026-12-11",
+   "name": "Πτωτική αγορά: short αποτυχημένου rebound σε BTC/ETH (4h), μόνο σε «βαθιά» πτώση (BTC<SMA100 και −15% σε 60 μέρες), stop 2,5×ATR",
+   "verdict": "ΟΡΙΑΚΗ",
+   "source": "Ορισμός πτωτικής φάσης από arXiv 2602.11708 (AdaptiveTrend)· Quantpedia «Revisiting Trend-following and Mean-reversion Strategies in Bitcoin»· συνέχεια του bear_short_failed_rebound_v2",
+   "file": "docs/bear3_bt.json",
+   "oos": {
+    "period": "2025-01 – 2026-11",
+    "pf": 1.46,
+    "trades": 103,
+    "max_dd_pct": -6.8,
+    "cagr_pct": 10.7
+   },
+   "note": "Κανόνες: RSI(2) 4h>90 με κλείσιμο κάτω από SMA300 4h → short στο επόμενο άνοιγμα· κάλυψη όταν 4h κλείσιμο < SMA10 ή 30 κεριά, stop 2,5×ATR(14). IS 2021–24 PF 1,18 (163 trades, CAGR 3,9%, DD −19%)· OOS 66% επιτυχία, Sharpe 0,87, 9/11 μήνες θετικοί, χωρίς τα 2 καλύτερα PF 1,30. ΑΛΛΑ: με 2× κόστη IS 1,06 / OOS 1,27· πύλη −20% → OOS 0,97, έξοδος SMA5 → IS 1,00· σχεδόν όλο το κέρδος OOS στο 2025 (2026 ≈0)· μόνο ~1 trade/εβδ. Σε ανοδική αγορά (ίδιοι κανόνες) PF 0,67/1,34 σε λίγα trades. Δεν μπαίνει agent."
+  },
+  {
+   "id": "bear_short_rebound_4h",
+   "date": "2026-12-11",
+   "name": "Πτωτική αγορά: short αποτυχημένου rebound στο 4h σε 12 coins (BTC<SMA100, coin<SMA300 4h, RSI(2)>80/90/95, stop ATR)",
+   "verdict": "ΑΠΕΤΥΧΕ",
+   "source": "Συνέχεια bear_short_failed_rebound_v2 (ταχύτερη εκτέλεση + stop ATR)· Quantpedia «Trend-following and Mean-reversion in Bitcoin»",
+   "file": "docs/bear3_bt.json",
+   "oos": {
+    "period": "2025-01 – 2026-11",
+    "pf": 1.18,
+    "trades": 975,
+    "max_dd_pct": -11.1,
+    "cagr_pct": 8.0
+   },
+   "note": "36 ρυθμίσεις (12 coins ή μόνο BTC/ETH, RSI>80/90/95, stop 0/1,5/2,5×ATR, κάλυψη SMA5/SMA10). 12 coins: IS PF 0,92–1,14, OOS 0,94–1,21· 2023, 2024 και 2026 αρνητικά σχεδόν παντού (π.χ. RSI>90, stop 2,5: 2026 −8,4%). Τιμή αναφοράς: RSI>90, stop 2,5×ATR, SMA10 (IS 0,99 σε 1.632 trades). Το stop ATR δεν βοηθά. Σε ανοδική αγορά PF 0,91/0,88."
+  },
+  {
+   "id": "bear_pair_long_btc_short_alt",
+   "date": "2026-12-11",
+   "name": "Πτωτική αγορά: ζεύγος long BTC / short αδύναμο (ή ισχυρό) alt με ουδέτερο beta, ημερήσια, BTC<SMA100",
+   "verdict": "ΑΠΕΤΥΧΕ",
+   "source": "arXiv 2602.11708 (AdaptiveTrend, bear regime: BTC 60d < -15%)· crypto.com Research «Pair trading» (09/2024)· αίτημα Δημήτρη 8/12",
+   "file": "docs/bear3_bt.json",
+   "oos": {
+    "period": "2025-01 – 2026-11",
+    "pf": 0.76,
+    "trades": 148,
+    "max_dd_pct": -19.1,
+    "cagr_pct": -9.1
+   },
+   "note": "48 ρυθμίσεις: κατάταξη με υπόλοιπη απόδοση έναντι BTC (beta 60 ημερών) σε 10/20/30 μέρες, 2 ή 3 ζεύγη, κράτημα 1/2/3/5 μέρες, short τα πιο αδύναμα ή τα πιο ισχυρά. Αδύναμα: καλύτερο IS (L20, K2, 5 μέρες) PF 1,37 → OOS 0,76· όλες οι OOS 0,62–0,80. Ισχυρά (reversal): OOS έως 1,39 αλλά IS 0,71–1,07 και 2022 PF 0,64–0,83 σε όλες. Καμία ρύθμιση δεν περνά και στα δύο. Τιμή αναφοράς: η καλύτερη στο IS."
+  },
   {
    "id": "x_qqq_3d20d_dip",
    "date": "2026-12-10",
@@ -877,6 +925,11 @@
  ],
  "queue": [],
  "tools_checked": [
+  {
+   "date": "2026-12-11",
+   "name": "OpenBB (επανέλεγχος αιτήματος 2)",
+   "note": "Ήδη ελέγχθηκε 8/12: εγκαθίσταται, χωρίς κλειδί δίνει yfinance/CBOE/FRED-τύπου δεδομένα, αλλά όλα είναι ήδη διαθέσιμα απευθείας από το Yahoo· οι μετοχές mean reversion δοκιμάστηκαν ήδη (ndxmr). Δεν προσθέτει κάτι."
+  },
   {
    "date": "2026-12-08",
    "name": "OpenBB 5.0 (pip install openbb)",
