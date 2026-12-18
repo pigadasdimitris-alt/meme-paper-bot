@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 1843143.5220429318,
+ "balance": 1843144.141897308,
  "positions": [
   {
    "id": 3066,
@@ -48,10 +48,10 @@
    },
    "cluster_pct": 0.0,
    "peak_pct": 0.0,
-   "low_pct": -8.9,
-   "value": -1.5912,
+   "low_pct": -9.5,
+   "value": -1.6443,
    "missing": 0,
-   "last_pct": -8.9
+   "last_pct": -9.48
   },
   {
    "id": 3072,
@@ -81,33 +81,6 @@
    "value": -0.8787,
    "missing": 0,
    "last_pct": -1.19
-  },
-  {
-   "id": 3074,
-   "kind": "call",
-   "mint": "HvLwpXgHhy4xJLX7B8wi8KDHr2nrVpqqftzWzMhfpump",
-   "name": "EARTH",
-   "channel": "SpyDefiLive",
-   "entry_market": 0.0003468974121,
-   "entry": 0.000360773308584,
-   "notional": 10.0,
-   "entry_time": "2026-12-18T13:02:31Z",
-   "entry_ts": 1797598951,
-   "pool": "3YpY2LNzeo4cYhFTEL8VvxyU8cot2FaVT3rsDZmgHnpa",
-   "flags": [],
-   "insiders": {
-    "FHpcNSe6tb2n15bAdq4BkeYWGyZKFD7yLYrH92ng7wCT": 506.37,
-    "F7ydXiVrkoJtyqpftRk9gp2MxVZUoNFfxfGguVg9UHvz": 390.86,
-    "7ZyvHRoK1pdgchs2C3i5fBTgatfQaeCUMETHHqjLUVKU": 368.97,
-    "CegFfzvgmWnz3FeJSjwqQWwXYPiWvZ1Aj1wmH6gQY9yN": 323.51,
-    "68AESPjosEzXHTY3v2krAQfqy2WjeKCT5PVdqkpGvwfF": 273.98
-   },
-   "cluster_pct": 0.0,
-   "peak_pct": 0.0,
-   "low_pct": 0.0,
-   "value": -0.7692,
-   "missing": 0,
-   "last_pct": 0.0
   }
  ],
  "closed": [
@@ -21057,6 +21030,27 @@
    "pnl_pct": -59.1,
    "reason": "SL -40%",
    "hold_min": 40.9
+  },
+  {
+   "id": 3074,
+   "kind": "call",
+   "mint": "HvLwpXgHhy4xJLX7B8wi8KDHr2nrVpqqftzWzMhfpump",
+   "name": "EARTH",
+   "channel": "SpyDefiLive",
+   "entry_time": "2026-12-18T13:02:31Z",
+   "entry_market": 0.0003468974121,
+   "flags": [],
+   "cluster_pct": 0.0,
+   "peak_pct": 15.0,
+   "low_pct": 0.0,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-18T13:04:38Z",
+   "exit_market": 0.0003991,
+   "pnl": 0.6199,
+   "pnl_pct": 6.2,
+   "reason": "dump: οι insiders πούλησαν 59%",
+   "hold_min": 2.1
   }
  ],
  "seen": {},
@@ -21066,7 +21060,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 27718,
+  "scans": 27720,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 80,
@@ -21074,14 +21068,6 @@
   "bubbles_err": "getSignaturesForAddress @ api.mainnet-beta.solana.com: HTTP Error 429: Too Many Requests"
  },
  "equity_history": [
-  [
-   "2026-12-14T17:46:03Z",
-   615086.7038
-  ],
-  [
-   "2026-12-14T17:47:05Z",
-   615086.6531
-  ],
   [
    "2026-12-14T17:48:03Z",
    615086.615
@@ -41073,13 +41059,17 @@
   [
    "2026-12-18T13:02:31Z",
    1843140.0448
+  ],
+  [
+   "2026-12-18T13:03:27Z",
+   1843140.585
+  ],
+  [
+   "2026-12-18T13:04:38Z",
+   1843141.3808
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-16T21:03:23Z",
-   "msg": "ΑΣΠΙΔΑ: δεν αγόρασα BEANIE [SpyDefiLive] — οι πρώτοι αγοραστές πουλάνε ήδη, ρηχό pool, ολοκαίνουριο pool"
-  },
   {
    "t": "2026-12-16T21:05:26Z",
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα BOOMER [SpyDefiLive] — φούσκωσε ήδη πριν το call, οι πρώτοι αγοραστές πουλάνε ήδη, ρηχό pool"
@@ -42275,9 +42265,13 @@
   {
    "t": "2026-12-18T13:02:31Z",
    "msg": "ΑΓΟΡΑ EARTH [SpyDefiLive] — call @ 0.000346897 · καθαρό"
+  },
+  {
+   "t": "2026-12-18T13:04:38Z",
+   "msg": "ΚΛΕΙΣΙΜΟ EARTH — dump: οι insiders πούλησαν 59% — +0.62$ (κορυφή +15%)"
   }
  ],
- "last_run": "2026-12-18T13:02:31Z",
+ "last_run": "2026-12-18T13:04:38Z",
  "next_id": 3075,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -42337,11 +42331,11 @@
     "4xd3Y2qvX43wwfLupdQVsE5ZTpnhXmpn8Dmf4Hufkj9n": 108.55
    },
    "cluster_pct": null,
-   "peak_pct": 82.6,
+   "peak_pct": 88.8,
    "low_pct": -35.8,
-   "value": 6.8539,
+   "value": 7.4275,
    "missing": 0,
-   "last_pct": 82.58
+   "last_pct": 88.8
   }
  ],
  "events": [],
@@ -42820,10 +42814,10 @@
   "3mpLFcLx7dbr7KtffUsjTeqSZnjiQp176jyNr3MDpump": 1797598224,
   "HvLwpXgHhy4xJLX7B8wi8KDHr2nrVpqqftzWzMhfpump": 1797598951
  },
- "last_dump_check": 1797598951,
+ "last_dump_check": 1797599078,
  "shield": {
-  "taken": 925,
-  "taken_pnl": 1843043.113,
+  "taken": 926,
+  "taken_pnl": 1843043.7329,
   "blocked": 2142,
   "blocked_pnl": 253430094.2316,
   "cluster_n": 9,
