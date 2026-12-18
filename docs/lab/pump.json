@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 1843125.3403646376,
+ "balance": 1843115.6817866897,
  "positions": [
   {
    "id": 3077,
@@ -116,9 +116,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 0.5,
    "low_pct": -28.0,
-   "value": -3.0605,
+   "value": -3.1816,
    "missing": 0,
-   "last_pct": -24.82
+   "last_pct": -26.13
   },
   {
    "id": 3092,
@@ -174,32 +174,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 58.6,
    "low_pct": -17.8,
-   "value": 4.6372,
+   "value": 1.9468,
    "missing": 0,
-   "last_pct": 58.57
-  },
-  {
-   "id": 3113,
-   "kind": "call",
-   "mint": "3b5ExkK9rHugMNyqyU1rtN9YYHaBjkojqsnNvgp7pump",
-   "name": "Rattle",
-   "channel": "SpyDefiLive",
-   "entry_market": 3.090242462e-05,
-   "entry": 3.21385216048e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-18T18:18:21Z",
-   "entry_ts": 1797617901,
-   "pool": "H3cbM7j3qgk4SC2zqKSUkrPf3qcuSp1SMVa1SqiXBurn",
-   "flags": [
-    "ολοκαίνουριο pool"
-   ],
-   "insiders": {},
-   "cluster_pct": 0.0,
-   "peak_pct": 33.0,
-   "low_pct": 0.0,
-   "value": 2.2798,
-   "missing": 0,
-   "last_pct": 33.03
+   "last_pct": 29.42
   }
  ],
  "closed": [
@@ -21375,6 +21352,29 @@
    "pnl_pct": -0.78,
    "reason": "χρόνος",
    "hold_min": 360.2
+  },
+  {
+   "id": 3113,
+   "kind": "call",
+   "mint": "3b5ExkK9rHugMNyqyU1rtN9YYHaBjkojqsnNvgp7pump",
+   "name": "Rattle",
+   "channel": "SpyDefiLive",
+   "entry_time": "2026-12-18T18:18:21Z",
+   "entry_market": 3.090242462e-05,
+   "flags": [
+    "ολοκαίνουριο pool"
+   ],
+   "cluster_pct": 0.0,
+   "peak_pct": 33.0,
+   "low_pct": -96.3,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-18T18:27:28Z",
+   "exit_market": 1.143e-06,
+   "pnl": -9.6586,
+   "pnl_pct": -96.59,
+   "reason": "SL -40%",
+   "hold_min": 9.1
   }
  ],
  "seen": {},
@@ -21384,7 +21384,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 27978,
+  "scans": 27980,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 80,
@@ -21392,14 +21392,6 @@
   "bubbles_err": "getSignaturesForAddress @ api.mainnet-beta.solana.com: HTTP Error 429: Too Many Requests"
  },
  "equity_history": [
-  [
-   "2026-12-14T22:13:02Z",
-   615067.1859
-  ],
-  [
-   "2026-12-14T22:13:56Z",
-   615067.4328
-  ],
   [
    "2026-12-14T22:15:02Z",
    615067.3942
@@ -41391,13 +41383,17 @@
   [
    "2026-12-18T18:23:37Z",
    1843124.3814
+  ],
+  [
+   "2026-12-18T18:25:03Z",
+   1843122.2509
+  ],
+  [
+   "2026-12-18T18:27:28Z",
+   1843109.6315
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-17T02:56:16Z",
-   "msg": "ΑΣΠΙΔΑ: δεν αγόρασα Pablito [SpyDefiLive] — οι πρώτοι αγοραστές πουλάνε ήδη, ρηχό pool"
-  },
   {
    "t": "2026-12-17T03:00:19Z",
    "msg": "ΚΛΕΙΣΙΜΟ AVGOx — χρόνος — -0.68$ (κορυφή +1%)"
@@ -42593,9 +42589,13 @@
   {
    "t": "2026-12-18T18:18:21Z",
    "msg": "ΑΓΟΡΑ Rattle [SpyDefiLive] — call @ 3.09024e-05 · σημάδια: ολοκαίνουριο pool"
+  },
+  {
+   "t": "2026-12-18T18:27:28Z",
+   "msg": "ΚΛΕΙΣΙΜΟ Rattle — SL -40% — -9.66$ (κορυφή +33%)"
   }
  ],
- "last_run": "2026-12-18T18:23:37Z",
+ "last_run": "2026-12-18T18:27:28Z",
  "next_id": 3114,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -43099,10 +43099,10 @@
   "77KPz9WxjZgKhLsaksnhAZ7xvXD65mmzZ5gvmrH1pump": 1797617901,
   "3b5ExkK9rHugMNyqyU1rtN9YYHaBjkojqsnNvgp7pump": 1797617901
  },
- "last_dump_check": 1797618166,
+ "last_dump_check": 1797618448,
  "shield": {
-  "taken": 935,
-  "taken_pnl": 1843024.9312,
+  "taken": 936,
+  "taken_pnl": 1843015.2726,
   "blocked": 2169,
   "blocked_pnl": 253430008.37,
   "cluster_n": 10,
