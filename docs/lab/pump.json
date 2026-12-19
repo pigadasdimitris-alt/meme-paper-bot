@@ -2,35 +2,8 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 1843070.3608256858,
+ "balance": 1843066.9586376343,
  "positions": [
-  {
-   "id": 3126,
-   "kind": "call",
-   "mint": "5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump",
-   "name": "PARTY",
-   "channel": "SpyDefiLive",
-   "entry_market": 8.938627696e-05,
-   "entry": 9.296172803840001e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-18T19:33:03Z",
-   "entry_ts": 1797622383,
-   "pool": "FMZamDcVJZBtpUKFao2q9JF7FHLDhWuWHPcZSvVnsY2i",
-   "flags": [],
-   "insiders": {
-    "tAg2tgyHmkGTsmq8wBSKsGvUUgoH37cxmCfRUZSXdtB": 850.13,
-    "GpTafqa5QgncMHvEadFE2drobERb5NJiYVzacGUmRVgD": 550.12,
-    "5dCnoS4muwRs7zugBwfBsgQFk8yTjYBdDWq1WZtmsvcm": 490.95,
-    "3YGhE1eFybXQqsEcN7VNhcjpNCChTPzEJ6fgVRYRwiJh": 455.09,
-    "GuyxHsYYU4DUQGroDk7Z36xKYgLV5D5AdrQ3Wfyj8dBq": 428.63
-   },
-   "cluster_pct": 0.0,
-   "peak_pct": 0.8,
-   "low_pct": -29.9,
-   "value": -3.4022,
-   "missing": 0,
-   "last_pct": -28.52
-  },
   {
    "id": 3141,
    "kind": "call",
@@ -55,9 +28,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 24.6,
    "low_pct": -0.7,
-   "value": 0.7538,
+   "value": 0.7372,
    "missing": 0,
-   "last_pct": 16.5
+   "last_pct": 16.32
   }
  ],
  "closed": [
@@ -21712,6 +21685,27 @@
    "pnl_pct": 93.32,
    "reason": "TP +100%",
    "hold_min": 45.6
+  },
+  {
+   "id": 3126,
+   "kind": "call",
+   "mint": "5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump",
+   "name": "PARTY",
+   "channel": "SpyDefiLive",
+   "entry_time": "2026-12-18T19:33:03Z",
+   "entry_market": 8.938627696e-05,
+   "flags": [],
+   "cluster_pct": 0.0,
+   "peak_pct": 0.8,
+   "low_pct": -29.9,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-19T01:33:42Z",
+   "exit_market": 6.389e-05,
+   "pnl": -3.4022,
+   "pnl_pct": -34.02,
+   "reason": "χρόνος",
+   "hold_min": 360.7
   }
  ],
  "seen": {},
@@ -21721,7 +21715,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 28361,
+  "scans": 28363,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 80,
@@ -21729,14 +21723,6 @@
   "bubbles_err": "getSignaturesForAddress @ api.mainnet-beta.solana.com: HTTP Error 429: Too Many Requests"
  },
  "equity_history": [
-  [
-   "2026-12-15T04:53:51Z",
-   615105.8224
-  ],
-  [
-   "2026-12-15T04:54:29Z",
-   615105.6314
-  ],
   [
    "2026-12-15T04:56:16Z",
    615106.3863
@@ -41728,13 +41714,17 @@
   [
    "2026-12-19T01:31:43Z",
    1843067.7124
+  ],
+  [
+   "2026-12-19T01:32:42Z",
+   1843067.6958
+  ],
+  [
+   "2026-12-19T01:33:42Z",
+   1843067.6958
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-17T16:10:32Z",
-   "msg": "ΑΣΠΙΔΑ: δεν αγόρασα George [SpyDefiLive] — φούσκωσε ήδη πριν το call, ολοκαίνουριο pool"
-  },
   {
    "t": "2026-12-17T16:10:32Z",
    "msg": "ΑΓΟΡΑ QUOTA [SpyDefiLive] — call @ 0.000237589 · σημάδια: οι πρώτοι αγοραστές πουλάνε ήδη"
@@ -42930,9 +42920,13 @@
   {
    "t": "2026-12-19T01:24:45Z",
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα Clavicular [GemsmineEth] — οι πρώτοι αγοραστές πουλάνε ήδη, ολοκαίνουριο pool"
+  },
+  {
+   "t": "2026-12-19T01:33:42Z",
+   "msg": "ΚΛΕΙΣΙΜΟ PARTY — χρόνος — -3.40$ (κορυφή +1%)"
   }
  ],
- "last_run": "2026-12-19T01:31:43Z",
+ "last_run": "2026-12-19T01:33:42Z",
  "next_id": 3173,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -42994,9 +42988,9 @@
    "cluster_pct": null,
    "peak_pct": 31.3,
    "low_pct": -14.7,
-   "value": 1.1075,
+   "value": 0.1422,
    "missing": 0,
-   "last_pct": 20.33
+   "last_pct": 9.87
   },
   {
    "id": 3170,
@@ -43024,39 +43018,9 @@
    "cluster_pct": null,
    "peak_pct": 0.3,
    "low_pct": -9.5,
-   "value": -0.913,
+   "value": -0.8362,
    "missing": 0,
-   "last_pct": -1.56
-  },
-  {
-   "id": 3172,
-   "kind": "call",
-   "mint": "57fQwwBdUK8BfhqGgN563CKVqtQdyk5SUDK4od6v8eFC",
-   "name": "Clavicular",
-   "channel": "GemsmineEth",
-   "entry_market": 4.620537227e-05,
-   "entry": 4.80535871608e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-19T01:24:45Z",
-   "entry_ts": 1797643485,
-   "pool": "6jAFsE8FGxYrSwLbv9YtRy3eDCWGZSqcuAuBJcQDXHMp",
-   "flags": [
-    "οι πρώτοι αγοραστές πουλάνε ήδη",
-    "ολοκαίνουριο pool"
-   ],
-   "insiders": {
-    "FHpcNSe6tb2n15bAdq4BkeYWGyZKFD7yLYrH92ng7wCT": 474.82,
-    "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51": 325.39,
-    "GoneDviiDx7cnXg3e72LMJh6a2k3NZPpr3i7eMJoJUTu": 207.13,
-    "5sB2GP4dRW5TtPq2AHSjLSBskXURDEDsBxSHfCAMwvfx": 150.12,
-    "GxKjoKY4JZ18CkQdQ3eajzZECNpRi7RdYDFzfF81JoGR": 138.62
-   },
-   "cluster_pct": null,
-   "peak_pct": 4.1,
-   "low_pct": -22.9,
-   "value": -2.1508,
-   "missing": 0,
-   "last_pct": -14.97
+   "last_pct": -0.73
   }
  ],
  "events": [],
@@ -43523,12 +43487,12 @@
   "DAKsiVf5EdDQP7Bat9feGXKVfjquyLvct5srB15Kpump": 1797641683,
   "57fQwwBdUK8BfhqGgN563CKVqtQdyk5SUDK4od6v8eFC": 1797643485
  },
- "last_dump_check": 1797643843,
+ "last_dump_check": 1797644022,
  "shield": {
-  "taken": 956,
-  "taken_pnl": 1842969.9514,
-  "blocked": 2209,
-  "blocked_pnl": 253429851.2053,
+  "taken": 957,
+  "taken_pnl": 1842966.5492,
+  "blocked": 2210,
+  "blocked_pnl": 253429845.5584,
   "cluster_n": 10,
   "cluster_pnl": -29.3259
  },
@@ -97585,6 +97549,30 @@
    "pnl_pct": -45.53,
    "reason": "SL -40%",
    "hold_min": 71.4
+  },
+  {
+   "id": 3172,
+   "kind": "call",
+   "mint": "57fQwwBdUK8BfhqGgN563CKVqtQdyk5SUDK4od6v8eFC",
+   "name": "Clavicular",
+   "channel": "GemsmineEth",
+   "entry_time": "2026-12-19T01:24:45Z",
+   "entry_market": 4.620537227e-05,
+   "flags": [
+    "οι πρώτοι αγοραστές πουλάνε ήδη",
+    "ολοκαίνουριο pool"
+   ],
+   "cluster_pct": null,
+   "peak_pct": 4.1,
+   "low_pct": -52.8,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-19T01:32:42Z",
+   "exit_market": 2.179e-05,
+   "pnl": -5.6469,
+   "pnl_pct": -56.47,
+   "reason": "SL -40%",
+   "hold_min": 8.0
   }
  ],
  "wallets": {
