@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T19:21:11Z",
+ "updated": "2026-12-19",
  "now": {
   "topic": "Σε αναμονή μέχρι αύριο",
   "detail": "3 ιδέες ΑΠΕΤΥΧΑΝ: intraday momentum BTC (OOS PF 0,37), short rebound σε 6–11 coins (2026 PF<0,8), ημέρα/νύχτα BTC/ETH (OOS PF ≤1,02). Κανένας νέος agent, καμία απόσυρση."
@@ -1145,6 +1145,22 @@
     "cagr_pct": null
    },
    "note": "Η καλύτερη ρύθμιση: εκπαίδευση +2.0%/trade, holdout -2.6%/trade. Τυπικό overfitting."
+  },
+  {
+   "id": "eurusd_frankfurt_fix",
+   "date": "2026-12-19",
+   "name": "EUR/USD short 09:00–13:00 London (TikTok @tradebydata.en)",
+   "verdict": "ΑΠΕΤΥΧΕ",
+   "source": "research/fxfix_bt.py",
+   "file": "docs/fxfix_bt.json",
+   "oos": {
+    "period": "2021–2026",
+    "pf": 1.005,
+    "trades": 1209,
+    "max_dd_pct": null,
+    "cagr_pct": null
+   },
+   "note": "Υπάρχει μικρή πτωτική τάση ~1,5 pip/trade πριν το fix, αλλά τα κόστη την τρώνε. 2015–20 PF 1,13, 2021–26 PF 1,00 (3/6 έτη θετικά). Με κόστος 2 pips χάνει (PF 0,96)."
   }
  ],
  "queue": [],
