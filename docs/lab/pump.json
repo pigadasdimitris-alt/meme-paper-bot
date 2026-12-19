@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 1843319.7185888747,
+ "balance": 1843318.6029967524,
  "positions": [
   {
    "id": 3209,
@@ -27,38 +27,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 23.8,
    "low_pct": -4.1,
-   "value": 0.07,
+   "value": -0.2501,
    "missing": 0,
-   "last_pct": 9.09
-  },
-  {
-   "id": 3212,
-   "kind": "call",
-   "mint": "FeR8VBqNRSUD5NtXAj2n3j1dAHkZHfyDktKuLXD4pump",
-   "name": "jellyjelly",
-   "channel": "SpyDefiLive",
-   "entry_market": 0.07389263491,
-   "entry": 0.0768483403064,
-   "notional": 10.0,
-   "entry_time": "2026-12-19T12:26:47Z",
-   "entry_ts": 1797683207,
-   "pool": "3bC2e2RxcfvF9oP22LvbaNsVwoS2T98q6ErCRoayQYdq",
-   "flags": [
-    "λίγα πορτοφόλια μάζεψαν πριν το call"
-   ],
-   "insiders": {
-    "5HmfQs7eve8GSECKH7s6KS4PyLWDQZRp1hbnnvP9w822": 11450.36,
-    "FrhLfj81LRpMR3EwSSCGPzHmxsnoq8h628ne68vK5oMN": 6402.01,
-    "4GQeEya6ZTwvXre4Br6ZfDyfe2WQMkcDz2QbkJZazVqS": 5957.45,
-    "HYe4vSaEGqQKnDrxWDrk3o5H2gznv7qtij5G6NNG8WHd": 4618.18,
-    "A8NsiTeY1XN8camTAW5FbPjid98Xcat7pphWaq4LC9T2": 1465.95
-   },
-   "cluster_pct": 0.0,
-   "peak_pct": 0.1,
-   "low_pct": -1.6,
-   "value": -0.9182,
-   "missing": 0,
-   "last_pct": -1.61
+   "last_pct": 5.62
   }
  ],
  "closed": [
@@ -22075,6 +22046,29 @@
    "pnl_pct": -4.07,
    "reason": "χρόνος",
    "hold_min": 360.4
+  },
+  {
+   "id": 3212,
+   "kind": "call",
+   "mint": "FeR8VBqNRSUD5NtXAj2n3j1dAHkZHfyDktKuLXD4pump",
+   "name": "jellyjelly",
+   "channel": "SpyDefiLive",
+   "entry_time": "2026-12-19T12:26:47Z",
+   "entry_market": 0.07389263491,
+   "flags": [
+    "λίγα πορτοφόλια μάζεψαν πριν το call"
+   ],
+   "cluster_pct": 0.0,
+   "peak_pct": 0.1,
+   "low_pct": -3.8,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-19T12:48:31Z",
+   "exit_market": 0.07112,
+   "pnl": -1.1156,
+   "pnl_pct": -11.16,
+   "reason": "dump: οι insiders πούλησαν 65%",
+   "hold_min": 21.7
   }
  ],
  "seen": {},
@@ -22084,7 +22078,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 29020,
+  "scans": 29022,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 80,
@@ -22092,14 +22086,6 @@
   "bubbles_err": "getSignaturesForAddress @ api.mainnet-beta.solana.com: HTTP Error 429: Too Many Requests"
  },
  "equity_history": [
-  [
-   "2026-12-15T16:09:50Z",
-   615067.2814
-  ],
-  [
-   "2026-12-15T16:11:42Z",
-   615067.4044
-  ],
   [
    "2026-12-15T16:11:51Z",
    615067.4044
@@ -42091,13 +42077,17 @@
   [
    "2026-12-19T12:46:31Z",
    1843318.8704
+  ],
+  [
+   "2026-12-19T12:47:33Z",
+   1843318.8956
+  ],
+  [
+   "2026-12-19T12:48:31Z",
+   1843318.3529
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-17T20:39:01Z",
-   "msg": "ΑΓΟΡΑ WISP [SpyDefiLive] — call @ 2.30607e-05 · σημάδια: ολοκαίνουριο pool"
-  },
   {
    "t": "2026-12-17T20:39:01Z",
    "msg": "ΚΛΕΙΣΙΜΟ WISP — SL -40% — -5.76$ (κορυφή +0%)"
@@ -43293,9 +43283,13 @@
   {
    "t": "2026-12-19T12:41:39Z",
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα KYRONIX [SpyDefiLive] — φούσκωσε ήδη πριν το call, οι πρώτοι αγοραστές πουλάνε ήδη, ρηχό pool"
+  },
+  {
+   "t": "2026-12-19T12:48:31Z",
+   "msg": "ΚΛΕΙΣΙΜΟ jellyjelly — dump: οι insiders πούλησαν 65% — -1.12$ (κορυφή +0%)"
   }
  ],
- "last_run": "2026-12-19T12:46:31Z",
+ "last_run": "2026-12-19T12:48:31Z",
  "next_id": 3214,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -43327,9 +43321,9 @@
    "cluster_pct": null,
    "peak_pct": 22.5,
    "low_pct": -25.7,
-   "value": -0.0399,
+   "value": -0.2845,
    "missing": 0,
-   "last_pct": 7.9
+   "last_pct": 5.25
   }
  ],
  "events": [],
@@ -43782,10 +43776,10 @@
   "FeR8VBqNRSUD5NtXAj2n3j1dAHkZHfyDktKuLXD4pump": 1797683207,
   "ErPSUSvAHVKF3ZP56bPViQpeH7Mdjc2PV3ow73HXpump": 1797684099
  },
- "last_dump_check": 1797684391,
+ "last_dump_check": 1797684511,
  "shield": {
-  "taken": 972,
-  "taken_pnl": 1843219.3092,
+  "taken": 973,
+  "taken_pnl": 1843218.1936,
   "blocked": 2237,
   "blocked_pnl": 253429758.8085,
   "cluster_n": 10,
