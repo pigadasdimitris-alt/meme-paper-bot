@@ -7,6 +7,10 @@ on:
     inputs:
       from:
         default: "2012"
+      pair:
+        default: "nsxusd"
+      branch:
+        default: "data-nq"
 
 permissions:
   contents: write
@@ -23,14 +27,14 @@ jobs:
       - name: Download
         run: |
           pip install -q histdata pandas
-          python research/fetch_nq.py /tmp/nq ${{ inputs.from }}
+          PAIR=${{ inputs.pair }} python research/fetch_nq.py /tmp/nq ${{ inputs.from }}
           cd /tmp/nq && ls -la && gzip -9 *.csv
       - name: Push to data-nq branch
         run: |
           cd /tmp/nq
-          git init -q -b data-nq
+          git init -q -b ${{ inputs.branch }}
           git config user.name "paper-bot"
           git config user.email "paper-bot@users.noreply.github.com"
-          git add -A && git commit -q -m "nasdaq m5 $(date -u +%F)"
-          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" data-nq:data-nq
+          git add -A && git commit -q -m "${{ inputs.pair }} m5 $(date -u +%F)"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" ${{ inputs.branch }}:${{ inputs.branch }}
           ls -la

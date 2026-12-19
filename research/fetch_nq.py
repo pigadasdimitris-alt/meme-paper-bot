@@ -14,10 +14,13 @@ import pandas as pd
 from histdata import download_hist_data
 from histdata.api import Platform, TimeFrame
 
+PAIR = os.environ.get("PAIR", "nsxusd").lower()
+PREFIX = "nq" if PAIR == "nsxusd" else PAIR
+
 
 def get(year, month=None):
     try:
-        return download_hist_data(year=str(year), month=month, pair="nsxusd",
+        return download_hist_data(year=str(year), month=month, pair=PAIR,
                                   platform=Platform.GENERIC_ASCII, time_frame=TimeFrame.ONE_MINUTE)
     except Exception as e:
         print("σφάλμα", year, month, e)
@@ -55,7 +58,7 @@ def main(d, start):
         else:
             zs = [get(y, m) for m in range(1, now.month + 1)]
         zs = [z for z in zs if z and os.path.exists(z)]
-        n = to_m5(zs, f"nq_m5_{y}.csv")
+        n = to_m5(zs, f"{PREFIX}_m5_{y}.csv")
         print(y, "κεριά 5′:", n)
         for z in zs:
             os.remove(z)
