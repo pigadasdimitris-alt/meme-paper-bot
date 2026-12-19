@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 1843318.6029967524,
+ "balance": 1843314.0591110715,
  "positions": [
   {
    "id": 3209,
@@ -27,38 +27,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 23.8,
    "low_pct": -4.1,
-   "value": -0.2911,
+   "value": -0.1073,
    "missing": 0,
-   "last_pct": 5.18
-  },
-  {
-   "id": 3214,
-   "kind": "call",
-   "mint": "8Rm5DhbYqERce7N448E6jo5bGDcBQFK1NboPr3Zqpump",
-   "name": "𝕏troverts",
-   "channel": "SpyDefiLive",
-   "entry_market": 0.0001050790074,
-   "entry": 0.00010928216769599999,
-   "notional": 10.0,
-   "entry_time": "2026-12-19T12:49:34Z",
-   "entry_ts": 1797684574,
-   "pool": "6wu1o5T26EA4oiLFEWfaZDSbkTQP4L37evpVoQH9DQ1V",
-   "flags": [
-    "οι πρώτοι αγοραστές πουλάνε ήδη"
-   ],
-   "insiders": {
-    "745FP43y5aikw5UPZw8kn1WmQ9D3FU4Umx9wmYP7dXN": 104.96,
-    "K3MYdskxV4vnSDaF68dBuCeiYnmeSsZk2pn2y1AtVUb": 100.2,
-    "9PEAMTXwmvF6GJLRzpPMkVY7KeRu4FymXLXNDEY4pc3U": 100.1,
-    "9YTUgfgyAB25emAJC1PQfSscd1UZhKaV6QE3n72gp5fo": 97.64,
-    "DtT58xUiXA1w5A788qqdxi1fbK9c7FDqEX8QuB7d3dBf": 97.64
-   },
-   "cluster_pct": 0.0,
-   "peak_pct": 29.0,
-   "low_pct": -29.7,
-   "value": -3.5108,
-   "missing": 0,
-   "last_pct": -29.7
+   "last_pct": 7.17
   }
  ],
  "closed": [
@@ -22098,6 +22069,29 @@
    "pnl_pct": -11.16,
    "reason": "dump: οι insiders πούλησαν 65%",
    "hold_min": 21.7
+  },
+  {
+   "id": 3214,
+   "kind": "call",
+   "mint": "8Rm5DhbYqERce7N448E6jo5bGDcBQFK1NboPr3Zqpump",
+   "name": "𝕏troverts",
+   "channel": "SpyDefiLive",
+   "entry_time": "2026-12-19T12:49:34Z",
+   "entry_market": 0.0001050790074,
+   "flags": [
+    "οι πρώτοι αγοραστές πουλάνε ήδη"
+   ],
+   "cluster_pct": 0.0,
+   "peak_pct": 29.0,
+   "low_pct": -40.9,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-19T13:04:57Z",
+   "exit_market": 6.211e-05,
+   "pnl": -4.5439,
+   "pnl_pct": -45.44,
+   "reason": "SL -40%",
+   "hold_min": 15.4
   }
  ],
  "seen": {},
@@ -22107,7 +22101,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 29036,
+  "scans": 29038,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 80,
@@ -22115,14 +22109,6 @@
   "bubbles_err": "getSignaturesForAddress @ api.mainnet-beta.solana.com: HTTP Error 429: Too Many Requests"
  },
  "equity_history": [
-  [
-   "2026-12-15T16:27:01Z",
-   615067.4038
-  ],
-  [
-   "2026-12-15T16:28:49Z",
-   615067.3562
-  ],
   [
    "2026-12-15T16:28:58Z",
    615067.3562
@@ -42114,13 +42100,17 @@
   [
    "2026-12-19T13:02:30Z",
    1843314.8011
+  ],
+  [
+   "2026-12-19T13:03:11Z",
+   1843313.9481
+  ],
+  [
+   "2026-12-19T13:04:57Z",
+   1843313.9518
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-17T20:45:51Z",
-   "msg": "ΑΓΟΡΑ KLING [SpyDefiLive] — call @ 1.99993e-05 · σημάδια: ρηχό pool"
-  },
   {
    "t": "2026-12-17T20:45:51Z",
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα AgenX [SpyDefiLive] — φούσκωσε ήδη πριν το call, ολοκαίνουριο pool"
@@ -43316,9 +43306,13 @@
   {
    "t": "2026-12-19T12:49:34Z",
    "msg": "ΑΓΟΡΑ 𝕏troverts [SpyDefiLive] — call @ 0.000105079 · σημάδια: οι πρώτοι αγοραστές πουλάνε ήδη"
+  },
+  {
+   "t": "2026-12-19T13:04:57Z",
+   "msg": "ΚΛΕΙΣΙΜΟ 𝕏troverts — SL -40% — -4.54$ (κορυφή +29%)"
   }
  ],
- "last_run": "2026-12-19T13:02:30Z",
+ "last_run": "2026-12-19T13:04:57Z",
  "next_id": 3215,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -43350,9 +43344,9 @@
    "cluster_pct": null,
    "peak_pct": 22.5,
    "low_pct": -25.7,
-   "value": -2.167,
+   "value": -0.444,
    "missing": 0,
-   "last_pct": -15.14
+   "last_pct": 3.52
   }
  ],
  "events": [],
@@ -43806,10 +43800,10 @@
   "ErPSUSvAHVKF3ZP56bPViQpeH7Mdjc2PV3ow73HXpump": 1797684099,
   "8Rm5DhbYqERce7N448E6jo5bGDcBQFK1NboPr3Zqpump": 1797684574
  },
- "last_dump_check": 1797685293,
+ "last_dump_check": 1797685497,
  "shield": {
-  "taken": 973,
-  "taken_pnl": 1843218.1936,
+  "taken": 974,
+  "taken_pnl": 1843213.6497,
   "blocked": 2237,
   "blocked_pnl": 253429758.8085,
   "cluster_n": 10,
