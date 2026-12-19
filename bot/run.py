@@ -10,7 +10,7 @@ from pathlib import Path
 import contextlib
 import urllib.request
 
-from . import down4, ibs5, lev3, fast15, ndxmr, rsi2etf, kol, attention, calls, compress, hlp, ibs, newhigh, orb, pump, rsi2, rsi2c, surge, tsmom, config as C
+from . import down4, ibs5, lev3, fast15, ndxmr, rsi2etf, fxfix, kol, attention, calls, compress, hlp, ibs, newhigh, orb, pump, rsi2, rsi2c, surge, tsmom, config as C
 from . import copybot, data, engine, live, majors
 from .report import write_readme
 
@@ -235,6 +235,8 @@ _CSH = {}   # κοινά κεριά/τιμές για όλες τις παραλ
 #   compress baseline (αρνητικό 2024–2026 στο backtest) και compress_vol2_t2 (ίδια σήματα με το vol2).
 MAJORS = {"orb": ("ORB Nasdaq (QQQ)", orb.EPOCH, orb.cycle),
           "rsi2etf": ("RSI(2) σε 25 αγορές", rsi2etf.EPOCH, rsi2etf.cycle),
+          # 19/12/2026: δοκιμαστικός agent ΜΟΝΟ κατόπιν αιτήματος του Δημήτρη — το backtest είχε αποτύχει (PF 1,00 εκτός δείγματος)
+          "fxfix": ("EUR/USD ώρα fixing", fxfix.EPOCH, fxfix.cycle),
           "kol": ("KOL πορτοφόλια", kol.EPOCH, kol.cycle),
           # 2/12/2026: προστέθηκε από τον ερευνητή (backtest εκτός δείγματος PF 2,0, 69 trades)
           "rsi2": ("RSI(2) Nasdaq (QQQ)", rsi2.EPOCH, rsi2.cycle),

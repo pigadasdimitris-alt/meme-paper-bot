@@ -1019,3 +1019,26 @@ def test_fast15_short_breakdown_profits_when_price_falls():
     p = st["positions"][0]
     assert p["side"] == -1
     assert fast15._value(p, 180.0) > p["cost"]
+
+
+def test_fxfix_shorts_at_london_open_and_exits_on_stop_or_1pm():
+    from datetime import datetime, timedelta, timezone
+    from bot import majors, fxfix
+    t = datetime(2026, 12, 15, 9, 2, tzinfo=timezone.utc)          # Τρίτη, 09:02 Λονδίνου (χειμερινή ώρα = UTC)
+    t0 = int(datetime(2026, 12, 15, 9, 0, tzinfo=timezone.utc).timestamp())
+    flat = [(t0 + 300 * i, 1.1700, 1.1705, 1.1695, 1.1700) for i in range(3)]
+    st = majors.new_state(t, fxfix.EPOCH, "fxfix")
+    fxfix.cycle(st, t, bars_fn=lambda: flat)
+    assert len(st["positions"]) == 1 and abs(majors.equity(st) - 100) < 0.1
+    drop = flat + [(t0 + 900, 1.1700, 1.1701, 1.1650, 1.1655)]
+    fxfix.cycle(st, t.replace(hour=13, minute=0), bars_fn=lambda: drop)
+    assert not st["positions"] and st["closed"][0]["pnl"] > 0
+    t2 = datetime(2026, 12, 16, 9, 2, tzinfo=timezone.utc)
+    t1 = int(datetime(2026, 12, 16, 9, 0, tzinfo=timezone.utc).timestamp())
+    up = [(t1, 1.1700, 1.1705, 1.1695, 1.1700), (t1 + 300, 1.1700, 1.1745, 1.1699, 1.1740)]
+    fxfix.cycle(st, t2, bars_fn=lambda: up[:1])
+    fxfix.cycle(st, t2 + timedelta(minutes=5), bars_fn=lambda: up)
+    assert not st["positions"] and st["closed"][-1]["reason"].startswith("stop") and st["closed"][-1]["pnl"] < 0
+    mon = datetime(2026, 12, 14, 9, 2, tzinfo=timezone.utc)         # Δευτέρα: καμία είσοδος
+    fxfix.cycle(st, mon, bars_fn=lambda: flat)
+    assert not st["positions"]
