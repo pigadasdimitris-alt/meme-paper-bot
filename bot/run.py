@@ -10,7 +10,7 @@ from pathlib import Path
 import contextlib
 import urllib.request
 
-from . import down4, ibs5, lev3, fast15, ndxmr, rsi2etf, fxfix, kol, attention, calls, compress, hlp, ibs, newhigh, orb, pump, rsi2, rsi2c, surge, tsmom, config as C
+from . import bearibs, down4, ibs5, lev3, fast15, ndxmr, rsi2etf, fxfix, kol, attention, calls, compress, hlp, ibs, newhigh, orb, pump, rsi2, rsi2c, surge, tsmom, config as C
 from . import copybot, data, engine, live, majors
 from .report import write_readme
 
@@ -259,6 +259,8 @@ MAJORS = {"orb": ("ORB Nasdaq (QQQ)", orb.EPOCH, orb.cycle),
           "lev3": ("RSI(2) με μόχλευση 3x", lev3.EPOCH, lev3.cycle),
           # 17/12/2026: πείραμα συχνών trades (breakout 15′ long/short, 3 ώρες· backtest ≈ 0 μετά τα κόστη)
           "fast15": ("Γρήγορο breakout 15′ (crypto)", fast15.EPOCH, fast15.cycle),
+          # 19/12/2026: προστέθηκε από τον ερευνητή (IBS κάτω από SMA200 σε SPY/QQQ/IWM/DIA, εκτός δείγματος 2018–26 PF 1,89, 319 trades)
+          "bearibs": ("IBS σε πτωτική αγορά (4 ETF)", bearibs.EPOCH, bearibs.cycle),
           "tsmom": ("Τάση ανά coin", tsmom.EPOCH, tsmom.cycle),
           "hlp": ("HLP vault", hlp.EPOCH, hlp.cycle),
           "calls": ("Telegram calls", calls.EPOCH, calls.cycle),

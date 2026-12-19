@@ -1,12 +1,60 @@
 {
- "updated": "2026-12-19T19:14:02Z",
+ "updated": "2026-12-19T19:18:52Z",
  "now": {
-  "topic": "Πτωτική αγορά: αντιστάθμιση με ETF (SPY<SMA200) και εβδομαδιαίο σπάσιμο εύρους BTC long/short",
-  "detail": "Backtest με Yahoo ημερήσια (SH/PSQ/TLT/GLD/IEF) και Binance 1h/ημερήσια για BTC/ETH· αξιολόγηση κυρίως 2022 και 2025–26."
+  "topic": "Σε αναμονή μέχρι αύριο",
+  "detail": "ΥΠΟΣΧΟΜΕΝΗ: IBS κάτω από SMA200 σε 4 ETF (OOS PF 1,89, 319 trades) → νέος paper agent «bearibs». ΟΡΙΑΚΗ: εβδομαδιαίο σπάσιμο BTC/ETH (OOS PF 1,40 αλλά 1,12 χωρίς 2 trades). ΑΠΕΤΥΧΕ: ίδιο IBS στα crypto."
  },
- "next": "Αύριο: πτωτική αγορά με ΧΑΜΗΛΟ κόστος — αντί για crypto, short/αντιστάθμιση σε ETF (π.χ. SH/PSQ ή TLT/GLD όταν SPY<SMA200) με Yahoo· και έλεγχος αν το «σπάσιμο εύρους εβδομάδας» σε BTC δουλεύει και προς τα πάνω και προς τα κάτω (long/short τάση εβδομαδιαία).",
+ "next": "Αύριο: πτωτική αγορά crypto από άλλη γωνία — short σε ETH/alts έναντι BTC μόνο όταν το BTC dominance ανεβαίνει, και αντιστάθμιση ETF (GLD/IEF/BTAL) όταν SPY<SMA200 με μηνιαία εναλλαγή.",
  "criteria": "ΥΠΟΣΧΟΜΕΝΗ: out-of-sample PF ≥ 1,2, ≥ 50 trades, θετική στα περισσότερα έτη, σταθερή σε γειτονικές ρυθμίσεις.",
  "ideas": [
+  {
+   "id": "bear_ibs_etf_below200",
+   "date": "2026-12-19",
+   "name": "Πτωτική αγορά (μετοχές): IBS < 0,2 σε SPY/QQQ/IWM/DIA ΜΟΝΟ κάτω από SMA200, έξοδος κλείσιμο > χθεσινό υψηλό ή 5 μέρες",
+   "verdict": "ΥΠΟΣΧΟΜΕΝΗ",
+   "source": "Connors/Alvarez (βουτιές κάτω από SMA200)· Pagonidis, The IBS Effect (NAAIM 2014)· QuantSeeker «What works below the 200-day moving average»",
+   "file": "bot/bearibs.py",
+   "oos": {
+    "period": "2018–2026",
+    "pf": 1.89,
+    "trades": 319,
+    "max_dd_pct": -9.7,
+    "cagr_pct": 6.6
+   },
+   "note": "Μπήκε ως paper agent 2026-12-19. Yahoo adj ημερήσια, 25% ανά ETF, κόστος 0,05%/πλευρά. IS 2000–17 PF 1,54 (866 trades, DD −24%). Θετική 24/27 έτη (2001 −1,7%, 2002 −0,5%, 2018 −1,8%)· 2008 +4%, 2022 +14%. Χωρίς τα 3 καλύτερα OOS PF 1,79· 2× κόστη 1,75· γείτονες IBS 0,1/0,3, 10 μέρες, RSI2<10/20: OOS PF 1,57–2,26. Ανά ETF OOS PF: SPY 1,98, QQQ 1,94, IWM 1,77, DIA 1,98. Έκθεση μόνο ~15% του χρόνου (μόνο σε πτωτικές φάσεις) — συμπληρώνει τους ibs/ibs5/rsi2/ndxmr. Buy&hold SPY OOS: CAGR 13,5%, DD −33,7%. Στις 18/12 και οι 4 ETF ήταν κάτω από SMA200."
+  },
+  {
+   "id": "weekly_range_breakout_ls",
+   "date": "2026-12-19",
+   "name": "Σπάσιμο εύρους προηγούμενης εβδομάδας long/short σε BTC/ETH (1h), long μόνο αν BTC>SMA100, short μόνο αν BTC<SMA100",
+   "verdict": "ΟΡΙΑΚΗ",
+   "source": "Quantpedia «Revisiting Trend-following and Mean-reversion Strategies in Bitcoin» (MAX/MIN breakout)· πρόταση ερευνητή 17/12",
+   "file": "",
+   "oos": {
+    "period": "2025–2026",
+    "pf": 1.4,
+    "trades": 98,
+    "max_dd_pct": -16.9,
+    "cagr_pct": 17.7
+   },
+   "note": "Κόστος 0,075%/πλευρά + funding, έξοδος στο τέλος εβδομάδας. 64 ρυθμίσεις (BTC/ETH ή 11 coins, έξοδος εβδομάδα/μέσο/αντίθετο άκρο/stop&reverse, φίλτρο κανένα/ευθυγραμμισμένο/μόνο short/μόνο long). IS 2021–24 PF 1,18. Ανά έτος PF: 2021 0,94, 2022 1,60, 2023 1,28, 2024 1,07, 2025 1,01, 2026 2,52. ΑΛΛΑ: χωρίς τα 2 καλύτερα OOS PF 1,12· SMA50/150/200 OOS PF 1,16–1,23 (χωρίς top-2 0,94–0,98)· το long σκέλος OOS ≈1,0. Το short σκέλος σε πτωτική αγορά: 2022 PF 1,61 (50 trades), OOS PF 2,05 (46), αλλά short σε πτωτικές φάσεις 2021/23/24 PF 0,14–0,73. Χωρίς φίλτρο: OOS PF 0,92. ~1 trade/εβδομάδα. Δεν μπήκε."
+  },
+  {
+   "id": "bear_ibs_crypto_daily",
+   "date": "2026-12-19",
+   "name": "Πτωτική αγορά (crypto): ίδιος κανόνας IBS < 0,1–0,3 ημερήσιο σε 11 coins όταν BTC<SMA100 ή coin<SMA200",
+   "verdict": "ΑΠΕΤΥΧΕ",
+   "source": "Μεταφορά της bear_ibs_etf_below200 στα crypto",
+   "file": "",
+   "oos": {
+    "period": "2025–2026",
+    "pf": 1.03,
+    "trades": 214,
+    "max_dd_pct": null,
+    "cagr_pct": null
+   },
+   "note": "18 ρυθμίσεις, κόστος 0,075%/πλευρά: IS PF 0,76–1,28, OOS 0,78–1,32, 2022 PF 0,62–1,14. Στα crypto οι βουτιές σε πτωτική αγορά συνεχίζουν — δεν επιστρέφουν όπως στους δείκτες μετοχών."
+  },
   {
    "id": "bear_deep_rebound_multi_4h",
    "date": "2026-12-17",
@@ -1165,6 +1213,11 @@
  ],
  "queue": [],
  "tools_checked": [
+  {
+   "date": "2026-12-19",
+   "name": "OpenBB (αίτημα 2)",
+   "note": "Δεν χρειάστηκε: το Yahoo απευθείας έδωσε όλα τα ημερήσια ETF (SPY/QQQ/IWM/DIA/SH/PSQ/TLT/IEF/GLD/SHY/BTAL). Χωρίς αλλαγή από 8/12."
+  },
   {
    "date": "2026-12-17",
    "name": "OpenBB (αίτημα 2)",
