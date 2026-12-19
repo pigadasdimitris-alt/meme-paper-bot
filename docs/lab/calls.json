@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 252717782.4535381,
+ "balance": 252717772.52634245,
  "positions": [
   {
    "id": 1802,
@@ -19,9 +19,9 @@
    "entry_liq": 80851,
    "peak_pct": 7.1,
    "low_pct": -30.9,
-   "value": -2.4786,
+   "value": -2.4872,
    "missing": 0,
-   "last_pct": -18.52
+   "last_pct": -18.61
   },
   {
    "id": 1805,
@@ -76,9 +76,9 @@
    "entry_liq": 15585,
    "peak_pct": 3.0,
    "low_pct": -6.8,
-   "value": -0.4958,
+   "value": -0.7001,
    "missing": 0,
-   "last_pct": 2.96
+   "last_pct": 0.75
   },
   {
    "id": 1825,
@@ -95,28 +95,9 @@
    "entry_liq": 8037,
    "peak_pct": 8.5,
    "low_pct": -38.3,
-   "value": -1.7449,
+   "value": -1.4264,
    "missing": 0,
-   "last_pct": -10.57
-  },
-  {
-   "id": 1826,
-   "mint": "6BgFiUdaG25qtaWopx64w8HnmS5ESMgNyQ4UNeaKpump",
-   "name": "WAVE",
-   "channel": "SpyDefiLive",
-   "msg": 51467,
-   "entry_market": 0.0001524,
-   "entry": 0.000158496,
-   "notional": 10.0,
-   "entry_time": "2026-12-19T10:27:23Z",
-   "entry_ts": 1797676043,
-   "delay_min": 1.8,
-   "entry_liq": 42569,
-   "peak_pct": 15.2,
-   "low_pct": -7.1,
-   "value": 0.1393,
-   "missing": 0,
-   "last_pct": 9.84
+   "last_pct": -7.12
   },
   {
    "id": 1827,
@@ -131,11 +112,11 @@
    "entry_ts": 1797677045,
    "delay_min": 1.2,
    "entry_liq": 13171,
-   "peak_pct": 7.1,
+   "peak_pct": 22.2,
    "low_pct": -10.3,
-   "value": -1.7188,
+   "value": 1.0601,
    "missing": 0,
-   "last_pct": -10.29
+   "last_pct": 19.82
   }
  ],
  "closed": [
@@ -32898,6 +32879,24 @@
    "peak_pct": 0.1,
    "low_pct": -98.5,
    "reason": "SL -40%"
+  },
+  {
+   "id": 1826,
+   "name": "WAVE",
+   "mint": "6BgFiUdaG25qtaWopx64w8HnmS5ESMgNyQ4UNeaKpump",
+   "channel": "SpyDefiLive",
+   "msg": 51467,
+   "entry_time": "2026-12-19T10:27:23Z",
+   "exit_time": "2026-12-19T10:51:21Z",
+   "delay_min": 1.8,
+   "entry_market": 0.0001524,
+   "exit_market": 1.202e-06,
+   "hold_min": 24.0,
+   "pnl": -9.9272,
+   "pnl_pct": -99.27,
+   "peak_pct": 15.2,
+   "low_pct": -99.2,
+   "reason": "SL -40%"
   }
  ],
  "seen": {},
@@ -32907,19 +32906,11 @@
   "entries": 0
  },
  "stats": {
-  "scans": 28906,
+  "scans": 28908,
   "pools_checked": 0,
   "rejects": {}
  },
  "equity_history": [
-  [
-   "2026-12-15T14:13:12Z",
-   653638.6992
-  ],
-  [
-   "2026-12-15T14:13:49Z",
-   653638.0854
-  ],
   [
    "2026-12-15T14:15:10Z",
    653636.1731
@@ -52911,13 +52902,17 @@
   [
    "2026-12-19T10:50:05Z",
    252717775.3489
+  ],
+  [
+   "2026-12-19T10:51:21Z",
+   252717768.5069
+  ],
+  [
+   "2026-12-19T10:52:00Z",
+   252717768.1669
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-17T12:33:30Z",
-   "msg": "ΑΓΟΡΑ TAC — call από SpyDefiLive (πριν 1′) @ 2.318e-05, ρευστ. 9,055$"
-  },
   {
    "t": "2026-12-17T12:35:29Z",
    "msg": "ΚΛΕΙΣΙΜΟ TAC [SpyDefiLive] — SL -40% — -6.09$ (κορυφή +0%)"
@@ -54113,9 +54108,13 @@
   {
    "t": "2026-12-19T10:44:05Z",
    "msg": "ΑΓΟΡΑ WHOSRIGHT — call από SpyDefiLive (πριν 1′) @ 4.491e-05, ρευστ. 13,171$"
+  },
+  {
+   "t": "2026-12-19T10:51:21Z",
+   "msg": "ΚΛΕΙΣΙΜΟ WAVE [SpyDefiLive] — SL -40% — -9.93$ (κορυφή +15%)"
   }
  ],
- "last_run": "2026-12-19T10:50:05Z",
+ "last_run": "2026-12-19T10:52:00Z",
  "next_id": 1828,
  "epoch": "2026-11-28-calls",
  "mode": "calls",
@@ -54154,8 +54153,8 @@
    "last_id": 51474,
    "posts": 6164,
    "calls": 5084,
-   "pnl": 252577686.5667,
-   "trades": 1427,
+   "pnl": 252577676.6395,
+   "trades": 1428,
    "wins": 346,
    "dupes": 1344
   },
