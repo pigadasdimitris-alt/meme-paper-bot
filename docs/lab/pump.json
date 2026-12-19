@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 1843066.9586376343,
+ "balance": 1843366.3260246804,
  "positions": [
   {
    "id": 3141,
@@ -28,38 +28,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 24.6,
    "low_pct": -0.7,
-   "value": 0.7759,
+   "value": 0.7704,
    "missing": 0,
-   "last_pct": 16.74
-  },
-  {
-   "id": 3173,
-   "kind": "call",
-   "mint": "Cg1gQ9ZDNmUcD7Bb5rNpvye6htPS1CpKQR3L5rbMBw4i",
-   "name": "梁杰财",
-   "channel": "SpyDefiLive",
-   "entry_market": 8.014369708e-05,
-   "entry": 8.33494449632e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-19T01:36:43Z",
-   "entry_ts": 1797644203,
-   "pool": "BTMs4mqTxqGMPnwtwH8WGC1rPn7UEY1mkYF7otKQ12P6",
-   "flags": [
-    "οι πρώτοι αγοραστές πουλάνε ήδη"
-   ],
-   "insiders": {
-    "2obncdyCGmbwYmLgwpJayCfD53M1Zxg393rAaf1TbRBm": 7526.97,
-    "Fo6wEb62KqUPkrmvTaNHdmjYTNRoN4gyeQTdEyXj35gJ": 7502.66,
-    "6mHC7Z3Jf9Nqy4dRuzWq6UGeYuxdWkn7f9FKT3TNvYCa": 6847.65,
-    "AFuci4nvdMxsgZnZWYH6YfZFY6c56jbir821ir7vrUuK": 6844.39,
-    "6ydPTAPjTfuiX58cceYx9Yp79FQTdhAcKvAV2iBLtWV2": 4822.33
-   },
-   "cluster_pct": 0.0,
-   "peak_pct": 0.0,
-   "low_pct": -1.7,
-   "value": -0.8998,
-   "missing": 0,
-   "last_pct": -1.41
+   "last_pct": 16.68
   }
  ],
  "closed": [
@@ -21735,6 +21706,29 @@
    "pnl_pct": -34.02,
    "reason": "χρόνος",
    "hold_min": 360.7
+  },
+  {
+   "id": 3173,
+   "kind": "call",
+   "mint": "Cg1gQ9ZDNmUcD7Bb5rNpvye6htPS1CpKQR3L5rbMBw4i",
+   "name": "梁杰财",
+   "channel": "SpyDefiLive",
+   "entry_time": "2026-12-19T01:36:43Z",
+   "entry_market": 8.014369708e-05,
+   "flags": [
+    "οι πρώτοι αγοραστές πουλάνε ήδη"
+   ],
+   "cluster_pct": 0.0,
+   "peak_pct": 6603.0,
+   "low_pct": -1.7,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-19T01:38:42Z",
+   "exit_market": 0.002686,
+   "pnl": 299.3674,
+   "pnl_pct": 2993.67,
+   "reason": "rug (έφυγε η ρευστότητα)",
+   "hold_min": 2.0
   }
  ],
  "seen": {},
@@ -21744,7 +21738,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 28367,
+  "scans": 28369,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 80,
@@ -21752,14 +21746,6 @@
   "bubbles_err": "getSignaturesForAddress @ api.mainnet-beta.solana.com: HTTP Error 429: Too Many Requests"
  },
  "equity_history": [
-  [
-   "2026-12-15T05:00:30Z",
-   615107.205
-  ],
-  [
-   "2026-12-15T05:00:38Z",
-   615107.205
-  ],
   [
    "2026-12-15T05:02:01Z",
    615109.31
@@ -41751,13 +41737,17 @@
   [
    "2026-12-19T01:37:42Z",
    1843066.8347
+  ],
+  [
+   "2026-12-19T01:38:42Z",
+   1843367.1019
+  ],
+  [
+   "2026-12-19T01:39:41Z",
+   1843367.0964
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-17T16:15:49Z",
-   "msg": "ΑΣΠΙΔΑ: δεν αγόρασα EMBEDIT [SpyDefiLive] — φούσκωσε ήδη πριν το call, οι πρώτοι αγοραστές πουλάνε ήδη, ρηχό pool"
-  },
   {
    "t": "2026-12-17T16:15:49Z",
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα XMASPEPE [SpyDefiLive] — φούσκωσε ήδη πριν το call, ολοκαίνουριο pool"
@@ -42953,9 +42943,13 @@
   {
    "t": "2026-12-19T01:36:43Z",
    "msg": "ΑΓΟΡΑ 梁杰财 [SpyDefiLive] — call @ 8.01437e-05 · σημάδια: οι πρώτοι αγοραστές πουλάνε ήδη"
+  },
+  {
+   "t": "2026-12-19T01:38:42Z",
+   "msg": "ΚΛΕΙΣΙΜΟ 梁杰财 — rug (έφυγε η ρευστότητα) — +299.37$ (κορυφή +6603%)"
   }
  ],
- "last_run": "2026-12-19T01:37:42Z",
+ "last_run": "2026-12-19T01:39:41Z",
  "next_id": 3174,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -43017,9 +43011,9 @@
    "cluster_pct": null,
    "peak_pct": 31.3,
    "low_pct": -14.7,
-   "value": 1.571,
+   "value": 1.4988,
    "missing": 0,
-   "last_pct": 25.35
+   "last_pct": 24.57
   },
   {
    "id": 3170,
@@ -43046,10 +43040,10 @@
    },
    "cluster_pct": null,
    "peak_pct": 0.3,
-   "low_pct": -13.4,
-   "value": -1.9477,
+   "low_pct": -14.3,
+   "value": -2.0896,
    "missing": 0,
-   "last_pct": -12.77
+   "last_pct": -14.3
   }
  ],
  "events": [],
@@ -43516,10 +43510,10 @@
   "57fQwwBdUK8BfhqGgN563CKVqtQdyk5SUDK4od6v8eFC": 1797643485,
   "Cg1gQ9ZDNmUcD7Bb5rNpvye6htPS1CpKQR3L5rbMBw4i": 1797644203
  },
- "last_dump_check": 1797644143,
+ "last_dump_check": 1797644322,
  "shield": {
-  "taken": 957,
-  "taken_pnl": 1842966.5492,
+  "taken": 958,
+  "taken_pnl": 1843265.9166,
   "blocked": 2210,
   "blocked_pnl": 253429845.5584,
   "cluster_n": 10,
