@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 1843306.5498740834,
+ "balance": 1843296.5885461627,
  "positions": [
   {
    "id": 3227,
@@ -21,38 +21,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 0.0,
    "low_pct": -10.3,
-   "value": -0.9919,
+   "value": -0.9986,
    "missing": 0,
-   "last_pct": -2.41
-  },
-  {
-   "id": 3228,
-   "kind": "call",
-   "mint": "F613QubA4Xk4s8gj1K4dKyZP8hy6yKDZ1gMQAPCypump",
-   "name": "WAVE",
-   "channel": "SpyDefiLive",
-   "entry_market": 0.0002711556763,
-   "entry": 0.000282001903352,
-   "notional": 10.0,
-   "entry_time": "2026-12-19T16:01:24Z",
-   "entry_ts": 1797696084,
-   "pool": "BHPb3nXdrncn3TxiLECSUKksCWHhAosL7CYALVMWmXXm",
-   "flags": [
-    "φούσκωσε ήδη πριν το call"
-   ],
-   "insiders": {
-    "BQcJk973W4YPNeytiYjd1Hq1bBk16Rhs6z5cGimPrdzR": 348.55,
-    "Hx7QQqBDqQmvkzZygP6E18MEoaBcbLYdDGMeLc7ApNo3": 326.2,
-    "A8quZL7tgZeseKJgjpvxnGKnnxtrNjne2WZ6iVC6YzfD": 313.38,
-    "5JsEzdv7f1txrSJTWfRbsfrq7V4GTn4JTu6taJ5VvzNm": 293.47,
-    "B8Nhccv1DVokAnCDksbb2xq2UkVWg7w8RnDKRYpE7EoL": 287.71
-   },
-   "cluster_pct": 0.0,
-   "peak_pct": 0.0,
-   "low_pct": -6.4,
-   "value": -1.1626,
-   "missing": 0,
-   "last_pct": -4.26
+   "last_pct": -2.48
   }
  ],
  "closed": [
@@ -22226,6 +22197,29 @@
    "pnl_pct": -0.07,
    "reason": "dump: οι insiders πούλησαν 52%",
    "hold_min": 35.9
+  },
+  {
+   "id": 3228,
+   "kind": "call",
+   "mint": "F613QubA4Xk4s8gj1K4dKyZP8hy6yKDZ1gMQAPCypump",
+   "name": "WAVE",
+   "channel": "SpyDefiLive",
+   "entry_time": "2026-12-19T16:01:24Z",
+   "entry_market": 0.0002711556763,
+   "flags": [
+    "φούσκωσε ήδη πριν το call"
+   ],
+   "cluster_pct": 0.0,
+   "peak_pct": 0.0,
+   "low_pct": -99.6,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-19T16:06:02Z",
+   "exit_market": 1.136e-06,
+   "pnl": -9.9613,
+   "pnl_pct": -99.61,
+   "reason": "SL -40%",
+   "hold_min": 4.6
   }
  ],
  "seen": {},
@@ -22235,7 +22229,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 29214,
+  "scans": 29216,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 80,
@@ -22243,14 +22237,6 @@
   "bubbles_err": "getSignaturesForAddress @ api.mainnet-beta.solana.com: HTTP Error 429: Too Many Requests"
  },
  "equity_history": [
-  [
-   "2026-12-15T20:22:04Z",
-   1759749.148
-  ],
-  [
-   "2026-12-15T20:22:59Z",
-   1759749.148
-  ],
   [
    "2026-12-15T20:23:57Z",
    1759749.148
@@ -42242,13 +42228,17 @@
   [
    "2026-12-19T16:04:04Z",
    1843304.3954
+  ],
+  [
+   "2026-12-19T16:04:09Z",
+   1843304.3954
+  ],
+  [
+   "2026-12-19T16:06:02Z",
+   1843295.5899
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-17T22:48:14Z",
-   "msg": "ΑΣΠΙΔΑ: δεν αγόρασα E/OP [SpyDefiLive] — οι πρώτοι αγοραστές πουλάνε ήδη, ρηχό pool, ολοκαίνουριο pool"
-  },
   {
    "t": "2026-12-17T22:48:14Z",
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα e/opt [SpyDefiLiveSol] — φούσκωσε ήδη πριν το call, ρηχό pool, ολοκαίνουριο pool"
@@ -43444,9 +43434,13 @@
   {
    "t": "2026-12-19T16:01:24Z",
    "msg": "ΑΓΟΡΑ WAVE [SpyDefiLive] — call @ 0.000271156 · σημάδια: φούσκωσε ήδη πριν το call"
+  },
+  {
+   "t": "2026-12-19T16:06:02Z",
+   "msg": "ΚΛΕΙΣΙΜΟ WAVE — SL -40% — -9.96$ (κορυφή +0%)"
   }
  ],
- "last_run": "2026-12-19T16:04:04Z",
+ "last_run": "2026-12-19T16:06:02Z",
  "next_id": 3229,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -43899,8 +43893,8 @@
  },
  "last_dump_check": 1797696244,
  "shield": {
-  "taken": 979,
-  "taken_pnl": 1843206.1404,
+  "taken": 980,
+  "taken_pnl": 1843196.1791,
   "blocked": 2246,
   "blocked_pnl": 253429710.6159,
   "cluster_n": 10,
