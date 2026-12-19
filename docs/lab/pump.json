@@ -2,37 +2,8 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 1843306.5568670402,
+ "balance": 1843306.5498740834,
  "positions": [
-  {
-   "id": 3225,
-   "kind": "call",
-   "mint": "nHNRQxyPyqb5DJrKgV9e3rkgqUgZ2wW1iqm3tkMaFDJ",
-   "name": "JOSE",
-   "channel": "SpyDefiLive",
-   "entry_market": 2.645542324e-05,
-   "entry": 2.75136401696e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-19T15:11:11Z",
-   "entry_ts": 1797693071,
-   "pool": "DooKsMJL138KtXmumQ14rrupLFPXwTDyn1azRzUXHcWH",
-   "flags": [
-    "φούσκωσε ήδη πριν το call"
-   ],
-   "insiders": {
-    "3eZGex4oqFKN81SoADRhmX5BCyUhd1a1gfzYBMwoo32m": 475.28,
-    "6eCR3WTuzfxSaC4K4raZWDGvWL7a9TrhxQeUwHKKXFDh": 282.57,
-    "FHpcNSe6tb2n15bAdq4BkeYWGyZKFD7yLYrH92ng7wCT": 262.62,
-    "ApmhwsCNFoPu1HWy4eZyyMawGEDjTa6ktRvFYGUxVUnu": 247.44,
-    "3jUDDXW25DUTRkdG1SF6XuRovW5ToRAG3mdCtykHgoQx": 240.11
-   },
-   "cluster_pct": 0.0,
-   "peak_pct": 23.5,
-   "low_pct": -5.8,
-   "value": 0.0628,
-   "missing": 0,
-   "last_pct": 9.01
-  },
   {
    "id": 3227,
    "kind": "call",
@@ -49,10 +20,10 @@
    "insiders": {},
    "cluster_pct": 0.0,
    "peak_pct": 0.0,
-   "low_pct": -7.5,
-   "value": -1.2586,
+   "low_pct": -7.7,
+   "value": -1.4832,
    "missing": 0,
-   "last_pct": -5.3
+   "last_pct": -7.73
   }
  ],
  "closed": [
@@ -22203,6 +22174,29 @@
    "pnl_pct": -4.92,
    "reason": "κλείδωμα κέρδους (κορυφή +66%)",
    "hold_min": 28.0
+  },
+  {
+   "id": 3225,
+   "kind": "call",
+   "mint": "nHNRQxyPyqb5DJrKgV9e3rkgqUgZ2wW1iqm3tkMaFDJ",
+   "name": "JOSE",
+   "channel": "SpyDefiLive",
+   "entry_time": "2026-12-19T15:11:11Z",
+   "entry_market": 2.645542324e-05,
+   "flags": [
+    "φούσκωσε ήδη πριν το call"
+   ],
+   "cluster_pct": 0.0,
+   "peak_pct": 23.5,
+   "low_pct": -5.8,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-19T15:47:02Z",
+   "exit_market": 2.864e-05,
+   "pnl": -0.007,
+   "pnl_pct": -0.07,
+   "reason": "dump: οι insiders πούλησαν 52%",
+   "hold_min": 35.9
   }
  ],
  "seen": {},
@@ -22212,7 +22206,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 29196,
+  "scans": 29198,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 80,
@@ -22220,14 +22214,6 @@
   "bubbles_err": "getSignaturesForAddress @ api.mainnet-beta.solana.com: HTTP Error 429: Too Many Requests"
  },
  "equity_history": [
-  [
-   "2026-12-15T20:03:05Z",
-   1759749.9466
-  ],
-  [
-   "2026-12-15T20:03:32Z",
-   1759749.9466
-  ],
   [
    "2026-12-15T20:05:10Z",
    1759750.1158
@@ -42219,13 +42205,17 @@
   [
    "2026-12-19T15:45:01Z",
    1843305.3611
+  ],
+  [
+   "2026-12-19T15:46:07Z",
+   1843305.8064
+  ],
+  [
+   "2026-12-19T15:47:02Z",
+   1843305.0667
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-17T22:33:58Z",
-   "msg": "ΑΣΠΙΔΑ: δεν αγόρασα SC [SpyDefiLive] — φούσκωσε ήδη πριν το call, οι πρώτοι αγοραστές πουλάνε ήδη, ρηχό pool, ολοκαίνουριο pool"
-  },
   {
    "t": "2026-12-17T22:33:58Z",
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα BELIEF [SpyDefiLive] — οι πρώτοι αγοραστές πουλάνε ήδη, ρηχό pool, ολοκαίνουριο pool"
@@ -43421,9 +43411,13 @@
   {
    "t": "2026-12-19T15:37:17Z",
    "msg": "ΑΓΟΡΑ CLANKER [maniacapes] — call @ 0.000546685 · καθαρό"
+  },
+  {
+   "t": "2026-12-19T15:47:02Z",
+   "msg": "ΚΛΕΙΣΙΜΟ JOSE — dump: οι insiders πούλησαν 52% — -0.01$ (κορυφή +24%)"
   }
  ],
- "last_run": "2026-12-19T15:45:01Z",
+ "last_run": "2026-12-19T15:47:02Z",
  "next_id": 3228,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -43876,10 +43870,10 @@
   "nHNRQxyPyqb5DJrKgV9e3rkgqUgZ2wW1iqm3tkMaFDJ": 1797693071,
   "3tvxLhJ9qbww7BefA4AZ86a81sAdoSvMUmQ888nymAq5": 1797694637
  },
- "last_dump_check": 1797695048,
+ "last_dump_check": 1797695222,
  "shield": {
-  "taken": 978,
-  "taken_pnl": 1843206.1474,
+  "taken": 979,
+  "taken_pnl": 1843206.1404,
   "blocked": 2246,
   "blocked_pnl": 253429710.6159,
   "cluster_n": 10,
