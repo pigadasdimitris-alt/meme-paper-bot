@@ -30,6 +30,8 @@ WALLETS = {
     "2net6etAtTe3Rbq2gKECmQwnzcKVXRaLcHy2Zy1iCiWz": "rambo",
     "CAPn1yH4oSywsxGU456jfgTrSSUidf9jgeAnHceNUJdw": "cap",
     "EqiFgyNw6kgrmYstWyrP8VjKhka7XEmKTZzHSmwpr1Zb": "ban",
+    # 20/12/2026: ζητήθηκε από τον Δημήτρη (pump.fun trader Kimchi, 112K ακόλουθοι)· η διεύθυνση βγήκε από το avatar του προφίλ, ΔΕΝ είναι επιβεβαιωμένη
+    "Gs5FHwYLrDBmCmiv5VhBLCvyiBmBYfcPedZDqR88GYeX": "kimchi",
 }
 QUOTE = {"So11111111111111111111111111111111111111112", "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
          "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB"}
