@@ -2,37 +2,8 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 2565314.1808041497,
+ "balance": 2565312.1473236666,
  "positions": [
-  {
-   "id": 3378,
-   "kind": "call",
-   "mint": "7M4JXANsFVBB7MwF3BGE13Fr86k1nTAb2oKZvTDBSXaC",
-   "name": "ZAZU",
-   "channel": "GemsmineEth",
-   "entry_market": 0.000206942992,
-   "entry": 0.00021522071168,
-   "notional": 10.0,
-   "entry_time": "2026-12-20T16:26:59Z",
-   "entry_ts": 1797784019,
-   "pool": "AqJcMaDt5GKxqnL9VRMLW5JsXePCvGSnbpg3ZB9Zvyf",
-   "flags": [
-    "λίγα πορτοφόλια μάζεψαν πριν το call"
-   ],
-   "insiders": {
-    "AEeJUPCiGR3yCoukTh1G58o4LYsUEyzrXtfmfMc2kJMX": 1896.12,
-    "34ikj7oikVL5Tv4S6tQ83jpN6R6PY7qWvAJ1AHygNqDa": 1477.59,
-    "FHpcNSe6tb2n15bAdq4BkeYWGyZKFD7yLYrH92ng7wCT": 891.37,
-    "8FFQYmWfbZw3EV72re7ikhFxTnb4FxxbKivEvgkkkaKU": 426.38,
-    "Dgx8pPne71d1efF5rNTm97Fe1e6LMdC7WmewLNdV9osM": 364.85
-   },
-   "cluster_pct": 0.0,
-   "peak_pct": 15.3,
-   "low_pct": -18.4,
-   "value": -2.0335,
-   "missing": 0,
-   "last_pct": -13.7
-  },
   {
    "id": 3407,
    "kind": "call",
@@ -56,9 +27,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 14.5,
    "low_pct": -5.6,
-   "value": -0.8967,
+   "value": -0.7,
    "missing": 0,
-   "last_pct": -1.38
+   "last_pct": 0.75
   },
   {
    "id": 3414,
@@ -23481,6 +23452,29 @@
    "pnl_pct": -44.64,
    "reason": "SL -40%",
    "hold_min": 128.9
+  },
+  {
+   "id": 3378,
+   "kind": "call",
+   "mint": "7M4JXANsFVBB7MwF3BGE13Fr86k1nTAb2oKZvTDBSXaC",
+   "name": "ZAZU",
+   "channel": "GemsmineEth",
+   "entry_time": "2026-12-20T16:26:59Z",
+   "entry_market": 0.000206942992,
+   "flags": [
+    "λίγα πορτοφόλια μάζεψαν πριν το call"
+   ],
+   "cluster_pct": 0.0,
+   "peak_pct": 15.3,
+   "low_pct": -18.4,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-20T22:27:56Z",
+   "exit_market": 0.0001786,
+   "pnl": -2.0335,
+   "pnl_pct": -20.33,
+   "reason": "χρόνος",
+   "hold_min": 361.0
   }
  ],
  "seen": {},
@@ -23490,7 +23484,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 30953,
+  "scans": 30955,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 80,
@@ -23498,14 +23492,6 @@
   "bubbles_err": "getSignaturesForAddress @ api.mainnet-beta.solana.com: HTTP Error 429: Too Many Requests"
  },
  "equity_history": [
-  [
-   "2026-12-17T03:56:03Z",
-   1843254.0084
-  ],
-  [
-   "2026-12-17T03:57:00Z",
-   1843253.9622
-  ],
   [
    "2026-12-17T03:58:03Z",
    1843254.5997
@@ -43497,13 +43483,17 @@
   [
    "2026-12-20T22:26:57Z",
    2565310.442
+  ],
+  [
+   "2026-12-20T22:27:56Z",
+   2565310.442
+  ],
+  [
+   "2026-12-20T22:28:57Z",
+   2565310.6387
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-19T05:00:56Z",
-   "msg": "ΑΓΟΡΑ MEMET [SpyDefiLive] — call @ 3.15986e-05 · καθαρό"
-  },
   {
    "t": "2026-12-19T05:39:49Z",
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα ABCDEFGHIJ [SpyDefiLive] — οι πρώτοι αγοραστές πουλάνε ήδη, ολοκαίνουριο pool"
@@ -44699,9 +44689,13 @@
   {
    "t": "2026-12-20T22:21:23Z",
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα MATE [SpyDefiLive] — οι πρώτοι αγοραστές πουλάνε ήδη, ρηχό pool, ολοκαίνουριο pool"
+  },
+  {
+   "t": "2026-12-20T22:27:56Z",
+   "msg": "ΚΛΕΙΣΙΜΟ ZAZU — χρόνος — -2.03$ (κορυφή +15%)"
   }
  ],
- "last_run": "2026-12-20T22:26:57Z",
+ "last_run": "2026-12-20T22:28:57Z",
  "next_id": 3417,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -44732,9 +44726,9 @@
    "cluster_pct": null,
    "peak_pct": 12.0,
    "low_pct": -14.9,
-   "value": -1.215,
+   "value": -1.0114,
    "missing": 0,
-   "last_pct": -4.83
+   "last_pct": -2.62
   },
   {
    "id": 3416,
@@ -44763,9 +44757,9 @@
    "cluster_pct": null,
    "peak_pct": 30.2,
    "low_pct": -1.7,
-   "value": 1.2025,
+   "value": 0.5274,
    "missing": 0,
-   "last_pct": 21.36
+   "last_pct": 14.05
   }
  ],
  "events": [],
@@ -45181,10 +45175,10 @@
   "BJiG1kbUbvhmJ1vnkNouG4HPAbpjiyYKxQBbfzJipump": 1797804596,
   "AjgAcqCQFyRgXZFBNvsJtbr3PMhcHYViKyt2TPWqpump": 1797805283
  },
- "last_dump_check": 1797805556,
+ "last_dump_check": 1797805676,
  "shield": {
-  "taken": 1033,
-  "taken_pnl": 2565213.7713,
+  "taken": 1034,
+  "taken_pnl": 2565211.7378,
   "blocked": 2377,
   "blocked_pnl": 253429201.1995,
   "cluster_n": 11,
