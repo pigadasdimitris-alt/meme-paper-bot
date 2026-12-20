@@ -2,37 +2,8 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 1843392.209273256,
+ "balance": 1843390.999781259,
  "positions": [
-  {
-   "id": 3260,
-   "kind": "call",
-   "mint": "HgBRWfYxEfvPhtqkaeymCQtHCrKE46qQ43pKe8HCpump",
-   "name": "Bert",
-   "channel": "SIGNALCALLS",
-   "entry_market": 0.007501798003,
-   "entry": 0.00780186992312,
-   "notional": 10.0,
-   "entry_time": "2026-12-19T21:36:05Z",
-   "entry_ts": 1797716165,
-   "pool": "BmsZE6TkZYskyS1PatPKRyyazGdxWFxdia4BuvLg9AgY",
-   "flags": [
-    "λίγα πορτοφόλια μάζεψαν πριν το call"
-   ],
-   "insiders": {
-    "GCvHhEUYQwTJ8jyf8Lc4bv8jBXyZU4LMMsZCobwEPzvM": 732.6,
-    "prUWZMpQAbRzmqnRqcoSh8jqcJ1M1g64uxsR7mq9bmv": 533.71,
-    "9jZdJu2eWsd6617a2EkiLqQ3ASxQWSz5nnWog6B4NHyc": 185.83,
-    "B1YeJZXUc9XUfmSesVsjGjWLXw7G7RfvrT3UAb8K8xCk": 116.38,
-    "zK3JTr89zZDNy2tgaJRmHsosnTLSJSgDpxPFLa3H3RT": 99.93
-   },
-   "cluster_pct": 0.0,
-   "peak_pct": 0.6,
-   "low_pct": -5.3,
-   "value": -1.2218,
-   "missing": 0,
-   "last_pct": -4.9
-  },
   {
    "id": 3296,
    "kind": "call",
@@ -58,9 +29,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 19.7,
    "low_pct": -1.9,
-   "value": 0.1912,
+   "value": 0.1844,
    "missing": 0,
-   "last_pct": 10.41
+   "last_pct": 10.33
   },
   {
    "id": 3302,
@@ -79,9 +50,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 1.4,
    "low_pct": -16.2,
-   "value": -1.8617,
+   "value": -1.7599,
    "missing": 0,
-   "last_pct": -11.83
+   "last_pct": -10.73
   }
  ],
  "closed": [
@@ -22711,6 +22682,29 @@
    "pnl_pct": 0.23,
    "reason": "dump: οι insiders πούλησαν 51%",
    "hold_min": 30.7
+  },
+  {
+   "id": 3260,
+   "kind": "call",
+   "mint": "HgBRWfYxEfvPhtqkaeymCQtHCrKE46qQ43pKe8HCpump",
+   "name": "Bert",
+   "channel": "SIGNALCALLS",
+   "entry_time": "2026-12-19T21:36:05Z",
+   "entry_market": 0.007501798003,
+   "flags": [
+    "λίγα πορτοφόλια μάζεψαν πριν το call"
+   ],
+   "cluster_pct": 0.0,
+   "peak_pct": 0.6,
+   "low_pct": -5.3,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-20T03:36:24Z",
+   "exit_market": 0.007144,
+   "pnl": -1.2095,
+   "pnl_pct": -12.09,
+   "reason": "χρόνος",
+   "hold_min": 360.3
   }
  ],
  "seen": {},
@@ -22720,7 +22714,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 29859,
+  "scans": 29861,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 80,
@@ -22728,14 +22722,6 @@
   "bubbles_err": "getSignaturesForAddress @ api.mainnet-beta.solana.com: HTTP Error 429: Too Many Requests"
  },
  "equity_history": [
-  [
-   "2026-12-16T08:50:02Z",
-   1843303.1209
-  ],
-  [
-   "2026-12-16T08:50:58Z",
-   1843303.1209
-  ],
   [
    "2026-12-16T08:52:06Z",
    1843303.1209
@@ -42727,13 +42713,17 @@
   [
    "2026-12-20T03:34:20Z",
    1843389.317
+  ],
+  [
+   "2026-12-20T03:35:24Z",
+   1843389.4391
+  ],
+  [
+   "2026-12-20T03:36:24Z",
+   1843389.4243
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-18T14:17:03Z",
-   "msg": "ΑΓΟΡΑ eepy [GemsmineEth] — call @ 1.41279e-05 · σημάδια: ρηχό pool"
-  },
   {
    "t": "2026-12-18T14:23:50Z",
    "msg": "ΑΓΟΡΑ NEURON [SpyDefiLive] — call @ 0.000152494 · σημάδια: λίγα πορτοφόλια μάζεψαν πριν το call"
@@ -43929,9 +43919,13 @@
   {
    "t": "2026-12-20T03:23:19Z",
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα DOGEMAS [SpyDefiLive] — φούσκωσε ήδη πριν το call, οι πρώτοι αγοραστές πουλάνε ήδη, ολοκαίνουριο pool"
+  },
+  {
+   "t": "2026-12-20T03:36:24Z",
+   "msg": "ΚΛΕΙΣΙΜΟ Bert — χρόνος — -1.21$ (κορυφή +1%)"
   }
  ],
- "last_run": "2026-12-20T03:34:20Z",
+ "last_run": "2026-12-20T03:36:24Z",
  "next_id": 3309,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -43963,9 +43957,9 @@
    "cluster_pct": null,
    "peak_pct": 35.6,
    "low_pct": -39.3,
-   "value": -2.9816,
+   "value": -3.2668,
    "missing": 0,
-   "last_pct": -23.97
+   "last_pct": -27.06
   },
   {
    "id": 3298,
@@ -44023,10 +44017,10 @@
    },
    "cluster_pct": null,
    "peak_pct": 5.2,
-   "low_pct": -6.3,
-   "value": -1.3481,
+   "low_pct": -28.4,
+   "value": -3.393,
    "missing": 0,
-   "last_pct": -6.27
+   "last_pct": -28.42
   }
  ],
  "events": [],
@@ -44458,10 +44452,10 @@
   "T9P5KPHPgg27pMrSQ1Vy4GmhqmKRJhgPmYoR2U6pump": 1797736861,
   "DoGeMaSGhwNXEEz1DZzY9V7dm5EQs5dfyb1iPzRjxdGn": 1797736999
  },
- "last_dump_check": 1797737558,
+ "last_dump_check": 1797737724,
  "shield": {
-  "taken": 999,
-  "taken_pnl": 1843291.7998,
+  "taken": 1000,
+  "taken_pnl": 1843290.5903,
   "blocked": 2302,
   "blocked_pnl": 253429508.1284,
   "cluster_n": 11,
