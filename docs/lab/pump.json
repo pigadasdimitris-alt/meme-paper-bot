@@ -23484,7 +23484,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 31001,
+  "scans": 31003,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 80,
@@ -23492,14 +23492,6 @@
   "bubbles_err": "getSignaturesForAddress @ api.mainnet-beta.solana.com: HTTP Error 429: Too Many Requests"
  },
  "equity_history": [
-  [
-   "2026-12-17T04:44:42Z",
-   1843252.1177
-  ],
-  [
-   "2026-12-17T04:45:39Z",
-   1843252.1177
-  ],
   [
    "2026-12-17T04:46:42Z",
    1843252.4439
@@ -43491,6 +43483,14 @@
   [
    "2026-12-20T23:15:02Z",
    2565309.7535
+  ],
+  [
+   "2026-12-20T23:15:58Z",
+   2565309.7535
+  ],
+  [
+   "2026-12-20T23:16:59Z",
+   2565309.7535
   ]
  ],
  "log": [
@@ -44695,7 +44695,7 @@
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα GOOSE [SpyDefiLive] — φούσκωσε ήδη πριν το call, ολοκαίνουριο pool"
   }
  ],
- "last_run": "2026-12-20T23:15:02Z",
+ "last_run": "2026-12-20T23:16:59Z",
  "next_id": 3420,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -44726,9 +44726,9 @@
    "cluster_pct": null,
    "peak_pct": 12.0,
    "low_pct": -14.9,
-   "value": -0.7726,
+   "value": -0.7445,
    "missing": 0,
-   "last_pct": -0.04
+   "last_pct": 0.27
   },
   {
    "id": 3416,
@@ -44757,39 +44757,9 @@
    "cluster_pct": null,
    "peak_pct": 30.2,
    "low_pct": -39.6,
-   "value": -1.8436,
+   "value": -1.2299,
    "missing": 0,
-   "last_pct": -11.64
-  },
-  {
-   "id": 3418,
-   "kind": "call",
-   "mint": "Fm83TBahN7AxUftNQDKegf7kHG7v42TWPJXsuBo6pump",
-   "name": "Wanwan",
-   "channel": "SpyDefiLive",
-   "entry_market": 2.799590847e-05,
-   "entry": 2.91157448088e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-20T22:43:56Z",
-   "entry_ts": 1797806636,
-   "pool": "75wvxqFZ12gpaBFwGnVVBcGDx1t7k5c7fEk4xkRUxkVD",
-   "flags": [
-    "οι πρώτοι αγοραστές πουλάνε ήδη",
-    "ρηχό pool"
-   ],
-   "insiders": {
-    "FHpcNSe6tb2n15bAdq4BkeYWGyZKFD7yLYrH92ng7wCT": 895.04,
-    "FwpZbuWQ7U67TXuFPGCt6E9PXc1t1hRuXFSB1ZCYEWpP": 312.7,
-    "2NST7raKUMbA28nb32Gq3gB5GXTPUaSpDmiycJik3BHL": 287.89,
-    "5dJLRMo1buZn4dThQ17AhW6AWJDWYbUgSQRtCdNevg6V": 254.9,
-    "nnnBBfAqeTnJgxMjNgUGquNFSYnw5CbcpemU89tznUj": 175.09
-   },
-   "cluster_pct": null,
-   "peak_pct": 63.7,
-   "low_pct": -29.2,
-   "value": 2.8195,
-   "missing": 0,
-   "last_pct": 38.88
+   "last_pct": -4.99
   }
  ],
  "events": [],
@@ -45203,12 +45173,12 @@
   "Fm83TBahN7AxUftNQDKegf7kHG7v42TWPJXsuBo6pump": 1797806636,
   "8ysmkti5zQbEQrFxgXHYXeVNXP83uG7Azbg4BLGtpump": 1797807236
  },
- "last_dump_check": 1797808436,
+ "last_dump_check": 1797808558,
  "shield": {
   "taken": 1034,
   "taken_pnl": 2565211.7378,
-  "blocked": 2379,
-  "blocked_pnl": 253429205.2218,
+  "blocked": 2380,
+  "blocked_pnl": 253429205.0177,
   "cluster_n": 11,
   "cluster_pnl": -30.4217
  },
@@ -103451,6 +103421,30 @@
    "pnl_pct": 93.58,
    "reason": "TP +100%",
    "hold_min": 15.1
+  },
+  {
+   "id": 3418,
+   "kind": "call",
+   "mint": "Fm83TBahN7AxUftNQDKegf7kHG7v42TWPJXsuBo6pump",
+   "name": "Wanwan",
+   "channel": "SpyDefiLive",
+   "entry_time": "2026-12-20T22:43:56Z",
+   "entry_market": 2.799590847e-05,
+   "flags": [
+    "οι πρώτοι αγοραστές πουλάνε ήδη",
+    "ρηχό pool"
+   ],
+   "cluster_pct": null,
+   "peak_pct": 63.7,
+   "low_pct": -29.2,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-20T23:16:59Z",
+   "exit_market": 2.971e-05,
+   "pnl": -0.2041,
+   "pnl_pct": -2.04,
+   "reason": "κλείδωμα κέρδους (κορυφή +64%)",
+   "hold_min": 33.1
   }
  ],
  "wallets": {
