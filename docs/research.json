@@ -1,12 +1,60 @@
 {
- "updated": "2026-12-20T19:13:50Z",
+ "updated": "2026-12-20T19:17:09Z",
  "now": {
-  "topic": "Πτωτική αγορά: short alts έναντι BTC όταν ανεβαίνει το BTC dominance + αμυντική εναλλαγή ETF όταν SPY<SMA200",
-  "detail": "Backtest σε Binance 1h (13 coins) και ημερήσια ETF Yahoo, αξιολόγηση κυρίως στις πτωτικές φάσεις 2022 και 2025–2026."
+  "topic": "Σε αναμονή μέχρι αύριο",
+  "detail": "3 ιδέες για πτωτική αγορά, όλες ΑΠΕΤΥΧΑΝ: short alts με άνοδο dominance (OOS PF 0,6–1,0), αμυντική εναλλαγή ETF κάτω από SMA200 (το SPY κερδίζει τα αμυντικά), ημέρα εβδομάδας crypto (OOS PF ~1,0). Κανένας νέος agent, καμία απόσυρση."
  },
- "next": "Αύριο: πτωτική αγορά crypto από άλλη γωνία — short σε ETH/alts έναντι BTC μόνο όταν το BTC dominance ανεβαίνει, και αντιστάθμιση ETF (GLD/IEF/BTAL) όταν SPY<SMA200 με μηνιαία εναλλαγή.",
+ "next": "Αύριο: επέκταση του bearibs (IBS κάτω από SMA200) σε περισσότερα ETF (XLK/XLF/SMH/EFA) για περισσότερα trades, και short-term reversal 1h σε BTC/ETH μόνο σε ακραίες ωριαίες κινήσεις όταν BTC<SMA100.",
  "criteria": "ΥΠΟΣΧΟΜΕΝΗ: out-of-sample PF ≥ 1,2, ≥ 50 trades, θετική στα περισσότερα έτη, σταθερή σε γειτονικές ρυθμίσεις.",
  "ideas": [
+  {
+   "id": "bear-dom-alt-short",
+   "date": "2026-12-20",
+   "name": "Πτωτική αγορά: short alt όταν ανεβαίνει το «dominance» (alt/BTC < SMA N και alt < SMA N, BTC<SMA100), ημερήσιο, 10 alts, με/χωρίς αντιστάθμιση long BTC — και παραλλαγή καλαθιού",
+   "verdict": "ΑΠΕΤΥΧΕ",
+   "source": "Ιδέα «next» 19/12· Decrypt (short alts ως αντιστάθμιση BTC), CoinTelegraph 2026 «Bitcoin season»",
+   "file": "docs/bear5_bt.json",
+   "oos": {
+    "period": "2025-01 – 2026-11",
+    "pf": 0.86,
+    "trades": 312,
+    "max_dd_pct": -33.0,
+    "cagr_pct": -11.4
+   },
+   "note": "IS 2021–24 PF 0,87–1,41, το 2022 θετικό (PF 1,13–1,44), αλλά OOS 2025–26 PF 0,60–1,02 σε όλες τις 8 ρυθμίσεις· η αντιστάθμιση με BTC χειροτερεύει το OOS. Καλάθι: OOS PF 0,39–1,05 με 18–44 trades. Ανοδική φάση: δεν εφαρμόζεται (μόνο BTC<SMA100)."
+  },
+  {
+   "id": "etf-defensive-rotation",
+   "date": "2026-12-20",
+   "name": "Αμυντική εναλλαγή ETF όταν SPY<SMA200: top-1/2 από GLD/TLT/IEF/BTAL/XLU/XLP/UUP με momentum 21/63/126 ημερών, εβδομαδιαία (αλλιώς SPY ή μετρητά)",
+   "verdict": "ΑΠΕΤΥΧΕ",
+   "source": "QuantSeeker «What Works Below the 200-Day Moving Average?»· Alpha Architect defensive strategies· CXO (GLD/TLT για risk-off)",
+   "file": "docs/bear5_bt.json",
+   "oos": {
+    "period": "2022-01 – 2026-12 (μόνο πτωτικές μέρες)",
+    "pf": 0.79,
+    "trades": 63,
+    "max_dd_pct": -11.2,
+    "cagr_pct": -2.3
+   },
+   "note": "Μόνο-πτωτικό σκέλος OOS PF 0,49–1,09 (32–63 trades). Το ίδιο το SPY κάτω από SMA200 έδωσε +18,4% OOS — τα αμυντικά υστερούν (επιβεβαιώνει ότι κάτω από SMA200 δουλεύει το mean reversion, βλ. bearibs). Με SPY στην ανοδική φάση: OOS CAGR 3–10% έναντι 15,5% buy&hold."
+  },
+  {
+   "id": "bear-dow-crypto",
+   "date": "2026-12-20",
+   "name": "Πτωτική αγορά crypto: long/short ανά ημέρα εβδομάδας σε BTC/ETH ή 11 coins όταν BTC<SMA100 (επιλογή ημέρας στο IS)",
+   "verdict": "ΑΠΕΤΥΧΕ",
+   "source": "Weekend effect / ημερήσια εποχικότητα crypto (arXiv 2610.35702, RePEc)",
+   "file": "docs/bear5_bt.json",
+   "oos": {
+    "period": "2025-01 – 2026-11",
+    "pf": 1.01,
+    "trades": 102,
+    "max_dd_pct": null,
+    "cagr_pct": null
+   },
+   "note": "Η καλύτερη ημέρα στο IS (short Παρασκευή BTC/ETH, PF 1,12) έδωσε OOS PF 1,01· short Δευτέρα 11 coins 1,17 → 0,99. Short Πέμπτης OOS PF 3,9 αλλά IS 1,04: εκ των υστέρων εύρημα, όχι αξιόπιστο."
+  },
   {
    "id": "bear_ibs_etf_below200",
    "date": "2026-12-19",
@@ -1213,6 +1261,11 @@
  ],
  "queue": [],
  "tools_checked": [
+  {
+   "date": "2026-12-20",
+   "name": "OpenBB (αίτημα 2)",
+   "note": "Δεν χρειάστηκε: τα ημερήσια ETF (SPY/GLD/TLT/IEF/SHY/BTAL/XLU/XLP/UUP/GDX) ήρθαν απευθείας από Yahoo. Χωρίς αλλαγή από 8/12."
+  },
   {
    "date": "2026-12-19",
    "name": "OpenBB (αίτημα 2)",
