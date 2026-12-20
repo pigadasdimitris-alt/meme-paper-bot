@@ -2,46 +2,8 @@
  "version": 1,
  "started_at": "2026-12-05T16:44:51Z",
  "start_balance": 100.0,
- "balance": -1134.8115290527526,
+ "balance": -1136.1897814570243,
  "positions": [
-  {
-   "id": 671,
-   "mint": "39D8G39XkosSkQuAADHC4m9EF9AmVkryvYMZvEpCETCH",
-   "name": "LHASO",
-   "kol": "Ramset",
-   "kols": 1,
-   "entry_market": 9.97e-06,
-   "entry": 1.03688e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-20T01:43:07Z",
-   "entry_ts": 1797730987,
-   "peak_pct": 23.1,
-   "low_pct": -39.3,
-   "value": -1.7312,
-   "bad_ticks": 0,
-   "last_px": 8.931e-06,
-   "missing": 0,
-   "last_pct": -10.42
-  },
-  {
-   "id": 672,
-   "mint": "ARN36appEFL3o7x93bhsEL24Wdtkb6jCM7RUyBbuETCH",
-   "name": "SATOSHI",
-   "kol": "Ramset",
-   "kols": 1,
-   "entry_market": 0.001275,
-   "entry": 0.0013260000000000001,
-   "notional": 10.0,
-   "entry_time": "2026-12-20T01:43:07Z",
-   "entry_ts": 1797730987,
-   "peak_pct": 40.5,
-   "low_pct": -31.9,
-   "value": 0.3529,
-   "bad_ticks": 0,
-   "last_px": 0.00143,
-   "missing": 0,
-   "last_pct": 12.16
-  },
   {
    "id": 673,
    "mint": "HvLwpXgHhy4xJLX7B8wi8KDHr2nrVpqqftzWzMhfpump",
@@ -55,11 +17,11 @@
    "entry_ts": 1797736418,
    "peak_pct": 41.0,
    "low_pct": 0.0,
-   "value": 0.6761,
+   "value": 0.9291,
    "bad_ticks": 0,
-   "last_px": 8.524e-05,
+   "last_px": 8.726e-05,
    "missing": 0,
-   "last_pct": 15.66
+   "last_pct": 18.4
   }
  ],
  "closed": [
@@ -11577,6 +11539,40 @@
    "low_pct": -3.2,
    "reason": "κλείδωμα κέρδους (κορυφή +65%)",
    "hold_min": 104.0
+  },
+  {
+   "id": 671,
+   "name": "LHASO",
+   "mint": "39D8G39XkosSkQuAADHC4m9EF9AmVkryvYMZvEpCETCH",
+   "kol": "Ramset",
+   "kols": 1,
+   "entry_time": "2026-12-20T01:43:07Z",
+   "exit_time": "2026-12-20T13:43:35Z",
+   "entry_market": 9.97e-06,
+   "exit_market": 8.931e-06,
+   "pnl": -1.7312,
+   "pnl_pct": -17.31,
+   "peak_pct": 23.1,
+   "low_pct": -39.3,
+   "reason": "12 ώρες",
+   "hold_min": 720.5
+  },
+  {
+   "id": 672,
+   "name": "SATOSHI",
+   "mint": "ARN36appEFL3o7x93bhsEL24Wdtkb6jCM7RUyBbuETCH",
+   "kol": "Ramset",
+   "kols": 1,
+   "entry_time": "2026-12-20T01:43:07Z",
+   "exit_time": "2026-12-20T13:43:35Z",
+   "entry_market": 0.001275,
+   "exit_market": 0.00143,
+   "pnl": 0.3529,
+   "pnl_pct": 3.53,
+   "peak_pct": 40.5,
+   "low_pct": -31.9,
+   "reason": "12 ώρες",
+   "hold_min": 720.5
   }
  ],
  "seen": {},
@@ -11586,21 +11582,13 @@
   "entries": 0
  },
  "stats": {
-  "scans": 19901,
+  "scans": 19903,
   "pools_checked": 0,
   "rejects": {},
-  "kol_buys": 14163,
+  "kol_buys": 14169,
   "skipped_full": 6
  },
  "equity_history": [
-  [
-   "2026-12-16T19:19:16Z",
-   -934.5579
-  ],
-  [
-   "2026-12-16T19:21:32Z",
-   -934.3925
-  ],
   [
    "2026-12-16T19:22:43Z",
    -934.4807
@@ -31592,17 +31580,17 @@
   [
    "2026-12-20T13:42:35Z",
    -1135.5137
+  ],
+  [
+   "2026-12-20T13:43:35Z",
+   -1135.5863
+  ],
+  [
+   "2026-12-20T13:44:35Z",
+   -1135.2607
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-16T07:24:36Z",
-   "msg": "ΚΛΕΙΣΙΜΟ SWEAT [rambo] — πούλησε ο rambo — -2.81$"
-  },
-  {
-   "t": "2026-12-16T07:53:20Z",
-   "msg": "ΚΛΕΙΣΙΜΟ ZEC [Sheep] — 12 ώρες — -0.97$"
-  },
   {
    "t": "2026-12-16T08:53:33Z",
    "msg": "ΑΓΟΡΑ Calla — αγόρασε ο Ramset @ 5.326e-05, ρευστ. 13,944$"
@@ -32794,33 +32782,41 @@
   {
    "t": "2026-12-20T12:21:37Z",
    "msg": "ΚΛΕΙΣΙΜΟ Caesar [ban] — κλείδωμα κέρδους (κορυφή +65%) — +0.02$"
+  },
+  {
+   "t": "2026-12-20T13:43:35Z",
+   "msg": "ΚΛΕΙΣΙΜΟ LHASO [Ramset] — 12 ώρες — -1.73$"
+  },
+  {
+   "t": "2026-12-20T13:43:35Z",
+   "msg": "ΚΛΕΙΣΙΜΟ SATOSHI [Ramset] — 12 ώρες — +0.35$"
   }
  ],
- "last_run": "2026-12-20T13:42:35Z",
+ "last_run": "2026-12-20T13:44:35Z",
  "next_id": 681,
  "epoch": "2026-12-05-kol",
  "mode": "kol",
- "last_poll": 1797774155,
+ "last_poll": 1797774275,
  "last_sig": {
-  "5YRgrP3mjGzrzirYYN5HAQH19cTYREYwGxW6XRJQUzij": "tJk2jnxQRtSKojXTmqxsFrPcHpeoAUkadr67SEr5X6UYRavGHSRyfPGPC8k7jfy3mPoHbCAE5KTVhZiFnLMXYos",
+  "5YRgrP3mjGzrzirYYN5HAQH19cTYREYwGxW6XRJQUzij": "3iuJreEoJhmwq4k6QCabmSK3iQT6pMWjJw4EkdnW2uouE4QHwag56JpM2koPH5euoWxypPQ9zxn7GMevnBtKJJqP",
   "ApRnQN2HkbCn7W2WWiT2FEKvuKJp9LugRyAE1a9Hdz1": "sNkKneeWjjMXfwAkf9cZkvWi1CwZNG3YrWPrJR42m5Jo7AZsqDRp6BnY29HQ1cVjXsJpFKbcvUBCNC6nwqLuuiZ",
   "88e2kBDJoN7eQCBj2sxT15etUZ3jPNzD4ijCs1TNySWJ": "NtCG6Ufk331gvPEpc5SnrPKEn5Bxz7rDWnfU43eKSKRchs6ayVTUYQV5CZVSutJDQdLeky81rNHqJxoKBy2Wgo6",
-  "5hAgYC8TJCcEZV7LTXAzkTrm7YL29YXyQQJPCNrG84zM": "3kk364wJKq8wFxvMKPU9pe5rfE48XLWLwy1xBQuwxSYNetcHSQP8xN1jAGsakd3MVEC8VErayKpTH5ejmzpJr3Bf",
+  "5hAgYC8TJCcEZV7LTXAzkTrm7YL29YXyQQJPCNrG84zM": "5LoZeYm7q3RpSwxPMmXSYnEtsmFhby2LnGrHgT9mWWN9jveEe9dP49uw5NQJfZnRCDVygHefrWfmmALWZn8C1toU",
   "BAr5csYtpWoNpwhUjixX7ZPHXkUciFZzjBp9uNxZXJPh": "3GAqq9A6AzsJvx22D5zS3pcKUVadvsepME6LpEY3xR8JYzbG3nG7WUBBgjn1M95ZesF4pzHfVNrynzBtzhnVyZno",
   "6HJetMbdHBuk3mLUainxAPpBpWzDgYbHGTS2TqDAUSX2": "3h8AUf3CUbu2thtReu27utQJ8PEDvvQ5JGqmVV7ZFLQuJtn4XDERLzmGEmhedEHrxXbQqwQXbw4a8zuzdgZdAzWF",
-  "AuPp4YTMTyqxYXQnHc5KUc6pUuCSsHQpBJhgnD45yqrf": "3kk364wJKq8wFxvMKPU9pe5rfE48XLWLwy1xBQuwxSYNetcHSQP8xN1jAGsakd3MVEC8VErayKpTH5ejmzpJr3Bf",
-  "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9": "3kk364wJKq8wFxvMKPU9pe5rfE48XLWLwy1xBQuwxSYNetcHSQP8xN1jAGsakd3MVEC8VErayKpTH5ejmzpJr3Bf",
+  "AuPp4YTMTyqxYXQnHc5KUc6pUuCSsHQpBJhgnD45yqrf": "37UGvsVkF6kx6pDWLfdwVSrcxNdrqRqrx4D1wdKf4mT4CiHmjDUp4vjUgVDKTTSTBubYi74n1pWsZJg265F1PpyL",
+  "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9": "3WkoDjRPKu7hnv8oV8qwTnP19jzfH6iMsbH1wupEmDcM2j5wNtj1227MxxPDWS8e9g9coWYw8rJc7bRrjFLSCCDS",
   "78N177fzNJpp8pG49xDv1efYcTMSzo9tPTKEA9mAVkh2": "51uTwN7DhZCriG7QTLp7DjZGaFnsaESE3ree6NUgYk9u5DTyKhrBrrzcBnnkeLKhk2DSf6kzf5PByKxbvpkHixfo",
   "FqojC24nUn3x6oMQC2ypBHmtH7rFAnKS6DvwsJoCMaiv": "4j4Up5hwucGmHNAsD3mgvZqSUX7QNBSANVoHGrLtMpSgyD67YTfn3tQXHAQof3Su5gtBX9z1LXsH1U78bvcwtsRY",
   "7QBQLNXfCHNhuCsvzBWH3kMMh6NAiKyZSfb1NYjfVXNi": "1qpVF56Xpku3F2SaygfXvgfyi3D8BADoVMSDSubVQFPi1bFJQEvBFHkLr5oPywRJBhh5PXfwhQEuq2aTFFLYhmi",
   "BnfiHRDpHQ5yQevvwnzTmxtaB1Ek276fV5oTY9bi71EA": "4xPLqMPX3F7Rkd2rP2Csvq1UyZgj3nysQoGeeKK1MnYdKgsqcMNs1Rp821gLkNSdByJrtZa54dQB9jhMTUkEGUZo",
   "387FRwow6MKDhSwuMULhKjqeXuxoBY4BbbaSntdk9LaH": "49JARes7PRSR8tcm8PvrvYswvd1amssjqTZKTKZ5GE7BL3VZZZQfPJEYusZrBTA1ak8DxWndJNKVDDaVTTiSKH6m",
-  "FAicXNV5FVqtfbpn4Zccs71XcfGeyxBSGbqLDyDJZjke": "3kk364wJKq8wFxvMKPU9pe5rfE48XLWLwy1xBQuwxSYNetcHSQP8xN1jAGsakd3MVEC8VErayKpTH5ejmzpJr3Bf",
+  "FAicXNV5FVqtfbpn4Zccs71XcfGeyxBSGbqLDyDJZjke": "2dasPou1V58wPzQcAcNe4u2P2zj5AXFsRGDV2S9PS7NVMb1XwgsCAZd3QH2oWaMKoX2XPzU552wbvJLDfBsMpc4L",
   "71PCu3E4JP5RDBoY6wJteqzxkKNXLyE1byg5BTAL9UtQ": "KcoCUfSmgN6ZdGNJhpKizVmBXH1bjxFTFj28ARB5qymyo8L5PoK1DUsuEL5twK8VWYVHCcMA35m14K34y65Viuy",
-  "CXnf4Tt7qFz3KZNwn3Yve5MKaRyxGoAy2eDX3QT8e99m": "hn7gkgfLAYqhWgGoZXhJUViYuXPmyXcWZ1DaSccRgQadkWwQhVkDUY2kefT4CjKcybzuGZ5qbsvsDQZdDsE9W3w",
+  "CXnf4Tt7qFz3KZNwn3Yve5MKaRyxGoAy2eDX3QT8e99m": "5eQudfo5TJdLgTHqwghbdz6WMEqKK7rauWsZtok9bxjN8Nenbgx1k7x33d8dADuPmkHQ8K7VqDKSi6G6zdQf6rYP",
   "2net6etAtTe3Rbq2gKECmQwnzcKVXRaLcHy2Zy1iCiWz": "mXjvrezLip4TkYRYNrBV9Ugj7VRge3pVKnD4324yihstZ3Yfhjo7J9GkevRGzEGaRLLeNNM6LtZgHkWEPkyMg16",
   "CAPn1yH4oSywsxGU456jfgTrSSUidf9jgeAnHceNUJdw": "sNkKneeWjjMXfwAkf9cZkvWi1CwZNG3YrWPrJR42m5Jo7AZsqDRp6BnY29HQ1cVjXsJpFKbcvUBCNC6nwqLuuiZ",
-  "EqiFgyNw6kgrmYstWyrP8VjKhka7XEmKTZzHSmwpr1Zb": "4eWKmiRzL9b3q8Bo4sN4G8afd7ESdAaCbDkQzDxx9umA1JimJwCdMLufA7V8eyBjV3isGopPm6Lqt2Dvs1ojodLP"
+  "EqiFgyNw6kgrmYstWyrP8VjKhka7XEmKTZzHSmwpr1Zb": "25e9sZRof7xQwt5AFKNdWRPAhWftrmY9yfq86p84GFqSjg6R1QtVgRdFzWFcLFKg9YVSaEF5gD4hcwXqQa8QxQGz"
  },
  "bought": {
   "6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8": 1797633869,
@@ -32921,12 +32917,6 @@
   "DUZ1mbz7Z3bofEjmwkjAvj7prEsDwmZTcLzFabq2pump": 1797763055
  },
  "kol_buys": {
-  "Fq2ZibBu8i6xyrs4QWE8BLsqqDW3N7HjtPZSWcNmpump": {
-   "kols": [
-    "MAMBA"
-   ],
-   "first": "2026-12-18T14:52:09Z"
-  },
   "8ztojQq4dx8tzTAp3o8yakJEVYNk7CYiFsEELqaNpump": {
    "kols": [
     "Sheep"
@@ -35347,6 +35337,12 @@
     "ban"
    ],
    "first": "2026-12-20T13:42:35Z"
+  },
+  "37nxWEpmp9XwHCE67N4XqALif8FuhDkaKNPxTU43pump": {
+   "kols": [
+    "ban"
+   ],
+   "first": "2026-12-20T13:44:35Z"
   }
  },
  "kols": {
@@ -35401,9 +35397,9 @@
    "pnl": -77.067
   },
   "Ramset": {
-   "trades": 14,
-   "wins": 2,
-   "pnl": -37.6984
+   "trades": 16,
+   "wins": 3,
+   "pnl": -39.0767
   },
   "Dani": {
    "trades": 30,
