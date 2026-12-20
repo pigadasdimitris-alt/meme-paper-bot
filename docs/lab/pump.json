@@ -2,29 +2,8 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 1843369.9466436473,
+ "balance": 1843369.343508549,
  "positions": [
-  {
-   "id": 3302,
-   "kind": "call",
-   "mint": "5AKD6AqoaHxuePTZUfSkiHM6gpCT4tJ6UMrNwDZGpump",
-   "name": "CatFi",
-   "channel": "SpyDefiLiveSol",
-   "entry_market": 8.617931545e-05,
-   "entry": 8.962648806800001e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-20T02:26:03Z",
-   "entry_ts": 1797733563,
-   "pool": "4CdF2c9ospY2dKKuonv7qgL1iUNMyujVJhcWZmWVz238",
-   "flags": [],
-   "insiders": {},
-   "cluster_pct": 0.0,
-   "peak_pct": 3.0,
-   "low_pct": -27.6,
-   "value": -0.6031,
-   "missing": 0,
-   "last_pct": 1.8
-  },
   {
    "id": 3328,
    "kind": "call",
@@ -22912,6 +22891,27 @@
    "pnl_pct": -10.66,
    "reason": "χρόνος",
    "hold_min": 360.2
+  },
+  {
+   "id": 3302,
+   "kind": "call",
+   "mint": "5AKD6AqoaHxuePTZUfSkiHM6gpCT4tJ6UMrNwDZGpump",
+   "name": "CatFi",
+   "channel": "SpyDefiLiveSol",
+   "entry_time": "2026-12-20T02:26:03Z",
+   "entry_market": 8.617931545e-05,
+   "flags": [],
+   "cluster_pct": 0.0,
+   "peak_pct": 3.0,
+   "low_pct": -27.6,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-20T08:26:06Z",
+   "exit_market": 8.773e-05,
+   "pnl": -0.6031,
+   "pnl_pct": -6.03,
+   "reason": "χρόνος",
+   "hold_min": 360.1
   }
  ],
  "seen": {},
@@ -22921,7 +22921,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 30147,
+  "scans": 30149,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 80,
@@ -22929,14 +22929,6 @@
   "bubbles_err": "getSignaturesForAddress @ api.mainnet-beta.solana.com: HTTP Error 429: Too Many Requests"
  },
  "equity_history": [
-  [
-   "2026-12-16T13:48:28Z",
-   1843286.5561
-  ],
-  [
-   "2026-12-16T13:50:20Z",
-   1843287.9461
-  ],
   [
    "2026-12-16T13:50:28Z",
    1843287.9461
@@ -42928,13 +42920,17 @@
   [
    "2026-12-20T08:23:44Z",
    1843370.8968
+  ],
+  [
+   "2026-12-20T08:25:10Z",
+   1843370.8968
+  ],
+  [
+   "2026-12-20T08:26:06Z",
+   1843370.8968
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-18T17:25:31Z",
-   "msg": "ΑΣΠΙΔΑ: δεν αγόρασα Carl [SpyDefiLive] — οι πρώτοι αγοραστές πουλάνε ήδη, ρηχό pool, ολοκαίνουριο pool"
-  },
   {
    "t": "2026-12-18T17:37:16Z",
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα MICHAEL [SpyDefiLive] — φούσκωσε ήδη πριν το call, οι πρώτοι αγοραστές πουλάνε ήδη, ρηχό pool, ολοκαίνουριο pool"
@@ -44130,9 +44126,13 @@
   {
    "t": "2026-12-20T08:16:07Z",
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα BANTHROPIC [SpyDefiLive] — φούσκωσε ήδη πριν το call, ολοκαίνουριο pool"
+  },
+  {
+   "t": "2026-12-20T08:26:06Z",
+   "msg": "ΚΛΕΙΣΙΜΟ CatFi — χρόνος — -0.60$ (κορυφή +3%)"
   }
  ],
- "last_run": "2026-12-20T08:23:44Z",
+ "last_run": "2026-12-20T08:26:06Z",
  "next_id": 3333,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -44194,36 +44194,6 @@
    "value": -0.864,
    "missing": 0,
    "last_pct": -1.03
-  },
-  {
-   "id": 3332,
-   "kind": "call",
-   "mint": "DXXsrUR4kdBfXh2G66VrykKTr2kWLSWQ8HiCVejqpump",
-   "name": "BANTHROPIC",
-   "channel": "SpyDefiLive",
-   "entry_market": 0.0001153538897,
-   "entry": 0.00011996804528800001,
-   "notional": 10.0,
-   "entry_time": "2026-12-20T08:16:07Z",
-   "entry_ts": 1797754567,
-   "pool": "3rHcsvcMjSiZe1CADbhajTJtgZBqPZJjEgMFubCUWswn",
-   "flags": [
-    "φούσκωσε ήδη πριν το call",
-    "ολοκαίνουριο pool"
-   ],
-   "insiders": {
-    "JWYmLp3kK8aTVwWPFxyZpVDSrfB5bhn6Bbt9N2k2HJb": 2962.36,
-    "9Tozcki7ZKuyY1xMFKSww3FrmzCwaoXXaj6MGYyQgNpJ": 2075.6,
-    "HzkojGwxYp9SUeNXycU4DTVRa2Ptv8xXANxAAAj1xu6F": 2073.97,
-    "3AUTfqS2ScfHWFYgpsW9GVf6hqWPZmAPZP3CVCxBjenq": 2073.7,
-    "BzYNtjyBe9QHXLH5EgLwzS3PZCdfT3rbRQFt5oFQhK81": 1778.95
-   },
-   "cluster_pct": null,
-   "peak_pct": 11.7,
-   "low_pct": -37.2,
-   "value": -4.2033,
-   "missing": 0,
-   "last_pct": -37.2
   }
  ],
  "events": [],
@@ -44656,12 +44626,12 @@
   "5LZvvDPCxCVDnXg7jMAFM9uAjNErZWcZmyRowL6bpump": 1797753705,
   "DXXsrUR4kdBfXh2G66VrykKTr2kWLSWQ8HiCVejqpump": 1797754567
  },
- "last_dump_check": 1797755024,
+ "last_dump_check": 1797755166,
  "shield": {
-  "taken": 1008,
-  "taken_pnl": 1843269.537,
-  "blocked": 2317,
-  "blocked_pnl": 253429451.8499,
+  "taken": 1009,
+  "taken_pnl": 1843268.9339,
+  "blocked": 2318,
+  "blocked_pnl": 253429446.1943,
   "cluster_n": 11,
   "cluster_pnl": -30.4217
  },
@@ -101369,6 +101339,30 @@
    "pnl_pct": -7.17,
    "reason": "χρόνος",
    "hold_min": 360.0
+  },
+  {
+   "id": 3332,
+   "kind": "call",
+   "mint": "DXXsrUR4kdBfXh2G66VrykKTr2kWLSWQ8HiCVejqpump",
+   "name": "BANTHROPIC",
+   "channel": "SpyDefiLive",
+   "entry_time": "2026-12-20T08:16:07Z",
+   "entry_market": 0.0001153538897,
+   "flags": [
+    "φούσκωσε ήδη πριν το call",
+    "ολοκαίνουριο pool"
+   ],
+   "cluster_pct": null,
+   "peak_pct": 11.7,
+   "low_pct": -52.9,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-20T08:25:10Z",
+   "exit_market": 5.429e-05,
+   "pnl": -5.6556,
+   "pnl_pct": -56.56,
+   "reason": "SL -40%",
+   "hold_min": 9.1
   }
  ],
  "wallets": {
