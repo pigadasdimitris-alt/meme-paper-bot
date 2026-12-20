@@ -2,37 +2,8 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 1843371.0131378523,
+ "balance": 1843369.9466436473,
  "positions": [
-  {
-   "id": 3296,
-   "kind": "call",
-   "mint": "AhEQuwVHmBufqe9kNpsPah7qUEdAx4kETLD4R4R9pump",
-   "name": "BROK",
-   "channel": "SpyDefiLive",
-   "entry_market": 0.0006781384582,
-   "entry": 0.000705263996528,
-   "notional": 10.0,
-   "entry_time": "2026-12-20T01:48:28Z",
-   "entry_ts": 1797731308,
-   "pool": "GzD1bgpX6H94AEvU1o9TNiZikxbxntJeax3vayXckQep",
-   "flags": [
-    "λίγα πορτοφόλια μάζεψαν πριν το call"
-   ],
-   "insiders": {
-    "8z4aktBmC5nWPYejnu4dp147MZi4245DcTRUMjBpsFQf": 718.37,
-    "MriyaNN8TMp6qRWjfr723PK7xgQK7yCt7Kg2v2PQu7X": 511.07,
-    "7iVCXQn4u6tiTEfNVqbWSEsRdEi69E9oYsSMiepuECwi": 193.39,
-    "CaxEWwba43XfSeSW7Tk3FUMA49BfrJdVEb2h9ZorhXbH": 146.51,
-    "H4AK238cc2VA2pSfDXYJRdbUp3cjRQcwGiGefsqynNJT": 119.39
-   },
-   "cluster_pct": 0.0,
-   "peak_pct": 19.7,
-   "low_pct": -6.9,
-   "value": -1.0665,
-   "missing": 0,
-   "last_pct": -3.22
-  },
   {
    "id": 3302,
    "kind": "call",
@@ -50,9 +21,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 3.0,
    "low_pct": -27.6,
-   "value": -0.6085,
+   "value": -0.6985,
    "missing": 0,
-   "last_pct": 1.74
+   "last_pct": 0.77
   },
   {
    "id": 3328,
@@ -79,9 +50,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 59.8,
    "low_pct": 0.0,
-   "value": 2.5859,
+   "value": 3.0699,
    "missing": 0,
-   "last_pct": 36.35
+   "last_pct": 41.59
   }
  ],
  "closed": [
@@ -22895,6 +22866,29 @@
    "pnl_pct": -13.65,
    "reason": "dump: οι insiders πούλησαν 64%",
    "hold_min": 10.0
+  },
+  {
+   "id": 3296,
+   "kind": "call",
+   "mint": "AhEQuwVHmBufqe9kNpsPah7qUEdAx4kETLD4R4R9pump",
+   "name": "BROK",
+   "channel": "SpyDefiLive",
+   "entry_time": "2026-12-20T01:48:28Z",
+   "entry_market": 0.0006781384582,
+   "flags": [
+    "λίγα πορτοφόλια μάζεψαν πριν το call"
+   ],
+   "cluster_pct": 0.0,
+   "peak_pct": 19.7,
+   "low_pct": -6.9,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-20T07:48:42Z",
+   "exit_market": 0.0006563,
+   "pnl": -1.0665,
+   "pnl_pct": -10.66,
+   "reason": "χρόνος",
+   "hold_min": 360.2
   }
  ],
  "seen": {},
@@ -22904,7 +22898,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 30111,
+  "scans": 30113,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 80,
@@ -22912,14 +22906,6 @@
   "bubbles_err": "getSignaturesForAddress @ api.mainnet-beta.solana.com: HTTP Error 429: Too Many Requests"
  },
  "equity_history": [
-  [
-   "2026-12-16T13:11:27Z",
-   1843280.4953
-  ],
-  [
-   "2026-12-16T13:12:46Z",
-   1843280.4953
-  ],
   [
    "2026-12-16T13:13:54Z",
    1843280.4953
@@ -42911,13 +42897,17 @@
   [
    "2026-12-20T07:47:43Z",
    1843371.924
+  ],
+  [
+   "2026-12-20T07:48:42Z",
+   1843372.103
+  ],
+  [
+   "2026-12-20T07:49:24Z",
+   1843372.318
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-18T16:51:56Z",
-   "msg": "ΑΣΠΙΔΑ: δεν αγόρασα AI [SpyDefiLive] — φούσκωσε ήδη πριν το call, οι πρώτοι αγοραστές πουλάνε ήδη, ρηχό pool, ολοκαίνουριο pool"
-  },
   {
    "t": "2026-12-18T17:03:46Z",
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα LUIGI [SpyDefiLive] — φούσκωσε ήδη πριν το call, ολοκαίνουριο pool"
@@ -44113,9 +44103,13 @@
   {
    "t": "2026-12-20T07:47:43Z",
    "msg": "ΚΛΕΙΣΙΜΟ POOP — dump: οι insiders πούλησαν 64% — -1.36$ (κορυφή +8%)"
+  },
+  {
+   "t": "2026-12-20T07:48:42Z",
+   "msg": "ΚΛΕΙΣΙΜΟ BROK — χρόνος — -1.07$ (κορυφή +20%)"
   }
  ],
- "last_run": "2026-12-20T07:47:43Z",
+ "last_run": "2026-12-20T07:49:24Z",
  "next_id": 3330,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -44640,8 +44634,8 @@
  },
  "last_dump_check": 1797752863,
  "shield": {
-  "taken": 1007,
-  "taken_pnl": 1843270.6035,
+  "taken": 1008,
+  "taken_pnl": 1843269.537,
   "blocked": 2315,
   "blocked_pnl": 253429443.5338,
   "cluster_n": 11,
