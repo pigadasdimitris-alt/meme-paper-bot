@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 2879148.3252175064,
+ "balance": 2879143.8521398758,
  "positions": [
   {
    "id": 3407,
@@ -98,38 +98,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 4.6,
    "low_pct": -10.6,
-   "value": -1.5783,
+   "value": -1.5234,
    "missing": 0,
-   "last_pct": -8.77
-  },
-  {
-   "id": 3437,
-   "kind": "call",
-   "mint": "2L2H2fAjo5LN6Y2wEUxMyvYbwRN9s29zSzaAQrxXpump",
-   "name": "DOOMCAT",
-   "channel": "GemsmineEth",
-   "entry_market": 3.662630949e-05,
-   "entry": 3.80913618696e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-21T01:16:51Z",
-   "entry_ts": 1797815811,
-   "pool": "7GEMC4uZEDiB6yaGxRtNA9M8z91uhy9AV1QufrnJNJv5",
-   "flags": [
-    "ολοκαίνουριο pool"
-   ],
-   "insiders": {
-    "4Hq9UkSXjEwDZDBMAo9Lnri7VnbQCoomRAdrT6NGMh1c": 872.14,
-    "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51": 675.2,
-    "AhDxGc97QQZZctoVkwSyeFvkhcUKwSAhi2JS5eevZAPe": 287.9,
-    "DwboitqGx4yRnvtFj2jNGBUFTGm8Q6sqcto5Yq13bPem": 286.9,
-    "GoneDviiDx7cnXg3e72LMJh6a2k3NZPpr3i7eMJoJUTu": 278.06
-   },
-   "cluster_pct": 0.0,
-   "peak_pct": 0.0,
-   "low_pct": -37.6,
-   "value": -4.2412,
-   "missing": 0,
-   "last_pct": -37.61
+   "last_pct": -8.17
   }
  ],
  "closed": [
@@ -23598,6 +23569,29 @@
    "pnl_pct": -57.76,
    "reason": "rug (έφυγε η ρευστότητα)",
    "hold_min": 0.0
+  },
+  {
+   "id": 3437,
+   "kind": "call",
+   "mint": "2L2H2fAjo5LN6Y2wEUxMyvYbwRN9s29zSzaAQrxXpump",
+   "name": "DOOMCAT",
+   "channel": "GemsmineEth",
+   "entry_time": "2026-12-21T01:16:51Z",
+   "entry_market": 3.662630949e-05,
+   "flags": [
+    "ολοκαίνουριο pool"
+   ],
+   "cluster_pct": 0.0,
+   "peak_pct": 0.0,
+   "low_pct": -40.1,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-21T01:33:35Z",
+   "exit_market": 2.193e-05,
+   "pnl": -4.4731,
+   "pnl_pct": -44.73,
+   "reason": "SL -40%",
+   "hold_min": 16.7
   }
  ],
  "seen": {},
@@ -23607,7 +23601,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 31137,
+  "scans": 31139,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 80,
@@ -23615,14 +23609,6 @@
   "bubbles_err": "getSignaturesForAddress @ api.mainnet-beta.solana.com: HTTP Error 429: Too Many Requests"
  },
  "equity_history": [
-  [
-   "2026-12-17T07:00:50Z",
-   1843247.367
-  ],
-  [
-   "2026-12-17T07:01:54Z",
-   1843247.367
-  ],
   [
    "2026-12-17T07:02:56Z",
    1843247.367
@@ -43614,13 +43600,17 @@
   [
    "2026-12-21T01:32:35Z",
    2879139.3687
+  ],
+  [
+   "2026-12-21T01:33:35Z",
+   2879139.644
+  ],
+  [
+   "2026-12-21T01:34:35Z",
+   2879139.1917
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-19T10:44:35Z",
-   "msg": "ΑΓΟΡΑ WHOSRIGHT [SpyDefiLive] — call @ 4.38301e-05 · σημάδια: ολοκαίνουριο pool"
-  },
   {
    "t": "2026-12-19T10:48:35Z",
    "msg": "ΚΛΕΙΣΙΜΟ WHOSRIGHT — dump: οι insiders πούλησαν 94% — -1.67$ (κορυφή +13%)"
@@ -44816,9 +44806,13 @@
   {
    "t": "2026-12-21T01:29:56Z",
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα PROBE [SpyDefiLive] — λίγα πορτοφόλια μάζεψαν πριν το call, οι πρώτοι αγοραστές πουλάνε ήδη, ρηχό pool, ολοκαίνουριο pool"
+  },
+  {
+   "t": "2026-12-21T01:33:35Z",
+   "msg": "ΚΛΕΙΣΙΜΟ DOOMCAT — SL -40% — -4.47$ (κορυφή +0%)"
   }
  ],
- "last_run": "2026-12-21T01:32:35Z",
+ "last_run": "2026-12-21T01:34:35Z",
  "next_id": 3442,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -44849,39 +44843,9 @@
    "cluster_pct": null,
    "peak_pct": 12.0,
    "low_pct": -14.9,
-   "value": -0.0634,
+   "value": -0.1617,
    "missing": 0,
-   "last_pct": 7.65
-  },
-  {
-   "id": 3429,
-   "kind": "call",
-   "mint": "BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump",
-   "name": "MISANTHROPIC",
-   "channel": "GemsmineEth",
-   "entry_market": 0.0006399723796,
-   "entry": 0.000665571274784,
-   "notional": 10.0,
-   "entry_time": "2026-12-21T00:18:04Z",
-   "entry_ts": 1797812284,
-   "pool": "DckxsvzbRf9a1AEWBQ2yBUT24mivSpKeqxSeZPJJRaHw",
-   "flags": [
-    "φούσκωσε ήδη πριν το call",
-    "λίγα πορτοφόλια μάζεψαν πριν το call"
-   ],
-   "insiders": {
-    "CFWqDHdxh3fjQ872cvjJhmg26mh6kw3thtY7EYEZQ9k7": 1177.06,
-    "7c95xfFKfVr4xG4jgDXa4SzFAg3BfrhAQwoqhmZa32ig": 1176.83,
-    "HZF3Cx2LCPYxoMqxVKEygeQ3HdZpt56rCDniiLRw9YPy": 361.16,
-    "2Uw3TUmxyZH2pGQV3MjpNoHRgEtF8B6WEjuYX4mk8kq4": 313.86,
-    "7zU2SH7Qvhg8feRijPw5TkwpKEpKztQApZzyf5dfapsn": 292.33
-   },
-   "cluster_pct": null,
-   "peak_pct": 9.1,
-   "low_pct": -27.7,
-   "value": -3.3132,
-   "missing": 0,
-   "last_pct": -27.56
+   "last_pct": 6.58
   },
   {
    "id": 3436,
@@ -44937,11 +44901,11 @@
     "HpA6Ug6heiwVJ5EKZwjpTzhxnwQVGnjfTQ926mXxcj7v": 133.4
    },
    "cluster_pct": null,
-   "peak_pct": 40.3,
+   "peak_pct": 45.3,
    "low_pct": 0.0,
-   "value": 2.9543,
+   "value": 2.537,
    "missing": 0,
-   "last_pct": 40.34
+   "last_pct": 35.82
   },
   {
    "id": 3441,
@@ -44969,11 +44933,11 @@
     "xK95GQnx3U4GcvXiShTjhxycJFhtBUz56PgZeoVWjR7": 16.9
    },
    "cluster_pct": null,
-   "peak_pct": 11.8,
+   "peak_pct": 38.3,
    "low_pct": -3.9,
-   "value": -1.1283,
+   "value": 2.4323,
    "missing": 0,
-   "last_pct": -3.89
+   "last_pct": 34.68
   }
  ],
  "events": [],
@@ -45390,12 +45354,12 @@
   "Abb2VR5SxvMUCjNE7eCeP6sJ2koCew8v54LYxfFqpump": 1797816175,
   "6SQsiiAzdRw2psHMBX4Xq1asXXuYi1mwG4YZYGAhpump": 1797816596
  },
- "last_dump_check": 1797816755,
+ "last_dump_check": 1797816875,
  "shield": {
-  "taken": 1036,
-  "taken_pnl": 2879047.9157,
-  "blocked": 2394,
-  "blocked_pnl": 253429134.2708,
+  "taken": 1037,
+  "taken_pnl": 2879043.4426,
+  "blocked": 2395,
+  "blocked_pnl": 253429129.3826,
   "cluster_n": 11,
   "cluster_pnl": -30.4217
  },
@@ -104005,6 +103969,30 @@
    "pnl_pct": -60.52,
    "reason": "SL -40%",
    "hold_min": 4.0
+  },
+  {
+   "id": 3429,
+   "kind": "call",
+   "mint": "BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump",
+   "name": "MISANTHROPIC",
+   "channel": "GemsmineEth",
+   "entry_time": "2026-12-21T00:18:04Z",
+   "entry_market": 0.0006399723796,
+   "flags": [
+    "φούσκωσε ήδη πριν το call",
+    "λίγα πορτοφόλια μάζεψαν πριν το call"
+   ],
+   "cluster_pct": null,
+   "peak_pct": 9.1,
+   "low_pct": -44.6,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-21T01:34:35Z",
+   "exit_market": 0.0003544,
+   "pnl": -4.8882,
+   "pnl_pct": -48.88,
+   "reason": "SL -40%",
+   "hold_min": 76.5
   }
  ],
  "wallets": {
