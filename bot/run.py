@@ -233,42 +233,24 @@ _CSH = {}   # κοινά κεριά/τιμές για όλες τις παραλ
 # 28/11 εκκαθάριση: βγήκαν όσα δεν κάνουν trades ή δεν προσθέτουν πληροφορία —
 #   trend (1 trade / εβδομάδες), funding (κανένα trade, ~3%/χρόνο· μένει ως πήχης από το backtest),
 #   compress baseline (αρνητικό 2024–2026 στο backtest) και compress_vol2_t2 (ίδια σήματα με το vol2).
+# 21/12/2026 (αίτημα Δημήτρη): αποσύρθηκαν agents χωρίς trades — rsi2, ibs, rsi2c, newhigh, surge, down4, ibs5, lev3,
+#   bearibs, tsmom, compress_calm_t2 (0–1 trade σε 1–3 εβδομάδες: όλοι αγοράζουν μόνο σε ανοδική αγορά και η αγορά πέφτει).
 MAJORS = {"orb": ("ORB Nasdaq (QQQ)", orb.EPOCH, orb.cycle),
           "rsi2etf": ("RSI(2) σε 25 αγορές", rsi2etf.EPOCH, rsi2etf.cycle),
           # 19/12/2026: δοκιμαστικός agent ΜΟΝΟ κατόπιν αιτήματος του Δημήτρη — το backtest είχε αποτύχει (PF 1,00 εκτός δείγματος)
           "fxfix": ("EUR/USD ώρα fixing", fxfix.EPOCH, fxfix.cycle),
           "kol": ("KOL πορτοφόλια", kol.EPOCH, kol.cycle),
-          # 2/12/2026: προστέθηκε από τον ερευνητή (backtest εκτός δείγματος PF 2,0, 69 trades)
-          "rsi2": ("RSI(2) Nasdaq (QQQ)", rsi2.EPOCH, rsi2.cycle),
-          # 3/12/2026: προστέθηκε από τον ερευνητή (IBS, εκτός δείγματος PF 1,42, 138 trades)
-          "ibs": ("IBS Nasdaq (QQQ)", ibs.EPOCH, ibs.cycle),
-          # 4/12/2026: αποσύρθηκε από τον ερευνητή — attention 90,41$ μετά από 51 κλειστά trades (κανόνας: ≥20 trades και <92$)
-          # 4/12/2026: προστέθηκε από τον ερευνητή (RSI2 crypto, εκτός δείγματος PF 1,66, 112 trades)
-          "rsi2c": ("RSI(2) crypto", rsi2c.EPOCH, rsi2c.cycle),
-          # 5/12/2026: προστέθηκε από τον ερευνητή (νέο υψηλό 20 ημερών, εκτός δείγματος PF 1,5, 232 trades)
-          "newhigh": ("Νέο υψηλό 20 ημερών (crypto)", newhigh.EPOCH, newhigh.cycle),
-          # 6/12/2026: προστέθηκε από τον ερευνητή (ακραία άνοδος → 2 μέρες, εκτός δείγματος PF 1,79, 165 trades)
-          "surge": ("Ακραία άνοδος 2 ημερών (crypto)", surge.EPOCH, surge.cycle),
           # 8/12/2026: προστέθηκε από τον ερευνητή (mean reversion μετοχών Nasdaq-100, εκτός δείγματος PF 1,85, 865 trades)
           "ndxmr": ("Βουτιές μετοχών Nasdaq-100", ndxmr.EPOCH, ndxmr.cycle),
-          # 12/12/2026: προστέθηκε από τον ερευνητή (Connors 4 πτώσεις στις 5 σε 13 ETF, εκτός δείγματος PF 1,70, 558 trades)
-          "down4": ("4 πτώσεις στις 5 (13 ETF)", down4.EPOCH, down4.cycle),
-          # 15/12/2026: προστέθηκε από τον ερευνητή (IBS 5 ημερών σε QQQ+SPY, εκτός δείγματος 2018–26 PF 2,05, 203 trades)
-          "ibs5": ("IBS 5 ημερών (QQQ+SPY)", ibs5.EPOCH, ibs5.cycle),
-          # 17/12/2026: πείραμα υψηλού ρίσκου (RSI2 → ETF 3x· εκτός δείγματος PF 2,48, 130 trades, χειρότερη πτώση −45% στο 2011–20)
-          "lev3": ("RSI(2) με μόχλευση 3x", lev3.EPOCH, lev3.cycle),
           # 17/12/2026: πείραμα συχνών trades (breakout 15′ long/short, 3 ώρες· backtest ≈ 0 μετά τα κόστη)
           "fast15": ("Γρήγορο breakout 15′ (crypto)", fast15.EPOCH, fast15.cycle),
-          # 19/12/2026: προστέθηκε από τον ερευνητή (IBS κάτω από SMA200 σε SPY/QQQ/IWM/DIA, εκτός δείγματος 2018–26 PF 1,89, 319 trades)
-          "bearibs": ("IBS σε πτωτική αγορά (4 ETF)", bearibs.EPOCH, bearibs.cycle),
-          "tsmom": ("Τάση ανά coin", tsmom.EPOCH, tsmom.cycle),
           "hlp": ("HLP vault", hlp.EPOCH, hlp.cycle),
           "calls": ("Telegram calls", calls.EPOCH, calls.cycle),
           "pump": ("Pump & Dump", pump.EPOCH, pump.cycle)}
 # 28/11 βράδυ: τα meme bots σταμάτησαν να «μετράνε» — calls και pump τρέχουν κρυφά μόνο για δεδομένα
 # (στατιστικά καναλιών, ασπίδα, πορτοφόλια insiders)· calls_half/calls_tp50 και trench σταμάτησαν τελείως.
 HIDDEN = {"calls", "pump", "kol"}   # kol: 6/12 κρυφό — −144$ σε 42 trades· μένει για στατιστικά ανά KOL
-for _k, _lbl in (("compress_vol2", "Compression · όγκος 2×"), ("compress_calm_t2", "Compression · ήρεμη αγορά + trail 2")):
+for _k, _lbl in (("compress_vol2", "Compression · όγκος 2×"),):
     MAJORS[_k] = (_lbl, "2026-11-27-" + _k,
                   (lambda P: (lambda st: compress.cycle(st, P=P, shared=_CSH)))(compress.VARIANTS[_k]))
 
