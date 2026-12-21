@@ -17,7 +17,7 @@ from datetime import datetime
 
 from . import engine, majors
 
-CHANNELS = ["shockedcalls", "legends_call", "pyrotradingjournal", "dexpumps", "SIGNALCALLS"]
+CHANNELS = ["shockedcalls", "legends_call", "pyrotradingjournal", "dexpumps", "SIGNALCALLS", "cryptobossgamble"]
 SIZE, MAX_OPEN = 10.0, 10
 TP, SL, MAX_H = 1.00, -0.40, 12
 SLIP = 0.04
