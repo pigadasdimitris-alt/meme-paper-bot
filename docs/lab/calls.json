@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 252721776.75408795,
+ "balance": 252721771.7785808,
  "positions": [
   {
    "id": 2028,
@@ -19,9 +19,9 @@
    "entry_liq": 12104,
    "peak_pct": 13.3,
    "low_pct": -5.3,
-   "value": -0.4204,
+   "value": -0.6436,
    "missing": 0,
-   "last_pct": 3.78
+   "last_pct": 1.36
   },
   {
    "id": 2033,
@@ -76,9 +76,9 @@
    "entry_liq": 42542,
    "peak_pct": 7.8,
    "low_pct": -13.8,
-   "value": -2.043,
+   "value": -1.7861,
    "missing": 0,
-   "last_pct": -13.8
+   "last_pct": -11.02
   },
   {
    "id": 2048,
@@ -94,10 +94,10 @@
    "delay_min": 0.6,
    "entry_liq": 12116,
    "peak_pct": 6.9,
-   "low_pct": -14.6,
-   "value": -1.8815,
+   "low_pct": -15.9,
+   "value": -2.2338,
    "missing": 0,
-   "last_pct": -12.05
+   "last_pct": -15.87
   },
   {
    "id": 2050,
@@ -114,9 +114,9 @@
    "entry_liq": 14689,
    "peak_pct": 43.3,
    "low_pct": -10.4,
-   "value": 1.9293,
+   "value": 2.0229,
    "missing": 0,
-   "last_pct": 29.23
+   "last_pct": 30.25
   },
   {
    "id": 2052,
@@ -133,9 +133,9 @@
    "entry_liq": 246089,
    "peak_pct": 13.0,
    "low_pct": -1.3,
-   "value": 0.0199,
+   "value": 0.0512,
    "missing": 0,
-   "last_pct": 8.55
+   "last_pct": 8.89
   },
   {
    "id": 2053,
@@ -155,23 +155,6 @@
    "value": -0.9476,
    "missing": 0,
    "last_pct": -1.93
-  },
-  {
-   "id": 2056,
-   "mint": "78uJReTMLsY41kmn3iAsdQHy8An7WnvqWtZLjyMppump",
-   "name": "RTM",
-   "channel": "SpyDefiLive",
-   "msg": 52237,
-   "entry_market": 5.449e-05,
-   "entry": 5.6669600000000004e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-22T10:26:32Z",
-   "entry_ts": 1797935192,
-   "delay_min": 1.3,
-   "entry_liq": 14165,
-   "peak_pct": 0.0,
-   "low_pct": 0.0,
-   "value": 0.0
   }
  ],
  "closed": [
@@ -37020,6 +37003,24 @@
    "peak_pct": 114.5,
    "low_pct": 0.0,
    "reason": "TP +100%"
+  },
+  {
+   "id": 2056,
+   "name": "RTM",
+   "mint": "78uJReTMLsY41kmn3iAsdQHy8An7WnvqWtZLjyMppump",
+   "channel": "SpyDefiLive",
+   "msg": 52237,
+   "entry_time": "2026-12-22T10:26:32Z",
+   "exit_time": "2026-12-22T10:29:43Z",
+   "delay_min": 1.3,
+   "entry_market": 5.449e-05,
+   "exit_market": 2.966e-05,
+   "hold_min": 3.2,
+   "pnl": -4.9755,
+   "pnl_pct": -49.76,
+   "peak_pct": 11.5,
+   "low_pct": -45.6,
+   "reason": "SL -40%"
   }
  ],
  "seen": {},
@@ -37029,19 +37030,11 @@
   "entries": 0
  },
  "stats": {
-  "scans": 32872,
+  "scans": 32874,
   "pools_checked": 0,
   "rejects": {}
  },
  "equity_history": [
-  [
-   "2026-12-18T16:07:47Z",
-   252717507.5287
-  ],
-  [
-   "2026-12-18T16:09:41Z",
-   252717508.7494
-  ],
   [
    "2026-12-18T16:10:08Z",
    252717508.7494
@@ -57033,13 +57026,17 @@
   [
    "2026-12-22T10:26:32Z",
    252721769.1049
+  ],
+  [
+   "2026-12-22T10:28:40Z",
+   252721769.1443
+  ],
+  [
+   "2026-12-22T10:29:43Z",
+   252721763.9357
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-20T08:15:44Z",
-   "msg": "ΑΓΟΡΑ BANTHROPIC — call από SpyDefiLive (πριν 1′) @ 0.0001378, ρευστ. 23,427$"
-  },
   {
    "t": "2026-12-20T08:23:17Z",
    "msg": "ΚΛΕΙΣΙΜΟ BANTHROPIC [SpyDefiLive] — SL -40% — -5.28$ (κορυφή +0%)"
@@ -58235,9 +58232,13 @@
   {
    "t": "2026-12-22T10:26:32Z",
    "msg": "ΑΓΟΡΑ RTM — call από SpyDefiLive (πριν 1′) @ 5.449e-05, ρευστ. 14,165$"
+  },
+  {
+   "t": "2026-12-22T10:29:43Z",
+   "msg": "ΚΛΕΙΣΙΜΟ RTM [SpyDefiLive] — SL -40% — -4.98$ (κορυφή +12%)"
   }
  ],
- "last_run": "2026-12-22T10:26:32Z",
+ "last_run": "2026-12-22T10:29:43Z",
  "next_id": 2057,
  "epoch": "2026-11-28-calls",
  "mode": "calls",
@@ -58277,8 +58278,8 @@
    "last_id": 52237,
    "posts": 6927,
    "calls": 5736,
-   "pnl": 252581787.8929,
-   "trades": 1607,
+   "pnl": 252581782.9174,
+   "trades": 1608,
    "wins": 389,
    "dupes": 1545,
    "errors": 1
@@ -58514,12 +58515,12 @@
    "dupes": 1
   }
  },
- "last_fetch": 1797935192,
+ "last_fetch": 1797935320,
  "candidates": {
   "Telegram": {
    "from": "shockedcalls",
    "first": "2026-11-27T23:00:16Z",
-   "seen": 418501,
+   "seen": 418528,
    "probed": "2026-11-27T23:00:16Z",
    "msgs": 20,
    "calls": 0,
@@ -58537,7 +58538,7 @@
   "legeeeeend": {
    "from": "legends_call",
    "first": "2026-11-27T23:00:16Z",
-   "seen": 15626,
+   "seen": 15627,
    "probed": "2026-11-27T23:00:16Z",
    "msgs": 0,
    "calls": 0,
@@ -58546,7 +58547,7 @@
   "SpyDefiLive": {
    "from": "pyrotradingjournal",
    "first": "2026-11-27T23:00:16Z",
-   "seen": 101481,
+   "seen": 101489,
    "probed": "2026-11-28T00:01:16Z",
    "msgs": 20,
    "calls": 16,
@@ -58556,7 +58557,7 @@
   "Pumpfun": {
    "from": "pyrotradingjournal",
    "first": "2026-11-27T23:00:16Z",
-   "seen": 4625,
+   "seen": 4626,
    "probed": "2026-11-29T16:44:32Z",
    "msgs": 20,
    "calls": 0,
@@ -58621,7 +58622,7 @@
   "SpyDefiLiveArc": {
    "from": "SpyDefiLive",
    "first": "2026-11-28T00:03:16Z",
-   "seen": 15584,
+   "seen": 15585,
    "probed": "2026-11-28T00:31:28Z",
    "msgs": 20,
    "calls": 8,
@@ -58639,7 +58640,7 @@
   "GemsmineEth": {
    "from": "SpyDefiLive",
    "first": "2026-11-28T00:03:16Z",
-   "seen": 49459,
+   "seen": 49462,
    "probed": "2026-11-28T01:03:08Z",
    "msgs": 20,
    "calls": 20,
@@ -58659,7 +58660,7 @@
   "SpyDefi": {
    "from": "SpyDefiLive",
    "first": "2026-11-28T00:03:16Z",
-   "seen": 50283,
+   "seen": 50286,
    "probed": "2026-11-28T01:33:08Z",
    "msgs": 20,
    "calls": 0,
@@ -58668,7 +58669,7 @@
   "SpyDefiLiveBSC": {
    "from": "SpyDefiLive",
    "first": "2026-11-28T00:03:16Z",
-   "seen": 15584,
+   "seen": 15585,
    "probed": "2026-11-28T01:33:08Z",
    "msgs": 20,
    "calls": 2,
@@ -58677,7 +58678,7 @@
   "spacemancallz": {
    "from": "SpyDefiLive",
    "first": "2026-11-28T00:03:16Z",
-   "seen": 11807,
+   "seen": 11808,
    "probed": "2026-11-28T01:33:08Z",
    "msgs": 20,
    "calls": 0,
@@ -58714,7 +58715,7 @@
   "SpyDefiLiveRH": {
    "from": "SpyDefiLive",
    "first": "2026-11-28T00:03:16Z",
-   "seen": 15584,
+   "seen": 15585,
    "probed": "2026-11-28T02:03:08Z",
    "msgs": 20,
    "calls": 3,
@@ -58743,7 +58744,7 @@
   "SpyDefiLiveSol": {
    "from": "SpyDefiLive",
    "first": "2026-11-28T00:03:16Z",
-   "seen": 15584,
+   "seen": 15585,
    "probed": "2026-11-28T02:03:08Z",
    "msgs": 20,
    "calls": 20,
@@ -58772,7 +58773,7 @@
   "maniacapes": {
    "from": "SpyDefiLive",
    "first": "2026-11-28T00:08:21Z",
-   "seen": 5078,
+   "seen": 5079,
    "probed": "2026-11-28T02:33:29Z",
    "msgs": 20,
    "calls": 6,
@@ -58792,7 +58793,7 @@
   "spydefi": {
    "from": "Doraemon_Call",
    "first": "2026-11-28T00:32:28Z",
-   "seen": 175946,
+   "seen": 175961,
    "probed": "2026-11-28T01:03:08Z",
    "msgs": 20,
    "calls": 0,
@@ -58801,7 +58802,7 @@
   "Doraemon_VP": {
    "from": "Doraemon_Call",
    "first": "2026-11-28T00:32:28Z",
-   "seen": 15582,
+   "seen": 15583,
    "probed": "2026-11-28T04:03:29Z",
    "msgs": 0,
    "calls": 0,
@@ -58810,7 +58811,7 @@
   "TIREDDORAEMON": {
    "from": "Doraemon_Call",
    "first": "2026-11-28T00:32:28Z",
-   "seen": 15582,
+   "seen": 15583,
    "probed": "2026-11-28T04:03:29Z",
    "msgs": 0,
    "calls": 0,
@@ -58828,7 +58829,7 @@
   "WatcherGuru": {
    "from": "Marshmellow100xCalls",
    "first": "2026-11-28T00:32:28Z",
-   "seen": 47859,
+   "seen": 47861,
    "probed": "2026-11-28T03:33:29Z",
    "msgs": 17,
    "calls": 0,
@@ -58837,7 +58838,7 @@
   "MallowETH": {
    "from": "Marshmellow100xCalls",
    "first": "2026-11-28T00:32:28Z",
-   "seen": 15582,
+   "seen": 15583,
    "probed": "2026-11-28T04:34:11Z",
    "msgs": 0,
    "calls": 0,
@@ -58846,7 +58847,7 @@
   "basedMELLOW": {
    "from": "Marshmellow100xCalls",
    "first": "2026-11-28T00:32:28Z",
-   "seen": 15582,
+   "seen": 15583,
    "probed": "2026-11-28T04:34:11Z",
    "msgs": 0,
    "calls": 0,
@@ -58912,7 +58913,7 @@
   "maestro": {
    "from": "GemsmineEth",
    "first": "2026-11-28T01:04:08Z",
-   "seen": 32206,
+   "seen": 32209,
    "probed": "2026-11-28T07:37:30Z",
    "msgs": 0,
    "calls": 0,
@@ -58930,7 +58931,7 @@
   "Mike1crypto": {
    "from": "GemsmineEth",
    "first": "2026-11-28T01:04:08Z",
-   "seen": 16743,
+   "seen": 16745,
    "probed": "2026-11-28T07:37:30Z",
    "msgs": 0,
    "calls": 0,
@@ -58939,7 +58940,7 @@
   "GemfinderGemsmine": {
    "from": "GemsmineEth",
    "first": "2026-11-28T01:04:08Z",
-   "seen": 30975,
+   "seen": 30977,
    "probed": "2026-11-28T07:07:11Z",
    "msgs": 0,
    "calls": 0,
@@ -58948,7 +58949,7 @@
   "Gemsminechat": {
    "from": "GemsmineEth",
    "first": "2026-11-28T01:04:08Z",
-   "seen": 30975,
+   "seen": 30977,
    "probed": "2026-11-28T07:07:11Z",
    "msgs": 0,
    "calls": 0,
@@ -58957,7 +58958,7 @@
   "mechaworld1": {
    "from": "GemsmineEth",
    "first": "2026-11-28T01:04:08Z",
-   "seen": 30975,
+   "seen": 30977,
    "probed": "2026-11-28T07:07:11Z",
    "msgs": 0,
    "calls": 0,
@@ -58966,7 +58967,7 @@
   "MineGems": {
    "from": "GemsmineEth",
    "first": "2026-11-28T01:04:08Z",
-   "seen": 21226,
+   "seen": 21227,
    "probed": "2026-11-28T06:36:37Z",
    "msgs": 20,
    "calls": 5,
@@ -58994,7 +58995,7 @@
   "ShitcoinNeverland": {
    "from": "SpyDefiLive",
    "first": "2026-11-28T01:44:08Z",
-   "seen": 4891,
+   "seen": 4892,
    "probed": "2026-11-28T03:33:29Z",
    "msgs": 20,
    "calls": 2,
@@ -59031,7 +59032,7 @@
   "bgbcncall": {
    "from": "SpyDefiLiveRH",
    "first": "2026-11-28T02:04:08Z",
-   "seen": 12995,
+   "seen": 12996,
    "probed": "2026-11-28T08:07:35Z",
    "msgs": 20,
    "calls": 11,
@@ -59103,7 +59104,7 @@
   "cas_eth1": {
    "from": "casgems",
    "first": "2026-11-28T02:04:08Z",
-   "seen": 15538,
+   "seen": 15539,
    "probed": "2026-11-28T09:38:24Z",
    "msgs": 0,
    "calls": 0,
@@ -59112,7 +59113,7 @@
   "Freedomisreal69": {
    "from": "SpyDefiLive",
    "first": "2026-11-28T02:06:08Z",
-   "seen": 8570,
+   "seen": 8571,
    "probed": "2026-11-28T03:33:29Z",
    "msgs": 20,
    "calls": 12,
@@ -59141,7 +59142,7 @@
   "maniacdegenapes": {
    "from": "maniacapes",
    "first": "2026-11-28T02:34:29Z",
-   "seen": 15523,
+   "seen": 15524,
    "probed": "2026-11-28T09:38:24Z",
    "msgs": 0,
    "calls": 0,
@@ -59150,7 +59151,7 @@
   "FRISCOMEX420415": {
    "from": "SMOKERSCLUB420415",
    "first": "2026-11-28T02:34:29Z",
-   "seen": 15523,
+   "seen": 15524,
    "probed": "2026-11-28T10:08:44Z",
    "msgs": 0,
    "calls": 0,
@@ -59186,7 +59187,7 @@
   "elysiumbozo": {
    "from": "madcatsCalls",
    "first": "2026-11-28T02:34:29Z",
-   "seen": 15523,
+   "seen": 15524,
    "probed": "2026-11-28T10:38:44Z",
    "msgs": 0,
    "calls": 0,
@@ -59195,7 +59196,7 @@
   "madcatCalls": {
    "from": "madcatsCalls",
    "first": "2026-11-28T02:34:29Z",
-   "seen": 15523,
+   "seen": 15524,
    "probed": "2026-11-28T10:38:44Z",
    "msgs": 0,
    "calls": 0,
@@ -59204,7 +59205,7 @@
   "MadcatsCalls67": {
    "from": "madcatsCalls",
    "first": "2026-11-28T02:34:29Z",
-   "seen": 15523,
+   "seen": 15524,
    "probed": "2026-11-28T11:08:44Z",
    "msgs": 0,
    "calls": 0,
@@ -59222,7 +59223,7 @@
   "uranusX100": {
    "from": "SpyDefiLive",
    "first": "2026-11-28T02:40:29Z",
-   "seen": 3689,
+   "seen": 3691,
    "probed": "2026-11-28T05:05:24Z",
    "msgs": 18,
    "calls": 6,
@@ -59272,7 +59273,7 @@
   "CuFSeveen": {
    "from": "InfinityGainCalls",
    "first": "2026-11-28T03:04:29Z",
-   "seen": 15508,
+   "seen": 15509,
    "probed": "2026-11-28T11:08:44Z",
    "msgs": 0,
    "calls": 0,
@@ -59281,7 +59282,7 @@
   "InfinityGainGambles": {
    "from": "InfinityGainCalls",
    "first": "2026-11-28T03:04:29Z",
-   "seen": 15508,
+   "seen": 15509,
    "probed": "2026-11-28T11:38:44Z",
    "msgs": 20,
    "calls": 6,
@@ -59299,7 +59300,7 @@
   "crypt0maniac94": {
    "from": "AnimeGems",
    "first": "2026-11-28T03:04:29Z",
-   "seen": 15508,
+   "seen": 15509,
    "probed": "2026-11-28T11:38:44Z",
    "msgs": 0,
    "calls": 0,
@@ -59308,7 +59309,7 @@
   "ANIMEGEMSS": {
    "from": "AnimeGems",
    "first": "2026-11-28T03:04:29Z",
-   "seen": 15125,
+   "seen": 15126,
    "probed": "2026-11-28T12:08:44Z",
    "msgs": 0,
    "calls": 0,
@@ -59344,7 +59345,7 @@
   "pain_caller": {
    "from": "Akatsuki_Calls_x1000",
    "first": "2026-11-28T03:04:29Z",
-   "seen": 15508,
+   "seen": 15509,
    "probed": "2026-11-28T12:38:44Z",
    "msgs": 0,
    "calls": 0,
@@ -59371,7 +59372,7 @@
   "dawndottrade": {
    "from": "Akatsuki_Calls_x1000",
    "first": "2026-11-28T03:04:29Z",
-   "seen": 11423,
+   "seen": 11424,
    "probed": "2026-11-28T13:08:44Z",
    "msgs": 0,
    "calls": 0,
@@ -59380,7 +59381,7 @@
   "akatsuki_finance": {
    "from": "Akatsuki_Calls_x1000",
    "first": "2026-11-28T03:04:29Z",
-   "seen": 15508,
+   "seen": 15509,
    "probed": "2026-11-28T13:08:44Z",
    "msgs": 20,
    "calls": 0,
@@ -59389,7 +59390,7 @@
   "EtherHunt_DjournaL": {
    "from": "SpyDefiLive",
    "first": "2026-11-28T03:08:29Z",
-   "seen": 7291,
+   "seen": 7293,
    "probed": "2026-11-28T06:06:28Z",
    "msgs": 20,
    "calls": 5,
@@ -59399,7 +59400,7 @@
   "NewListingsFeed": {
    "from": "Freedomisreal69",
    "first": "2026-11-28T03:34:29Z",
-   "seen": 15509,
+   "seen": 15510,
    "probed": "2026-11-28T13:08:44Z",
    "msgs": 20,
    "calls": 0,
@@ -59408,7 +59409,7 @@
   "CostaXpert": {
    "from": "Freedomisreal69",
    "first": "2026-11-28T03:34:29Z",
-   "seen": 15493,
+   "seen": 15494,
    "probed": "2026-11-28T13:38:44Z",
    "msgs": 0,
    "calls": 0,
@@ -59426,7 +59427,7 @@
   "CryptoLordCL": {
    "from": "CryptoLord100xCalls",
    "first": "2026-11-28T04:35:11Z",
-   "seen": 15462,
+   "seen": 15463,
    "probed": "2026-11-28T13:38:44Z",
    "msgs": 0,
    "calls": 0,
@@ -59480,7 +59481,7 @@
   "ZizzlesHizzle": {
    "from": "SpyDefiLive",
    "first": "2026-11-28T05:01:35Z",
-   "seen": 6510,
+   "seen": 6512,
    "probed": "2026-11-29T01:11:36Z",
    "msgs": 20,
    "calls": 0,
@@ -59489,7 +59490,7 @@
   "MaestroMarketer": {
    "from": "uranusX100",
    "first": "2026-11-28T05:06:23Z",
-   "seen": 11880,
+   "seen": 11881,
    "probed": "2026-11-28T14:39:15Z",
    "msgs": 0,
    "calls": 0,
@@ -59498,7 +59499,7 @@
   "Ouranosu": {
    "from": "uranusX100",
    "first": "2026-11-28T05:06:23Z",
-   "seen": 15449,
+   "seen": 15450,
    "probed": "2026-11-28T14:39:15Z",
    "msgs": 0,
    "calls": 0,
@@ -59507,7 +59508,7 @@
   "Kimo_Maestro": {
    "from": "uranusX100",
    "first": "2026-11-28T05:06:23Z",
-   "seen": 11880,
+   "seen": 11881,
    "probed": "2026-11-28T14:39:15Z",
    "msgs": 0,
    "calls": 0,
@@ -59516,7 +59517,7 @@
   "MaestroSupport": {
    "from": "uranusX100",
    "first": "2026-11-28T05:06:23Z",
-   "seen": 11880,
+   "seen": 11881,
    "probed": "2026-11-28T15:09:33Z",
    "msgs": 0,
    "calls": 0,
@@ -59615,7 +59616,7 @@
   "smugglers": {
    "from": "mewgambles",
    "first": "2026-11-28T05:06:23Z",
-   "seen": 15449,
+   "seen": 15450,
    "probed": "2026-11-28T16:40:20Z",
    "msgs": 0,
    "calls": 0,
@@ -59624,7 +59625,7 @@
   "notmewtwo": {
    "from": "mewgambles",
    "first": "2026-11-28T05:06:23Z",
-   "seen": 15449,
+   "seen": 15450,
    "probed": "2026-11-28T17:10:20Z",
    "msgs": 3,
    "calls": 0,
@@ -59642,7 +59643,7 @@
   "degenwaLdo": {
    "from": "reapergamble",
    "first": "2026-11-28T05:37:36Z",
-   "seen": 15434,
+   "seen": 15435,
    "probed": "2026-11-28T17:10:20Z",
    "msgs": 0,
    "calls": 0,
@@ -59669,7 +59670,7 @@
   "meliodas100x": {
    "from": "reapergamble",
    "first": "2026-11-28T05:37:36Z",
-   "seen": 15534,
+   "seen": 15535,
    "probed": "2026-11-28T17:40:20Z",
    "msgs": 20,
    "calls": 11,
@@ -59687,7 +59688,7 @@
   "TheReaperGems": {
    "from": "reapergamble",
    "first": "2026-11-28T05:37:36Z",
-   "seen": 16328,
+   "seen": 16329,
    "probed": "2026-11-28T18:10:20Z",
    "msgs": 20,
    "calls": 0,
@@ -59696,7 +59697,7 @@
   "MaybachCallsOwner": {
    "from": "MaybachGambleCalls",
    "first": "2026-11-28T05:37:36Z",
-   "seen": 15434,
+   "seen": 15435,
    "probed": "2026-11-28T18:10:20Z",
    "msgs": 0,
    "calls": 0,
@@ -59705,7 +59706,7 @@
   "MaybachsCabal": {
    "from": "MaybachGambleCalls",
    "first": "2026-11-28T05:37:36Z",
-   "seen": 15434,
+   "seen": 15435,
    "probed": "2026-11-28T18:40:20Z",
    "msgs": 0,
    "calls": 0,
@@ -59723,7 +59724,7 @@
   "MaybachCalls": {
    "from": "MaybachGambleCalls",
    "first": "2026-11-28T05:37:36Z",
-   "seen": 15964,
+   "seen": 15965,
    "probed": "2026-11-28T18:40:20Z",
    "msgs": 20,
    "calls": 1,
@@ -59786,7 +59787,7 @@
   "kolscreener": {
    "from": "EtherHunt_DjournaL",
    "first": "2026-11-28T06:08:28Z",
-   "seen": 13346,
+   "seen": 13347,
    "probed": "2026-11-28T19:40:20Z",
    "msgs": 20,
    "calls": 0,
@@ -59822,7 +59823,7 @@
   "MitchGemsClubLounge": {
    "from": "MitchGemsGambles",
    "first": "2026-11-28T06:37:37Z",
-   "seen": 15407,
+   "seen": 15408,
    "probed": "2026-11-28T20:10:20Z",
    "msgs": 0,
    "calls": 0,
@@ -59831,7 +59832,7 @@
   "MitchGemsClub": {
    "from": "MitchGemsGambles",
    "first": "2026-11-28T06:37:37Z",
-   "seen": 15407,
+   "seen": 15408,
    "probed": "2026-11-28T20:10:20Z",
    "msgs": 17,
    "calls": 3,
@@ -59840,7 +59841,7 @@
   "RealMitchi_23": {
    "from": "MitchGemsGambles",
    "first": "2026-11-28T06:37:37Z",
-   "seen": 15407,
+   "seen": 15408,
    "probed": "2026-11-28T20:40:20Z",
    "msgs": 0,
    "calls": 0,
@@ -59849,7 +59850,7 @@
   "Mitchi_23": {
    "from": "MitchGemsGambles",
    "first": "2026-11-28T06:37:37Z",
-   "seen": 15407,
+   "seen": 15408,
    "probed": "2026-11-28T20:40:20Z",
    "msgs": 0,
    "calls": 0,
@@ -59858,7 +59859,7 @@
   "Mine_Gam": {
    "from": "MineGems",
    "first": "2026-11-28T06:37:37Z",
-   "seen": 15493,
+   "seen": 15494,
    "probed": "2026-11-28T20:40:20Z",
    "msgs": 0,
    "calls": 0,
@@ -59876,7 +59877,7 @@
   "beastmodeapecalls": {
    "from": "SpyDefiLive",
    "first": "2026-11-28T07:03:37Z",
-   "seen": 2216,
+   "seen": 2217,
    "probed": "2026-11-29T04:12:20Z",
    "msgs": 19,
    "calls": 1,
@@ -59975,7 +59976,7 @@
   "Dwen_Exchange": {
    "from": "SpyDefiLive",
    "first": "2026-11-28T08:46:24Z",
-   "seen": 4694,
+   "seen": 4695,
    "probed": "2026-11-29T07:12:20Z",
    "msgs": 20,
    "calls": 5,
@@ -60164,7 +60165,7 @@
   "Paradoxes1": {
    "from": "SpyDefiLive",
    "first": "2026-11-28T13:02:44Z",
-   "seen": 2487,
+   "seen": 2489,
    "probed": "2026-11-29T02:11:36Z",
    "msgs": 20,
    "calls": 13,
@@ -60173,7 +60174,7 @@
   "Dev_Blackk": {
    "from": "SpyDefiLive",
    "first": "2026-11-28T13:18:44Z",
-   "seen": 7250,
+   "seen": 7251,
    "probed": "2026-11-28T22:10:42Z",
    "msgs": 20,
    "calls": 1,
@@ -60236,7 +60237,7 @@
   "BrodyCalls": {
    "from": "SpyDefiLive",
    "first": "2026-11-28T15:25:33Z",
-   "seen": 6779,
+   "seen": 6781,
    "probed": "2026-11-29T00:41:36Z",
    "msgs": 20,
    "calls": 10,
@@ -60637,7 +60638,7 @@
   "KOLScreenerApp": {
    "from": "EtherHunt_DjournaL",
    "first": "2026-11-29T05:11:20Z",
-   "seen": 7789,
+   "seen": 7790,
    "probed": "2026-11-29T09:13:02Z",
    "msgs": 0,
    "calls": 0,
@@ -60925,7 +60926,7 @@
   "Basedchadscalls": {
    "from": "SpyDefiLive",
    "first": "2026-11-29T17:46:23Z",
-   "seen": 3073,
+   "seen": 3074,
    "probed": "2026-11-29T18:45:33Z",
    "msgs": 20,
    "calls": 3,
@@ -60988,7 +60989,7 @@
   "cryptogems555": {
    "from": "SpyDefiLive",
    "first": "2026-11-29T20:56:23Z",
-   "seen": 954,
+   "seen": 956,
    "probed": "2026-11-29T21:16:23Z",
    "msgs": 20,
    "calls": 7,
@@ -61033,7 +61034,7 @@
   "jahmangems": {
    "from": "SpyDefiLive",
    "first": "2026-11-30T04:53:51Z",
-   "seen": 1005,
+   "seen": 1006,
    "probed": "2026-11-30T05:14:12Z",
    "msgs": 20,
    "calls": 11,
@@ -61240,282 +61241,282 @@
   "Selbyarc": {
    "from": "SIGNALCALLS",
    "first": "2026-12-22T10:02:26Z",
-   "seen": 12
+   "seen": 13
   },
   "trojan": {
    "from": "SIGNALCALLS",
    "first": "2026-12-22T10:02:26Z",
-   "seen": 12
+   "seen": 13
   },
   "CryptoBossCalls": {
    "from": "cryptobossgamble",
    "first": "2026-12-22T10:02:26Z",
-   "seen": 12
+   "seen": 13
   },
   "Mg_23077": {
    "from": "cryptobossgamble",
    "first": "2026-12-22T10:02:26Z",
-   "seen": 12
+   "seen": 13
   },
   "Garryboss12": {
    "from": "cryptobossgamble",
    "first": "2026-12-22T10:02:26Z",
-   "seen": 12
+   "seen": 13
   },
   "detecter_calls": {
    "from": "SpyDefiLive",
    "first": "2026-12-22T10:02:26Z",
-   "seen": 24
+   "seen": 26
   },
   "WAGMIIIII": {
    "from": "SpyDefiLive",
    "first": "2026-12-22T10:02:26Z",
-   "seen": 23
+   "seen": 24
   },
   "pengenpalisade": {
    "from": "SpyDefiLive",
    "first": "2026-12-22T10:02:26Z",
-   "seen": 24
+   "seen": 26
   },
   "LeoClub69": {
    "from": "SpyDefiLive",
    "first": "2026-12-22T10:02:26Z",
-   "seen": 24
+   "seen": 26
   },
   "returnofthekingh": {
    "from": "SpyDefiLive",
    "first": "2026-12-22T10:02:26Z",
-   "seen": 24
+   "seen": 26
   },
   "minidraftcalls": {
    "from": "SpyDefiLive",
    "first": "2026-12-22T10:02:26Z",
-   "seen": 24
+   "seen": 26
   },
   "RichKidcalls": {
    "from": "SpyDefiLive",
    "first": "2026-12-22T10:02:26Z",
-   "seen": 24
+   "seen": 26
   },
   "CryptoJunkiesCalls": {
    "from": "SpyDefiLive",
    "first": "2026-12-22T10:02:26Z",
-   "seen": 24
+   "seen": 26
   },
   "bitcoin_price": {
    "from": "Doraemon_Call",
    "first": "2026-12-22T10:02:26Z",
-   "seen": 12
+   "seen": 13
   },
   "eth_price": {
    "from": "Marshmellow100xCalls",
    "first": "2026-12-22T10:02:26Z",
-   "seen": 12
+   "seen": 13
   },
   "blockchainspotlight": {
    "from": "SpyDefiLiveRH",
    "first": "2026-12-22T10:02:26Z",
-   "seen": 12
+   "seen": 13
   },
   "lalacryptoo": {
    "from": "SpyDefiLiveRH",
    "first": "2026-12-22T10:02:26Z",
-   "seen": 12
+   "seen": 13
   },
   "marucallss": {
    "from": "SpyDefiLiveRH",
    "first": "2026-12-22T10:02:26Z",
-   "seen": 12
+   "seen": 13
   },
   "KDdegenHouse": {
    "from": "SpyDefiLiveRH",
    "first": "2026-12-22T10:02:26Z",
-   "seen": 12
+   "seen": 13
   },
   "MultiChain1000x": {
    "from": "SpyDefiLiveRH",
    "first": "2026-12-22T10:02:26Z",
-   "seen": 12
+   "seen": 13
   },
   "biggemsofficial": {
    "from": "SpyDefiLiveRH",
    "first": "2026-12-22T10:02:26Z",
-   "seen": 24
+   "seen": 26
   },
   "persian_gambles": {
    "from": "SpyDefiLiveRH",
    "first": "2026-12-22T10:02:26Z",
-   "seen": 12
+   "seen": 13
   },
   "kv4rli": {
    "from": "casgems",
    "first": "2026-12-22T10:02:26Z",
-   "seen": 12
+   "seen": 13
   },
   "maestrooneapp": {
    "from": "maniacapes",
    "first": "2026-12-22T10:02:26Z",
-   "seen": 12
+   "seen": 13
   },
   "clankerterminal": {
    "from": "maniacapes",
    "first": "2026-12-22T10:02:26Z",
-   "seen": 24
+   "seen": 26
   },
   "SOLTRENDING": {
    "from": "maniacapes",
    "first": "2026-12-22T10:02:26Z",
-   "seen": 12
+   "seen": 13
   },
   "skeletontrend": {
    "from": "maniacapes",
    "first": "2026-12-22T10:02:26Z",
-   "seen": 12
+   "seen": 13
   },
   "rajgokal": {
    "from": "SMOKERSCLUB420415",
    "first": "2026-12-22T10:02:26Z",
-   "seen": 12
+   "seen": 13
   },
   "BeachClubSolana": {
    "from": "SMOKERSCLUB420415",
    "first": "2026-12-22T10:02:26Z",
-   "seen": 12
+   "seen": 13
   },
   "SirisCrypt": {
    "from": "SMOKERSCLUB420415",
    "first": "2026-12-22T10:02:26Z",
-   "seen": 12
+   "seen": 13
   },
   "HyperliquidX": {
    "from": "madcatsCalls",
    "first": "2026-12-22T10:02:26Z",
-   "seen": 12
+   "seen": 13
   },
   "zumpsol": {
    "from": "madcatsCalls",
    "first": "2026-12-22T10:02:26Z",
-   "seen": 12
+   "seen": 13
   },
   "AnthropicAI": {
    "from": "madcatsCalls",
    "first": "2026-12-22T10:02:26Z",
-   "seen": 12
+   "seen": 13
   },
   "Icebergdotcash": {
    "from": "madcatsCalls",
    "first": "2026-12-22T10:02:26Z",
-   "seen": 12
+   "seen": 13
   },
   "santamousesol": {
    "from": "AnimeGems",
    "first": "2026-12-22T10:02:26Z",
-   "seen": 12
+   "seen": 13
   },
   "GalaxyCoinOnBSC": {
    "from": "Akatsuki_Calls_x1000",
    "first": "2026-12-22T10:02:26Z",
-   "seen": 12
+   "seen": 13
   },
   "Galaxycoinonbsc": {
    "from": "Akatsuki_Calls_x1000",
    "first": "2026-12-22T10:02:26Z",
-   "seen": 12
+   "seen": 13
   },
   "RATSBNB": {
    "from": "Akatsuki_Calls_x1000",
    "first": "2026-12-22T10:02:26Z",
-   "seen": 12
+   "seen": 13
   },
   "willa_bsc": {
    "from": "Akatsuki_Calls_x1000",
    "first": "2026-12-22T10:02:26Z",
-   "seen": 12
+   "seen": 13
   },
   "BNBClassicOrg": {
    "from": "CryptoLord100xCalls",
    "first": "2026-12-22T10:02:26Z",
-   "seen": 12
+   "seen": 13
   },
   "hydra_ai_base": {
    "from": "EarlyBirdTG",
    "first": "2026-12-22T10:02:26Z",
-   "seen": 12
+   "seen": 13
   },
   "crateum": {
    "from": "EarlyBirdTG",
    "first": "2026-12-22T10:02:26Z",
-   "seen": 12
+   "seen": 13
   },
   "IQGonBase": {
    "from": "EarlyBirdTG",
    "first": "2026-12-22T10:02:26Z",
-   "seen": 12
+   "seen": 13
   },
   "quadracomputer": {
    "from": "EarlyBirdTG",
    "first": "2026-12-22T10:02:26Z",
-   "seen": 12
+   "seen": 13
   },
   "coinbase": {
    "from": "EarlyBirdTG",
    "first": "2026-12-22T10:02:26Z",
-   "seen": 12
+   "seen": 13
   },
   "usevelta": {
    "from": "EarlyBirdTG",
    "first": "2026-12-22T10:02:26Z",
-   "seen": 12
+   "seen": 13
   },
   "CapybaraL337": {
    "from": "mewgambles",
    "first": "2026-12-22T10:02:26Z",
-   "seen": 12
+   "seen": 13
   },
   "InkedonSOL": {
    "from": "reapergamble",
    "first": "2026-12-22T10:02:26Z",
-   "seen": 12
+   "seen": 13
   },
   "SugarG1rl93": {
    "from": "reapergamble",
    "first": "2026-12-22T10:02:26Z",
-   "seen": 12
+   "seen": 13
   },
   "PaalMind": {
    "from": "reapergamble",
    "first": "2026-12-22T10:02:26Z",
-   "seen": 12
+   "seen": 13
   },
   "MaybachCallsX": {
    "from": "MaybachGambleCalls",
    "first": "2026-12-22T10:02:26Z",
-   "seen": 12
+   "seen": 13
   },
   "souichikataoka": {
    "from": "EtherHunt_DjournaL",
    "first": "2026-12-22T10:02:26Z",
-   "seen": 12
+   "seen": 13
   },
   "NudeBloom": {
    "from": "EtherHunt_DjournaL",
    "first": "2026-12-22T10:02:26Z",
-   "seen": 12
+   "seen": 13
   },
   "koryodynasty": {
    "from": "MineGems",
    "first": "2026-12-22T10:02:26Z",
-   "seen": 12
+   "seen": 13
   },
   "heatherchen_": {
    "from": "MineGems",
    "first": "2026-12-22T10:02:26Z",
-   "seen": 12
+   "seen": 13
   },
   "Solana": {
    "from": "MineGems",
    "first": "2026-12-22T10:02:26Z",
-   "seen": 12
+   "seen": 13
   },
   "solsticesmoonshots": {
    "from": "AnimeGems",
