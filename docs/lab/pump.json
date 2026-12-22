@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 4898012.419198922,
+ "balance": 4898021.197923112,
  "positions": [
   {
    "id": 3519,
@@ -32,33 +32,6 @@
    "value": -1.4383,
    "missing": 0,
    "last_pct": -7.25
-  },
-  {
-   "id": 3538,
-   "kind": "call",
-   "mint": "HHZ7Mq8rGp8jSeFHqAB7KeC2RY3hzWfjsueGsJ6rpump",
-   "name": "SixM",
-   "channel": "SpyDefiLive",
-   "entry_market": 5.643047403e-05,
-   "entry": 5.86876929912e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-21T21:01:40Z",
-   "entry_ts": 1797886900,
-   "pool": "5jUWCq5Z7RZGXuP6xt5cpPvwYB1zXPJPoii5fiNL7Kts",
-   "flags": [],
-   "insiders": {
-    "DFZYHaTZiRFWo23q5NQZCBTxXGZi36ZwVNP62iyB2Vmj": 1537.01,
-    "Bapcdwy318WjUcQhUiZWgUksdZpRSWWWsXfvWKf31nH9": 1036.09,
-    "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51": 738.83,
-    "4chPghYTV1Ty8rFpttiqN7wyEEcMgpAMeDrRHds27nsf": 527.72,
-    "FHpcNSe6tb2n15bAdq4BkeYWGyZKFD7yLYrH92ng7wCT": 432.82
-   },
-   "cluster_pct": 0.0,
-   "peak_pct": 92.6,
-   "low_pct": -12.8,
-   "value": 5.5072,
-   "missing": 0,
-   "last_pct": 67.99
   },
   {
    "id": 3546,
@@ -24703,6 +24676,27 @@
    "pnl_pct": 41.7,
    "reason": "dump: οι insiders πούλησαν 53%",
    "hold_min": 5.6
+  },
+  {
+   "id": 3538,
+   "kind": "call",
+   "mint": "HHZ7Mq8rGp8jSeFHqAB7KeC2RY3hzWfjsueGsJ6rpump",
+   "name": "SixM",
+   "channel": "SpyDefiLive",
+   "entry_time": "2026-12-21T21:01:40Z",
+   "entry_market": 5.643047403e-05,
+   "flags": [],
+   "cluster_pct": 0.0,
+   "peak_pct": 103.4,
+   "low_pct": -12.8,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-22T00:28:46Z",
+   "exit_market": 0.0001148,
+   "pnl": 8.7787,
+   "pnl_pct": 87.79,
+   "reason": "TP +100%",
+   "hold_min": 207.1
   }
  ],
  "seen": {},
@@ -24712,7 +24706,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 32303,
+  "scans": 32305,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 80,
@@ -24720,14 +24714,6 @@
   "bubbles_err": "getSignaturesForAddress @ api.mainnet-beta.solana.com: HTTP Error 429: Too Many Requests"
  },
  "equity_history": [
-  [
-   "2026-12-18T06:06:58Z",
-   1843172.2345
-  ],
-  [
-   "2026-12-18T06:07:56Z",
-   1843174.0959
-  ],
   [
    "2026-12-18T06:08:59Z",
    1843172.6918
@@ -44719,13 +44705,17 @@
   [
    "2026-12-22T00:26:23Z",
    4898015.5512
+  ],
+  [
+   "2026-12-22T00:28:46Z",
+   4898018.8227
+  ],
+  [
+   "2026-12-22T00:28:50Z",
+   4898018.8227
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-20T11:21:18Z",
-   "msg": "ΑΓΟΡΑ NOVA [SpyDefiLive] — call @ 0.000540127 · σημάδια: οι πρώτοι αγοραστές πουλάνε ήδη"
-  },
   {
    "t": "2026-12-20T11:23:13Z",
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα KINETRA [SpyDefiLive] — οι πρώτοι αγοραστές πουλάνε ήδη, ρηχό pool, ολοκαίνουριο pool"
@@ -45921,9 +45911,13 @@
   {
    "t": "2026-12-22T00:26:23Z",
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα Pilly [SpyDefiLive] — φούσκωσε ήδη πριν το call, οι πρώτοι αγοραστές πουλάνε ήδη, ολοκαίνουριο pool"
+  },
+  {
+   "t": "2026-12-22T00:28:46Z",
+   "msg": "ΚΛΕΙΣΙΜΟ SixM — TP +100% — +8.78$ (κορυφή +103%)"
   }
  ],
- "last_run": "2026-12-22T00:26:23Z",
+ "last_run": "2026-12-22T00:28:50Z",
  "next_id": 3575,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -45984,9 +45978,9 @@
    "cluster_pct": 29.56,
    "peak_pct": 38.2,
    "low_pct": -33.9,
-   "value": -3.8978,
+   "value": -1.9387,
    "missing": 0,
-   "last_pct": -33.89
+   "last_pct": -12.67
   },
   {
    "id": 3570,
@@ -46014,9 +46008,9 @@
    "cluster_pct": null,
    "peak_pct": 0.0,
    "low_pct": -31.9,
-   "value": -3.0273,
+   "value": -2.0617,
    "missing": 0,
-   "last_pct": -24.46
+   "last_pct": -14.0
   },
   {
    "id": 3572,
@@ -46044,9 +46038,9 @@
    "cluster_pct": null,
    "peak_pct": 1.1,
    "low_pct": -17.6,
-   "value": -1.3587,
+   "value": -1.521,
    "missing": 0,
-   "last_pct": -6.39
+   "last_pct": -8.14
   },
   {
    "id": 3573,
@@ -46074,9 +46068,9 @@
    "cluster_pct": null,
    "peak_pct": 83.8,
    "low_pct": -0.4,
-   "value": 3.4722,
+   "value": 1.3396,
    "missing": 0,
-   "last_pct": 45.95
+   "last_pct": 22.85
   }
  ],
  "events": [],
@@ -46096,7 +46090,6 @@
   "ZEZr9GMaP65S7a4mYMmVgxJaQGtkdpxEW4hp3UQpump": 1797835027,
   "8J1rJYZN5S3zhFqm19mMY3pB7gW3CjJ3CM6VxczGpump": 1797721932,
   "2s9ycNwMgVCB4SWtXmTu14w1ospd88MVYZdHLVEHLdVC": 1797883021,
-  "ErpLqEnRVLYNbyNCDsbkdyh4HHyZXH9QRKHqkdXgpump": 1797640123,
   "E9cq6HtRtXZyeDMJUjauE8LzF7HkUUrwmytgFLvXpump": 1797640843,
   "DAKsiVf5EdDQP7Bat9feGXKVfjquyLvct5srB15Kpump": 1797641683,
   "57fQwwBdUK8BfhqGgN563CKVqtQdyk5SUDK4od6v8eFC": 1797643485,
@@ -46485,10 +46478,10 @@
   "5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump": 1797898834,
   "HjMHHEiewoRJSj7VPBJzD8RuHPq64Q4XyT4Nf26BG1ba": 1797899183
  },
- "last_dump_check": 1797899183,
+ "last_dump_check": 1797899326,
  "shield": {
-  "taken": 1087,
-  "taken_pnl": 4897912.0094,
+  "taken": 1088,
+  "taken_pnl": 4897920.7881,
   "blocked": 2478,
   "blocked_pnl": 253567610.6841,
   "cluster_n": 11,
