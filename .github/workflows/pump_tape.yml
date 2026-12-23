@@ -1,0 +1,36 @@
+name: pump-tape
+
+# Καταγράφει τη ροή trades του pump.fun (PumpPortal) στο branch "data-pump" για backtest scalping μικρών trades.
+on:
+  workflow_dispatch:
+    inputs:
+      minutes:
+        default: "60"
+
+permissions:
+  contents: write
+
+jobs:
+  tape:
+    runs-on: ubuntu-latest
+    timeout-minutes: 200
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Record
+        run: |
+          pip install -q websockets
+          mkdir -p /tmp/tape
+          python research/pump_tape.py ${{ inputs.minutes }} /tmp/tape/tape_$(date -u +%Y%m%d_%H%M).jsonl || true
+          cd /tmp/tape && ls -la && gzip -9 *.jsonl
+      - name: Push to data-pump branch
+        run: |
+          cd /tmp/tape
+          git init -q -b data-pump
+          git config user.name "paper-bot"
+          git config user.email "paper-bot@users.noreply.github.com"
+          git add -A && git commit -q -m "pump tape $(date -u +%F-%H%M)"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" data-pump:data-pump
+          ls -la
