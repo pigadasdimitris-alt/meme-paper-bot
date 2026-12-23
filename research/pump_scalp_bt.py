@@ -77,7 +77,7 @@ def main(d):
     print("coins", len(ev), "events", sum(len(v) for v in ev.values()))
     mid = ts[len(ts) // 2]
     rows = []
-    for W, K, X, PR, H, A in itertools.product((5, 10), (3, 5), (0.5, 2.0), (0.1, 0.3), (10, 30), (60, 300)):
+    for W, K, X, PR, H, A in itertools.product((5, 10), (3, 5), (0.5, 2.0), (0.1, 0.3), (5, 10, 30), (60, 300)):
         tr = sim(ev, W, K, X, PR, H, A)
         a, b = [x for x in tr if x[0] < mid], [x for x in tr if x[0] >= mid]
         rows.append({"cfg": dict(W=W, K=K, X=X, PR=PR, H=H, A=A), "all": summ(tr), "first_half": summ(a), "second_half": summ(b)})
