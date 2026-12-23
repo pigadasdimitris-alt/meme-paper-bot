@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 4897889.648570916,
+ "balance": 4897884.033286858,
  "positions": [
   {
    "id": 3751,
@@ -27,9 +27,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 6.7,
    "low_pct": -26.1,
-   "value": -1.7254,
+   "value": -1.8287,
    "missing": 0,
-   "last_pct": -10.36
+   "last_pct": -11.48
   },
   {
    "id": 3755,
@@ -56,38 +56,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 11.7,
    "low_pct": -20.1,
-   "value": -0.7857,
+   "value": -0.2993,
    "missing": 0,
-   "last_pct": -0.18
-  },
-  {
-   "id": 3759,
-   "kind": "call",
-   "mint": "hEAJSHWd7vXguqCodM1LahTqakZyGLma7ouvZwWpump",
-   "name": "Life",
-   "channel": "SpyDefiLive",
-   "entry_market": 2.808356645e-05,
-   "entry": 2.9206909108e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-23T12:05:52Z",
-   "entry_ts": 1798027552,
-   "pool": "7y9SdfE2Tmt44BPKJFitpovuFUKAHMnUQP3sdanBy3ds",
-   "flags": [
-    "ολοκαίνουριο pool"
-   ],
-   "insiders": {
-    "HtbnMcLxpTswhQahnQc6yUyYWqvSRXme6HmhmzwmqEaf": 483.63,
-    "Ejky4xChwDNJNf9TJK2PQKzhSUdkjrx6ThuhjxvWfBdH": 251.95,
-    "9UGerXja1AvakUFFdXtAervtWWcC3Y1xdRyVrvRGR1nP": 231.82,
-    "HerkeyfRFFi7fWuykrBZpKc733NxHU7DhYrSBKebLX1D": 153.62,
-    "2JZX5m3EUGqQ2eYekjBCBM5uTz3YfZ5qKvgAJeYikf2C": 103.76
-   },
-   "cluster_pct": 0.0,
-   "peak_pct": 5.6,
-   "low_pct": 0.0,
-   "value": -0.2544,
-   "missing": 0,
-   "last_pct": 5.58
+   "last_pct": 5.09
   }
  ],
  "closed": [
@@ -26375,6 +26346,29 @@
    "pnl_pct": -3.27,
    "reason": "κλείδωμα κέρδους (κορυφή +87%)",
    "hold_min": 14.2
+  },
+  {
+   "id": 3759,
+   "kind": "call",
+   "mint": "hEAJSHWd7vXguqCodM1LahTqakZyGLma7ouvZwWpump",
+   "name": "Life",
+   "channel": "SpyDefiLive",
+   "entry_time": "2026-12-23T12:05:52Z",
+   "entry_market": 2.808356645e-05,
+   "flags": [
+    "ολοκαίνουριο pool"
+   ],
+   "cluster_pct": 0.0,
+   "peak_pct": 5.6,
+   "low_pct": -52.5,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-23T12:07:44Z",
+   "exit_market": 1.334e-05,
+   "pnl": -5.6153,
+   "pnl_pct": -56.15,
+   "reason": "SL -40%",
+   "hold_min": 1.9
   }
  ],
  "seen": {},
@@ -26384,7 +26378,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 34209,
+  "scans": 34211,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 83,
@@ -26392,14 +26386,6 @@
   "bubbles_err": "rugcheck: χωρίς απάντηση"
  },
  "equity_history": [
-  [
-   "2026-12-19T15:59:00Z",
-   1843305.5141
-  ],
-  [
-   "2026-12-19T15:59:40Z",
-   1843305.558
-  ],
   [
    "2026-12-19T16:01:24Z",
    1843304.1979
@@ -46391,13 +46377,17 @@
   [
    "2026-12-23T12:05:52Z",
    4897886.8831
+  ],
+  [
+   "2026-12-23T12:06:48Z",
+   4897885.7247
+  ],
+  [
+   "2026-12-23T12:07:44Z",
+   4897881.9053
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-21T21:40:51Z",
-   "msg": "ΚΛΕΙΣΙΜΟ UEI — SL -40% — -8.42$ (κορυφή +0%)"
-  },
   {
    "t": "2026-12-21T21:51:10Z",
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα BTC [SpyDefiLive] — ολοκαίνουριο pool, συνδεδεμένα πορτοφόλια 31%"
@@ -47593,9 +47583,13 @@
   {
    "t": "2026-12-23T12:05:52Z",
    "msg": "ΑΓΟΡΑ Life [SpyDefiLive] — call @ 2.80836e-05 · σημάδια: ολοκαίνουριο pool"
+  },
+  {
+   "t": "2026-12-23T12:07:44Z",
+   "msg": "ΚΛΕΙΣΙΜΟ Life — SL -40% — -5.62$ (κορυφή +6%)"
   }
  ],
- "last_run": "2026-12-23T12:05:52Z",
+ "last_run": "2026-12-23T12:07:44Z",
  "next_id": 3760,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -47626,9 +47620,9 @@
    "cluster_pct": null,
    "peak_pct": 24.4,
    "low_pct": -25.4,
-   "value": -2.3718,
+   "value": -2.4227,
    "missing": 0,
-   "last_pct": -17.36
+   "last_pct": -17.91
   }
  ],
  "events": [],
@@ -48036,10 +48030,10 @@
   "5ytbaq3VaYRUw8LofF9bE3ReX38suZVyiHozA3JYNhuu": 1798025984,
   "hEAJSHWd7vXguqCodM1LahTqakZyGLma7ouvZwWpump": 1798027552
  },
- "last_dump_check": 1798027489,
+ "last_dump_check": 1798027664,
  "shield": {
-  "taken": 1161,
-  "taken_pnl": 4897789.2387,
+  "taken": 1162,
+  "taken_pnl": 4897783.6234,
   "blocked": 2593,
   "blocked_pnl": 253567430.5056,
   "cluster_n": 13,
