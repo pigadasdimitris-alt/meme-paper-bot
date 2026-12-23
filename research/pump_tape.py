@@ -34,6 +34,9 @@ async def main(minutes, out):
                 continue
             tx, mint = m.get("txType"), m.get("mint")
             if not mint or tx not in ("create", "buy", "sell"):
+                if n.get("other", 0) < 25:
+                    print("ΑΛΛΟ ΜΗΝΥΜΑ:", str(raw)[:300], flush=True)
+                n["other"] = n.get("other", 0) + 1
                 continue
             k = {"create": "c", "buy": "b", "sell": "s"}[tx]
             n[k] += 1
