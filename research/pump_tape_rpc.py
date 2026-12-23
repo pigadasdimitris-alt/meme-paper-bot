@@ -54,12 +54,15 @@ async def run(url, end, f, n):
         await ws.send(json.dumps({"jsonrpc": "2.0", "id": 1, "method": "logsSubscribe",
                                   "params": [{"mentions": [PROGRAM]}, {"commitment": "confirmed"}]}))
         last = time.time()
+        started = last
         while time.time() < end:
             try:
-                raw = await asyncio.wait_for(ws.recv(), timeout=30)
+                raw = await asyncio.wait_for(ws.recv(), timeout=15)
             except asyncio.TimeoutError:
-                continue
+                raise RuntimeError("η ροή σταμάτησε 15 δευτ. — επανασύνδεση")
             t = time.time()
+            if t - started > 90:
+                raise RuntimeError("προληπτική επανασύνδεση")
             m = json.loads(raw)
             if "result" in m and "params" not in m:
                 print("subscribe:", str(m)[:200], flush=True)
