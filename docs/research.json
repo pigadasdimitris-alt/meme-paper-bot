@@ -1,12 +1,60 @@
 {
- "updated": "2026-12-23T19:13:58Z",
+ "updated": "2026-12-23T19:18:02Z",
  "now": {
-  "topic": "Πτωτική αγορά crypto με περισσότερα trades",
-  "detail": "Ωριαίο momentum BTC/ETH μετά από ακραία κίνηση με φίλτρο όγκου/taker και IBS/RSI2 σε crypto-ευαίσθητες μετοχές/ETF (COIN, MSTR, IBIT) κάτω από SMA200."
+  "topic": "Σε αναμονή μέχρι αύριο",
+  "detail": "3 ιδέες ΑΠΕΤΥΧΑΝ: ωριαίο momentum με φίλτρο taker (OOS PF 1,95 αλλά 61 trades, ασταθές, 81% από 3 trades, όχι ζωντανά δεδομένα taker), IBS σε crypto μετοχές (OOS PF 1,00), αντιστροφή με σοκ όγκου (0,60). Κανένας νέος agent."
  },
- "next": "Αύριο: crypto σε πτωτική αγορά με περισσότερα trades — ωριαίο momentum BTC/ETH με φίλτρο όγκου/taker (αντί για σκέτο k·σ), και IBS/RSI2 σε ETF crypto-ευαισθησίας (IBIT/COIN/MSTR) κάτω από SMA200.",
+ "next": "Αύριο (24/12): πτωτική αγορά crypto — short μετά από αποτυχημένο τεστ SMA20/50 στο 1h–4h με Hyperliquid funding/OI ως φίλτρο, και επανέλεγχος bearibs15 σε περισσότερα διεθνή ETF (EWJ/EWG/EWZ/FXI) για περισσότερα trades.",
  "criteria": "ΥΠΟΣΧΟΜΕΝΗ: out-of-sample PF ≥ 1,2, ≥ 50 trades, θετική στα περισσότερα έτη, σταθερή σε γειτονικές ρυθμίσεις. ΕΝΕΡΓΟΤΗΤΑ (21/12, αίτημα Δημήτρη): ≥ 1 trade την εβδομάδα στο backtest ΚΑΙ ο agent να έχει κάνει trade μέσα στους πρώτους 14 μέρες — αλλιώς αποσύρεται. Όχι agents που αγοράζουν μόνο σε ανοδική αγορά χωρίς εναλλακτική.",
  "ideas": [
+  {
+   "id": "hourjump-taker",
+   "date": "2026-12-23",
+   "name": "Ακραία ωριαία κίνηση (|z|>2–3 έναντι 168 ωρών) με όγκο ≥2–3× και επιβεβαίωση taker (μερίδιο αγορών taker ≥55–60% προς την κατεύθυνση): momentum 12 ωρών σε BTC/ETH ή 11 coins· εναλλακτικά θέση κλεισίματος στο κερί (CLV) αντί για taker",
+   "verdict": "ΑΠΕΤΥΧΕ",
+   "source": "Επέκταση του hourjump (22/12)· Explainable Patterns in Cryptocurrency Microstructure (arXiv 2602.00776: η ανισορροπία ροής εντολών κυριαρχεί)· Riksbank WP 413 (όγκος και αντιστροφή)",
+   "file": "",
+   "oos": {
+    "period": "2025–2026",
+    "pf": 1.95,
+    "trades": 61,
+    "max_dd_pct": -3.1,
+    "cagr_pct": 9.0
+   },
+   "note": "Binance 1h, κόστος 0,075%/πλευρά. Καλύτερη ρύθμιση BTC/ETH (k=3, όγκος ≥3×, taker ≥58%): IS PF 2,39 (62), OOS 1,95 (61, ~0,6/εβδ.), θετική κάθε έτος 2022–26. ΟΜΩΣ: γείτονες taker 55–56% OOS PF 0,93–0,99 και 60% 1,31 με 17 trades (ασταθές), τα 3 καλύτερα trades = 81% του OOS κέρδους, μόνο 29 OOS trades σε πτωτική φάση. 9 alts: ανοδική φάση PF 0,58–0,65, πτωτική 1,27–1,59 αλλά το 2026 (198 trades) ≈ 0. Εναλλακτικό φίλτρο CLV (διαθέσιμο στο Hyperliquid): OOS πτωτική 0,63–1,06 — αποτυχία. Το Hyperliquid δεν δίνει όγκο taker στα κεριά, άρα δεν γίνεται ζωντανά. Όχι agent."
+  },
+  {
+   "id": "cryptostock-ibs",
+   "date": "2026-12-23",
+   "name": "IBS < 0,1–0,3 σε 10 μετοχές/ETF crypto (COIN, MSTR, MARA, RIOT, HUT, CLSK, GBTC, BITO, IBIT, ETHE), έξοδος κλείσιμο > χθεσινό υψηλό ή 3/5/8 μέρες, φίλτρα: όλα / κάτω ή πάνω από SMA200 / BTC κάτω ή πάνω από SMA100",
+   "verdict": "ΑΠΕΤΥΧΕ",
+   "source": "Επέκταση bearibs/bearibs15 (Pagonidis, The IBS Effect, NAAIM 2014)· Quantpedia «Trading the Spread: Bitcoin ETFs vs Crypto Infrastructure ETFs»· arXiv 2505.14655 (MSTR–BTC)",
+   "file": "",
+   "oos": {
+    "period": "2022–2026",
+    "pf": 1.0,
+    "trades": 859,
+    "max_dd_pct": null,
+    "cagr_pct": null
+   },
+   "note": "Yahoo adj ημερήσια, κόστος 0,1%/πλευρά (πολύ volatile μετοχές). Κύρια ρύθμιση (IBS<0,2, 5 μέρες, κάτω από SMA200): IS<2022 PF 1,30 (556), OOS 1,00 (859), 2025–26 1,26. 45 ρυθμίσεις: OOS PF 0,91–1,19, καμία ≥1,2. Με BTC<SMA100 (πτωτική φάση): OOS 0,91–1,05 — καμία ακμή. Ανοδική φάση BTC: OOS 1,04–1,19 (ελαφρώς καλύτερα, όχι αρκετό). Το φαινόμενο IBS των ETF μετοχών δεν μεταφέρεται σε crypto μετοχές."
+  },
+  {
+   "id": "volshock-reversal",
+   "date": "2026-12-23",
+   "name": "Ημερήσια αντιστροφή με φίλτρο «σοκ όγκου» σε 11 coins: (α) cross-sectional long χειρότερο/short καλύτερο στο μισό με χαμηλό ή υψηλό σοκ όγκου, (β) ανά coin fade ακραίας ημέρας (|z|>1,5/2) μόνο με χαμηλό όγκο",
+   "verdict": "ΑΠΕΤΥΧΕ",
+   "source": "Riksbank Working Paper 413 «Trading Volume and Liquidity Provision in Cryptocurrency Markets» (η αντιστροφή συγκεντρώνεται σε χαμηλό όγκο)",
+   "file": "",
+   "oos": {
+    "period": "2025–2026",
+    "pf": 0.6,
+    "trades": 693,
+    "max_dd_pct": -84.3,
+    "cagr_pct": null
+   },
+   "note": "Binance 1h→ημερήσια, κόστος 0,075%/πλευρά ανά σκέλος. Cross-sectional χαμηλού όγκου: IS PF 0,65, OOS 0,60 (DD −84%)· υψηλού όγκου 0,72/0,81· m=2 χειρότερα. Ανά coin fade χαμηλού όγκου k=1,5: OOS 1,03 (113 ημέρες), πτωτική φάση 1,08 — αμελητέο. Στα μεγάλα coins του Binance η ακμή του άρθρου (που προέρχεται από μικρά/ακριβά ζεύγη) δεν υπάρχει μετά τα κόστη, όπως σημειώνει και το ίδιο για Binance."
+  },
   {
    "id": "bearibs15",
    "date": "2026-12-22",
@@ -1309,6 +1357,11 @@
  ],
  "queue": [],
  "tools_checked": [
+  {
+   "date": "2026-12-23",
+   "name": "OpenBB (αίτημα 2)",
+   "note": "Δεν χρειάστηκε: οι 10 crypto μετοχές/ETF ήρθαν απευθείας από Yahoo. Χωρίς αλλαγή από 8/12."
+  },
   {
    "date": "2026-12-22",
    "name": "OpenBB (αίτημα 2)",
