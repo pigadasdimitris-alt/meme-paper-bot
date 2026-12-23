@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T19:18:02Z",
+ "updated": "2026-12-24",
  "now": {
   "topic": "Σε αναμονή μέχρι αύριο",
   "detail": "3 ιδέες ΑΠΕΤΥΧΑΝ: ωριαίο momentum με φίλτρο taker (OOS PF 1,95 αλλά 61 trades, ασταθές, 81% από 3 trades, όχι ζωντανά δεδομένα taker), IBS σε crypto μετοχές (OOS PF 1,00), αντιστροφή με σοκ όγκου (0,60). Κανένας νέος agent."
@@ -1353,6 +1353,22 @@
     "cagr_pct": null
    },
    "note": "Υπάρχει μικρή πτωτική τάση ~1,5 pip/trade πριν το fix, αλλά τα κόστη την τρώνε. 2015–20 PF 1,13, 2021–26 PF 1,00 (3/6 έτη θετικά). Με κόστος 2 pips χάνει (PF 0,96)."
+  },
+  {
+   "id": "pump_micro_scalp",
+   "date": "2026-12-24",
+   "name": "Pump.fun micro-scalp (trades 2–3$, κράτημα 5–30″, είσοδος σε pump)",
+   "verdict": "ΑΠΕΤΥΧΕ",
+   "source": "research/pump_scalp_bt.py",
+   "file": "docs/pump_scalp_bt.json",
+   "oos": {
+    "period": "4.754 νέα coins, 120′ ζωντανής ροής (23/12/2026)",
+    "pf": null,
+    "trades": 1250,
+    "max_dd_pct": null,
+    "cagr_pct": null
+   },
+   "note": "0 από 96 ρυθμίσεις θετικές. Χωρίς κανένα κόστος η ροπή βγαίνει ≈0 (−0,15%/trade)· με προμήθεια 1% ανά πλευρά −2,3%, με priority fee 0,0005 SOL −8%, με 0,002 SOL −26%. Σε trades 2–3$ το πάγιο κόστος τρώει το κέρδος. Ζωντανή καταγραφή μέσω Solana RPC logs (το PumpPortal trade stream θέλει πλέον πληρωμένο API key)."
   }
  ],
  "queue": [],
