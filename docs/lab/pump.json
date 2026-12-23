@@ -2,38 +2,8 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 4897891.667724519,
- "positions": [
-  {
-   "id": 3744,
-   "kind": "call",
-   "mint": "5ncjxroYnJJ9DaXQA3gCNRCVDx6XgdioHb1BCXxrcMYt",
-   "name": "NOAH",
-   "channel": "SpyDefiLive",
-   "entry_market": 0.0008889897113,
-   "entry": 0.000924549299752,
-   "notional": 10.0,
-   "entry_time": "2026-12-23T05:59:32Z",
-   "entry_ts": 1798005572,
-   "pool": "CbKy3PzQogvsYe5TyBPd2edUYVJrtXf1KXmQE2WGzK9n",
-   "flags": [
-    "λίγα πορτοφόλια μάζεψαν πριν το call"
-   ],
-   "insiders": {
-    "81gR8Be36uuovYo7hi83dX56W8j1nchZkKWWu3i6gFYn": 467.35,
-    "HoP3QMsdZ88wMKyMwhtq969GzWU8R38v9Qb1fn2EVZfB": 417.09,
-    "F8k9xXE3aRfBebMvnqrwSVq77uGyPYWEJh2sEDU5dQW5": 239.85,
-    "77CwM67zkRssdEiZy3f5fgaJZgmpT5FJYhpA6wXcBbi8": 162.11,
-    "4KdsvcEJ2JakGhbZtMFyFZdWbt9unisT5LeCm8FmSJY3": 143.43
-   },
-   "cluster_pct": 0.0,
-   "peak_pct": 0.0,
-   "low_pct": -5.1,
-   "value": -0.9913,
-   "missing": 0,
-   "last_pct": -2.41
-  }
- ],
+ "balance": 4897890.590212484,
+ "positions": [],
  "closed": [
   {
    "id": 3,
@@ -26250,6 +26220,29 @@
    "pnl_pct": -53.26,
    "reason": "rug (έφυγε η ρευστότητα)",
    "hold_min": 0.0
+  },
+  {
+   "id": 3744,
+   "kind": "call",
+   "mint": "5ncjxroYnJJ9DaXQA3gCNRCVDx6XgdioHb1BCXxrcMYt",
+   "name": "NOAH",
+   "channel": "SpyDefiLive",
+   "entry_time": "2026-12-23T05:59:32Z",
+   "entry_market": 0.0008889897113,
+   "flags": [
+    "λίγα πορτοφόλια μάζεψαν πριν το call"
+   ],
+   "cluster_pct": 0.0,
+   "peak_pct": 0.0,
+   "low_pct": -5.1,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-23T08:06:45Z",
+   "exit_market": 0.0008593,
+   "pnl": -1.0775,
+   "pnl_pct": -10.78,
+   "reason": "dump: οι insiders πούλησαν 50%",
+   "hold_min": 127.2
   }
  ],
  "seen": {},
@@ -26259,7 +26252,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 33968,
+  "scans": 33970,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 83,
@@ -26267,14 +26260,6 @@
   "bubbles_err": "rugcheck: χωρίς απάντηση"
  },
  "equity_history": [
-  [
-   "2026-12-19T11:55:19Z",
-   1843319.3405
-  ],
-  [
-   "2026-12-19T11:56:18Z",
-   1843319.3405
-  ],
   [
    "2026-12-19T11:57:21Z",
    1843319.3405
@@ -46266,13 +46251,17 @@
   [
    "2026-12-23T08:04:35Z",
    4897890.6764
+  ],
+  [
+   "2026-12-23T08:05:31Z",
+   4897890.6701
+  ],
+  [
+   "2026-12-23T08:06:45Z",
+   4897890.5902
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-21T20:47:48Z",
-   "msg": "ΑΣΠΙΔΑ: δεν αγόρασα LOOM [SpyDefiLive] — οι πρώτοι αγοραστές πουλάνε ήδη, ολοκαίνουριο pool"
-  },
   {
    "t": "2026-12-21T20:49:11Z",
    "msg": "ΚΛΕΙΣΙΜΟ RECORD — SL -40% — -5.45$ (κορυφή +4%)"
@@ -47468,9 +47457,13 @@
   {
    "t": "2026-12-23T07:45:26Z",
    "msg": "ΚΛΕΙΣΙΜΟ FEES — rug (έφυγε η ρευστότητα) — -5.33$ (κορυφή +1%)"
+  },
+  {
+   "t": "2026-12-23T08:06:45Z",
+   "msg": "ΚΛΕΙΣΙΜΟ NOAH — dump: οι insiders πούλησαν 50% — -1.08$ (κορυφή +0%)"
   }
  ],
- "last_run": "2026-12-23T08:04:35Z",
+ "last_run": "2026-12-23T08:06:45Z",
  "next_id": 3748,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -47920,10 +47913,10 @@
   "8unpWEC5XTY3fbiPhCdcBUeg341BZjHQn33eme9qhego": 1798008167,
   "4hfji3xhRapYF85qups7seuFC6kXRJuJPVwbrpYjAGdA": 1798011926
  },
- "last_dump_check": 1798013075,
+ "last_dump_check": 1798013205,
  "shield": {
-  "taken": 1158,
-  "taken_pnl": 4897791.2578,
+  "taken": 1159,
+  "taken_pnl": 4897790.1803,
   "blocked": 2586,
   "blocked_pnl": 253567428.0478,
   "cluster_n": 13,
