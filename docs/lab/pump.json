@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 4897906.865018038,
+ "balance": 4897902.063472688,
  "positions": [
   {
    "id": 3711,
@@ -29,36 +29,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 9.3,
    "low_pct": -27.2,
-   "value": 0.089,
+   "value": -0.2268,
    "missing": 0,
-   "last_pct": 9.3
-  },
-  {
-   "id": 3717,
-   "kind": "call",
-   "mint": "2cJKCVC2jWjayLuE2LU9WLvKcrC8qUkMiNwVjMj5pump",
-   "name": "ADA",
-   "channel": "SpyDefiLive",
-   "entry_market": 0.0005501043099,
-   "entry": 0.000572108482296,
-   "notional": 10.0,
-   "entry_time": "2026-12-23T00:13:58Z",
-   "entry_ts": 1797984838,
-   "pool": "55KMghKNUrVCcns6H2DJvgLDgsLmCaVJkvPSGuSa163p",
-   "flags": [],
-   "insiders": {
-    "Ac5Nqncv3ihcAQMVNPBEyjyuqcjFdr4rYpTtbmX1NtAF": 154.22,
-    "9ZtTnLxChhbQUGb3SgQNgoX3vWK87jrRW68nKuwgNC6i": 145.25,
-    "BLdhUvuMQTNscBPYzGuV2S23EmKWizsxed8Xhyzao8Ss": 128.85,
-    "GKsQsWRX85Nd47aHHsBDEzAF7zrABJcBmywXzPxmoMuP": 121.55,
-    "9cyu2bgF8XJ9bHKmPZtSE7peq6uXVKeQJD93GrCYChcj": 110.34
-   },
-   "cluster_pct": 0.0,
-   "peak_pct": 0.0,
-   "low_pct": -37.4,
-   "value": -4.221,
-   "missing": 0,
-   "last_pct": -37.39
+   "last_pct": 5.88
   }
  ],
  "closed": [
@@ -26118,6 +26091,27 @@
    "pnl_pct": 1.53,
    "reason": "κλείδωμα κέρδους (κορυφή +53%)",
    "hold_min": 52.9
+  },
+  {
+   "id": 3717,
+   "kind": "call",
+   "mint": "2cJKCVC2jWjayLuE2LU9WLvKcrC8qUkMiNwVjMj5pump",
+   "name": "ADA",
+   "channel": "SpyDefiLive",
+   "entry_time": "2026-12-23T00:13:58Z",
+   "entry_market": 0.0005501043099,
+   "flags": [],
+   "cluster_pct": 0.0,
+   "peak_pct": 0.0,
+   "low_pct": -43.7,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-23T01:24:55Z",
+   "exit_market": 0.0003098,
+   "pnl": -4.8015,
+   "pnl_pct": -48.02,
+   "reason": "SL -40%",
+   "hold_min": 71.0
   }
  ],
  "seen": {},
@@ -26127,7 +26121,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 33568,
+  "scans": 33570,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 83,
@@ -26135,14 +26129,6 @@
   "bubbles_err": "rugcheck: χωρίς απάντηση"
  },
  "equity_history": [
-  [
-   "2026-12-19T05:00:56Z",
-   1843348.1497
-  ],
-  [
-   "2026-12-19T05:05:02Z",
-   1843347.95
-  ],
   [
    "2026-12-19T05:05:18Z",
    1843347.95
@@ -46134,13 +46120,17 @@
   [
    "2026-12-23T01:22:55Z",
    4897902.733
+  ],
+  [
+   "2026-12-23T01:23:50Z",
+   4897902.1794
+  ],
+  [
+   "2026-12-23T01:24:55Z",
+   4897901.8367
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-21T17:56:44Z",
-   "msg": "ΑΣΠΙΔΑ: δεν αγόρασα GRIFU [SpyDefiLive] — φούσκωσε ήδη πριν το call, οι πρώτοι αγοραστές πουλάνε ήδη, ρηχό pool"
-  },
   {
    "t": "2026-12-21T18:19:31Z",
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα SANTACHEESE [SpyDefiLive] — φούσκωσε ήδη πριν το call, ολοκαίνουριο pool"
@@ -47336,9 +47326,13 @@
   {
    "t": "2026-12-23T00:51:49Z",
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα ZOLC [SpyDefiLive] — φούσκωσε ήδη πριν το call, ολοκαίνουριο pool"
+  },
+  {
+   "t": "2026-12-23T01:24:55Z",
+   "msg": "ΚΛΕΙΣΙΜΟ ADA — SL -40% — -4.80$ (κορυφή +0%)"
   }
  ],
- "last_run": "2026-12-23T01:22:55Z",
+ "last_run": "2026-12-23T01:24:55Z",
  "next_id": 3721,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -47399,9 +47393,9 @@
    "cluster_pct": null,
    "peak_pct": 88.5,
    "low_pct": -30.0,
-   "value": 1.7802,
+   "value": 2.4179,
    "missing": 0,
-   "last_pct": 27.62
+   "last_pct": 34.53
   },
   {
    "id": 3720,
@@ -47429,9 +47423,9 @@
    "cluster_pct": null,
    "peak_pct": 47.4,
    "low_pct": -9.0,
-   "value": -0.5425,
+   "value": 0.3867,
    "missing": 0,
-   "last_pct": 2.46
+   "last_pct": 12.52
   }
  ],
  "events": [],
@@ -47861,10 +47855,10 @@
   "5vdz3Mp9i9ruapUoPmz4Nq7gmHQny4PAZexSZjppump": 1797986749,
   "9kKg62fQUWWki7ZWEMHvuepFUzHmLtd1VXjGuV16pump": 1797987109
  },
- "last_dump_check": 1797988910,
+ "last_dump_check": 1797989030,
  "shield": {
-  "taken": 1151,
-  "taken_pnl": 4897806.455,
+  "taken": 1152,
+  "taken_pnl": 4897801.6535,
   "blocked": 2563,
   "blocked_pnl": 253567445.4447,
   "cluster_n": 13,
