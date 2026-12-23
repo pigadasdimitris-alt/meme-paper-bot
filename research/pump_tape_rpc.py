@@ -12,7 +12,7 @@ import time
 import websockets
 
 PROGRAM = "6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P"
-TRADE, CREATE = bytes.fromhex("e445a52e51cb9a1d"), bytes.fromhex("1b72a94ddeeb6376")
+TRADE, CREATE = bytes.fromhex("bddb7fd34ee661ee"), bytes.fromhex("1b72a94ddeeb6376")
 ALPH = "123456789ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnopqrstuvwxyz"
 URLS = ["wss://solana-rpc.publicnode.com", "wss://api.mainnet-beta.solana.com"]
 
@@ -93,14 +93,17 @@ async def main(minutes, out, urls):
     end = time.time() + minutes * 60
     f = open(out, "w")
     n = {"c": 0, "b": 0, "s": 0}
-    for u in urls:
-        if time.time() >= end:
-            break
+    i = 0
+    while time.time() < end:
+        u = urls[i % len(urls)]
+        i += 1
         print("ΣΥΝΔΕΣΗ", u, flush=True)
         try:
             await run(u, end, f, n)
         except Exception as e:
-            print("ΑΠΟΤΥΧΙΑ", u, repr(e)[:200], flush=True)
+            print("ΑΠΟΤΥΧΙΑ", u, repr(e)[:120], flush=True)
+        f.flush()
+        await asyncio.sleep(2)
     f.close()
     print("done", n)
 
