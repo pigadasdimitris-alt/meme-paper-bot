@@ -6,6 +6,8 @@ on:
     inputs:
       minutes:
         default: "60"
+      script:
+        default: "pump_tape_rpc.py"
 
 permissions:
   contents: write
@@ -23,7 +25,7 @@ jobs:
         run: |
           pip install -q websockets
           mkdir -p /tmp/tape
-          python research/pump_tape.py ${{ inputs.minutes }} /tmp/tape/tape_$(date -u +%Y%m%d_%H%M).jsonl || true
+          python research/${{ inputs.script }} ${{ inputs.minutes }} /tmp/tape/tape_$(date -u +%Y%m%d_%H%M).jsonl || true
           cd /tmp/tape && ls -la && gzip -9 *.jsonl
       - name: Push to data-pump branch
         run: |
