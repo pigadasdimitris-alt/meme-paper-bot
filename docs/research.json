@@ -1,12 +1,60 @@
 {
- "updated": "2026-12-24T19:13:59Z",
+ "updated": "2026-12-24T19:20:10Z",
  "now": {
-  "topic": "Πτωτική αγορά crypto: short μετά από αποτυχημένο τεστ SMA20/50 (1h–4h) με φίλτρο funding/OI, και bearibs σε περισσότερα διεθνή ETF",
-  "detail": "Backtest σε Binance 1h 2021–2026 (κυρίως 2022, 2025–26) και Yahoo ημερήσια για EWJ/EWG/EWZ/FXI κ.ά."
+  "topic": "Σε αναμονή μέχρι αύριο",
+  "detail": "3 ιδέες ΑΠΕΤΥΧΑΝ: short σε αποτυχημένο τεστ SMA20 στο 4h με funding (OOS PF 1,18, ασταθές στους γείτονες), IBS σε 25 ETF χωρών (OOS 1,11· min-max 0,81–0,97), BTC/ETH 21–23 UTC (το κέρδος < κόστος). Κανένας νέος agent, καμία απόσυρση."
  },
- "next": "Αύριο (24/12): πτωτική αγορά crypto — short μετά από αποτυχημένο τεστ SMA20/50 στο 1h–4h με Hyperliquid funding/OI ως φίλτρο, και επανέλεγχος bearibs15 σε περισσότερα διεθνή ETF (EWJ/EWG/EWZ/FXI) για περισσότερα trades.",
+ "next": "Αύριο (25/12): πτωτική αγορά — short σε μετοχές/ETF ΗΠΑ με ακραίο IBS>0,9 κάτω από SMA200 (καθρέφτης του bearibs15, μέσω inverse ETF SH/PSQ αν χρειαστεί) και crypto: long BTC μετά από ημερήσια πτώση >2σ με ανάκαμψη funding σε αρνητικό (επιβεβαίωση capitulation), στο Hyperliquid.",
  "criteria": "ΥΠΟΣΧΟΜΕΝΗ: out-of-sample PF ≥ 1,2, ≥ 50 trades, θετική στα περισσότερα έτη, σταθερή σε γειτονικές ρυθμίσεις. ΕΝΕΡΓΟΤΗΤΑ (21/12, αίτημα Δημήτρη): ≥ 1 trade την εβδομάδα στο backtest ΚΑΙ ο agent να έχει κάνει trade μέσα στους πρώτους 14 μέρες — αλλιώς αποσύρεται. Όχι agents που αγοράζουν μόνο σε ανοδική αγορά χωρίς εναλλακτική.",
  "ideas": [
+  {
+   "id": "bear-sma-reject-4h",
+   "date": "2026-12-24",
+   "name": "Πτωτική αγορά crypto: short μετά από αποτυχημένο τεστ SMA20/50 στο 4h (BTC<SMA100, coin<SMA50, SMA20<SMA50, υψηλό ≥ SMA και κλείσιμο κάτω, κόκκινο κερί) με φίλτρο funding/OI, 11 coins, stop υψηλό+0,25 ATR, στόχος 2R, έως 12 κεριά",
+   "verdict": "ΑΠΕΤΥΧΕ",
+   "source": "Ιδέα «next» 23/12· Quantpedia/BitMEX για funding ως δείκτη συνωστισμού long",
+   "file": "",
+   "oos": {
+    "period": "2025–2026",
+    "pf": 1.18,
+    "trades": 159,
+    "max_dd_pct": -6.8,
+    "cagr_pct": 4.3
+   },
+   "note": "Binance 1h→4h, κόστος 0,065%/πλευρά + 0,05% slippage στο stop, με funding που εισπράττει το short. Χωρίς φίλτρο: OOS PF 0,93 (807 trades), 2022 PF 0,82. Funding>0: 0,97. OI ↑ (BTC/ETH/SOL): 0,85. Μόνο funding ≥ 0,01% με SMA20 δίνει OOS PF 1,18 (159 trades, IS 1,37) αλλά: με SMA50 0,93, 27 γείτονες (στόχος 1,5–3R × 6–24 κεριά × stop 0,1–0,5 ATR) OOS PF 0,88–1,24 (οι περισσότεροι 1,0–1,1), το κέρδος IS είναι κυρίως 2021, 2023/24/26 ≈ 0, και το 0,01% είναι το βασικό funding της Binance (όχι πραγματικό σήμα· το Hyperliquid διαφέρει). Ανοδική αγορά (ίδιος κανόνας): PF 1,00. ~1,5 trades/εβδομάδα."
+  },
+  {
+   "id": "country-etf-ibs",
+   "date": "2026-12-24",
+   "name": "IBS σε 25 ETF χωρών (EWJ/EWG/EWZ/FXI/EWU/EWC/EWA/EWY/EWT/INDA κ.ά.): (α) κανόνας bearibs15 (κάτω από SMA200, IBS<0,2, έξοδος κλείσιμο>χθεσινό υψηλό ή 5 μέρες, 20%×5) και (β) min-max: long το ETF με το χαμηλότερο IBS (και short το υψηλότερο) για 1 μέρα",
+   "verdict": "ΑΠΕΤΥΧΕ",
+   "source": "arXiv 2306.12434 «Using Internal Bar Strength as a Key Indicator for Trading Country ETFs»· Pagonidis «The IBS Effect»",
+   "file": "",
+   "oos": {
+    "period": "2018–2026",
+    "pf": 1.11,
+    "trades": 1734,
+    "max_dd_pct": -31.7,
+    "cagr_pct": 3.1
+   },
+   "note": "Yahoo adj ημερήσια, 0,05%/πλευρά. (α) IS 2000–17 PF 1,45 (2.937 trades) αλλά OOS 1,11, Sharpe 0,28· 2× κόστη PF 1,00· 15 γείτονες OOS 1,05–1,23· 2022 PF 1,08, 2025–26 PF 1,19· πάνω από SMA200 OOS 1,14. Αρνητικά έτη 2018/24/26. Τα ETF χωρών είναι πιο αδύναμα από τα 15 ETF ΗΠΑ του bearibs15 (OOS 1,42) — δεν προσθέτουν. (β) min-max: IS PF 1,24–1,72, OOS 2018–26 0,81–0,97 (για long-only N=1–3 και long/short)· 2022 0,78–0,88. Το φαινόμενο του άρθρου (δείγμα 2009–19) έχει χαθεί. SPY B&H OOS CAGR 13,5%."
+  },
+  {
+   "id": "btc-2123utc",
+   "date": "2026-12-24",
+   "name": "Εποχικότητα ώρας: long BTC/ETH 21:00–23:00 UTC (και short), χωριστά σε πτωτική (BTC<SMA100) και ανοδική αγορά",
+   "verdict": "ΑΠΕΤΥΧΕ",
+   "source": "Quantpedia «Are There Seasonal Intraday or Overnight Anomalies in Bitcoin?» (2022)",
+   "file": "",
+   "oos": {
+    "period": "2025–2026",
+    "pf": 0.7,
+    "trades": 374,
+    "max_dd_pct": -29.9,
+    "cagr_pct": null
+   },
+   "note": "Binance 1h. Η ώρα 21–22 UTC μένει θετική OOS (BTC ~4 bp, ETH ~7 bp ανά 2 ώρες) αλλά είναι μικρότερη από το κόστος taker (0,13% round trip): πτωτική αγορά BTC long OOS PF 0,70, short 0,45· ETH 0,86/0,50. Ακόμη και με κόστος maker 0,04% PF 1,04–1,15 (2022: 0,79–0,81). Ανοδική αγορά BTC long OOS 0,57 (maker 0,93). Δεν αξίζει."
+  },
   {
    "id": "hourjump-taker",
    "date": "2026-12-23",
@@ -1373,6 +1421,11 @@
  ],
  "queue": [],
  "tools_checked": [
+  {
+   "date": "2026-12-24",
+   "name": "OpenBB (αίτημα 2)",
+   "note": "Δεν χρειάστηκε: τα 25 ETF χωρών ήρθαν απευθείας από Yahoo. Χωρίς αλλαγή από 8/12 — δεν προσθέτει δεδομένα που δεν έχουμε."
+  },
   {
    "date": "2026-12-23",
    "name": "OpenBB (αίτημα 2)",
