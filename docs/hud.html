@@ -78,8 +78,10 @@ const $=id=>document.getElementById(id),esc=s=>String(s==null?"":s).replace(/[&<
  const b=$("boot");L.forEach((x,i)=>{const d=document.createElement("div");d.className=x[0];d.textContent=x[1];b.appendChild(d);setTimeout(()=>d.style.opacity=1,300+i*380)});
  setTimeout(()=>{b.style.opacity=0;setTimeout(()=>b.remove(),900)},300+L.length*380+500)})();
 // ---------- welcome voice ----------
-(function(){let done=false;function say(){if(done)return;try{const ss=window.speechSynthesis;if(!ss)return;const u=new SpeechSynthesisUtterance("Καλωσήρθες Δημήτρη");u.lang="el-GR";u.rate=.95;const v=ss.getVoices().find(x=>/^el/i.test(x.lang));if(v)u.voice=v;u.onstart=()=>{done=true};ss.cancel();ss.speak(u)}catch(e){}}
- setTimeout(say,500);["pointerdown","touchend","click"].forEach(ev=>addEventListener(ev,say,{once:false,passive:true}))})();
+(function(){let done=false,busy=false;const URL_="https://elevenlabsusercontent.com/database/workspace/666b66f322994f4c8980f1280ff5540b/content_generation/kYcBpzciJefzxNHj3nnA/z4RkiOcBctPL9rokZpTu/content.mp3?Expires=1798239600&KeyName=assets-cdn-key-1&Signature=OcrfW1YsNB3D3-UW0QJ7j3_Ft98=";
+ function fb(){try{const ss=window.speechSynthesis;if(!ss)return;const u=new SpeechSynthesisUtterance("Καλωσήρθες Δημήτρη");u.lang="el-GR";u.rate=.95;const vs=ss.getVoices().filter(x=>/^el/i.test(x.lang));const v=vs.find(x=>/melina|μελίνα|female|γυν/i.test(x.name))||vs[0];if(v)u.voice=v;u.onstart=()=>{done=true};ss.cancel();ss.speak(u)}catch(e){}}
+ function say(){if(done||busy)return;busy=true;try{const a=new Audio(URL_);a.onerror=()=>{busy=false;fb()};const pr=a.play();if(pr&&pr.then)pr.then(()=>{done=true;busy=false}).catch(()=>{busy=false});}catch(e){busy=false;fb()}}
+ setTimeout(say,500);["pointerdown","touchend","click"].forEach(ev=>addEventListener(ev,say,{passive:true}))})();
 // ---------- data ----------
 let SEL=-1,NODES=[];
 function render(){
