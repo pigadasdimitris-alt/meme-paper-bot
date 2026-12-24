@@ -1042,3 +1042,18 @@ def test_fxfix_shorts_at_london_open_and_exits_on_stop_or_1pm():
     mon = datetime(2026, 12, 14, 9, 2, tzinfo=timezone.utc)         # Δευτέρα: καμία είσοδος
     fxfix.cycle(st, mon, bars_fn=lambda: flat)
     assert not st["positions"]
+
+
+def test_yolo_leverage_liquidation_wipes_margin():
+    from datetime import datetime, timezone, timedelta
+    from bot import majors, yolo
+    t = datetime(2026, 12, 24, 12, 0, tzinfo=timezone.utc)
+    up = [(i * 900, 100 + i * 0.01) for i in range(230)] + [(230 * 900, 110.0)]
+    st = majors.new_state(t, yolo.EPOCH, "yolo")
+    yolo.cycle(st, t, candles_fn=lambda c: up if c == "BTC" else None)
+    assert st["positions"] and st["positions"][0]["shares"] * up[-1][1] > 3 * st["positions"][0]["cost"]
+    p = st["positions"][0]
+    assert yolo._value(p, p["entry"] * 0.89) <= 0.1 * p["cost"]
+    down = up + [(up[-1][0] + 900, p["entry"] * 0.88)]
+    yolo.cycle(st, t + timedelta(minutes=15), candles_fn=lambda c: down if c == "BTC" else None)
+    assert st["closed"][-1]["reason"] == "εκκαθάριση" and st["closed"][-1]["pnl"] == -p["cost"]
