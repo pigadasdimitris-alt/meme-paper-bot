@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 4897818.296988069,
+ "balance": 4897813.647438558,
  "positions": [
   {
    "id": 3827,
@@ -54,9 +54,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 3.1,
    "low_pct": -18.7,
-   "value": -1.8804,
+   "value": -1.8176,
    "missing": 0,
-   "last_pct": -12.04
+   "last_pct": -11.36
   },
   {
    "id": 3866,
@@ -81,9 +81,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 9.3,
    "low_pct": -8.6,
-   "value": -0.9204,
+   "value": -1.1639,
    "missing": 0,
-   "last_pct": -1.64
+   "last_pct": -4.28
   },
   {
    "id": 3869,
@@ -110,38 +110,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 16.2,
    "low_pct": -16.6,
-   "value": -1.7643,
+   "value": -2.0919,
    "missing": 0,
-   "last_pct": -10.78
-  },
-  {
-   "id": 3870,
-   "kind": "call",
-   "mint": "3kjWhPXo57hWx1wA3QfhyZEWpEPuNdU9X4APAsEvETCH",
-   "name": "LCATS",
-   "channel": "SpyDefiLive",
-   "entry_market": 6.919906176e-05,
-   "entry": 7.19670242304e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-24T00:57:14Z",
-   "entry_ts": 1798073834,
-   "pool": "2KE9bmh46CmjWcn6do9SYAECRpYGApPuPdMLvFQbm2kt",
-   "flags": [
-    "ολοκαίνουριο pool"
-   ],
-   "insiders": {
-    "612NqMhuUgZpbZ84DuC9KAqkzMoqfJU6SDegA3pBn4dq": 341.14,
-    "ExF2tuvG7cyJiSih7CoMGX583wEZ69oWBAA8fSGbtpa": 235.08,
-    "9cPDNkyXic2iWeJ6KVBa2LcQKD74mnWLyuDmqc1ybckx": 229.95,
-    "Chn92njdq7caPdf5cMd1fT7rZT9n5CYChBFbtQoarxxC": 206.37,
-    "8huzierf8y4D3yo8bWdXXf75kWHZEKQx4c6UWj4WE57S": 204.62
-   },
-   "cluster_pct": 4.43,
-   "peak_pct": 0.0,
-   "low_pct": -35.2,
-   "value": -3.3423,
-   "missing": 0,
-   "last_pct": -27.87
+   "last_pct": -14.33
   }
  ],
  "closed": [
@@ -27059,6 +27030,29 @@
    "pnl_pct": -95.38,
    "reason": "χάθηκε η τιμή (rug;)",
    "hold_min": 29.8
+  },
+  {
+   "id": 3870,
+   "kind": "call",
+   "mint": "3kjWhPXo57hWx1wA3QfhyZEWpEPuNdU9X4APAsEvETCH",
+   "name": "LCATS",
+   "channel": "SpyDefiLive",
+   "entry_time": "2026-12-24T00:57:14Z",
+   "entry_market": 6.919906176e-05,
+   "flags": [
+    "ολοκαίνουριο pool"
+   ],
+   "cluster_pct": 4.43,
+   "peak_pct": 0.0,
+   "low_pct": -42.0,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-24T01:08:14Z",
+   "exit_market": 4.011e-05,
+   "pnl": -4.6495,
+   "pnl_pct": -46.5,
+   "reason": "SL -40%",
+   "hold_min": 11.0
   }
  ],
  "seen": {},
@@ -27068,7 +27062,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 34873,
+  "scans": 34875,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 83,
@@ -27076,14 +27070,6 @@
   "bubbles_err": "rugcheck: χωρίς απάντηση"
  },
  "equity_history": [
-  [
-   "2026-12-20T03:49:19Z",
-   1843390.2825
-  ],
-  [
-   "2026-12-20T03:50:21Z",
-   1843390.5514
-  ],
   [
    "2026-12-20T03:51:19Z",
    1843390.6994
@@ -47075,13 +47061,17 @@
   [
    "2026-12-24T01:05:58Z",
    4897810.4714
+  ],
+  [
+   "2026-12-24T01:08:14Z",
+   4897808.6349
+  ],
+  [
+   "2026-12-24T01:08:18Z",
+   4897808.6558
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-22T15:06:47Z",
-   "msg": "ΚΛΕΙΣΙΜΟ OMNIANT — χάθηκε η τιμή (rug;) — -9.54$ (κορυφή +0%)"
-  },
   {
    "t": "2026-12-22T15:17:44Z",
    "msg": "ΚΛΕΙΣΙΜΟ Grinch — SL -40% — -4.71$ (κορυφή +18%)"
@@ -48277,9 +48267,13 @@
   {
    "t": "2026-12-24T00:57:14Z",
    "msg": "ΑΓΟΡΑ LCATS [SpyDefiLive] — call @ 6.91991e-05 · σημάδια: ολοκαίνουριο pool"
+  },
+  {
+   "t": "2026-12-24T01:08:14Z",
+   "msg": "ΚΛΕΙΣΙΜΟ LCATS — SL -40% — -4.65$ (κορυφή +0%)"
   }
  ],
- "last_run": "2026-12-24T01:05:58Z",
+ "last_run": "2026-12-24T01:08:18Z",
  "next_id": 3871,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -48312,9 +48306,9 @@
    "cluster_pct": null,
    "peak_pct": 19.1,
    "low_pct": -37.5,
-   "value": -2.746,
+   "value": -1.6853,
    "missing": 0,
-   "last_pct": -21.41
+   "last_pct": -9.92
   }
  ],
  "events": [],
@@ -48746,10 +48740,10 @@
   "ATy7bqWDmjgzzZnSx8UZLcRsP1DKNQXmiBveDSMWpump": 1798071388,
   "3kjWhPXo57hWx1wA3QfhyZEWpEPuNdU9X4APAsEvETCH": 1798073834
  },
- "last_dump_check": 1798074291,
+ "last_dump_check": 1798074494,
  "shield": {
-  "taken": 1189,
-  "taken_pnl": 4897717.8871,
+  "taken": 1190,
+  "taken_pnl": 4897713.2376,
   "blocked": 2674,
   "blocked_pnl": 253567198.8951,
   "cluster_n": 14,
