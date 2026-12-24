@@ -65,7 +65,6 @@ body{overflow-x:hidden;padding-bottom:max(20px,env(safe-area-inset-bottom))}
  <div class="ov tt"><div class="l">ΣΥΝΟΛΙΚΟ ΚΕΦΑΛΑΙΟ</div><div class="v" id="tot">$0</div><div class="d" id="dlt">&nbsp;</div></div>
  <div class="net" id="net">ΑΠΟΘΗΚΕΥΜΕΝΑ ΔΕΔΟΜΕΝΑ · ΧΩΡΙΣ ΖΩΝΤΑΝΗ ΣΥΝΔΕΣΗ</div>
  <div class="snd" id="snd" role="button" aria-label="Ήχος"><svg viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path class="w" d="M16 9a4 4 0 0 1 0 6M18.5 6.5a8 8 0 0 1 0 11"/></svg></div>
- <div class="ov bot"><div class="boss">BOSS<b id="bossn">DIMITRIS PIGADAS</b></div><div class="hint">ΣΥΡΕ ΓΙΑ ΠΕΡΙΣΤΡΟΦΗ · ΠΑΤΑ ΕΝΑΝ AGENT</div></div>
 </div>
 <div class="panel" id="pn"></div>
 <div class="stats"><div class="st"><div class="k">AGENTS</div><div class="n" id="sA">0</div></div><div class="st"><div class="k">TRADES</div><div class="n" id="sT">0</div></div><div class="st"><div class="k">ΝΙΚΕΣ</div><div class="n" id="sW">0%</div></div></div>
@@ -113,7 +112,6 @@ async function pull(){try{const r=await fetch(`https://raw.githubusercontent.com
 render();pull();setInterval(pull,60000);
 setInterval(()=>{$("clock").textContent=new Date().toLocaleTimeString("el-GR",{hour12:false})},1000);
 // scramble name
-(function(){const el=$("bossn"),t="DIMITRIS PIGADAS",ch="ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩ#%&01";let f=0;const iv=setInterval(()=>{el.textContent=t.split("").map((c,i)=>c===" "?" ":(i<f/2?c:ch[Math.random()*ch.length|0])).join("");if(++f>t.length*2+6){el.textContent=t;clearInterval(iv)}},45)})();
 setInterval(()=>{if(Math.random()<.5){const e=$("tot");e.classList.remove("glitch");void e.offsetWidth;e.classList.add("glitch")}},4200);
 // ---------- hologram ----------
 const cv=$("cv"),cx=cv.getContext("2d");let W,H,D,R;let ay=0,ax=-.35,vy=.004,vx=0,drag=false,lx=0,ly=0,moved=0;
