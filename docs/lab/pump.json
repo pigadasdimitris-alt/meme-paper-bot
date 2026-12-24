@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 5593724.3187477635,
+ "balance": 6248790.336852526,
  "positions": [
   {
    "id": 3827,
@@ -54,9 +54,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 3.1,
    "low_pct": -22.7,
-   "value": -1.6606,
+   "value": -1.7077,
    "missing": 0,
-   "last_pct": -9.66
+   "last_pct": -10.17
   },
   {
    "id": 3866,
@@ -81,9 +81,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 9.3,
    "low_pct": -8.6,
-   "value": -0.5465,
+   "value": -0.4786,
    "missing": 0,
-   "last_pct": 2.41
+   "last_pct": 3.15
   },
   {
    "id": 3872,
@@ -108,7 +108,27 @@
    "peak_pct": 0.0,
    "low_pct": 0.0,
    "value": 0.0,
-   "missing": 19
+   "missing": 21
+  },
+  {
+   "id": 3874,
+   "kind": "call",
+   "mint": "6EHTywfoXpDNhL4JGkeYUhiL6mumpmD7j8ByjQaXpump",
+   "name": "CSI",
+   "channel": "SpyDefiLive",
+   "entry_market": 2.149468932e-05,
+   "entry": 2.2354476892800003e-05,
+   "notional": 10.0,
+   "entry_time": "2026-12-24T01:50:20Z",
+   "entry_ts": 1798077020,
+   "pool": "B3Y3XeBDHn66jLVij3mUXfKG8Hi9xTQWrDG3RRbT1Upf",
+   "flags": [],
+   "insiders": {},
+   "cluster_pct": 0.0,
+   "peak_pct": 0.0,
+   "low_pct": 0.0,
+   "value": 0.0,
+   "missing": 2
   }
  ],
  "closed": [
@@ -27095,6 +27115,29 @@
    "pnl_pct": 6959142.67,
    "reason": "TP +100%",
    "hold_min": 0.0
+  },
+  {
+   "id": 3875,
+   "kind": "call",
+   "mint": "H4Sewz1gkyFZPMVgfsq7k7akpSExNjwYBUbAvwPHpump",
+   "name": "Anticipate",
+   "channel": "GemsmineEth",
+   "entry_time": "2026-12-24T01:53:34Z",
+   "entry_market": 1.662754763e-06,
+   "flags": [
+    "ρηχό pool"
+   ],
+   "cluster_pct": 0.0,
+   "peak_pct": 7096556.9,
+   "low_pct": 0.0,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-24T01:53:34Z",
+   "exit_market": 0.118,
+   "pnl": 655066.0181,
+   "pnl_pct": 6550660.18,
+   "reason": "TP +100%",
+   "hold_min": 0.0
   }
  ],
  "seen": {},
@@ -27104,22 +27147,14 @@
   "entries": 0
  },
  "stats": {
-  "scans": 34905,
+  "scans": 34907,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 83,
-  "bubbles_ok": 1015,
+  "bubbles_ok": 1017,
   "bubbles_err": "rugcheck: χωρίς απάντηση"
  },
  "equity_history": [
-  [
-   "2026-12-20T04:21:03Z",
-   1843388.1346
-  ],
-  [
-   "2026-12-20T04:22:38Z",
-   1843387.9767
-  ],
   [
    "2026-12-20T04:23:03Z",
    1843387.9767
@@ -47111,21 +47146,17 @@
   [
    "2026-12-24T01:49:26Z",
    5593722.451
+  ],
+  [
+   "2026-12-24T01:50:20Z",
+   5593722.6445
+  ],
+  [
+   "2026-12-24T01:53:34Z",
+   6248788.49
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-22T15:35:25Z",
-   "msg": "ΑΓΟΡΑ Monkey [SpyDefiLive] — call @ 3.27112e-05 · σημάδια: ολοκαίνουριο pool"
-  },
-  {
-   "t": "2026-12-22T15:35:25Z",
-   "msg": "ΚΛΕΙΣΙΜΟ PURRLO — SL -40% — -4.60$ (κορυφή +29%)"
-  },
-  {
-   "t": "2026-12-22T15:39:49Z",
-   "msg": "ΚΛΕΙΣΙΜΟ Monkey — SL -40% — -7.85$ (κορυφή +0%)"
-  },
   {
    "t": "2026-12-22T15:42:00Z",
    "msg": "ΑΓΟΡΑ GRINCH [SpyDefiLive] — call @ 4.31862e-05 · σημάδια: οι πρώτοι αγοραστές πουλάνε ήδη"
@@ -48313,10 +48344,22 @@
   {
    "t": "2026-12-24T01:46:20Z",
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα ETH [SpyDefiLive] — φούσκωσε ήδη πριν το call, οι πρώτοι αγοραστές πουλάνε ήδη, ρηχό pool"
+  },
+  {
+   "t": "2026-12-24T01:50:20Z",
+   "msg": "ΑΓΟΡΑ CSI [SpyDefiLive] — call @ 2.14947e-05 · καθαρό"
+  },
+  {
+   "t": "2026-12-24T01:53:34Z",
+   "msg": "ΑΓΟΡΑ Anticipate [GemsmineEth] — call @ 1.66275e-06 · σημάδια: ρηχό pool"
+  },
+  {
+   "t": "2026-12-24T01:53:34Z",
+   "msg": "ΚΛΕΙΣΙΜΟ Anticipate — TP +100% — +655066.02$ (κορυφή +7096557%)"
   }
  ],
- "last_run": "2026-12-24T01:49:26Z",
- "next_id": 3874,
+ "last_run": "2026-12-24T01:53:34Z",
+ "next_id": 3876,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
  "shadow": [
@@ -48348,9 +48391,9 @@
    "cluster_pct": null,
    "peak_pct": 19.1,
    "low_pct": -37.5,
-   "value": -2.4763,
+   "value": -2.5168,
    "missing": 0,
-   "last_pct": -18.49
+   "last_pct": -18.93
   },
   {
    "id": 3873,
@@ -48380,7 +48423,7 @@
    "peak_pct": 0.0,
    "low_pct": 0.0,
    "value": 0.0,
-   "missing": 4
+   "missing": 6
   }
  ],
  "events": [],
@@ -48400,7 +48443,6 @@
   "5ncjxroYnJJ9DaXQA3gCNRCVDx6XgdioHb1BCXxrcMYt": 1798005572,
   "J1RHZ9KjGFfsPoBJsXDTpkJDn4Nq2PPWbXRutQbApump": 1797947441,
   "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC": 1798027784,
-  "3Q9gbktXK8MuKcUgtaqJ8dh6m1ZHkARG79n5Q9sgt3WM": 1797817955,
   "AoBLZcQbpTN8aowwyrcGxcfrxwoPjqrLsgro4853S53E": 1797818556,
   "DNPqXFJhWqQQ3LUXBky338xxxfXEmx7dh8RWo6Eepump": 1797823205,
   "5nM1iz7gKmXHTcMpzwcwQM5oPpj1ACxbGKietBkPTZgn": 1797823847,
@@ -48807,12 +48849,14 @@
   "3kjWhPXo57hWx1wA3QfhyZEWpEPuNdU9X4APAsEvETCH": 1798073834,
   "6tobGTv2DcKMiFULs5snCKJiZ59qpHwMKum4a27ppump": 1798075391,
   "9sv8YFM3mvbhRjjTW7Eq5aLB81jCwawYZiU32vRFTcmF": 1798075689,
-  "986Zs8TiF2MD6q3ZRmARB2xW9JHcbi5EXckeZZT3AQRE": 1798076780
+  "986Zs8TiF2MD6q3ZRmARB2xW9JHcbi5EXckeZZT3AQRE": 1798076780,
+  "6EHTywfoXpDNhL4JGkeYUhiL6mumpmD7j8ByjQaXpump": 1798077020,
+  "H4Sewz1gkyFZPMVgfsq7k7akpSExNjwYBUbAvwPHpump": 1798077214
  },
- "last_dump_check": 1798076900,
+ "last_dump_check": 1798077214,
  "shield": {
-  "taken": 1192,
-  "taken_pnl": 5593623.9089,
+  "taken": 1193,
+  "taken_pnl": 6248689.927,
   "blocked": 2674,
   "blocked_pnl": 253567198.8951,
   "cluster_n": 14,
@@ -154048,6 +154092,174 @@
  "repeat_wallets": 602,
  "bubbles": [
   {
+   "name": "Anticipate",
+   "mint": "H4Sewz1gkyFZPMVgfsq7k7akpSExNjwYBUbAvwPHpump",
+   "time": "2026-12-24T01:53:34Z",
+   "cluster_pct": 0.0,
+   "groups": [],
+   "holders": [
+    {
+     "w": "AaMBSGfAyU3jSWsWe7MU5rn44VSod9wEmv5nM5JbuwfC",
+     "pct": 0.64,
+     "g": null
+    },
+    {
+     "w": "DH5F7ALM5mBih9QbvHPpY7huq4oRmUYcWnpARkHs6JCq",
+     "pct": 0.35,
+     "g": null
+    },
+    {
+     "w": "FreVBbeYMrbLVfeACW5dUeQDhb8WbM1HjB5SuZSwmZX",
+     "pct": 0.24,
+     "g": null
+    },
+    {
+     "w": "C1cx574KRTUFvEAPUfwiizz9gzK8Y6xDeSm2jJPdWCUQ",
+     "pct": 0.17,
+     "g": null
+    },
+    {
+     "w": "HLnpSz9h2S4hiLQ43rnSD9XkcUThA7B8hQMKmDaiTLcC",
+     "pct": 0.06,
+     "g": null
+    },
+    {
+     "w": "8psNvWTrdNTiVRNzAgsou9kETXNJm2SXZyaKuJraVRtf",
+     "pct": 0.06,
+     "g": null
+    },
+    {
+     "w": "AeBE9TC1ZBC4P3KqHR4Wet7tUvrrD5dMU5z9avUQnzup",
+     "pct": 0.03,
+     "g": null
+    },
+    {
+     "w": "9wgiYyTR4EfntQy4GPrYSMhdViuzK1XVCjyPM8G8wwD6",
+     "pct": 0.03,
+     "g": null
+    },
+    {
+     "w": "C6LEy6kPXYBaTAecb2xhm8VPVGJFAdQc2T9tX7zqFAut",
+     "pct": 0.03,
+     "g": null
+    },
+    {
+     "w": "EXFm2KMoaPgu4mBfDT8Qe13qiBepeWZFZ5KrLRzBAGsu",
+     "pct": 0.02,
+     "g": null
+    },
+    {
+     "w": "D5pD6QRvcfqwanZ3srGP3wky7E5ZWGCbmFKuYzX46rkC",
+     "pct": 0.02,
+     "g": null
+    },
+    {
+     "w": "HdG8eZWGYsztm9aQKhRu66gfb2zkGLXgyzirF6cwHWv9",
+     "pct": 0.02,
+     "g": null
+    },
+    {
+     "w": "5SEpbdjFK5FxwTvfsGMXVQTD2v4M2c5tyRTxhdsPkgDw",
+     "pct": 0.01,
+     "g": null
+    },
+    {
+     "w": "BNP9NL2qhSXNZpG56who5d7dUENSUn6i1dYRL5KdFT7e",
+     "pct": 0.01,
+     "g": null
+    },
+    {
+     "w": "BM9CcyErJcu2mjrFvUsRRrD3snGeHDDVirJLvL6EjvMN",
+     "pct": 0.01,
+     "g": null
+    }
+   ]
+  },
+  {
+   "name": "CSI",
+   "mint": "6EHTywfoXpDNhL4JGkeYUhiL6mumpmD7j8ByjQaXpump",
+   "time": "2026-12-24T01:50:20Z",
+   "cluster_pct": 0.0,
+   "groups": [],
+   "holders": [
+    {
+     "w": "2eaMNJvXtjvmskZywLeqNuwFX3ecZEwqR9AfaRFzRFHq",
+     "pct": 5.82,
+     "g": null
+    },
+    {
+     "w": "8fEMPz3K1SzfGsr6sksNEBW1Sz3Hj1kLeg7Wz69uU6DR",
+     "pct": 3.0,
+     "g": null
+    },
+    {
+     "w": "DzNeAPumaqotS4AFdymM5cpsyuAXmK3D9AuHonqz6m3",
+     "pct": 2.64,
+     "g": null
+    },
+    {
+     "w": "4GhWX47xqpaUJZdTZbJWx5D2YTnKhBSWEQxNv86CmdWv",
+     "pct": 1.77,
+     "g": null
+    },
+    {
+     "w": "BDqrGhctovWw5xJ6h6vuNzXbi5xruaix4iK3VjTokxsP",
+     "pct": 1.68,
+     "g": null
+    },
+    {
+     "w": "3Yqqy5QwVKKJCLpLVyceHUqRXJe7wjregi2d9ns4qrjv",
+     "pct": 1.65,
+     "g": null
+    },
+    {
+     "w": "4bdiZiXGDhtgd8RdFQB6aa17wp9kpUTTQvjmFTwWdKWe",
+     "pct": 1.64,
+     "g": null
+    },
+    {
+     "w": "8kLZQ4QHrkDjz3yzGNZpzgPdoR4ZC3ov7WZyct1jRfxE",
+     "pct": 1.37,
+     "g": null
+    },
+    {
+     "w": "J5jm7BnBiGaB1x72FGNHPKuxcm8Rx51wdA24ewETF1yU",
+     "pct": 1.35,
+     "g": null
+    },
+    {
+     "w": "Aizw6oXKZTLua7o4V8wKBWZPwnUJRs8TiXocxbF7Daoh",
+     "pct": 1.18,
+     "g": null
+    },
+    {
+     "w": "88Yajp3Tr5UPK2qziW1GSfAuiPDmmoZ27QMR9fpdS3Ym",
+     "pct": 1.13,
+     "g": null
+    },
+    {
+     "w": "ECzUzvvaso1GzLpPRUwchAtkPYKgpGkRrZuYMn3gfeer",
+     "pct": 1.05,
+     "g": null
+    },
+    {
+     "w": "AFK9FqEZnDWFaJTrqH6Nh3KP4F3VJ1dUirFZUZe5rQZd",
+     "pct": 1.02,
+     "g": null
+    },
+    {
+     "w": "Ezj7gypBXLnyhHAc76da1KH1NjhVyzikRM8iUBaNuUnY",
+     "pct": 1.01,
+     "g": null
+    },
+    {
+     "w": "C2nCQCSKpDj3kbiY2KXWY4FwQxoRGyToCNMoyz4AZs3u",
+     "pct": 0.88,
+     "g": null
+    }
+   ]
+  },
+  {
    "name": "EQUUS",
    "mint": "9sv8YFM3mvbhRjjTW7Eq5aLB81jCwawYZiU32vRFTcmF",
    "time": "2026-12-24T01:28:09Z",
@@ -154892,174 +155104,6 @@
     {
      "w": "EsA8yjfWErXZGWDdPpEr4hfvQSKQGmHVsacwf7qGQfuf",
      "pct": 1.28,
-     "g": null
-    }
-   ]
-  },
-  {
-   "name": "OOPS",
-   "mint": "D2EHj2NzKguGZFt8MKqoct46WQtFiM2gb68RbfamZHtH",
-   "time": "2026-12-23T21:23:49Z",
-   "cluster_pct": 0.0,
-   "groups": [],
-   "holders": [
-    {
-     "w": "DeFdPbeBvJRyhpRQTgsPq63mHCWNkWBj1zjCZ28o2qMc",
-     "pct": 3.64,
-     "g": null
-    },
-    {
-     "w": "3BaHX3PW14oP9m96f5JKv5RHojEtbztRWsUQvfFTSAX8",
-     "pct": 3.55,
-     "g": null
-    },
-    {
-     "w": "DFZYHaTZiRFWo23q5NQZCBTxXGZi36ZwVNP62iyB2Vmj",
-     "pct": 3.47,
-     "g": null
-    },
-    {
-     "w": "78omi7BpCLQG6KoRhfxuPetreK835hp9BYCqxFoPm8bb",
-     "pct": 3.26,
-     "g": null
-    },
-    {
-     "w": "2Ev9DkLKUpQn1Vapq9CamNTGFXcMHp9aMzYDQGUR6RXe",
-     "pct": 3.25,
-     "g": null
-    },
-    {
-     "w": "6F7MvWyLJm8mwaT15G2yAYXn5svWxK3BSx62FHLGY8GU",
-     "pct": 2.99,
-     "g": null
-    },
-    {
-     "w": "HA8rJC68frw26YhBqESYSYYCZiGfsSWugWoA3NubVLLp",
-     "pct": 2.98,
-     "g": null
-    },
-    {
-     "w": "3QXGszKsHsPcAToqPKcoyKng4Fknn2f8PRkHA689pBkb",
-     "pct": 2.95,
-     "g": null
-    },
-    {
-     "w": "9dD1ZQizKwgsm6CAHJ3Axo6Vp2PwwvF88r7GvoerR862",
-     "pct": 2.78,
-     "g": null
-    },
-    {
-     "w": "9zP41CjVAASEvJ6SKveAYfCARMXLd47nhZs7MYTRcehE",
-     "pct": 2.71,
-     "g": null
-    },
-    {
-     "w": "4hwPamSooBr5JhxHdcEC21HoxN5HUwYR2hGucLPyZAi8",
-     "pct": 2.58,
-     "g": null
-    },
-    {
-     "w": "2L17Sw85Lh2Ca7ejEzWqyJsZ3yS4DxQhYr52X5H5xRns",
-     "pct": 2.48,
-     "g": null
-    },
-    {
-     "w": "71B2FC3xmwQkj2W3oJqESTvBiVdPYG68UWxX4dMu9YKb",
-     "pct": 2.25,
-     "g": null
-    },
-    {
-     "w": "EejDiqJVKC9E7n1bmJ9yM2RZjenR4DsRZXLVTKVqWgnw",
-     "pct": 2.08,
-     "g": null
-    },
-    {
-     "w": "C6qDnXviGjnb7qvDjg4nRKXietNXcPTpb9T9bm5vmjoF",
-     "pct": 1.94,
-     "g": null
-    }
-   ]
-  },
-  {
-   "name": "READ",
-   "mint": "7xpXxUbvnxXhWCtRLuJUgS4r5Hr3gkGj7VkNzwwUpump",
-   "time": "2026-12-23T21:11:45Z",
-   "cluster_pct": 0.0,
-   "groups": [],
-   "holders": [
-    {
-     "w": "D1vfRvN6NnTPJni29xwdgiWQrYEEuw8uiAEvdM66G7zS",
-     "pct": 2.1,
-     "g": null
-    },
-    {
-     "w": "prteqK2fhQNeGBqHYkMeuo3bHsFGbojNpLuhvZChxfb",
-     "pct": 1.68,
-     "g": null
-    },
-    {
-     "w": "DZYN9FPmx7u5GNu8STYUZWfwrZdoWEF3edUwc63qxDeQ",
-     "pct": 1.67,
-     "g": null
-    },
-    {
-     "w": "DdEDcaonfDxkABJ8i4hvWTAJHXmemAnrTaMYx2vncDqw",
-     "pct": 1.67,
-     "g": null
-    },
-    {
-     "w": "H1yiMt61CkyaXkus8P6XtVCbP5cWTGLxBpyaoijwFaH4",
-     "pct": 1.67,
-     "g": null
-    },
-    {
-     "w": "GQmXf9Xi8t8c7Q9CNLEe4MbZ5hZ7hYbfUSrxamvTerr1",
-     "pct": 1.66,
-     "g": null
-    },
-    {
-     "w": "Eiv6xcfhhXtSjQFeQThp3CCPXoidnomNJ9UH4ufZBxqc",
-     "pct": 1.59,
-     "g": null
-    },
-    {
-     "w": "8Ri22tzuwJZHd5uAM6f5E49ZYVvt8PFGpaRdc6DzB4FH",
-     "pct": 1.58,
-     "g": null
-    },
-    {
-     "w": "FkKLw3AkEpX1RXSa9vG6XcMvmiq9dDEtPQVq21RfjJpx",
-     "pct": 1.58,
-     "g": null
-    },
-    {
-     "w": "HvCsb9aSABFUh5SAJUDr4fzXKY8Ta3HD4SkiqRbGwFiX",
-     "pct": 1.57,
-     "g": null
-    },
-    {
-     "w": "Cs2Mz5fPb8nYvcqcAUESoEQGN3ZRzjBrrhu9LKWpT6JD",
-     "pct": 1.56,
-     "g": null
-    },
-    {
-     "w": "3b7x9x6xmRKTKPUmA3SGEdHhWtZJnEWD3VkonEuNtcUa",
-     "pct": 1.53,
-     "g": null
-    },
-    {
-     "w": "L1TFvAr2kmn7osxEJvJsscZ7YG2kLTBUFfToEE4p4QK",
-     "pct": 1.49,
-     "g": null
-    },
-    {
-     "w": "2H35pgKP7YwzvkySraxfkdo9mLNDervc8JgeDRaZCF4R",
-     "pct": 1.45,
-     "g": null
-    },
-    {
-     "w": "GWHXeci5bBNgq8rDnMWYy55ekg1i3T2hPzQajDBGASv1",
-     "pct": 1.44,
      "g": null
     }
    ]
