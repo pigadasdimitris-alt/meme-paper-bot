@@ -1,114 +1,149 @@
 <!doctype html>
 <html lang="el"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, minimum-scale=1, user-scalable=no, viewport-fit=cover">
-<meta name="theme-color" content="#07030f"><meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="theme-color" content="#050210"><meta name="apple-mobile-web-app-capable" content="yes">
 <title>Εργαστήριο · HUD</title>
 <style>
-:root{--bg:#07030f;--p:#8b5cf6;--p2:#c4b5fd;--c:#5eead4;--r:#ff4d6d;--g:rgba(139,92,246,.35)}
-*{box-sizing:border-box;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+:root{--bg:#050210;--p:#8b5cf6;--p2:#c4b5fd;--c:#5eead4;--r:#ff4d6d;--m:#e879f9;--g:rgba(139,92,246,.4)}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent;touch-action:manipulation;-webkit-user-select:none;user-select:none}
 html,body{margin:0;background:var(--bg);color:#e9e4ff;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;overscroll-behavior:none}
-body{min-height:100vh;overflow-x:hidden;padding:max(10px,env(safe-area-inset-top)) 12px max(18px,env(safe-area-inset-bottom))}
-#bg{position:fixed;inset:0;width:100%;height:100%;z-index:0}
-.scan{position:fixed;inset:0;z-index:1;pointer-events:none;background:repeating-linear-gradient(0deg,rgba(255,255,255,.025) 0 1px,transparent 1px 3px);mix-blend-mode:screen}
-.wrap{position:relative;z-index:2;max-width:760px;margin:0 auto}
-.top{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:10px;white-space:nowrap;letter-spacing:.1em;color:var(--p2);padding:6px 2px}
-.top b{color:#fff}
-.lock{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--g);padding:4px 8px;border-radius:3px;background:rgba(139,92,246,.1)}
-.lock i{width:7px;height:7px;border-radius:50%;background:var(--c);box-shadow:0 0 8px var(--c);animation:bl 1.6s infinite}
-@keyframes bl{50%{opacity:.25}}
-.hero{position:relative;display:grid;place-items:center;margin:6px 0 10px}
-.hero svg{width:min(88vw,420px);height:auto;filter:drop-shadow(0 0 18px rgba(139,92,246,.55))}
-.core{position:absolute;text-align:center;pointer-events:none}
-.core .l{font-size:10px;letter-spacing:.3em;color:var(--p2)}
-.core .v{font-size:clamp(30px,10vw,52px);font-weight:800;color:#fff;text-shadow:0 0 18px var(--p);line-height:1.05}
-.core .d{font-size:13px;margin-top:2px}
+body{overflow-x:hidden;padding-bottom:max(20px,env(safe-area-inset-bottom))}
+.hero{position:relative;height:max(470px,70vh);width:100%;overflow:hidden;border-bottom:1px solid var(--g)}
+#cv{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:grab}
+.scan{position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(0deg,rgba(255,255,255,.03) 0 1px,transparent 1px 3px);mix-blend-mode:screen}
+.vig{position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 50% 45%,transparent 45%,rgba(5,2,16,.9))}
+.ov{position:absolute;left:0;right:0;pointer-events:none;padding:0 14px}
+.top{top:max(10px,env(safe-area-inset-top));display:flex;justify-content:space-between;font-size:10px;letter-spacing:.14em;color:var(--p2);white-space:nowrap}
+.lock{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--g);padding:3px 8px;background:rgba(139,92,246,.12)}
+.lock i{width:7px;height:7px;border-radius:50%;background:var(--c);box-shadow:0 0 8px var(--c);animation:bl 1.4s infinite}
+@keyframes bl{50%{opacity:.2}}
+.tt{top:calc(max(10px,env(safe-area-inset-top)) + 34px)}
+.tt .l{font-size:10px;letter-spacing:.3em;color:var(--p2)}
+.tt .v{font-size:clamp(34px,11vw,56px);font-weight:800;color:#fff;line-height:1.05;text-shadow:0 0 22px var(--p),0 0 4px var(--m)}
+.tt .d{font-size:13px;margin-top:2px}
+.glitch{animation:gl .28s steps(2) 1}
+@keyframes gl{0%{transform:translate(-3px,1px);text-shadow:3px 0 var(--r),-3px 0 var(--c)}50%{transform:translate(3px,-1px)}100%{transform:none}}
 .up{color:var(--c)}.dn{color:var(--r)}
-.boss{display:flex;align-items:center;justify-content:center;gap:10px;margin:2px 0 12px;font-size:12px;letter-spacing:.2em;color:var(--p2)}
-.boss::before,.boss::after{content:"";height:1px;flex:1;background:linear-gradient(90deg,transparent,var(--p))}
-.boss::after{transform:scaleX(-1)}
-.boss b{color:#fff;font-size:14px;text-shadow:0 0 10px var(--p)}
-.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:12px}
+.bot{bottom:12px;text-align:center}
+.boss{font-size:11px;letter-spacing:.3em;color:var(--p2)}
+.boss b{display:block;font-size:17px;letter-spacing:.2em;color:#fff;text-shadow:0 0 14px var(--p);margin-top:2px}
+.hint{font-size:9px;letter-spacing:.2em;color:#7d6fb0;margin-top:4px}
+.br{position:absolute;width:22px;height:22px;border:2px solid var(--p);opacity:.9;pointer-events:none}
+.br.a{left:8px;top:8px;border-right:0;border-bottom:0}.br.b{right:8px;top:8px;border-left:0;border-bottom:0}
+.br.c{left:8px;bottom:8px;border-right:0;border-top:0}.br.d{right:8px;bottom:8px;border-left:0;border-top:0}
+#boot{position:fixed;inset:0;background:#050210;z-index:50;display:flex;flex-direction:column;justify-content:center;padding:0 22px;font-size:12px;letter-spacing:.12em;color:var(--c);transition:opacity .8s}
+#boot div{margin:5px 0;opacity:0}#boot .s{color:var(--p2)}
+#boot .big{font-size:22px;color:#fff;text-shadow:0 0 16px var(--p);margin-top:18px}
+.panel{margin:12px;border:1px solid var(--p);background:linear-gradient(160deg,rgba(60,20,120,.5),rgba(10,4,24,.85));padding:12px;display:none;box-shadow:0 0 24px rgba(139,92,246,.35),inset 0 0 18px rgba(139,92,246,.15);clip-path:polygon(14px 0,100% 0,100% calc(100% - 14px),calc(100% - 14px) 100%,0 100%,0 14px)}
+.panel.on{display:block;animation:in .35s both}
+@keyframes in{from{opacity:0;transform:translateY(10px)}}
+.panel h3{margin:0;font-size:15px;color:#fff;letter-spacing:.06em}.panel p{margin:4px 0 8px;font-size:11px;color:#b9aee6;line-height:1.4}
+.kv{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;font-size:9px;letter-spacing:.14em;color:var(--p2)}.kv b{display:block;font-size:14px;color:#fff;letter-spacing:0;margin-top:2px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:12px}
 .st{border:1px solid var(--g);background:rgba(20,8,40,.55);padding:8px;text-align:center;clip-path:polygon(8px 0,100% 0,100% calc(100% - 8px),calc(100% - 8px) 100%,0 100%,0 8px)}
 .st .k{font-size:9px;letter-spacing:.2em;color:var(--p2)}.st .n{font-size:18px;font-weight:700;color:#fff;margin-top:2px}
-.grid{display:grid;grid-template-columns:1fr;gap:10px}
+.grid{display:grid;grid-template-columns:1fr;gap:8px;margin:0 12px}
 @media(min-width:620px){.grid{grid-template-columns:1fr 1fr}}
-.ag{position:relative;border:1px solid var(--g);background:linear-gradient(160deg,rgba(40,16,80,.55),rgba(10,4,24,.7));padding:12px 12px 10px;display:grid;grid-template-columns:64px 1fr;gap:12px;align-items:center;clip-path:polygon(12px 0,100% 0,100% calc(100% - 12px),calc(100% - 12px) 100%,0 100%,0 12px);animation:in .6s both}
-@keyframes in{from{opacity:0;transform:translateY(8px)}}
-.ag::after{content:"";position:absolute;left:0;top:0;height:2px;width:100%;background:linear-gradient(90deg,var(--p),transparent);opacity:.8}
-.ring{width:64px;height:64px}
-.nm{font-size:13px;font-weight:700;color:#fff;letter-spacing:.04em}
-.jb{font-size:10.5px;color:#b9aee6;margin:2px 0 6px;line-height:1.35}
-.row{display:flex;justify-content:space-between;gap:6px;font-size:11px;flex-wrap:wrap}
-.row b{font-size:15px;color:#fff}
-.tag{font-size:9px;letter-spacing:.14em;border:1px solid var(--g);padding:1px 5px;color:var(--p2)}
-.foot{margin:16px 0 4px;text-align:center;font-size:10px;letter-spacing:.2em;color:#7d6fb0}
-.rm{color:var(--r);border-color:rgba(255,77,109,.5)}
+.ag{border:1px solid var(--g);background:rgba(20,8,44,.6);padding:9px 11px;display:flex;justify-content:space-between;align-items:center;gap:8px;animation:in .5s both}
+.ag.sel{border-color:var(--c);box-shadow:0 0 14px rgba(94,234,212,.3)}
+.ag .nm{font-size:12px;font-weight:700;color:#fff}.ag .jb{font-size:10px;color:#a79bd6;margin-top:2px}
+.ag .e{text-align:right;font-size:14px;font-weight:700}.ag .e small{display:block;font-size:10px;font-weight:400}
+.foot{margin:14px 0 4px;text-align:center;font-size:10px;letter-spacing:.2em;color:#7d6fb0}
 </style></head><body>
-<canvas id="bg"></canvas><div class="scan"></div>
-<div class="wrap">
- <div class="top"><span>ΕΡΓΑΣΤΗΡΙΟ · <span id="clock">--:--:--</span></span>
-  <span class="lock"><i></i>LIVE OFF · PAPER</span></div>
- <div class="hero">
-  <svg viewBox="0 0 400 400" aria-hidden="true">
-   <defs><linearGradient id="gr" x1="0" x2="1"><stop offset="0" stop-color="#8b5cf6"/><stop offset="1" stop-color="#5eead4"/></linearGradient></defs>
-   <g fill="none" stroke-linecap="round">
-    <circle cx="200" cy="200" r="186" stroke="#8b5cf6" stroke-opacity=".25" stroke-width="1"/>
-    <circle cx="200" cy="200" r="186" stroke="url(#gr)" stroke-width="3" stroke-dasharray="90 1078"><animateTransform attributeName="transform" type="rotate" from="0 200 200" to="360 200 200" dur="14s" repeatCount="indefinite"/></circle>
-    <circle cx="200" cy="200" r="160" stroke="#c4b5fd" stroke-opacity=".5" stroke-width="1" stroke-dasharray="2 8"><animateTransform attributeName="transform" type="rotate" from="360 200 200" to="0 200 200" dur="40s" repeatCount="indefinite"/></circle>
-    <circle cx="200" cy="200" r="138" stroke="#8b5cf6" stroke-width="10" stroke-opacity=".18"/>
-    <circle id="arc" cx="200" cy="200" r="138" stroke="url(#gr)" stroke-width="10" stroke-dasharray="0 867" transform="rotate(-90 200 200)"/>
-    <circle cx="200" cy="200" r="112" stroke="#8b5cf6" stroke-opacity=".6" stroke-width="1.5" stroke-dasharray="40 14 8 14"><animateTransform attributeName="transform" type="rotate" from="0 200 200" to="-360 200 200" dur="22s" repeatCount="indefinite"/></circle>
-    <circle cx="200" cy="200" r="88" stroke="#5eead4" stroke-opacity=".35" stroke-width="1"/>
-    <g id="ticks" stroke="#c4b5fd" stroke-opacity=".5"></g>
-   </g></svg>
-  <div class="core"><div class="l">ΣΥΝΟΛΙΚΟ ΚΕΦΑΛΑΙΟ</div><div class="v" id="tot">$0</div><div class="d" id="dlt">&nbsp;</div></div>
- </div>
- <div class="boss"><span>BOSS</span><b>DIMITRIS PIGADAS</b></div>
- <div class="stats">
-  <div class="st"><div class="k">AGENTS</div><div class="n" id="sA">0</div></div>
-  <div class="st"><div class="k">TRADES</div><div class="n" id="sT">0</div></div>
-  <div class="st"><div class="k">ΝΙΚΕΣ</div><div class="n" id="sW">0%</div></div>
- </div>
- <div class="grid" id="grid"></div>
- <div class="foot" id="foot">ΣΥΓΧΡΟΝΙΣΜΟΣ…</div>
+<div id="boot"></div>
+<div class="hero"><canvas id="cv"></canvas><div class="scan"></div><div class="vig"></div>
+ <div class="br a"></div><div class="br b"></div><div class="br c"></div><div class="br d"></div>
+ <div class="ov top"><span>ΕΡΓΑΣΤΗΡΙΟ · <span id="clock">--:--:--</span></span><span class="lock"><i></i>LIVE OFF · PAPER</span></div>
+ <div class="ov tt"><div class="l">ΣΥΝΟΛΙΚΟ ΚΕΦΑΛΑΙΟ</div><div class="v" id="tot">$0</div><div class="d" id="dlt">&nbsp;</div></div>
+ <div class="ov bot"><div class="boss">BOSS<b id="bossn">DIMITRIS PIGADAS</b></div><div class="hint">ΣΥΡΕ ΓΙΑ ΠΕΡΙΣΤΡΟΦΗ · ΠΑΤΑ ΕΝΑΝ AGENT</div></div>
 </div>
+<div class="panel" id="pn"></div>
+<div class="stats"><div class="st"><div class="k">AGENTS</div><div class="n" id="sA">0</div></div><div class="st"><div class="k">TRADES</div><div class="n" id="sT">0</div></div><div class="st"><div class="k">ΝΙΚΕΣ</div><div class="n" id="sW">0%</div></div></div>
+<div class="grid" id="grid"></div>
+<div class="foot" id="foot">ΣΥΓΧΡΟΝΙΣΜΟΣ…</div>
 <script>
-const OWNER="pigadasdimitris-alt",REPO="meme-paper-bot";
-const INFO={"trench": {"job": "Νέα coins του pump.fun", "nick": "Trench"}, "orb": {"job": "Nasdaq: 1ο κερί της μέρας", "nick": "ORB Nasdaq"}, "rsi2": {"job": "Nasdaq: αγορά στις βουτιές", "nick": "RSI(2) Nasdaq"}, "ibs": {"job": "Nasdaq: κλείσιμο στο χαμηλό", "nick": "IBS Nasdaq"}, "rsi2c": {"job": "Crypto: αγορά στις βουτιές", "nick": "RSI(2) Crypto"}, "newhigh": {"job": "Crypto: κράτημα στα νέα υψηλά", "nick": "Νέο υψηλό"}, "surge": {"job": "Crypto: συνέχεια μετά από ακραία άνοδο", "nick": "Ακραία άνοδος"}, "compress": {"job": "Σπασίματα σε 11 coins", "nick": "Compression"}, "compress_vol2": {"job": "Σπασίματα με διπλό όγκο", "nick": "Comp · Όγκος 2×"}, "compress_calm_t2": {"job": "Σπασίματα σε ήρεμη αγορά", "nick": "Comp · Ήρεμη+T2"}, "compress_vol2_t2": {"job": "Σπασίματα, γρήγορη έξοδος", "nick": "Comp · Όγκος+T2"}, "attention": {"job": "Trending του CoinGecko", "nick": "Attention"}, "calls": {"job": "Calls από Telegram", "nick": "Telegram Calls"}, "pump": {"job": "Κυνηγά στημένα pumps", "nick": "Pump & Dump"}, "calls_half": {"job": "Calls · πουλά μισά στο +50%", "nick": "Calls · Μισά"}, "calls_tp50": {"job": "Calls · πουλά όλο στο +50%", "nick": "Calls · +50%"}, "kol": {"job": "Ακολουθεί τα μεγάλα πορτοφόλια", "nick": "KOL Wallets"}, "ndxmr": {"job": "Βουτιές σε 100 μετοχές του Nasdaq", "nick": "Βουτιές Nasdaq-100"}, "rsi2etf": {"job": "Βουτιές σε 25 αγορές (ETF)", "nick": "RSI(2) Πολυ-αγορά"}, "fxfix": {"job": "Short EUR/USD πριν το fixing (δοκιμή)", "nick": "EUR/USD ρολόι"}, "down4": {"job": "Αγοράζει ETF μετά από 4 πτώσεις στις 5 μέρες", "nick": "4 στις 5"}, "lev3": {"job": "Βουτιές σε Nasdaq/τσιπ/S&P με μόχλευση 3x", "nick": "RSI(2) 3x"}, "fast15": {"job": "Γρήγορα trades 3 ωρών σε BTC/ETH/SOL", "nick": "Γρήγορος 15′"}, "yolo": {"job": "Ακραίο πείραμα: ίδια σήματα με μόχλευση x10 σε BTC/ETH/SOL (paper)", "nick": "Ρουλέτα x10"}, "ibs5": {"job": "Αγοράζει QQQ/SPY στο χαμηλό του εύρους 5 ημερών", "nick": "IBS 5"}, "bearibs15": {"job": "Αγοράζει βουτιές σε 15 ETF μόνο σε πτωτική αγορά", "nick": "Αρκούδα IBS 15"}, "bearibs": {"job": "Αγοράζει βουτιές SPY/QQQ/IWM/DIA μόνο σε πτωτική αγορά", "nick": "Αρκούδα IBS"}, "tsmom": {"job": "Ακολουθεί την τάση σε 11 coins", "nick": "Τάση"}, "hlp": {"job": "Κατάθεση στο HLP vault", "nick": "HLP Vault"}, "funding": {"job": "Εισπράττει funding", "nick": "Funding"}, "trend": {"job": "Ακολουθεί την τάση", "nick": "Trend"}, "research": {"job": "Ψάχνει νέες στρατηγικές", "nick": "Ερευνητής"}, "copy": {"job": "Αντιγράφει πορτοφόλια", "nick": "Copy"}};
-let LAB={"updated": "2026-12-24T20:37:41Z", "since": "2026-11-24", "seconds": {"copy": 0.0, "orb": 0.0, "rsi2etf": 0.0, "fxfix": 0.0, "kol": 0.1, "ndxmr": 0.0, "fast15": 0.0, "bearibs15": 0.0, "hlp": 0.0, "calls": 25.7, "pump": 0.1, "compress_vol2": 0.2, "cycle": 26.2}, "rows": [{"key": "orb", "label": "ORB Nasdaq (QQQ)", "equity": 101.5, "start": 100.0, "trades": 17, "wins": 4, "open": 1, "rugs": 0, "last_run": "2026-12-24T20:37:15Z"}, {"key": "ndxmr", "label": "Βουτιές μετοχών Nasdaq-100", "equity": 100.88, "start": 100.0, "trades": 4, "wins": 4, "open": 0, "rugs": 0, "last_run": "2026-12-24T20:37:15Z"}, {"key": "hlp", "label": "HLP vault", "equity": 100.53, "start": 100.0, "trades": 0, "wins": 0, "open": 0, "rugs": 0, "last_run": "2026-12-24T20:37:15Z"}, {"key": "fxfix", "label": "EUR/USD ώρα fixing", "equity": 100.24, "start": 100.0, "trades": 3, "wins": 2, "open": 0, "rugs": 0, "last_run": "2026-12-24T20:37:15Z"}, {"key": "bearibs15", "label": "IBS πτωτικής αγοράς · 15 ETF", "equity": 100.0, "start": 100.0, "trades": 0, "wins": 0, "open": 0, "rugs": 0, "last_run": "2026-12-24T20:37:15Z"}, {"key": "rsi2etf", "label": "RSI(2) σε 25 αγορές", "equity": 98.93, "start": 100.0, "trades": 4, "wins": 0, "open": 0, "rugs": 0, "last_run": "2026-12-24T20:37:15Z"}, {"key": "compress_vol2", "label": "Compression · όγκος 2×", "equity": 98.36, "start": 100.0, "trades": 3, "wins": 1, "open": 0, "rugs": 0, "last_run": "2026-12-24T20:37:41Z"}, {"key": "fast15", "label": "Γρήγορο breakout 15′ (crypto)", "equity": 97.53, "start": 100.0, "trades": 74, "wins": 40, "open": 1, "rugs": 0, "last_run": "2026-12-24T20:37:15Z"}]};
-const $=id=>document.getElementById(id);
-const fm=n=>"$"+n.toLocaleString("el-GR",{minimumFractionDigits:2,maximumFractionDigits:2});
-const ticks=$("ticks");for(let i=0;i<72;i++){const a=i*5*Math.PI/180,r1=i%6?194:198,r2=204;ticks.insertAdjacentHTML("beforeend",`<line x1="${200+r1*Math.cos(a)}" y1="${200+r1*Math.sin(a)}" x2="${200+r2*Math.cos(a)}" y2="${200+r2*Math.sin(a)}"/>`)}
-function ringSVG(pct,good){const C=2*Math.PI*26,v=Math.max(0,Math.min(1,.5+pct/40));const col=good?"#5eead4":"#ff4d6d";
- return `<svg class="ring" viewBox="0 0 64 64"><circle cx="32" cy="32" r="26" fill="none" stroke="#8b5cf6" stroke-opacity=".25" stroke-width="5"/><circle cx="32" cy="32" r="26" fill="none" stroke="${col}" stroke-width="5" stroke-linecap="round" stroke-dasharray="${(C*v).toFixed(1)} ${C.toFixed(1)}" transform="rotate(-90 32 32)" style="filter:drop-shadow(0 0 4px ${col})"/><circle cx="32" cy="32" r="17" fill="none" stroke="#c4b5fd" stroke-opacity=".4" stroke-dasharray="2 4"><animateTransform attributeName="transform" type="rotate" from="0 32 32" to="360 32 32" dur="12s" repeatCount="indefinite"/></circle><text x="32" y="36" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">${pct>=0?"+":""}${pct.toFixed(1)}%</text></svg>`}
+const OWNER="pigadasdimitris-alt",REPO="meme-paper-bot",INFO={"trench": {"job": "Νέα coins του pump.fun", "nick": "Trench"}, "orb": {"job": "Nasdaq: 1ο κερί της μέρας", "nick": "ORB Nasdaq"}, "rsi2": {"job": "Nasdaq: αγορά στις βουτιές", "nick": "RSI(2) Nasdaq"}, "ibs": {"job": "Nasdaq: κλείσιμο στο χαμηλό", "nick": "IBS Nasdaq"}, "rsi2c": {"job": "Crypto: αγορά στις βουτιές", "nick": "RSI(2) Crypto"}, "newhigh": {"job": "Crypto: κράτημα στα νέα υψηλά", "nick": "Νέο υψηλό"}, "surge": {"job": "Crypto: συνέχεια μετά από ακραία άνοδο", "nick": "Ακραία άνοδος"}, "compress": {"job": "Σπασίματα σε 11 coins", "nick": "Compression"}, "compress_vol2": {"job": "Σπασίματα με διπλό όγκο", "nick": "Comp · Όγκος 2×"}, "compress_calm_t2": {"job": "Σπασίματα σε ήρεμη αγορά", "nick": "Comp · Ήρεμη+T2"}, "compress_vol2_t2": {"job": "Σπασίματα, γρήγορη έξοδος", "nick": "Comp · Όγκος+T2"}, "attention": {"job": "Trending του CoinGecko", "nick": "Attention"}, "calls": {"job": "Calls από Telegram", "nick": "Telegram Calls"}, "pump": {"job": "Κυνηγά στημένα pumps", "nick": "Pump & Dump"}, "calls_half": {"job": "Calls · πουλά μισά στο +50%", "nick": "Calls · Μισά"}, "calls_tp50": {"job": "Calls · πουλά όλο στο +50%", "nick": "Calls · +50%"}, "kol": {"job": "Ακολουθεί τα μεγάλα πορτοφόλια", "nick": "KOL Wallets"}, "ndxmr": {"job": "Βουτιές σε 100 μετοχές του Nasdaq", "nick": "Βουτιές Nasdaq-100"}, "rsi2etf": {"job": "Βουτιές σε 25 αγορές (ETF)", "nick": "RSI(2) Πολυ-αγορά"}, "fxfix": {"job": "Short EUR/USD πριν το fixing (δοκιμή)", "nick": "EUR/USD ρολόι"}, "down4": {"job": "Αγοράζει ETF μετά από 4 πτώσεις στις 5 μέρες", "nick": "4 στις 5"}, "lev3": {"job": "Βουτιές σε Nasdaq/τσιπ/S&P με μόχλευση 3x", "nick": "RSI(2) 3x"}, "fast15": {"job": "Γρήγορα trades 3 ωρών σε BTC/ETH/SOL", "nick": "Γρήγορος 15′"}, "yolo": {"job": "Ακραίο πείραμα: ίδια σήματα με μόχλευση x10 σε BTC/ETH/SOL (paper)", "nick": "Ρουλέτα x10"}, "ibs5": {"job": "Αγοράζει QQQ/SPY στο χαμηλό του εύρους 5 ημερών", "nick": "IBS 5"}, "bearibs15": {"job": "Αγοράζει βουτιές σε 15 ETF μόνο σε πτωτική αγορά", "nick": "Αρκούδα IBS 15"}, "bearibs": {"job": "Αγοράζει βουτιές SPY/QQQ/IWM/DIA μόνο σε πτωτική αγορά", "nick": "Αρκούδα IBS"}, "tsmom": {"job": "Ακολουθεί την τάση σε 11 coins", "nick": "Τάση"}, "hlp": {"job": "Κατάθεση στο HLP vault", "nick": "HLP Vault"}, "funding": {"job": "Εισπράττει funding", "nick": "Funding"}, "trend": {"job": "Ακολουθεί την τάση", "nick": "Trend"}, "research": {"job": "Ψάχνει νέες στρατηγικές", "nick": "Ερευνητής"}, "copy": {"job": "Αντιγράφει πορτοφόλια", "nick": "Copy"}};let LAB={"updated": "2026-12-24T20:43:45Z", "since": "2026-11-24", "seconds": {"copy": 0.0, "orb": 0.1, "rsi2etf": 0.0, "fxfix": 0.0, "kol": 0.0, "ndxmr": 0.0, "fast15": 0.0, "bearibs15": 0.0, "hlp": 0.0, "calls": 26.3, "pump": 3.7, "compress_vol2": 0.3, "cycle": 30.4}, "rows": [{"key": "orb", "label": "ORB Nasdaq (QQQ)", "equity": 101.5, "start": 100.0, "trades": 17, "wins": 4, "open": 1, "rugs": 0, "last_run": "2026-12-24T20:43:15Z"}, {"key": "ndxmr", "label": "Βουτιές μετοχών Nasdaq-100", "equity": 100.88, "start": 100.0, "trades": 4, "wins": 4, "open": 0, "rugs": 0, "last_run": "2026-12-24T20:43:15Z"}, {"key": "hlp", "label": "HLP vault", "equity": 100.53, "start": 100.0, "trades": 0, "wins": 0, "open": 0, "rugs": 0, "last_run": "2026-12-24T20:43:15Z"}, {"key": "fxfix", "label": "EUR/USD ώρα fixing", "equity": 100.24, "start": 100.0, "trades": 3, "wins": 2, "open": 0, "rugs": 0, "last_run": "2026-12-24T20:43:15Z"}, {"key": "bearibs15", "label": "IBS πτωτικής αγοράς · 15 ETF", "equity": 100.0, "start": 100.0, "trades": 0, "wins": 0, "open": 0, "rugs": 0, "last_run": "2026-12-24T20:43:15Z"}, {"key": "rsi2etf", "label": "RSI(2) σε 25 αγορές", "equity": 98.93, "start": 100.0, "trades": 4, "wins": 0, "open": 0, "rugs": 0, "last_run": "2026-12-24T20:43:15Z"}, {"key": "compress_vol2", "label": "Compression · όγκος 2×", "equity": 98.36, "start": 100.0, "trades": 3, "wins": 1, "open": 0, "rugs": 0, "last_run": "2026-12-24T20:43:45Z"}, {"key": "fast15", "label": "Γρήγορο breakout 15′ (crypto)", "equity": 97.53, "start": 100.0, "trades": 74, "wins": 40, "open": 1, "rugs": 0, "last_run": "2026-12-24T20:43:15Z"}]};
+const $=id=>document.getElementById(id),fm=n=>"$"+n.toLocaleString("el-GR",{minimumFractionDigits:2,maximumFractionDigits:2});
+// ---------- boot ----------
+(function(){const L=[["s","ΕΝΕΡΓΟΠΟΙΗΣΗ ΠΥΡΗΝΑ…"],["","ΣΥΝΔΕΣΗ ΜΕ ΑΓΟΡΕΣ ………… OK"],["","ΣΥΝΔΕΣΗ ΜΕ SOLANA ………… OK"],["","ΕΛΕΓΧΟΣ ΑΣΦΑΛΕΙΑΣ ………… OK"],["","LIVE TRADING ………… ΚΛΕΙΣΤΟ"],["big","ΚΑΛΩΣΗΡΘΕΣ, BOSS"]];
+ const b=$("boot");L.forEach((x,i)=>{const d=document.createElement("div");d.className=x[0];d.textContent=x[1];b.appendChild(d);setTimeout(()=>d.style.opacity=1,300+i*380)});
+ setTimeout(()=>{b.style.opacity=0;setTimeout(()=>b.remove(),900)},300+L.length*380+500)})();
+// ---------- data ----------
+let SEL=-1,NODES=[];
 function render(){
  const rows=LAB.rows||[];let eq=0,st=0,tr=0,wi=0;
- $("grid").innerHTML=rows.map((r,i)=>{
-  eq+=r.equity;st+=r.start;tr+=r.trades;wi+=r.wins;
-  const pct=100*(r.equity/r.start-1),inf=INFO[r.key]||{},nick=inf.nick||r.label,job=inf.job||r.label;
-  const wr=r.trades?Math.round(100*r.wins/r.trades):0,dead=r.equity<92&&r.trades>=20;
-  return `<div class="ag" style="animation-delay:${i*70}ms">${ringSVG(pct,pct>=0)}<div><div class="nm">${nick}</div><div class="jb">${job}</div>
-  <div class="row"><b class="${pct>=0?"up":"dn"}">${fm(r.equity)}</b><span>${r.trades} trades · ${wr}%</span></div>
-  <div class="row" style="margin-top:4px"><span class="tag">${r.open?"ΑΝΟΙΧΤΗ ΘΕΣΗ":"ΣΕ ΑΝΑΜΟΝΗ"}</span>${dead?'<span class="tag rm">ΓΙΑ ΑΠΟΣΥΡΣΗ</span>':""}</div></div></div>`}).join("");
+ NODES=rows.map((r,i)=>{eq+=r.equity;st+=r.start;tr+=r.trades;wi+=r.wins;const n=rows.length,k=i+.5,phi=Math.acos(1-2*k/n),th=Math.PI*(1+Math.sqrt(5))*k;
+  const inf=INFO[r.key]||{};return{r,x:Math.cos(th)*Math.sin(phi),y:Math.cos(phi),z:Math.sin(th)*Math.sin(phi),nick:inf.nick||r.label,job:inf.job||r.label,pct:100*(r.equity/r.start-1),ph:Math.random()*6}});
  const d=eq-st,dp=st?100*d/st:0;
  $("tot").textContent=fm(eq);
- $("dlt").innerHTML=`<span class="${d>=0?"up":"dn"}">${d>=0?"+":""}${fm(d).replace("$","")}$ · ${dp>=0?"+":""}${dp.toFixed(2)}%</span>`;
+ $("dlt").innerHTML=`<span class="${d>=0?"up":"dn"}">${d>=0?"+":""}${d.toFixed(2)}$ · ${dp>=0?"+":""}${dp.toFixed(2)}%</span>`;
  $("sA").textContent=rows.length;$("sT").textContent=tr;$("sW").textContent=(tr?Math.round(100*wi/tr):0)+"%";
- const v=Math.max(0,Math.min(1,.5+dp/20));$("arc").setAttribute("stroke-dasharray",(867*v).toFixed(0)+" 867");
+ $("grid").innerHTML=NODES.map((n,i)=>{const r=n.r;return `<div class="ag ${i===SEL?"sel":""}" data-i="${i}" style="animation-delay:${i*50}ms"><div><div class="nm">${n.nick}</div><div class="jb">${r.trades} trades · ${r.trades?Math.round(100*r.wins/r.trades):0}% νίκες</div></div><div class="e ${n.pct>=0?"up":"dn"}">${fm(r.equity)}<small>${n.pct>=0?"+":""}${n.pct.toFixed(1)}%</small></div></div>`}).join("");
+ document.querySelectorAll(".ag").forEach(e=>e.onclick=()=>pick(+e.dataset.i));
  $("foot").textContent="ΤΕΛΕΥΤΑΙΑ ΕΝΗΜΕΡΩΣΗ "+(LAB.updated||"").replace("T"," ").replace("Z"," UTC");
+ if(SEL>=0)pick(SEL,true);
 }
+function pick(i,keep){if(!keep&&SEL===i){SEL=-1;$("pn").classList.remove("on");render();return}SEL=i;const n=NODES[i],r=n.r;
+ $("pn").innerHTML=`<h3>${n.nick}</h3><p>${n.job}</p><div class="kv"><div>ΚΕΦΑΛΑΙΟ<b class="${n.pct>=0?"up":"dn"}">${fm(r.equity)}</b></div><div>ΑΠΟΔΟΣΗ<b class="${n.pct>=0?"up":"dn"}">${n.pct>=0?"+":""}${n.pct.toFixed(2)}%</b></div><div>TRADES<b>${r.trades}</b></div><div>ΘΕΣΕΙΣ<b>${r.open?"ΑΝΟΙΧΤΗ":"ΚΑΜΙΑ"}</b></div></div>`;
+ $("pn").classList.add("on");if(!keep){document.querySelectorAll(".ag").forEach(e=>e.classList.toggle("sel",+e.dataset.i===i))}}
 async function pull(){try{const r=await fetch(`https://raw.githubusercontent.com/${OWNER}/${REPO}/main/docs/lab.json?t=${Date.now()}`,{cache:"no-store"});if(r.ok){LAB=await r.json();render()}}catch(e){}}
 render();pull();setInterval(pull,60000);
 setInterval(()=>{$("clock").textContent=new Date().toLocaleTimeString("el-GR",{hour12:false})},1000);
-// background: perspective grid + data particles
-const cv=$("bg"),cx=cv.getContext("2d");let W,H,P=[];
-function size(){const d=Math.min(2,devicePixelRatio||1);W=cv.width=innerWidth*d;H=cv.height=innerHeight*d;cx.setTransform(1,0,0,1,0,0);P=Array.from({length:60},()=>({x:Math.random()*W,y:Math.random()*H,s:.3+Math.random()*1.2,v:.2+Math.random()*.8}))}
+// scramble name
+(function(){const el=$("bossn"),t="DIMITRIS PIGADAS",ch="ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩ#%&01";let f=0;const iv=setInterval(()=>{el.textContent=t.split("").map((c,i)=>c===" "?" ":(i<f/2?c:ch[Math.random()*ch.length|0])).join("");if(++f>t.length*2+6){el.textContent=t;clearInterval(iv)}},45)})();
+setInterval(()=>{if(Math.random()<.5){const e=$("tot");e.classList.remove("glitch");void e.offsetWidth;e.classList.add("glitch")}},4200);
+// ---------- hologram ----------
+const cv=$("cv"),cx=cv.getContext("2d");let W,H,D,R;let ay=0,ax=-.35,vy=.004,vx=0,drag=false,lx=0,ly=0,moved=0;
+function size(){D=Math.min(2,devicePixelRatio||1);const b=cv.getBoundingClientRect();W=cv.width=b.width*D;H=cv.height=b.height*D;R=Math.min(W,H)*.36}
 addEventListener("resize",size);size();
-let t0=0;function loop(t){cx.clearRect(0,0,W,H);
- const g=cx.createRadialGradient(W/2,H*.28,10,W/2,H*.28,H*.8);g.addColorStop(0,"rgba(90,40,180,.35)");g.addColorStop(1,"rgba(7,3,15,0)");cx.fillStyle=g;cx.fillRect(0,0,W,H);
- cx.strokeStyle="rgba(139,92,246,.16)";cx.lineWidth=1;const hz=H*.62,off=(t/40)%60;
- for(let i=-14;i<=14;i++){cx.beginPath();cx.moveTo(W/2+i*20,hz);cx.lineTo(W/2+i*(W/12),H);cx.stroke()}
- for(let k=0;k<12;k++){const y=hz+Math.pow((k*60+off)/720,2.2)*(H-hz)*1.6;if(y<H){cx.beginPath();cx.moveTo(0,y);cx.lineTo(W,y);cx.stroke()}}
- cx.fillStyle="rgba(196,181,253,.7)";for(const p of P){p.y-=p.v;if(p.y<0){p.y=H;p.x=Math.random()*W}cx.fillRect(p.x,p.y,p.s*1.4,p.s*1.4)}
- requestAnimationFrame(loop)}requestAnimationFrame(loop);
+const PTS=[];for(let i=0;i<520;i++){const k=i+.5,phi=Math.acos(1-2*k/520),th=Math.PI*(1+Math.sqrt(5))*k;PTS.push([Math.cos(th)*Math.sin(phi),Math.cos(phi),Math.sin(th)*Math.sin(phi)])}
+const PAR=Array.from({length:70},()=>({x:Math.random(),y:Math.random(),s:Math.random()*1.6+.4,v:Math.random()*.0007+.0002}));
+const COL=Array.from({length:2},()=>({y:0,t:Array.from({length:40},()=>Math.random().toString(16).slice(2,8))}));
+function proj(x,y,z){const cy=Math.cos(ay),sy=Math.sin(ay),cX=Math.cos(ax),sX=Math.sin(ax);let X=x*cy+z*sy,Z=-x*sy+z*cy,Y=y*cX-Z*sX;Z=y*sX+Z*cX;const s=3.4/(3.4-Z*1.1);return{x:W/2+X*R*s,y:H*.5+Y*R*s,z:Z,s}}
+function ring(rad,yy,n,col,al){cx.strokeStyle=col;cx.globalAlpha=al;cx.beginPath();for(let i=0;i<=n;i++){const a=i/n*Math.PI*2,p=proj(Math.cos(a)*rad,yy,Math.sin(a)*rad);i?cx.lineTo(p.x,p.y):cx.moveTo(p.x,p.y)}cx.stroke()}
+function frame(t){
+ cx.setTransform(1,0,0,1,0,0);cx.clearRect(0,0,W,H);
+ const g=cx.createRadialGradient(W/2,H*.5,0,W/2,H*.5,R*2.4);g.addColorStop(0,"rgba(110,50,220,.45)");g.addColorStop(.5,"rgba(60,20,130,.18)");g.addColorStop(1,"rgba(5,2,16,0)");cx.fillStyle=g;cx.fillRect(0,0,W,H);
+ // floor grid
+ cx.lineWidth=D;cx.globalAlpha=.25;cx.strokeStyle="#8b5cf6";const hz=H*.78;
+ for(let i=-10;i<=10;i++){cx.beginPath();cx.moveTo(W/2+i*W*.02,hz);cx.lineTo(W/2+i*W*.16,H);cx.stroke()}
+ const off=(t/60)%1;for(let k=0;k<9;k++){const y=hz+Math.pow((k+off)/9,2)*(H-hz);cx.beginPath();cx.moveTo(0,y);cx.lineTo(W,y);cx.stroke()}
+ // particles
+ cx.globalAlpha=.7;cx.fillStyle="#c4b5fd";for(const p of PAR){p.y-=p.v;if(p.y<0)p.y=1;cx.fillRect(p.x*W,p.y*H,p.s*D,p.s*D)}
+ // data columns
+ cx.font=(9*D)+"px monospace";cx.fillStyle="#8b5cf6";cx.globalAlpha=.25;
+ COL.forEach((c,k)=>{c.y=(c.y+.25*D)%(12*D);c.t.forEach((s,i)=>cx.fillText(s,k?W-52*D:8*D,(i*12*D+c.y)%H))});
+ // auto rotate / inertia
+ if(!drag){ay+=vy;ax+=(-.35-ax)*.01;vx*=.95;ay+=vx}
+ // orbit rings
+ cx.lineWidth=1.2*D;ring(1.45,0,90,"#c4b5fd",.35);
+ cx.setLineDash([4*D,8*D]);ring(1.7,.15,120,"#8b5cf6",.4);ring(1.2,-.2,90,"#5eead4",.25);cx.setLineDash([]);
+ // globe points
+ const pulse=.5+.5*Math.sin(t/500);
+ const pr=PTS.map(p=>proj(p[0],p[1],p[2]));
+ for(const p of pr){const a=.3+.7*((p.z+1)/2);cx.globalAlpha=a;cx.fillStyle=p.z>0?"#d8ccff":"#8b5cf6";const s=(1+p.s)*D*.9;cx.fillRect(p.x,p.y,s,s)}
+ // latitude lines
+ cx.lineWidth=D;for(const yy of [-.6,-.2,.2,.6]){ring(Math.sqrt(1-yy*yy),yy,70,"#8b5cf6",.22)}
+ // core
+ const c0=proj(0,0,0),cg=cx.createRadialGradient(c0.x,c0.y,0,c0.x,c0.y,R*(.45+.1*pulse));cg.addColorStop(0,"rgba(255,255,255,.95)");cg.addColorStop(.25,"rgba(232,121,249,.7)");cg.addColorStop(1,"rgba(139,92,246,0)");cx.globalAlpha=1;cx.fillStyle=cg;cx.beginPath();cx.arc(c0.x,c0.y,R*.55,0,7);cx.fill();
+ // nodes
+ const items=NODES.map((n,i)=>({n,i,p:proj(n.x*1.28,n.y*1.28,n.z*1.28)})).sort((a,b)=>a.p.z-b.p.z);
+ for(const {n,i,p} of items){const col=n.pct>=0?"94,234,212":"255,77,109",sel=i===SEL;
+  cx.globalAlpha=.4*((p.z+1.3)/2.6)+.15;cx.strokeStyle=`rgb(${col})`;cx.lineWidth=D;cx.beginPath();cx.moveTo(c0.x,c0.y);cx.lineTo(p.x,p.y);cx.stroke();
+  const q=((t/1800+n.ph)%1),px=c0.x+(p.x-c0.x)*q,py=c0.y+(p.y-c0.y)*q;cx.globalAlpha=.95;cx.fillStyle="#fff";cx.beginPath();cx.arc(px,py,2*D,0,7);cx.fill();
+  const rad=(7+Math.min(10,Math.abs(n.pct)*1.2))*D*p.s*.8+(sel?4*D:0),gg=cx.createRadialGradient(p.x,p.y,0,p.x,p.y,rad*2.4);gg.addColorStop(0,`rgba(${col},.95)`);gg.addColorStop(1,`rgba(${col},0)`);
+  cx.globalAlpha=.4+.6*((p.z+1.3)/2.6);cx.fillStyle=gg;cx.beginPath();cx.arc(p.x,p.y,rad*2.4,0,7);cx.fill();cx.fillStyle="#fff";cx.beginPath();cx.arc(p.x,p.y,rad*.35,0,7);cx.fill();
+  if(sel){cx.strokeStyle="#fff";cx.lineWidth=1.5*D;cx.strokeRect(p.x-rad*1.4,p.y-rad*1.4,rad*2.8,rad*2.8)}
+  cx.globalAlpha=.55+.45*((p.z+1.3)/2.6);cx.fillStyle="#fff";cx.font=`${(sel?11:9.5)*D}px monospace`;cx.textAlign="center";cx.fillText(n.nick.toUpperCase().slice(0,16),p.x,p.y-rad*1.7);n.sx=p.x/D;n.sy=p.y/D}
+ // radar
+ const rx=46*D,ry=H*.80-30*D,rr=34*D;cx.globalAlpha=.7;cx.lineWidth=D;cx.strokeStyle="#8b5cf6";cx.beginPath();cx.arc(rx,ry,rr,0,7);cx.stroke();cx.beginPath();cx.arc(rx,ry,rr*.5,0,7);cx.stroke();
+ const sw=t/700%(Math.PI*2);cx.strokeStyle="#5eead4";cx.beginPath();cx.moveTo(rx,ry);cx.lineTo(rx+Math.cos(sw)*rr,ry+Math.sin(sw)*rr);cx.stroke();
+ NODES.forEach((n,i)=>{const a=i/NODES.length*Math.PI*2,d=Math.max(.2,Math.min(1,.6+n.pct/10));cx.fillStyle=n.pct>=0?"#5eead4":"#ff4d6d";cx.fillRect(rx+Math.cos(a)*rr*d-D,ry+Math.sin(a)*rr*d-D,2*D,2*D)});
+ cx.globalAlpha=1;requestAnimationFrame(frame)}
+requestAnimationFrame(frame);
+// ---------- touch ----------
+function pt(e){const t=e.touches?e.touches[0]:e;return[t.clientX,t.clientY]}
+cv.addEventListener("pointerdown",e=>{drag=true;moved=0;[lx,ly]=pt(e);cv.setPointerCapture(e.pointerId)});
+cv.addEventListener("pointermove",e=>{if(!drag)return;const[x,y]=pt(e),dx=x-lx,dy=y-ly;moved+=Math.abs(dx)+Math.abs(dy);ay+=dx*.008;ax=Math.max(-1.1,Math.min(1.1,ax+dy*.006));vx=dx*.0008;lx=x;ly=y});
+cv.addEventListener("pointerup",e=>{drag=false;if(moved<8){const b=cv.getBoundingClientRect(),x=e.clientX-b.left,y=e.clientY-b.top;let best=-1,bd=34;NODES.forEach((n,i)=>{const d=Math.hypot((n.sx||0)-x,(n.sy||0)-y);if(d<bd){bd=d;best=i}});if(best>=0){pick(best);$("pn").scrollIntoView({behavior:"smooth",block:"nearest"})}}});
 </script></body></html>
