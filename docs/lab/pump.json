@@ -2,37 +2,8 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 6718970.37211218,
+ "balance": 6718970.347051342,
  "positions": [
-  {
-   "id": 4039,
-   "kind": "call",
-   "mint": "8RXajqePTQccu34s3pmD4BMnHh152xuEzZgoqrhKPDGt",
-   "name": "RACCT",
-   "channel": "SpyDefiLive",
-   "entry_market": 0.0001030891192,
-   "entry": 0.000107212683968,
-   "notional": 10.0,
-   "entry_time": "2026-12-25T09:12:02Z",
-   "entry_ts": 1798189922,
-   "pool": "HG4WsTzZGcKhVi6SRMAJvzrgPYH9RxDUFBhyFkSt7fnX",
-   "flags": [
-    "οι πρώτοι αγοραστές πουλάνε ήδη"
-   ],
-   "insiders": {
-    "Bapcdwy318WjUcQhUiZWgUksdZpRSWWWsXfvWKf31nH9": 607.28,
-    "GoneDviiDx7cnXg3e72LMJh6a2k3NZPpr3i7eMJoJUTu": 472.67,
-    "BANGeR3NupnmTsLE6jfBAQ8bjaeUGhEEiBS4S7WQPUMP": 460.2,
-    "EztzcLFzG1B2SqrS5XHLcrfXwUG89P4vbVDVtGBzcvCJ": 345.36,
-    "A2HUUd8Xgvp8SRAnotCm6i1xSNFccK1Y5R6UUSrSSXAS": 208.42
-   },
-   "cluster_pct": 0.0,
-   "peak_pct": 91.4,
-   "low_pct": -1.3,
-   "value": 0.8256,
-   "missing": 0,
-   "last_pct": 17.28
-  },
   {
    "id": 4048,
    "kind": "call",
@@ -56,9 +27,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 13.3,
    "low_pct": -33.0,
-   "value": -3.162,
+   "value": -3.1803,
    "missing": 0,
-   "last_pct": -25.92
+   "last_pct": -26.12
   },
   {
    "id": 4051,
@@ -28568,6 +28539,29 @@
    "pnl_pct": -48.89,
    "reason": "SL -40%",
    "hold_min": 0.0
+  },
+  {
+   "id": 4039,
+   "kind": "call",
+   "mint": "8RXajqePTQccu34s3pmD4BMnHh152xuEzZgoqrhKPDGt",
+   "name": "RACCT",
+   "channel": "SpyDefiLive",
+   "entry_time": "2026-12-25T09:12:02Z",
+   "entry_market": 0.0001030891192,
+   "flags": [
+    "οι πρώτοι αγοραστές πουλάνε ήδη"
+   ],
+   "cluster_pct": 0.0,
+   "peak_pct": 91.4,
+   "low_pct": -1.3,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-25T12:48:00Z",
+   "exit_market": 0.0001114,
+   "pnl": -0.0251,
+   "pnl_pct": -0.25,
+   "reason": "κλείδωμα κέρδους (κορυφή +91%)",
+   "hold_min": 216.0
   }
  ],
  "seen": {},
@@ -28577,7 +28571,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 36716,
+  "scans": 36718,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 84,
@@ -28585,14 +28579,6 @@
   "bubbles_err": "rugcheck: χωρίς απάντηση"
  },
  "equity_history": [
-  [
-   "2026-12-21T11:18:37Z",
-   2879126.5132
-  ],
-  [
-   "2026-12-21T11:19:46Z",
-   2879126.6774
-  ],
   [
    "2026-12-21T11:20:36Z",
    2879127.1184
@@ -48584,13 +48570,17 @@
   [
    "2026-12-25T12:45:33Z",
    6718966.9459
+  ],
+  [
+   "2026-12-25T12:45:37Z",
+   6718966.9459
+  ],
+  [
+   "2026-12-25T12:48:00Z",
+   6718966.077
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-23T20:39:28Z",
-   "msg": "ΑΓΟΡΑ Ollie [SpyDefiLive] — call @ 2.69472e-05 · σημάδια: φούσκωσε ήδη πριν το call"
-  },
   {
    "t": "2026-12-23T20:39:28Z",
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα Adrien [SpyDefiLive] — φούσκωσε ήδη πριν το call, οι πρώτοι αγοραστές πουλάνε ήδη, ρηχό pool"
@@ -49786,9 +49776,13 @@
   {
    "t": "2026-12-25T12:43:10Z",
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα BRICK [SpyDefiLive] — φούσκωσε ήδη πριν το call, ρηχό pool"
+  },
+  {
+   "t": "2026-12-25T12:48:00Z",
+   "msg": "ΚΛΕΙΣΙΜΟ RACCT — κλείδωμα κέρδους (κορυφή +91%) — -0.03$ (κορυφή +91%)"
   }
  ],
- "last_run": "2026-12-25T12:45:33Z",
+ "last_run": "2026-12-25T12:48:00Z",
  "next_id": 4055,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -49847,10 +49841,10 @@
    },
    "cluster_pct": null,
    "peak_pct": 24.0,
-   "low_pct": -18.4,
-   "value": -2.4686,
+   "low_pct": -25.1,
+   "value": -3.0852,
    "missing": 0,
-   "last_pct": -18.41
+   "last_pct": -25.09
   }
  ],
  "events": [],
@@ -50280,10 +50274,10 @@
   "79aL4AUbvM11CQiiwQVChZu4ZMitw1zZ8ndVe1NNpump": 1798201679,
   "7dwDRTZe7NfhqVWbWQG5BcKmXh6Qobcyu1LsxuoJyZ4w": 1798202590
  },
- "last_dump_check": 1798202733,
+ "last_dump_check": 1798202880,
  "shield": {
-  "taken": 1258,
-  "taken_pnl": 6718869.9616,
+  "taken": 1259,
+  "taken_pnl": 6718869.9365,
   "blocked": 2790,
   "blocked_pnl": 253566942.0716,
   "cluster_n": 15,
