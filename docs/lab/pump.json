@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 7143244.74558075,
+ "balance": 7143239.765019884,
  "positions": [
   {
    "id": 4185,
@@ -79,9 +79,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 40.2,
    "low_pct": -16.2,
-   "value": 2.9412,
+   "value": 1.9051,
    "missing": 0,
-   "last_pct": 40.2
+   "last_pct": 28.97
   },
   {
    "id": 4213,
@@ -111,35 +111,6 @@
    "value": -0.7061,
    "missing": 0,
    "last_pct": 0.68
-  },
-  {
-   "id": 4219,
-   "kind": "call",
-   "mint": "BsZoox56dTyBeYgAf1Yw5Fyz5yhSLfcYnyn41M5hcoCc",
-   "name": "WIN",
-   "channel": "SpyDefiLive",
-   "entry_market": 2.797125261e-05,
-   "entry": 2.90901027144e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-26T18:10:29Z",
-   "entry_ts": 1798308629,
-   "pool": "EDChnvkZYuRGvMGH8Z5vp9nWHL6Eeav2zpFYNJyBSVM6",
-   "flags": [
-    "ρηχό pool"
-   ],
-   "insiders": {
-    "7V3KzkgHXGy5zfR9DzE8c1yy8Z99QsuDqATPQ3hCyAVv": 600.0,
-    "AkmCDiPYYpaE1Fm5LmkxERUPHFHuEUhZakYnvVs5eSYu": 489.63,
-    "Dxaay2USVAxQswvG9zGnorTXmYzx3oGqiYpGhVU27rsR": 191.55,
-    "6uhYnuCvnPbsF7T434fdELX1n2ZfknKPKE9YCLA9DeVJ": 146.4,
-    "CeXodgzbzq1jHfNSm8a5QeDq4GhdM69ZGFDYvhxgWhCJ": 128.01
-   },
-   "cluster_pct": 4.89,
-   "peak_pct": 7.3,
-   "low_pct": -22.9,
-   "value": -2.8817,
-   "missing": 0,
-   "last_pct": -22.89
   },
   {
    "id": 4221,
@@ -30078,6 +30049,29 @@
    "pnl_pct": 108.89,
    "reason": "TP +100%",
    "hold_min": 7.8
+  },
+  {
+   "id": 4219,
+   "kind": "call",
+   "mint": "BsZoox56dTyBeYgAf1Yw5Fyz5yhSLfcYnyn41M5hcoCc",
+   "name": "WIN",
+   "channel": "SpyDefiLive",
+   "entry_time": "2026-12-26T18:10:29Z",
+   "entry_market": 2.797125261e-05,
+   "flags": [
+    "ρηχό pool"
+   ],
+   "cluster_pct": 4.89,
+   "peak_pct": 7.3,
+   "low_pct": -45.6,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-26T18:43:12Z",
+   "exit_market": 1.521e-05,
+   "pnl": -4.9806,
+   "pnl_pct": -49.81,
+   "reason": "SL -40%",
+   "hold_min": 32.7
   }
  ],
  "seen": {},
@@ -30087,7 +30081,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 38311,
+  "scans": 38313,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 84,
@@ -30095,14 +30089,6 @@
   "bubbles_err": "rugcheck: χωρίς απάντηση"
  },
  "equity_history": [
-  [
-   "2026-12-22T20:46:38Z",
-   4897909.0179
-  ],
-  [
-   "2026-12-22T20:47:49Z",
-   4897909.0104
-  ],
   [
    "2026-12-22T20:48:38Z",
    4897909.0104
@@ -50094,13 +50080,17 @@
   [
    "2026-12-26T18:41:11Z",
    7143240.055
+  ],
+  [
+   "2026-12-26T18:42:36Z",
+   7143240.7647
+  ],
+  [
+   "2026-12-26T18:43:12Z",
+   7143236.92
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-24T23:50:15Z",
-   "msg": "ΑΓΟΡΑ Town [SpyDefiLive] — call @ 4.33312e-05 · σημάδια: ρηχό pool"
-  },
   {
    "t": "2026-12-25T00:03:05Z",
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα WIRED [GemsmineEth] — φούσκωσε ήδη πριν το call, ολοκαίνουριο pool"
@@ -51296,9 +51286,13 @@
   {
    "t": "2026-12-26T18:40:31Z",
    "msg": "ΚΛΕΙΣΙΜΟ didi — TP +100% — +10.89$ (κορυφή +126%)"
+  },
+  {
+   "t": "2026-12-26T18:43:12Z",
+   "msg": "ΚΛΕΙΣΙΜΟ WIN — SL -40% — -4.98$ (κορυφή +7%)"
   }
  ],
- "last_run": "2026-12-26T18:41:11Z",
+ "last_run": "2026-12-26T18:43:12Z",
  "next_id": 4223,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -51360,36 +51354,6 @@
    "value": 1.4072,
    "missing": 0,
    "last_pct": 23.58
-  },
-  {
-   "id": 4222,
-   "kind": "call",
-   "mint": "6e5fcX4QcWX96dT8AfFgMxi32tpmRhYhdSc71dGHseRp",
-   "name": "Utopia",
-   "channel": "SpyDefiLive",
-   "entry_market": 2.137196931e-05,
-   "entry": 2.2226848082400002e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-26T18:37:11Z",
-   "entry_ts": 1798310231,
-   "pool": "8n2wuQjpLj14CiNFL6GHcEa57EDR58Tb7cUMdXxdia3c",
-   "flags": [
-    "ρηχό pool",
-    "ολοκαίνουριο pool"
-   ],
-   "insiders": {
-    "2QdqYaHB25VGhtjn5w6yjGosDobFH3mjoEWV1SZd5Pww": 386.06,
-    "3RyJQ3o2GkbTWbz4zbUeGwkNZGg23XChVYLzKjvNBa5v": 118.11,
-    "G2wPqGvq2ooDd993BGvwSNLqTAbmJj87tDhNBZsae7A4": 98.14,
-    "3PpgE1PkUoftrPkZ5TcYzqaVHJs27baJsd4WathmNkuP": 91.98,
-    "JAP5hC5dxCz8Q9kKXMshRKEwoN7fXX3JFpkKQ7Mo5zC2": 89.44
-   },
-   "cluster_pct": null,
-   "peak_pct": 20.1,
-   "low_pct": -27.1,
-   "value": -1.3186,
-   "missing": 0,
-   "last_pct": -5.95
   }
  ],
  "events": [],
@@ -51405,8 +51369,6 @@
   "BkoBFAQVE1jGaceximbprgUg4ZRDHtKvBkEHA669pump": 1798255018,
   "6mfUBPukxABGkmxDazXKKpZR9226fw4etVLvyd91ETCH": 1798214765,
   "EpFTb2XcGiMyGLykZ9VYmyPWz2AHEwAggqSbwJpypump": 1798153938,
-  "FoZeKd2fxzGtT8o8bgAyLqXou9J1pbdncd1Zgayvpump": 1798051386,
-  "4yvcHJjXLaswtqhQsh1vySwKfpecA5MakGwMLMqapump": 1798051386,
   "71o2bQRc6uf74h4p2o9TB9NQSwWcLub991kcQTt7pump": 1798051678,
   "4axr3zpW9fAcELMQrGhoTpigqQNZMgAsxkLivQT8pump": 1798052028,
   "GLqByiGLWL5LvYwFjYR792M6NjkBAnBEm5JQE1iLpump": 1798053339,
@@ -51796,12 +51758,12 @@
   "dtnW33eVqxCNvt3cFTHe6hYWmBwPyHtjnwdQ6Cjpump": 1798310109,
   "6e5fcX4QcWX96dT8AfFgMxi32tpmRhYhdSc71dGHseRp": 1798310231
  },
- "last_dump_check": 1798310471,
+ "last_dump_check": 1798310592,
  "shield": {
-  "taken": 1321,
-  "taken_pnl": 7143144.3349,
-  "blocked": 2891,
-  "blocked_pnl": 253612484.7081,
+  "taken": 1322,
+  "taken_pnl": 7143139.3543,
+  "blocked": 2892,
+  "blocked_pnl": 253612480.1545,
   "cluster_n": 16,
   "cluster_pnl": -62.9752
  },
@@ -122570,6 +122532,30 @@
    "pnl_pct": 1.47,
    "reason": "κλείδωμα κέρδους (κορυφή +60%)",
    "hold_min": 16.3
+  },
+  {
+   "id": 4222,
+   "kind": "call",
+   "mint": "6e5fcX4QcWX96dT8AfFgMxi32tpmRhYhdSc71dGHseRp",
+   "name": "Utopia",
+   "channel": "SpyDefiLive",
+   "entry_time": "2026-12-26T18:37:11Z",
+   "entry_market": 2.137196931e-05,
+   "flags": [
+    "ρηχό pool",
+    "ολοκαίνουριο pool"
+   ],
+   "cluster_pct": null,
+   "peak_pct": 20.1,
+   "low_pct": -41.0,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-26T18:42:36Z",
+   "exit_market": 1.261e-05,
+   "pnl": -4.5536,
+   "pnl_pct": -45.54,
+   "reason": "SL -40%",
+   "hold_min": 5.4
   }
  ],
  "wallets": {
