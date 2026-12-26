@@ -2,37 +2,8 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 7123665.713479936,
+ "balance": 7123665.639760332,
  "positions": [
-  {
-   "id": 4102,
-   "kind": "call",
-   "mint": "ZEZr9GMaP65S7a4mYMmVgxJaQGtkdpxEW4hp3UQpump",
-   "name": "PEARL",
-   "channel": "SpyDefiLive",
-   "entry_market": 0.0003384953745,
-   "entry": 0.00035203518948,
-   "notional": 10.0,
-   "entry_time": "2026-12-25T20:23:44Z",
-   "entry_ts": 1798230224,
-   "pool": "GjKi5jDvEHafFppMU7cLorkRptAQfyrxbzVwZZfapA14",
-   "flags": [
-    "λίγα πορτοφόλια μάζεψαν πριν το call"
-   ],
-   "insiders": {
-    "73iYjmEcgr4QScPGAwVq2bZuaTAGLiDsA2Zq7VkbL1hj": 899.09,
-    "HmCY8o1hPGrTkKki6ED4sqFsCptJPh26FkRtqaYerUZj": 72.01,
-    "Au5nWuQSUCM8KUaojDctfc45iXwGrH3ynCSXRtLDfzQF": 38.64,
-    "Aad4om2hi6QcQp5ChCvXUEBNRvw346D7RPj7me6bcCzg": 4.95,
-    "FrmNzzFmP2oYhVw5vRPJ64h7XchKBP5GuTuTVpVkihsm": 4.68
-   },
-   "cluster_pct": 5.53,
-   "peak_pct": 38.9,
-   "low_pct": -0.6,
-   "value": -0.0737,
-   "missing": 0,
-   "last_pct": 7.53
-  },
   {
    "id": 4115,
    "kind": "call",
@@ -29382,6 +29353,29 @@
    "pnl_pct": -9.0,
    "reason": "dump: οι insiders πούλησαν 99%",
    "hold_min": 71.5
+  },
+  {
+   "id": 4102,
+   "kind": "call",
+   "mint": "ZEZr9GMaP65S7a4mYMmVgxJaQGtkdpxEW4hp3UQpump",
+   "name": "PEARL",
+   "channel": "SpyDefiLive",
+   "entry_time": "2026-12-25T20:23:44Z",
+   "entry_market": 0.0003384953745,
+   "flags": [
+    "λίγα πορτοφόλια μάζεψαν πριν το call"
+   ],
+   "cluster_pct": 5.53,
+   "peak_pct": 38.9,
+   "low_pct": -0.6,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-26T02:25:34Z",
+   "exit_market": 0.000364,
+   "pnl": -0.0737,
+   "pnl_pct": -0.74,
+   "reason": "χρόνος",
+   "hold_min": 361.8
   }
  ],
  "seen": {},
@@ -29391,7 +29385,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 37384,
+  "scans": 37385,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 84,
@@ -29399,10 +29393,6 @@
   "bubbles_err": "rugcheck: χωρίς απάντηση"
  },
  "equity_history": [
-  [
-   "2026-12-22T01:58:43Z",
-   4898015.8199
-  ],
   [
    "2026-12-22T01:59:33Z",
    4898015.1173
@@ -49398,13 +49388,13 @@
   [
    "2026-12-26T02:23:18Z",
    7123664.3111
+  ],
+  [
+   "2026-12-26T02:25:34Z",
+   7123664.3111
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-24T09:30:30Z",
-   "msg": "ΑΣΠΙΔΑ: δεν αγόρασα ZECT [uranusX100] — οι πρώτοι αγοραστές πουλάνε ήδη, ολοκαίνουριο pool"
-  },
   {
    "t": "2026-12-24T09:32:32Z",
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα 2027 [SpyDefiLive] — λίγα πορτοφόλια μάζεψαν πριν το call, οι πρώτοι αγοραστές πουλάνε ήδη, ρηχό pool"
@@ -50600,9 +50590,13 @@
   {
    "t": "2026-12-26T02:13:59Z",
    "msg": "ΚΛΕΙΣΙΜΟ DATACLAW — dump: οι insiders πούλησαν 99% — -0.90$ (κορυφή +3%)"
+  },
+  {
+   "t": "2026-12-26T02:25:34Z",
+   "msg": "ΚΛΕΙΣΙΜΟ PEARL — χρόνος — -0.07$ (κορυφή +39%)"
   }
  ],
- "last_run": "2026-12-26T02:23:18Z",
+ "last_run": "2026-12-26T02:25:34Z",
  "next_id": 4137,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -50652,7 +50646,6 @@
   "EwUVBpdM5vw1CJHRMSLywzVjyQSJZpy6qboxEPBKpump": 1798219245,
   "2uVrGFAKNZZrytXra3X5dN22CM15tBFpCucZnr2f1krv": 1798170252,
   "wK2cKsPdcZPsWeTpY1U4pjJMPrKCQ7EJPu8P5gmpump": 1798072487,
-  "3ERKoiBvBXNtggXPcXWNVzqbzER2KT4MkK4qkBbHpump": 1797992634,
   "CNTP3ZabnUudLh8sUTamtvMqcGtT81x3n9eNMvFHBAGS": 1797993474,
   "7hrgzgqzY9d4z4F53AjmxJv9okD3BqH16VpjZYhKpump": 1797994314,
   "CHYb8YYseQVFwG5La5oq6BzeJTddXCX9LPoNVcU7pump": 1797996655,
@@ -51040,10 +51033,10 @@
   "2EzC2xfEaXzLJqSz24HNbn3ZZk6pvuV65XRNeWVbpump": 1798249376,
   "GocXFZi8bRbybVKwC6AwbDJFYba5e4XrN7Yeorbupump": 1798250551
  },
- "last_dump_check": 1798251795,
+ "last_dump_check": 1798251934,
  "shield": {
-  "taken": 1295,
-  "taken_pnl": 7123565.3029,
+  "taken": 1296,
+  "taken_pnl": 7123565.2292,
   "blocked": 2837,
   "blocked_pnl": 253566820.6738,
   "cluster_n": 16,
