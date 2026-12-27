@@ -8,8 +8,8 @@
  "criteria": "ΥΠΟΣΧΟΜΕΝΗ: out-of-sample PF ≥ 1,2, ≥ 50 trades, θετική στα περισσότερα έτη, σταθερή σε γειτονικές ρυθμίσεις. ΕΝΕΡΓΟΤΗΤΑ (21/12, αίτημα Δημήτρη): ≥ 1 trade την εβδομάδα στο backtest ΚΑΙ ο agent να έχει κάνει trade μέσα στους πρώτους 14 μέρες — αλλιώς αποσύρεται. Όχι agents που αγοράζουν μόνο σε ανοδική αγορά χωρίς εναλλακτική.",
  "ideas": [
   {
-   "id": "2026-12-28-xs-reversal-8w",
-   "date": "2026-12-28",
+   "id": "2026-12-27-xs-reversal-8w",
+   "date": "2026-12-27",
    "name": "Cross-sectional αντιστροφή 4–12 εβδομάδων σε 11 coins: long τα 2–3 χειρότερα / short τα 2–3 καλύτερα, εβδομαδιαία, κράτηση 1–4 εβδομάδες (overlapping), και μόνο σε πτωτική αγορά (BTC<SMA100)",
    "verdict": "ΑΠΕΤΥΧΕ",
    "source": "Kiefer & Nowotny, «Reversal in Cryptocurrency Returns», SSRN 6703978 (https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6703978)",
@@ -24,8 +24,8 @@
    "note": "Κόστος 0,075%/πλευρά + slippage + funding. Χωρίς φίλτρο: IS (2021–24) PF 0,73–0,96 σε ΟΛΕΣ τις 30 ρυθμίσεις (κρυπτο = momentum, όχι αντιστροφή), OOS 0,92–1,25. Με 13 coins (LUNA/FTT) ίδια εικόνα. Φίλτρο υψηλής μεταβλητότητας (όπως το paper): χειρότερο. Μόνο πτωτική αγορά: IS PF 0,99–1,17, OOS 1,00–1,26 (διάμεσος ~1,12)· 2023 αρνητικό σε όλες. Ανοδική αγορά: IS 0,61–0,80 → καταστροφικό. Οριακό πλεονέκτημα μόνο στην πτώση, κάτω από τον πήχη PF 1,2."
   },
   {
-   "id": "2026-12-28-vixm-rsi",
-   "date": "2026-12-28",
+   "id": "2026-12-27-vixm-rsi",
+   "date": "2026-12-27",
    "name": "Αντιστάθμιση κρίσης: αγορά VIXM (ή VIXY) για 1 ημέρα όταν το RSI(2–7) περνά πάνω από 80/85/90/95",
    "verdict": "ΑΠΕΤΥΧΕ",
    "source": "Quantocracy → Quantpedia, «Timing Volatility with RSI – A Potential Crisis Hedge for Equities» (16/12/2026, https://quantpedia.com/timing-volatility-with-rsi-a-potential-crisis-hedge-for-equities/)",
@@ -40,8 +40,8 @@
    "note": "Yahoo ημερήσια 2011–2026, κόστος 0,05%/πλευρά, είσοδος στο κλείσιμο ή στο επόμενο άνοιγμα. Μόνη της αρνητική σχεδόν παντού (IS PF 0,40–0,97 στα πιο συχνά σήματα), λίγα trades (5–60/OOS), τα λίγα θετικά κελιά (π.χ. RSI7>80 OOS PF 3,9 σε 7 trades) οφείλονται σε 1–2 μέρες (Αύγ. 2024). Το όφελος στο άρθρο είναι ως επικάλυψη πάνω σε SPY, όχι αυτόνομο. Πολύ σπάνια για το εργαστήριο."
   },
   {
-   "id": "2026-12-28-bearfund-stop",
-   "date": "2026-12-28",
+   "id": "2026-12-27-bearfund-stop",
+   "date": "2026-12-27",
    "name": "Short υψηλού funding (κλιμακωτό, όπως ο agent bearfund) + stop ανά coin 8/10/15/20/30% (έλεγχος ανά ώρα)",
    "verdict": "ΑΠΕΤΥΧΕ",
    "source": "Επανέλεγχος της 2026-12-27-bear-highfund-stagger (Christin et al., Crypto Carry Trade)",
@@ -1582,7 +1582,7 @@
  "queue": [],
  "tools_checked": [
   {
-   "date": "2026-12-28",
+   "date": "2026-12-27",
    "name": "OpenBB (αίτημα 2)",
    "note": "Δεν χρειάστηκε: VIXM/VIXY/SPY ήρθαν απευθείας από Yahoo, τα crypto από το branch data. Χωρίς αλλαγή από 8/12."
   },
