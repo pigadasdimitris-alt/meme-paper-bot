@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 252720946.43518785,
+ "balance": 252720944.78271273,
  "positions": [
   {
    "id": 2475,
@@ -36,11 +36,11 @@
    "entry_ts": 1798364903,
    "delay_min": 1.0,
    "entry_liq": 18877,
-   "peak_pct": 48.8,
+   "peak_pct": 49.3,
    "low_pct": -20.9,
-   "value": 3.739,
+   "value": 3.7856,
    "missing": 0,
-   "last_pct": 48.84
+   "last_pct": 49.34
   },
   {
    "id": 2484,
@@ -76,9 +76,9 @@
    "entry_liq": 126060,
    "peak_pct": 12.5,
    "low_pct": -12.7,
-   "value": -0.555,
+   "value": -0.6578,
    "missing": 0,
-   "last_pct": 2.32
+   "last_pct": 1.21
   },
   {
    "id": 2487,
@@ -133,9 +133,9 @@
    "entry_liq": 13012,
    "peak_pct": 9.3,
    "low_pct": -0.6,
-   "value": -0.2319,
+   "value": -0.0321,
    "missing": 0,
-   "last_pct": 5.82
+   "last_pct": 7.99
   },
   {
    "id": 2497,
@@ -155,25 +155,6 @@
    "value": -0.4389,
    "missing": 0,
    "last_pct": 3.58
-  },
-  {
-   "id": 2498,
-   "mint": "G7zPcjd8RyuPEafvGsEr716UjxA4HPgUJ3xN692THARD",
-   "name": "HARD",
-   "channel": "SpyDefiLive",
-   "msg": 53552,
-   "entry_market": 4.264e-05,
-   "entry": 4.43456e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-27T18:57:25Z",
-   "entry_ts": 1798397845,
-   "delay_min": 0.7,
-   "entry_liq": 12879,
-   "peak_pct": 70.4,
-   "low_pct": -10.3,
-   "value": 0.5881,
-   "missing": 0,
-   "last_pct": 14.7
   }
  ],
  "closed": [
@@ -44978,6 +44959,24 @@
    "peak_pct": 0.1,
    "low_pct": -40.6,
    "reason": "SL -40%"
+  },
+  {
+   "id": 2498,
+   "name": "HARD",
+   "mint": "G7zPcjd8RyuPEafvGsEr716UjxA4HPgUJ3xN692THARD",
+   "channel": "SpyDefiLive",
+   "msg": 53552,
+   "entry_time": "2026-12-27T18:57:25Z",
+   "exit_time": "2026-12-27T19:14:07Z",
+   "delay_min": 0.7,
+   "entry_market": 4.264e-05,
+   "exit_market": 3.856e-05,
+   "hold_min": 16.7,
+   "pnl": -1.6525,
+   "pnl_pct": -16.52,
+   "peak_pct": 70.4,
+   "low_pct": -10.3,
+   "reason": "κλείδωμα κέρδους (κορυφή +70%)"
   }
  ],
  "seen": {},
@@ -44987,19 +44986,11 @@
   "entries": 0
  },
  "stats": {
-  "scans": 39401,
+  "scans": 39403,
   "pools_checked": 0,
   "rejects": {}
  },
  "equity_history": [
-  [
-   "2026-12-23T15:23:59Z",
-   252721683.0597
-  ],
-  [
-   "2026-12-23T15:24:37Z",
-   252721682.7426
-  ],
   [
    "2026-12-23T15:25:59Z",
    252721686.3459
@@ -64991,13 +64982,17 @@
   [
    "2026-12-27T19:12:34Z",
    252720945.293
+  ],
+  [
+   "2026-12-27T19:14:07Z",
+   252720943.196
+  ],
+  [
+   "2026-12-27T19:14:10Z",
+   252720943.196
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-25T19:03:33Z",
-   "msg": "ΚΛΕΙΣΙΜΟ GOAT [SpyDefiLive] — TP +100% — +11.08$ (κορυφή +128%)"
-  },
   {
    "t": "2026-12-25T19:16:21Z",
    "msg": "ΚΛΕΙΣΙΜΟ wobbles [SpyDefiLive] — TP +100% — +9.21$ (κορυφή +108%)"
@@ -66193,9 +66188,13 @@
   {
    "t": "2026-12-27T19:05:37Z",
    "msg": "ΚΛΕΙΣΙΜΟ Snape [SpyDefiLive] — SL -40% — -4.51$ (κορυφή +0%)"
+  },
+  {
+   "t": "2026-12-27T19:14:07Z",
+   "msg": "ΚΛΕΙΣΙΜΟ HARD [SpyDefiLive] — κλείδωμα κέρδους (κορυφή +70%) — -1.65$ (κορυφή +70%)"
   }
  ],
- "last_run": "2026-12-27T19:12:34Z",
+ "last_run": "2026-12-27T19:14:10Z",
  "next_id": 2499,
  "epoch": "2026-11-28-calls",
  "mode": "calls",
@@ -66235,8 +66234,8 @@
    "last_id": 53554,
    "posts": 8244,
    "calls": 6908,
-   "pnl": 252581070.5749,
-   "trades": 1959,
+   "pnl": 252581068.9224,
+   "trades": 1960,
    "wins": 476,
    "dupes": 1938,
    "errors": 1
