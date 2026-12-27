@@ -10,7 +10,7 @@ from pathlib import Path
 import contextlib
 import urllib.request
 
-from . import bearibs, bearibs15, down4, ibs5, lev3, fast15, yolo, ndxmr, rsi2etf, fxfix, kol, attention, calls, compress, hlp, ibs, newhigh, orb, pump, rsi2, rsi2c, surge, tsmom, config as C
+from . import bearfund, bearibs, bearibs15, down4, ibs5, lev3, fast15, yolo, ndxmr, rsi2etf, fxfix, kol, attention, calls, compress, hlp, ibs, newhigh, orb, pump, rsi2, rsi2c, surge, tsmom, config as C
 from . import copybot, data, engine, live, majors
 from .report import write_readme
 
@@ -247,6 +247,8 @@ MAJORS = {"orb": ("ORB Nasdaq (QQQ)", orb.EPOCH, orb.cycle),
           "yolo": ("Ρουλέτα x10 (crypto)", yolo.EPOCH, yolo.cycle),
           # 22/12/2026: προστέθηκε από τον ερευνητή (IBS<0,2 κάτω από SMA200 σε 15 ETF· εκτός δείγματος 2018–26 PF 1,42, 953 trades, DD −14%)
           "bearibs15": ("IBS πτωτικής αγοράς · 15 ETF", bearibs15.EPOCH, bearibs15.cycle),
+          # 27/12/2026: ΟΡΙΑΚΗ ιδέα του ερευνητή (short υψηλού funding, μόνο BTC<SMA100) — μπήκε κατόπιν αιτήματος του Δημήτρη, 25$
+          "bearfund": ("Short υψηλού funding · πτωτική αγορά", bearfund.EPOCH, bearfund.cycle),
           "hlp": ("HLP vault", hlp.EPOCH, hlp.cycle),
           "calls": ("Telegram calls", calls.EPOCH, calls.cycle),
           "pump": ("Pump & Dump", pump.EPOCH, pump.cycle)}
