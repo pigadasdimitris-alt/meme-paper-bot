@@ -1,12 +1,44 @@
 {
- "updated": "2026-12-28T19:13:59Z",
+ "updated": "2026-12-28T19:32:39Z",
  "now": {
-  "topic": "Short στο άνοιγμα ΗΠΑ (crypto, BTC<SMA100) + Quantocracy",
-  "detail": "Έλεγχος αν η πτώση των crypto συγκεντρώνεται στις ώρες συνεδρίασης ΗΠΑ σε πτωτική αγορά, και 1–2 ιδέες από Quantocracy."
+  "topic": "Σε αναμονή μέχρι αύριο",
+  "detail": "2 τεστ: IBS 1 ημέρας σε 16 ETF χωρίς Πέμπτη (Quantpedia/Quantocracy) ΥΠΟΣΧΟΜΕΝΗ (OOS PF 1,29, 1.694 trades) → νέος paper agent ibs16· short συνεδρίασης ΗΠΑ στα crypto σε πτωτική αγορά ΑΠΕΤΥΧΕ. Καμία απόσυρση."
  },
- "next": "Αύριο (28/12): Quantocracy + ιδέα πτωτικής αγοράς με πολλά trades (π.χ. short ανοίγματος ΗΠΑ στα crypto όταν BTC<SMA100, ή ωριαίο OI/liquidations από το branch data για BTC/ETH/SOL).",
+ "next": "Αύριο (29/12): Quantocracy + πτωτική αγορά με ωριαία OI/liquidations (BTC/ETH/SOL από το branch data) ή short σε coins με άνοδο OI χωρίς άνοδο τιμής.",
  "criteria": "ΥΠΟΣΧΟΜΕΝΗ: out-of-sample PF ≥ 1,2, ≥ 50 trades, θετική στα περισσότερα έτη, σταθερή σε γειτονικές ρυθμίσεις. ΕΝΕΡΓΟΤΗΤΑ (21/12, αίτημα Δημήτρη): ≥ 1 trade την εβδομάδα στο backtest ΚΑΙ ο agent να έχει κάνει trade μέσα στους πρώτους 14 μέρες — αλλιώς αποσύρεται. Όχι agents που αγοράζουν μόνο σε ανοδική αγορά χωρίς εναλλακτική.",
  "ideas": [
+  {
+   "id": "2026-12-28-ibs16-nothu",
+   "date": "2026-12-28",
+   "name": "IBS < 0,1 σε 16 ETF (QQQ/SPY/IWM + 13 χωρών), αγορά στο κλείσιμο, πώληση στο επόμενο κλείσιμο, χωρίς φίλτρο τάσης, ΟΧΙ είσοδος Πέμπτη (η Παρασκευή είναι η πιο αδύναμη μέρα)",
+   "verdict": "ΥΠΟΣΧΟΜΕΝΗ",
+   "source": "Quantpedia, «The Internal Bar Strength Effect Revisited II: Calendar and Trend Robustness of the IBS After 2013» (μέσω Quantocracy) — https://quantpedia.com/the-internal-bar-strength-effect-revisited-ii-calendar-and-trend-robustness-of-the-ibs-after-2013",
+   "file": "bot/ibs16.py",
+   "oos": {
+    "period": "2022-01–2026-12",
+    "pf": 1.29,
+    "trades": 1694,
+    "max_dd_pct": -5.6,
+    "cagr_pct": 2.9
+   },
+   "note": "Κόστος 0,05%/πλευρά, 1/16 κεφαλαίου ανά ETF. IS 2012–21 PF 1,31 (2.987 trades). Ανά έτος OOS: 2022 1,38 (πτωτική), 2023 0,74, 2024 1,80, 2025 1,44, 2026 1,37· IS αρνητικά 2013/2018/2019. Γειτονικά IBS 0,15/0,2 OOS PF 1,22/1,18· τα 5 καλύτερα trades = 17% του κέρδους. Χωρίς φίλτρο όλες οι μέρες PF 1,10· φίλτρο SPY>SMA200 ή ETF>SMA200 δεν βοηθά IS· μόνο Δευτέρα (κράτημα Τρίτη) ΑΠΕΤΥΧΕ OOS (PF 0,78). ΑΔΥΝΑΜΙΑ: με 2× κόστη OOS PF 1,08 — πολύ ευαίσθητο στα spread, CAGR μικρό (~3%). Μπήκε ως paper agent 2026-12-28."
+  },
+  {
+   "id": "2026-12-28-us-session-short",
+   "date": "2026-12-28",
+   "name": "Πτωτική αγορά crypto: short στη συνεδρίαση ΗΠΑ (είσοδος 13/14/16 UTC, έξοδος 20/21/00 UTC) σε BTC/ETH ή 11 coins όταν BTC<SMA100, με/χωρίς φίλτρο «πτώση Ασίας» (00→είσοδος αρνητική)· και έλεγχος άλλων παραθύρων (00→13, 20→00)",
+   "verdict": "ΑΠΕΤΥΧΕ",
+   "source": "Δική μας υπόθεση (σχέδιο 27/12)· σχετικό: Quantpedia «Intraday Seasonality in Bitcoin», Bloomberg 11/2/2026 «Bitcoin's 24/7 trading risk spikes while Wall Street sleeps»",
+   "file": "",
+   "oos": {
+    "period": "2025-01–2026-11",
+    "pf": 1.1,
+    "trades": 2097,
+    "max_dd_pct": -42,
+    "cagr_pct": null
+   },
+   "note": "Binance 1h, κόστος 0,16% ανά trade (round trip). Καμία από τις 32 παραλλαγές θετική IS (PF 0,60–0,96)· καλύτερη OOS (11 coins 13→00 με πτώση Ασίας) PF 1,10 αλλά συνολικά −23%, DD −42%, και IS PF 0,75. Μικτή απόδοση κάτω από το κόστος. Δεν υπάρχει ενδοημερήσια συγκέντρωση της πτώσης που να πληρώνει τα κόστη. Σε ανοδική αγορά δεν ελέγχθηκε (ο κανόνας τρέχει μόνο BTC<SMA100)."
+  },
   {
    "id": "2026-12-27-xs-reversal-8w",
    "date": "2026-12-27",
@@ -1581,6 +1613,11 @@
  ],
  "queue": [],
  "tools_checked": [
+  {
+   "date": "2026-12-28",
+   "name": "OpenBB (αίτημα 2)",
+   "note": "Δεν χρειάστηκε: τα 16 ETF ήρθαν απευθείας από Yahoo (με όριο ρυθμού 429 — χρειάστηκαν επαναλήψεις), τα crypto από το branch data. Χωρίς αλλαγή από 8/12."
+  },
   {
    "date": "2026-12-27",
    "name": "OpenBB (αίτημα 2)",
