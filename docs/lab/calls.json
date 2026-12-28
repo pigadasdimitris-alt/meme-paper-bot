@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 252720804.94862434,
+ "balance": 252720799.48144683,
  "positions": [
   {
    "id": 2539,
@@ -38,9 +38,9 @@
    "entry_liq": 26996,
    "peak_pct": 8.0,
    "low_pct": -19.8,
-   "value": -0.986,
+   "value": -0.98,
    "missing": 0,
-   "last_pct": -2.35
+   "last_pct": -2.28
   },
   {
    "id": 2556,
@@ -57,9 +57,9 @@
    "entry_liq": 35614,
    "peak_pct": 29.0,
    "low_pct": -9.5,
-   "value": 1.2228,
+   "value": 1.4005,
    "missing": 0,
-   "last_pct": 21.58
+   "last_pct": 23.5
   },
   {
    "id": 2560,
@@ -95,9 +95,9 @@
    "entry_liq": 16632,
    "peak_pct": 40.5,
    "low_pct": -31.1,
-   "value": 1.5676,
+   "value": 0.9476,
    "missing": 0,
-   "last_pct": 25.32
+   "last_pct": 18.6
   },
   {
    "id": 2566,
@@ -114,28 +114,9 @@
    "entry_liq": 5087,
    "peak_pct": 47.9,
    "low_pct": -2.6,
-   "value": 0.8265,
+   "value": 0.9902,
    "missing": 0,
-   "last_pct": 17.29
-  },
-  {
-   "id": 2567,
-   "mint": "CN7oLbk8j6ANdbZ2yoTC9w2BPU74r11jhkZimka6DtUQ",
-   "name": "SQUEEZE",
-   "channel": "SpyDefiLive",
-   "msg": 53746,
-   "entry_market": 5.702e-05,
-   "entry": 5.93008e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-28T16:46:46Z",
-   "entry_ts": 1798476406,
-   "delay_min": 1.5,
-   "entry_liq": 18307,
-   "peak_pct": 9.6,
-   "low_pct": -40.0,
-   "value": -4.457,
-   "missing": 0,
-   "last_pct": -39.95
+   "last_pct": 19.06
   },
   {
    "id": 2568,
@@ -171,9 +152,9 @@
    "entry_liq": 13568,
    "peak_pct": 27.8,
    "low_pct": -21.4,
-   "value": -1.3011,
+   "value": -1.6222,
    "missing": 0,
-   "last_pct": -5.76
+   "last_pct": -9.24
   }
  ],
  "closed": [
@@ -46256,6 +46237,24 @@
    "peak_pct": 0.0,
    "low_pct": -7.7,
    "reason": "12 ώρες"
+  },
+  {
+   "id": 2567,
+   "name": "SQUEEZE",
+   "mint": "CN7oLbk8j6ANdbZ2yoTC9w2BPU74r11jhkZimka6DtUQ",
+   "channel": "SpyDefiLive",
+   "msg": 53746,
+   "entry_time": "2026-12-28T16:46:46Z",
+   "exit_time": "2026-12-28T17:10:38Z",
+   "delay_min": 1.5,
+   "entry_market": 5.702e-05,
+   "exit_market": 2.8e-05,
+   "hold_min": 23.9,
+   "pnl": -5.4672,
+   "pnl_pct": -54.67,
+   "peak_pct": 9.6,
+   "low_pct": -50.9,
+   "reason": "SL -40%"
   }
  ],
  "seen": {},
@@ -46265,19 +46264,11 @@
   "entries": 0
  },
  "stats": {
-  "scans": 40513,
+  "scans": 40515,
   "pools_checked": 0,
   "rejects": {}
  },
  "equity_history": [
-  [
-   "2026-12-24T12:54:46Z",
-   252721378.5057
-  ],
-  [
-   "2026-12-24T12:57:42Z",
-   252721377.8189
-  ],
   [
    "2026-12-24T13:00:14Z",
    252721379.5809
@@ -66269,13 +66260,17 @@
   [
    "2026-12-28T17:08:39Z",
    252720802.7025
+  ],
+  [
+   "2026-12-28T17:09:10Z",
+   252720801.7139
+  ],
+  [
+   "2026-12-28T17:10:38Z",
+   252720801.0986
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-26T15:37:12Z",
-   "msg": "ΑΓΟΡΑ elnino — call από SpyDefiLive (πριν 0′) @ 6.232e-05, ρευστ. 15,475$"
-  },
   {
    "t": "2026-12-26T15:38:57Z",
    "msg": "ΚΛΕΙΣΙΜΟ mewzilla [SpyDefiLive] — TP +100% — +9.05$ (κορυφή +106%)"
@@ -67471,9 +67466,13 @@
   {
    "t": "2026-12-28T17:04:36Z",
    "msg": "ΚΛΕΙΣΙΜΟ WHOOPZEE [SpyDefiLive] — 12 ώρες — -1.17$ (κορυφή +0%)"
+  },
+  {
+   "t": "2026-12-28T17:10:38Z",
+   "msg": "ΚΛΕΙΣΙΜΟ SQUEEZE [SpyDefiLive] — SL -40% — -5.47$ (κορυφή +10%)"
   }
  ],
- "last_run": "2026-12-28T17:08:39Z",
+ "last_run": "2026-12-28T17:10:38Z",
  "next_id": 2570,
  "epoch": "2026-11-28-calls",
  "mode": "calls",
@@ -67513,8 +67512,8 @@
    "last_id": 53755,
    "posts": 8445,
    "calls": 7078,
-   "pnl": 252580932.5262,
-   "trades": 2022,
+   "pnl": 252580927.059,
+   "trades": 2023,
    "wins": 487,
    "dupes": 2004,
    "errors": 1
