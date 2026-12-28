@@ -2,35 +2,8 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 7143082.804654384,
+ "balance": 7143081.857217841,
  "positions": [
-  {
-   "id": 4428,
-   "kind": "call",
-   "mint": "FeLqiGuEe4sFdyTeTd4Y2yMmuNHwjLE69vvcdfaSpepe",
-   "name": "PEPAD",
-   "channel": "SpyDefiLive",
-   "entry_market": 0.0003043761724,
-   "entry": 0.000316551219296,
-   "notional": 10.0,
-   "entry_time": "2026-12-28T16:53:57Z",
-   "entry_ts": 1798476837,
-   "pool": "3WP5fg7t9Fpe75frLu6odk2fSb4EYFBMwi8QxHJ3aDqX",
-   "flags": [
-    "λίγα πορτοφόλια μάζεψαν πριν το call"
-   ],
-   "insiders": {
-    "C1FQA8qSSUBahnThWxNnLRRjj2smLfirqVAVcfKbm5bd": 129.98,
-    "Curd3PwMpGhiFn3shAphyNC12PRXpuAs2rBr9sb3Euao": 2.49,
-    "9UFzRzZDiHo4sYXxpPFjbihhfGX25UUJVuS18VgyxvtV": 1.0
-   },
-   "cluster_pct": 0.0,
-   "peak_pct": 21.4,
-   "low_pct": -2.3,
-   "value": -0.9474,
-   "missing": 0,
-   "last_pct": -1.93
-  },
   {
    "id": 4462,
    "kind": "call",
@@ -56,9 +29,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 12.2,
    "low_pct": -13.9,
-   "value": -0.6293,
+   "value": -0.8353,
    "missing": 0,
-   "last_pct": 1.52
+   "last_pct": -0.72
   },
   {
    "id": 4475,
@@ -83,9 +56,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 18.6,
    "low_pct": 0.0,
-   "value": 0.5443,
+   "value": 0.5803,
    "missing": 0,
-   "last_pct": 14.23
+   "last_pct": 14.62
   },
   {
    "id": 4480,
@@ -112,9 +85,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 0.0,
    "low_pct": -11.1,
-   "value": -1.7926,
+   "value": -1.7139,
    "missing": 0,
-   "last_pct": -11.09
+   "last_pct": -10.23
   }
  ],
  "closed": [
@@ -31713,6 +31686,29 @@
    "pnl_pct": 5.99,
    "reason": "dump: οι insiders πούλησαν 78%",
    "hold_min": 5.0
+  },
+  {
+   "id": 4428,
+   "kind": "call",
+   "mint": "FeLqiGuEe4sFdyTeTd4Y2yMmuNHwjLE69vvcdfaSpepe",
+   "name": "PEPAD",
+   "channel": "SpyDefiLive",
+   "entry_time": "2026-12-28T16:53:57Z",
+   "entry_market": 0.0003043761724,
+   "flags": [
+    "λίγα πορτοφόλια μάζεψαν πριν το call"
+   ],
+   "cluster_pct": 0.0,
+   "peak_pct": 21.4,
+   "low_pct": -2.3,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-28T22:54:37Z",
+   "exit_market": 0.0002985,
+   "pnl": -0.9474,
+   "pnl_pct": -9.47,
+   "reason": "χρόνος",
+   "hold_min": 360.7
   }
  ],
  "seen": {},
@@ -31722,7 +31718,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 40800,
+  "scans": 40802,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 84,
@@ -31730,14 +31726,6 @@
   "bubbles_err": "rugcheck: χωρίς απάντηση"
  },
  "equity_history": [
-  [
-   "2026-12-24T19:11:01Z",
-   6718953.3713
-  ],
-  [
-   "2026-12-24T19:12:31Z",
-   6718953.7974
-  ],
   [
    "2026-12-24T19:13:03Z",
    6718954.2964
@@ -51729,13 +51717,17 @@
   [
    "2026-12-28T22:53:31Z",
    7143079.9797
+  ],
+  [
+   "2026-12-28T22:54:37Z",
+   7143079.8883
+  ],
+  [
+   "2026-12-28T22:54:39Z",
+   7143079.8883
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-26T22:21:12Z",
-   "msg": "ΑΣΠΙΔΑ: δεν αγόρασα BELIEVE [SpyDefiLive] — φούσκωσε ήδη πριν το call, ολοκαίνουριο pool"
-  },
   {
    "t": "2026-12-26T22:21:12Z",
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα Vapor [SpyDefiLive] — φούσκωσε ήδη πριν το call, οι πρώτοι αγοραστές πουλάνε ήδη, ρηχό pool, ολοκαίνουριο pool"
@@ -52931,9 +52923,13 @@
   {
    "t": "2026-12-28T22:47:24Z",
    "msg": "ΑΓΟΡΑ RUSHPAD [uranusX100] — call @ 0.000316936 · σημάδια: ρηχό pool"
+  },
+  {
+   "t": "2026-12-28T22:54:37Z",
+   "msg": "ΚΛΕΙΣΙΜΟ PEPAD — χρόνος — -0.95$ (κορυφή +21%)"
   }
  ],
- "last_run": "2026-12-28T22:53:31Z",
+ "last_run": "2026-12-28T22:54:39Z",
  "next_id": 4481,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -52964,9 +52960,9 @@
    "cluster_pct": null,
    "peak_pct": 49.3,
    "low_pct": -31.3,
-   "value": -0.5458,
+   "value": -0.2612,
    "missing": 0,
-   "last_pct": 2.42
+   "last_pct": 5.5
   },
   {
    "id": 4438,
@@ -52994,9 +52990,9 @@
    "cluster_pct": null,
    "peak_pct": 9.9,
    "low_pct": -30.0,
-   "value": -1.6445,
+   "value": -1.6284,
    "missing": 0,
-   "last_pct": -9.48
+   "last_pct": -9.31
   },
   {
    "id": 4458,
@@ -53084,9 +53080,9 @@
    "cluster_pct": null,
    "peak_pct": 16.7,
    "low_pct": -31.4,
-   "value": -2.3172,
+   "value": -1.9986,
    "missing": 0,
-   "last_pct": -16.77
+   "last_pct": -13.32
   },
   {
    "id": 4476,
@@ -53115,7 +53111,7 @@
    "peak_pct": 0.0,
    "low_pct": 0.0,
    "value": 0.0,
-   "missing": 15
+   "missing": 17
   },
   {
    "id": 4478,
@@ -53143,9 +53139,9 @@
    "cluster_pct": null,
    "peak_pct": 11.8,
    "low_pct": 0.0,
-   "value": -0.6838,
+   "value": -0.634,
    "missing": 0,
-   "last_pct": 0.93
+   "last_pct": 1.47
   },
   {
    "id": 4479,
@@ -53167,9 +53163,9 @@
    "cluster_pct": null,
    "peak_pct": 17.2,
    "low_pct": -23.0,
-   "value": 0.8161,
+   "value": 0.3374,
    "missing": 0,
-   "last_pct": 17.17
+   "last_pct": 11.99
   }
  ],
  "events": [],
@@ -53534,8 +53530,8 @@
  },
  "last_dump_check": 1798498411,
  "shield": {
-  "taken": 1396,
-  "taken_pnl": 7142982.3934,
+  "taken": 1397,
+  "taken_pnl": 7142981.446,
   "blocked": 3071,
   "blocked_pnl": 253611949.9475,
   "cluster_n": 18,
