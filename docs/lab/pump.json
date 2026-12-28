@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 7143146.680618762,
+ "balance": 7143142.209350992,
  "positions": [
   {
    "id": 4377,
@@ -24,35 +24,6 @@
    "value": -1.3546,
    "missing": 0,
    "last_pct": -6.34
-  },
-  {
-   "id": 4381,
-   "kind": "call",
-   "mint": "DfjXPZWHhYem1Rd7FZgPxKkrU9YDjEpsyXDMHC8buEEE",
-   "name": "SUST",
-   "channel": "SpyDefiLive",
-   "entry_market": 3.260728058e-05,
-   "entry": 3.39115718032e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-28T06:31:14Z",
-   "entry_ts": 1798439474,
-   "pool": "4eRbaMWmwVU8gbzfeWJA5srKNWwQYWVouM1Uo617bpez",
-   "flags": [
-    "ολοκαίνουριο pool"
-   ],
-   "insiders": {
-    "2GADgASrzGAzGEDEwdVmFZbkYF4dFarsBmor3G47J42v": 505.01,
-    "9cLU78h9v6CtQ451RsYK1i1abwym1DM5biYdeF2cAywo": 443.3,
-    "2ze3wyXUKUNSWpMnB5porYJvu5o7XTshpHr3gS6yMSkX": 297.41,
-    "FTw1TTrLs13cyBVLcjrFcq9YYGr2q3zzsjQnM8gGMsYd": 188.34,
-    "JACkRsZXCtdCyZX18JHdbU1KaZdDwj61G21kd6tK4GB1": 177.55
-   },
-   "cluster_pct": 0.0,
-   "peak_pct": 0.0,
-   "low_pct": -36.9,
-   "value": -4.174,
-   "missing": 0,
-   "last_pct": -36.89
   }
  ],
  "closed": [
@@ -31161,6 +31132,29 @@
    "pnl_pct": -98.28,
    "reason": "SL -40%",
    "hold_min": 0.0
+  },
+  {
+   "id": 4381,
+   "kind": "call",
+   "mint": "DfjXPZWHhYem1Rd7FZgPxKkrU9YDjEpsyXDMHC8buEEE",
+   "name": "SUST",
+   "channel": "SpyDefiLive",
+   "entry_time": "2026-12-28T06:31:14Z",
+   "entry_market": 3.260728058e-05,
+   "flags": [
+    "ολοκαίνουριο pool"
+   ],
+   "cluster_pct": 0.0,
+   "peak_pct": 0.0,
+   "low_pct": -40.1,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-28T06:47:53Z",
+   "exit_market": 1.953e-05,
+   "pnl": -4.4713,
+   "pnl_pct": -44.71,
+   "reason": "SL -40%",
+   "hold_min": 16.7
   }
  ],
  "seen": {},
@@ -31170,7 +31164,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 40002,
+  "scans": 40004,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 84,
@@ -31178,14 +31172,6 @@
   "bubbles_err": "rugcheck: χωρίς απάντηση"
  },
  "equity_history": [
-  [
-   "2026-12-24T04:04:12Z",
-   6718999.9888
-  ],
-  [
-   "2026-12-24T04:04:17Z",
-   6718999.9888
-  ],
   [
    "2026-12-24T04:06:28Z",
    6718995.8732
@@ -51177,13 +51163,17 @@
   [
    "2026-12-28T06:45:54Z",
    7143141.152
+  ],
+  [
+   "2026-12-28T06:47:53Z",
+   7143140.8548
+  ],
+  [
+   "2026-12-28T06:49:22Z",
+   7143140.8548
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-26T05:30:37Z",
-   "msg": "ΑΣΠΙΔΑ: δεν αγόρασα FlyTrader [SpyDefiLive] — φούσκωσε ήδη πριν το call, ολοκαίνουριο pool"
-  },
   {
    "t": "2026-12-26T05:38:07Z",
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα ALICE [SpyDefiLive] — φούσκωσε ήδη πριν το call, οι πρώτοι αγοραστές πουλάνε ήδη, ρηχό pool"
@@ -52379,9 +52369,13 @@
   {
    "t": "2026-12-28T06:31:14Z",
    "msg": "ΑΓΟΡΑ SUST [SpyDefiLive] — call @ 3.26073e-05 · σημάδια: ολοκαίνουριο pool"
+  },
+  {
+   "t": "2026-12-28T06:47:53Z",
+   "msg": "ΚΛΕΙΣΙΜΟ SUST — SL -40% — -4.47$ (κορυφή +0%)"
   }
  ],
- "last_run": "2026-12-28T06:45:54Z",
+ "last_run": "2026-12-28T06:49:22Z",
  "next_id": 4382,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -52734,10 +52728,10 @@
   "4qN9BynFbEb2LF9cyKdXFYsC2LANxHB2EEWgaHghpump": 1798438952,
   "DfjXPZWHhYem1Rd7FZgPxKkrU9YDjEpsyXDMHC8buEEE": 1798439474
  },
- "last_dump_check": 1798440354,
+ "last_dump_check": 1798440562,
  "shield": {
-  "taken": 1374,
-  "taken_pnl": 7143046.2696,
+  "taken": 1375,
+  "taken_pnl": 7143041.7983,
   "blocked": 3004,
   "blocked_pnl": 253612151.0468,
   "cluster_n": 18,
