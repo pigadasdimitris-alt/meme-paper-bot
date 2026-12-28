@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-12-27T11:30:54Z",
  "start_balance": 25.0,
- "balance": 21.42422619047619,
+ "balance": 17.84086799442744,
  "positions": [
   {
    "id": 1,
@@ -13,15 +13,15 @@
    "entry_market": 7.87345,
    "entry_time": "2026-12-27T11:31:54Z",
    "opened_s": 1798371114,
-   "last_price": 7.69775,
+   "last_price": 7.66535,
    "funding": 0.00017857142857142863,
    "funding_signal": 0.000899,
-   "last_pct": 1.96,
+   "last_pct": 2.37,
    "peak_pct": 0.0,
    "stop_pct": -100.0,
    "pool": "LINK",
    "mint": "LINK",
-   "value": 1.215533
+   "value": 1.220439
   },
   {
    "id": 2,
@@ -32,15 +32,15 @@
    "entry_market": 469.185,
    "entry_time": "2026-12-27T11:31:54Z",
    "opened_s": 1798371114,
-   "last_price": 464.015,
+   "last_price": 463.805,
    "funding": 0.00017857142857142863,
    "funding_signal": 0.000801,
-   "last_pct": 0.83,
+   "last_pct": 0.87,
    "peak_pct": 0.0,
    "stop_pct": -100.0,
    "pool": "BNB",
    "mint": "BNB",
-   "value": 1.202066
+   "value": 1.202599
   },
   {
    "id": 3,
@@ -51,15 +51,72 @@
    "entry_market": 49764.5,
    "entry_time": "2026-12-27T11:31:54Z",
    "opened_s": 1798371114,
-   "last_price": 49243.5,
+   "last_price": 49095.5,
    "funding": 0.000162325,
    "funding_signal": 0.000794,
-   "last_pct": 0.91,
+   "last_pct": 1.21,
    "peak_pct": 0.0,
    "stop_pct": -100.0,
    "pool": "BTC",
    "mint": "BTC",
-   "value": 1.202218
+   "value": 1.205762
+  },
+  {
+   "id": 4,
+   "coin": "LINK",
+   "name": "LINK short",
+   "notional": 1.193001247165533,
+   "cost": 1.1947310989739228,
+   "entry_market": 7.66535,
+   "entry_time": "2026-12-28T00:06:45Z",
+   "opened_s": 1798416405,
+   "last_price": 7.66535,
+   "funding": 0.0,
+   "funding_signal": 0.000899,
+   "last_pct": 0.0,
+   "peak_pct": 0.0,
+   "stop_pct": -100.0,
+   "pool": "LINK",
+   "mint": "LINK",
+   "value": 1.191271
+  },
+  {
+   "id": 5,
+   "coin": "BNB",
+   "name": "BNB short",
+   "notional": 1.193001247165533,
+   "cost": 1.1947310989739228,
+   "entry_market": 463.805,
+   "entry_time": "2026-12-28T00:06:45Z",
+   "opened_s": 1798416405,
+   "last_price": 463.805,
+   "funding": 0.0,
+   "funding_signal": 0.000801,
+   "last_pct": 0.0,
+   "peak_pct": 0.0,
+   "stop_pct": -100.0,
+   "pool": "BNB",
+   "mint": "BNB",
+   "value": 1.191271
+  },
+  {
+   "id": 6,
+   "coin": "BTC",
+   "name": "BTC short",
+   "notional": 1.193001247165533,
+   "cost": 1.193895998100907,
+   "entry_market": 49095.5,
+   "entry_time": "2026-12-28T00:06:45Z",
+   "opened_s": 1798416405,
+   "last_price": 49095.5,
+   "funding": 0.0,
+   "funding_signal": 0.000786,
+   "last_pct": 0.0,
+   "peak_pct": 0.0,
+   "stop_pct": -100.0,
+   "pool": "BTC",
+   "mint": "BTC",
+   "value": 1.192106
   }
  ],
  "closed": [],
@@ -70,7 +127,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 594,
+  "scans": 596,
   "pools_checked": 0,
   "rejects": {},
   "funding": 0.000523
@@ -2451,6 +2508,14 @@
   [
    "2026-12-27T23:59:28Z",
    25.044
+  ],
+  [
+   "2026-12-28T00:01:35Z",
+   25.0519
+  ],
+  [
+   "2026-12-28T00:06:45Z",
+   25.0443
   ]
  ],
  "log": [
@@ -2465,14 +2530,26 @@
   {
    "t": "2026-12-27T11:31:54Z",
    "msg": "SHORT BTC 1.19$ @ 49764.5 — υψηλό funding, πτωτική αγορά"
+  },
+  {
+   "t": "2026-12-28T00:06:45Z",
+   "msg": "SHORT LINK 1.19$ @ 7.66535 — υψηλό funding, πτωτική αγορά"
+  },
+  {
+   "t": "2026-12-28T00:06:45Z",
+   "msg": "SHORT BNB 1.19$ @ 463.805 — υψηλό funding, πτωτική αγορά"
+  },
+  {
+   "t": "2026-12-28T00:06:45Z",
+   "msg": "SHORT BTC 1.19$ @ 49095.5 — υψηλό funding, πτωτική αγορά"
   }
  ],
- "last_run": "2026-12-27T23:59:28Z",
- "next_id": 4,
+ "last_run": "2026-12-28T00:06:45Z",
+ "next_id": 7,
  "epoch": "2026-12-27-bearfund",
  "mode": "bearfund",
  "bf_init": true,
  "last_funding": 1798414314,
- "last_entry_day": 20814,
+ "last_entry_day": 20815,
  "regime": "πτωτική"
 }
