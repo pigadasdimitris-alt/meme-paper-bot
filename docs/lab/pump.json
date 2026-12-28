@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 7143129.608469131,
+ "balance": 7143139.463274849,
  "positions": [
   {
    "id": 4390,
@@ -29,9 +29,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 75.6,
    "low_pct": -16.0,
-   "value": 5.9174,
+   "value": 5.7325,
    "missing": 0,
-   "last_pct": 72.44
+   "last_pct": 70.43
   },
   {
    "id": 4401,
@@ -58,38 +58,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 3.1,
    "low_pct": -39.0,
-   "value": -3.4488,
+   "value": -3.5234,
    "missing": 0,
-   "last_pct": -29.03
-  },
-  {
-   "id": 4407,
-   "kind": "call",
-   "mint": "C44MhqpiZercrFN5j9KBHHgBwn3W4phgHTM1pvZmpump",
-   "name": "Trumpler",
-   "channel": "SpyDefiLive",
-   "entry_market": 4.189336462e-05,
-   "entry": 4.3569099204799997e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-28T14:02:00Z",
-   "entry_ts": 1798466520,
-   "pool": "7GuSoRcrL5Td7iZKkyaGCj9hUvACQB3cVEEJYtB8Yb6Y",
-   "flags": [
-    "ολοκαίνουριο pool"
-   ],
-   "insiders": {
-    "FHqzuDMGBB1TfZgu1Y71n53XFvVQ2PxZnmeYvuhCnvxh": 503.71,
-    "H1JsVNSpz9horMtu9yiYmq9fvVeaCrwQ7EHXCWuNMhr1": 234.55,
-    "7q4yTBVqXyrYc28KABmjRUNoGLy81UnNLG8zWhyGPGUF": 173.81,
-    "8arWvjPTNhFFoENpc2Kf1bh12fyHroDhJ9yCoQkhUESP": 160.96,
-    "U3LcfKbF4qyV2SBnJACvTtxxfg6Sd3493qDaAzt7qnf": 101.01
-   },
-   "cluster_pct": 0.0,
-   "peak_pct": 97.8,
-   "low_pct": 0.0,
-   "value": 8.2595,
-   "missing": 0,
-   "last_pct": 97.81
+   "last_pct": -29.84
   }
  ],
  "closed": [
@@ -31309,6 +31280,29 @@
    "pnl_pct": -14.65,
    "reason": "χρόνος",
    "hold_min": 360.6
+  },
+  {
+   "id": 4407,
+   "kind": "call",
+   "mint": "C44MhqpiZercrFN5j9KBHHgBwn3W4phgHTM1pvZmpump",
+   "name": "Trumpler",
+   "channel": "SpyDefiLive",
+   "entry_time": "2026-12-28T14:02:00Z",
+   "entry_market": 4.189336462e-05,
+   "flags": [
+    "ολοκαίνουριο pool"
+   ],
+   "cluster_pct": 0.0,
+   "peak_pct": 115.1,
+   "low_pct": 0.0,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-28T14:21:24Z",
+   "exit_market": 9.011e-05,
+   "pnl": 9.8548,
+   "pnl_pct": 98.55,
+   "reason": "TP +100%",
+   "hold_min": 19.4
   }
  ],
  "seen": {},
@@ -31318,7 +31312,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 40386,
+  "scans": 40388,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 84,
@@ -31326,14 +31320,6 @@
   "bubbles_err": "rugcheck: χωρίς απάντηση"
  },
  "equity_history": [
-  [
-   "2026-12-24T10:35:39Z",
-   6718971.5346
-  ],
-  [
-   "2026-12-24T10:36:38Z",
-   6718971.6271
-  ],
   [
    "2026-12-24T10:37:40Z",
    6718971.6359
@@ -51325,13 +51311,17 @@
   [
    "2026-12-28T14:21:19Z",
    7143140.3366
+  ],
+  [
+   "2026-12-28T14:21:24Z",
+   7143141.9319
+  ],
+  [
+   "2026-12-28T14:23:47Z",
+   7143141.6724
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-26T12:29:01Z",
-   "msg": "ΑΓΟΡΑ SOLARA [SpyDefiLive] — call @ 6.87373e-05 · σημάδια: φούσκωσε ήδη πριν το call"
-  },
   {
    "t": "2026-12-26T12:41:01Z",
    "msg": "ΑΓΟΡΑ BTC3 [SpyDefiLive] — call @ 3.82597e-05 · σημάδια: ολοκαίνουριο pool"
@@ -52527,9 +52517,13 @@
   {
    "t": "2026-12-28T14:12:38Z",
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα NORA [SpyDefiLive] — φούσκωσε ήδη πριν το call, ολοκαίνουριο pool"
+  },
+  {
+   "t": "2026-12-28T14:21:24Z",
+   "msg": "ΚΛΕΙΣΙΜΟ Trumpler — TP +100% — +9.85$ (κορυφή +115%)"
   }
  ],
- "last_run": "2026-12-28T14:21:19Z",
+ "last_run": "2026-12-28T14:23:47Z",
  "next_id": 4409,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -52560,9 +52554,9 @@
    "cluster_pct": null,
    "peak_pct": 11.9,
    "low_pct": -5.3,
-   "value": -1.1805,
+   "value": -1.2285,
    "missing": 0,
-   "last_pct": -4.46
+   "last_pct": -4.98
   },
   {
    "id": 4408,
@@ -52588,11 +52582,11 @@
     "97eqK4SeJyDHWutypE8rjYrN4kgXFLvqheMi5m8pFAvp": 45.41
    },
    "cluster_pct": null,
-   "peak_pct": 20.2,
+   "peak_pct": 33.8,
    "low_pct": -10.1,
-   "value": 0.2793,
+   "value": 2.3477,
    "missing": 0,
-   "last_pct": 11.36
+   "last_pct": 33.77
   }
  ],
  "events": [],
@@ -52942,10 +52936,10 @@
   "C44MhqpiZercrFN5j9KBHHgBwn3W4phgHTM1pvZmpump": 1798466520,
   "J86dCfsxyVZgYQCPTZuaSvxsdDw5QjTi7qnjSw98pump": 1798467158
  },
- "last_dump_check": 1798467679,
+ "last_dump_check": 1798467827,
  "shield": {
-  "taken": 1379,
-  "taken_pnl": 7143029.1973,
+  "taken": 1380,
+  "taken_pnl": 7143039.0521,
   "blocked": 3023,
   "blocked_pnl": 253612054.2036,
   "cluster_n": 18,
