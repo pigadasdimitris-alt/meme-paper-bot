@@ -1,12 +1,44 @@
 {
- "updated": "2026-12-29T19:13:58Z",
+ "updated": "2026-12-29T19:27:47Z",
  "now": {
-  "topic": "Quantocracy + πτωτική αγορά crypto (OI/ροή) και έλεγχος απόσυρσης",
-  "detail": "Σήμερα: νέες αναρτήσεις Quantocracy, ιδέες για BTC<SMA100 (π.χ. short σε coins με άνοδο OI χωρίς άνοδο τιμής), backtest 2021–2026."
+  "topic": "Σε αναμονή μέχρι αύριο",
+  "detail": "2 τεστ: OI σε πτωτική αγορά crypto ΑΠΕΤΥΧΕ (θόρυβος, IS↔OOS 0,14)· ETF κάτω από SMA100 (Quantocracy/Nikolai Alexander) ΟΡΙΑΚΗ (OOS PF 1,98 αλλά 2000–11 PF 1,0, DD −57%). Κανένας νέος agent, καμία απόσυρση."
  },
- "next": "Αύριο (29/12): Quantocracy + πτωτική αγορά με ωριαία OI/liquidations (BTC/ETH/SOL από το branch data) ή short σε coins με άνοδο OI χωρίς άνοδο τιμής.",
+ "next": "Αύριο (30/12): Quantocracy + πτωτική αγορά crypto: short σε coins που χάνουν σχετική ισχύ στη συνεδρίαση Ασίας ή ensemble των ΟΡΙΑΚΩΝ bear ιδεών (highfund + failed rebound) ως ένα χαρτοφυλάκιο.",
  "criteria": "ΥΠΟΣΧΟΜΕΝΗ: out-of-sample PF ≥ 1,2, ≥ 50 trades, θετική στα περισσότερα έτη, σταθερή σε γειτονικές ρυθμίσεις. ΕΝΕΡΓΟΤΗΤΑ (21/12, αίτημα Δημήτρη): ≥ 1 trade την εβδομάδα στο backtest ΚΑΙ ο agent να έχει κάνει trade μέσα στους πρώτους 14 μέρες — αλλιώς αποσύρεται. Όχι agents που αγοράζουν μόνο σε ανοδική αγορά χωρίς εναλλακτική.",
  "ideas": [
+  {
+   "id": "2026-12-29-oi-bear",
+   "date": "2026-12-29",
+   "name": "Πτωτική αγορά crypto: open interest (BTC/ETH/SOL, 1h) — (α) short όταν το OI 8/24/72h είναι στο πάνω 5–10% του μήνα ενώ η τιμή πέφτει/ανεβαίνει, (β) long μετά από «ξεπλύσιμο» OI (κάτω 5–10%), κράτηση 12/24/48h, μόνο BTC<SMA100",
+   "verdict": "ΑΠΕΤΥΧΕ",
+   "source": "Συνέχεια αιτήματος (1) και του plan 28/12· ιδέα OI-divergence/liquidation flush από τη βιβλιογραφία παραγώγων crypto (π.χ. funding_oi 26/11)· δεδομένα branch data oi_*.csv.gz",
+   "file": "docs/oi_bear_bt.json",
+   "oos": {
+    "period": "2025-01 – 2026-11 (μόνο BTC<SMA100)",
+    "pf": 1.27,
+    "trades": 125,
+    "max_dd_pct": -14.6,
+    "cagr_pct": 10.0
+   },
+   "note": "144 παραλλαγές· συσχέτιση PF IS↔OOS μόλις 0,14 = θόρυβος. Το «short σε άνοδο OI με πτώση τιμής» (η αρχική υπόθεση): IS PF 1,4–2,0 αλλά OOS 0,67–1,05. Καλύτερο (OOS παραπάνω): long 48h μετά από πτώση OI 24h στο κάτω 5% — IS PF 1,21 / OOS 1,27, αλλά 2022 PF 1,11, 2026 PF 1,00 και οι γειτονικές (κάτω 10%, ή 24h κράτηση) OOS 0,98–1,01. Ανοδική αγορά (ίδιος κανόνας): IS PF 1,87, OOS 1,17. Κόστη 0,13% round trip + funding."
+  },
+  {
+   "id": "2026-12-29-etf-dist-sma100",
+   "date": "2026-12-29",
+   "name": "Mean reversion σε 13 ETF (9 κλαδικά SPDR + SPY/QQQ/IWM/DIA): αγορά στο κλείσιμο όταν η τιμή είναι 3–8% (ή 1,5–2,5σ) κάτω από SMA100, έξοδος όταν κλείσει πάνω από SMA5/10/20 ή σε 10–20 μέρες",
+   "verdict": "ΟΡΙΑΚΗ",
+   "source": "Quantocracy → Nikolai Alexander, «XLP mean reversion: where to put your straddle strike» (https://nikolai-alexander.com/research/xlp-mean-reversion-straddle-strike.html) — εμείς δοκιμάσαμε το σήμα «απόσταση από SMA100» στο ίδιο το ETF, όχι straddle (η σελίδα δεν ανοίγει από εδώ, οι ακριβείς κανόνες είναι δικοί μας)",
+   "file": null,
+   "oos": {
+    "period": "2022-01 – 2026-12",
+    "pf": 1.98,
+    "trades": 585,
+    "max_dd_pct": -11.5,
+    "cagr_pct": 14.1
+   },
+   "note": "Κανόνας 5% κάτω, έξοδος >SMA5, max 10 μέρες, κόστος 3bp. OOS 2022–26 PF 1,4–3,4 σε ΟΛΕΣ τις παραλλαγές (χωρίς τα 10 καλύτερα trades PF 1,84). ΟΜΩΣ: IS 2012–21 PF 1,07–1,5 (2014/2018/2020 αρνητικά) και 2000–2011 PF ≈1,0 με max DD −57% (2002, 2008): χάνει ακριβώς σε παρατεταμένες πτωτικές αγορές μετοχών. Χαρτοφυλάκιο 5 θέσεων: CAGR 3,1% (2000–11), 2,7% (2012–21), 7,4% (2022–26) vs SPY B&H +64,5% 2022–26. Επικαλύπτεται με ndxmr/rsi2etf/ibs16/bearibs15 — δεν μπαίνει agent."
+  },
   {
    "id": "2026-12-28-ibs16-nothu",
    "date": "2026-12-28",
@@ -1613,6 +1645,11 @@
  ],
  "queue": [],
  "tools_checked": [
+  {
+   "date": "2026-12-29",
+   "name": "OpenBB (αίτημα 2)",
+   "note": "Δεν χρειάστηκε: 13 ETF ήρθαν απευθείας από Yahoo, OI/τιμές/funding από το branch data. Χωρίς αλλαγή από 8/12."
+  },
   {
    "date": "2026-12-28",
    "name": "OpenBB (αίτημα 2)",
