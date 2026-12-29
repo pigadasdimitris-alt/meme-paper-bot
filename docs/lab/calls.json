@@ -2,27 +2,8 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 252720748.17674002,
+ "balance": 252720744.89384153,
  "positions": [
-  {
-   "id": 2578,
-   "mint": "4xiJeoxuZxuHURTLWfWtvbNdbhz1kEAPjPh7s7Zcpump",
-   "name": "Snape",
-   "channel": "SpyDefiLive",
-   "msg": 53780,
-   "entry_market": 0.0009019,
-   "entry": 0.000937976,
-   "notional": 10.0,
-   "entry_time": "2026-12-28T18:19:44Z",
-   "entry_ts": 1798481984,
-   "delay_min": 0.1,
-   "entry_liq": 67646,
-   "peak_pct": 11.4,
-   "low_pct": -29.7,
-   "value": -3.1611,
-   "missing": 0,
-   "last_pct": -25.91
-  },
   {
    "id": 2587,
    "mint": "62j4hTUNWYJLi3JTVanJuE9KYHJcpd7wrk3oYf5L9mMX",
@@ -76,9 +57,9 @@
    "entry_liq": 54528,
    "peak_pct": 19.1,
    "low_pct": -35.7,
-   "value": -1.9465,
+   "value": -2.0615,
    "missing": 0,
-   "last_pct": -12.75
+   "last_pct": -14.0
   },
   {
    "id": 2592,
@@ -95,9 +76,9 @@
    "entry_liq": 227489,
    "peak_pct": 11.8,
    "low_pct": -11.5,
-   "value": -0.0704,
+   "value": -0.178,
    "missing": 0,
-   "last_pct": 7.57
+   "last_pct": 6.41
   },
   {
    "id": 2597,
@@ -114,9 +95,9 @@
    "entry_liq": 113328,
    "peak_pct": 0.0,
    "low_pct": -31.3,
-   "value": -3.2468,
+   "value": -3.3485,
    "missing": 0,
-   "last_pct": -26.84
+   "last_pct": -27.94
   },
   {
    "id": 2599,
@@ -150,9 +131,11 @@
    "entry_ts": 1798525160,
    "delay_min": 1.9,
    "entry_liq": 46145,
-   "peak_pct": 0.0,
+   "peak_pct": 3.6,
    "low_pct": 0.0,
-   "value": 0.0
+   "value": -0.4346,
+   "missing": 0,
+   "last_pct": 3.63
   }
  ],
  "closed": [
@@ -46865,6 +46848,24 @@
    "peak_pct": 0.0,
    "low_pct": -98.0,
    "reason": "SL -40%"
+  },
+  {
+   "id": 2578,
+   "name": "Snape",
+   "mint": "4xiJeoxuZxuHURTLWfWtvbNdbhz1kEAPjPh7s7Zcpump",
+   "channel": "SpyDefiLive",
+   "msg": 53780,
+   "entry_time": "2026-12-28T18:19:44Z",
+   "exit_time": "2026-12-29T06:19:47Z",
+   "delay_min": 0.1,
+   "entry_market": 0.0009019,
+   "exit_market": 0.0006563,
+   "hold_min": 720.1,
+   "pnl": -3.2829,
+   "pnl_pct": -32.83,
+   "peak_pct": 11.4,
+   "low_pct": -29.7,
+   "reason": "12 ώρες"
   }
  ],
  "seen": {},
@@ -46874,19 +46875,11 @@
   "entries": 0
  },
  "stats": {
-  "scans": 41172,
+  "scans": 41174,
   "pools_checked": 0,
   "rejects": {}
  },
  "equity_history": [
-  [
-   "2026-12-25T02:55:50Z",
-   252721268.0268
-  ],
-  [
-   "2026-12-25T02:57:31Z",
-   252721268.7906
-  ],
   [
    "2026-12-25T02:57:50Z",
    252721268.7906
@@ -66878,13 +66871,17 @@
   [
    "2026-12-29T06:19:20Z",
    252720735.9213
+  ],
+  [
+   "2026-12-29T06:19:47Z",
+   252720735.0842
+  ],
+  [
+   "2026-12-29T06:21:18Z",
+   252720735.0406
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-26T22:05:54Z",
-   "msg": "ΚΛΕΙΣΙΜΟ X [SpyDefiLive] — κλείδωμα κέρδους (κορυφή +50%) — -2.06$ (κορυφή +50%)"
-  },
   {
    "t": "2026-12-26T22:20:47Z",
    "msg": "ΑΓΟΡΑ LAMPORT — call από SpyDefiLive (πριν 4′) @ 0.000384, ρευστ. 48,452$"
@@ -68080,9 +68077,13 @@
   {
    "t": "2026-12-29T06:19:20Z",
    "msg": "ΑΓΟΡΑ SUCHIR — call από GemsmineEth (πριν 2′) @ 0.0004524, ρευστ. 46,145$"
+  },
+  {
+   "t": "2026-12-29T06:19:47Z",
+   "msg": "ΚΛΕΙΣΙΜΟ Snape [SpyDefiLive] — 12 ώρες — -3.28$ (κορυφή +11%)"
   }
  ],
- "last_run": "2026-12-29T06:19:20Z",
+ "last_run": "2026-12-29T06:21:18Z",
  "next_id": 2604,
  "epoch": "2026-11-28-calls",
  "mode": "calls",
@@ -68122,8 +68123,8 @@
    "last_id": 53938,
    "posts": 8628,
    "calls": 7230,
-   "pnl": 252580882.0014,
-   "trades": 2050,
+   "pnl": 252580878.7185,
+   "trades": 2051,
    "wins": 493,
    "dupes": 2034,
    "errors": 1
