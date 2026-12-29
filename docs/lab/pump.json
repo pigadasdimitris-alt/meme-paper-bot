@@ -2,29 +2,8 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 7143020.950379233,
+ "balance": 7143020.573204681,
  "positions": [
-  {
-   "id": 4515,
-   "kind": "call",
-   "mint": "ARgk5MstBZndJvemeUw6ic428uu7PLmiRy7Ep6Trpump",
-   "name": "SHLEG",
-   "channel": "SpyDefiLive",
-   "entry_market": 4.411626078e-05,
-   "entry": 4.58809112112e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-29T05:01:50Z",
-   "entry_ts": 1798520510,
-   "pool": "6H3ChU2sQR5Tiks9LAvVogrtGPaYEhnS54BNAFbZ2qEU",
-   "flags": [],
-   "insiders": {},
-   "cluster_pct": 12.31,
-   "peak_pct": 4.2,
-   "low_pct": -0.2,
-   "value": -0.3772,
-   "missing": 0,
-   "last_pct": 4.25
-  },
   {
    "id": 4527,
    "kind": "call",
@@ -48,9 +27,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 9.5,
    "low_pct": -1.5,
-   "value": -0.3363,
+   "value": -0.4466,
    "missing": 0,
-   "last_pct": 4.69
+   "last_pct": 3.5
   },
   {
    "id": 4536,
@@ -74,10 +53,10 @@
    },
    "cluster_pct": 5.53,
    "peak_pct": 4.5,
-   "low_pct": -6.2,
-   "value": -1.3431,
+   "low_pct": -6.3,
+   "value": -1.3495,
    "missing": 0,
-   "last_pct": -6.22
+   "last_pct": -6.29
   }
  ],
  "closed": [
@@ -32086,6 +32065,27 @@
    "pnl_pct": -2.29,
    "reason": "dump: οι insiders πούλησαν 126%",
    "hold_min": 11.7
+  },
+  {
+   "id": 4515,
+   "kind": "call",
+   "mint": "ARgk5MstBZndJvemeUw6ic428uu7PLmiRy7Ep6Trpump",
+   "name": "SHLEG",
+   "channel": "SpyDefiLive",
+   "entry_time": "2026-12-29T05:01:50Z",
+   "entry_market": 4.411626078e-05,
+   "flags": [],
+   "cluster_pct": 12.31,
+   "peak_pct": 4.2,
+   "low_pct": -0.2,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-29T11:01:52Z",
+   "exit_market": 4.599e-05,
+   "pnl": -0.3772,
+   "pnl_pct": -3.77,
+   "reason": "χρόνος",
+   "hold_min": 360.0
   }
  ],
  "seen": {},
@@ -32095,7 +32095,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 41427,
+  "scans": 41429,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 84,
@@ -32103,14 +32103,6 @@
   "bubbles_err": "rugcheck: χωρίς απάντηση"
  },
  "equity_history": [
-  [
-   "2026-12-25T07:26:47Z",
-   6718954.562
-  ],
-  [
-   "2026-12-25T07:27:54Z",
-   6718954.562
-  ],
   [
    "2026-12-25T07:28:13Z",
    6718954.562
@@ -52102,13 +52094,17 @@
   [
    "2026-12-29T10:59:34Z",
    7143018.8938
+  ],
+  [
+   "2026-12-29T11:01:46Z",
+   7143018.7771
+  ],
+  [
+   "2026-12-29T11:01:52Z",
+   7143018.7771
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-27T13:26:59Z",
-   "msg": "ΑΣΠΙΔΑ: δεν αγόρασα MARKETCPP [SpyDefiLive] — φούσκωσε ήδη πριν το call, οι πρώτοι αγοραστές πουλάνε ήδη, ρηχό pool"
-  },
   {
    "t": "2026-12-27T13:28:58Z",
    "msg": "ΑΓΟΡΑ XPAIR [SpyDefiLive] — call @ 4.46067e-05 · σημάδια: οι πρώτοι αγοραστές πουλάνε ήδη"
@@ -53304,9 +53300,13 @@
   {
    "t": "2026-12-29T10:44:24Z",
    "msg": "ΚΛΕΙΣΙΜΟ Anthropig — dump: οι insiders πούλησαν 126% — -0.23$ (κορυφή +21%)"
+  },
+  {
+   "t": "2026-12-29T11:01:52Z",
+   "msg": "ΚΛΕΙΣΙΜΟ SHLEG — χρόνος — -0.38$ (κορυφή +4%)"
   }
  ],
- "last_run": "2026-12-29T10:59:34Z",
+ "last_run": "2026-12-29T11:01:52Z",
  "next_id": 4545,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -53804,10 +53804,10 @@
   "B6HPizALK4hdZcdVta6oZPTJH67Kgk6UCVrvhxe1pump": 1798540004,
   "4PaMZVQvikQqwiUggdsCiWn6hWeHGAK61dRKkSA7pump": 1798540364
  },
- "last_dump_check": 1798541968,
+ "last_dump_check": 1798542106,
  "shield": {
-  "taken": 1414,
-  "taken_pnl": 7142920.5389,
+  "taken": 1415,
+  "taken_pnl": 7142920.1617,
   "blocked": 3122,
   "blocked_pnl": 253643873.6399,
   "cluster_n": 18,
