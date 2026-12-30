@@ -244,7 +244,7 @@ MAJORS = {"orb": ("ORB Nasdaq (QQQ)", orb.EPOCH, orb.cycle),
           "ndxmr": ("Βουτιές μετοχών Nasdaq-100", ndxmr.EPOCH, ndxmr.cycle),
           # 17/12/2026: πείραμα συχνών trades (breakout 15′ long/short, 3 ώρες· backtest ≈ 0 μετά τα κόστη)
           "fast15": ("Γρήγορο breakout 15′ (crypto)", fast15.EPOCH, fast15.cycle),
-          "yolo": ("Ρουλέτα x10 (crypto)", yolo.EPOCH, yolo.cycle),
+          # 30/12/2026: αποσύρθηκε ο "yolo" (Ρουλέτα x10) — 76,84$ σε 73 κλειστά trades (κανόνας ≥20 trades και <92$)
           # 22/12/2026: προστέθηκε από τον ερευνητή (IBS<0,2 κάτω από SMA200 σε 15 ETF· εκτός δείγματος 2018–26 PF 1,42, 953 trades, DD −14%)
           "bearibs15": ("IBS πτωτικής αγοράς · 15 ETF", bearibs15.EPOCH, bearibs15.cycle),
           # 27/12/2026: ΟΡΙΑΚΗ ιδέα του ερευνητή (short υψηλού funding, μόνο BTC<SMA100) — μπήκε κατόπιν αιτήματος του Δημήτρη, 25$

@@ -1,12 +1,76 @@
 {
- "updated": "2026-12-30T19:13:57Z",
+ "updated": "2026-12-30T19:35:07Z",
  "now": {
-  "topic": "Quantocracy + πτωτική αγορά crypto: ensemble bear ιδεών και ευρύτερο σύνολο coins (Binance+Hyperliquid)",
-  "detail": "Έλεγχος αποσύρσεων, 2–3 backtest με in/out-of-sample, παραλλαγές 2×–3× ρίσκου."
+  "topic": "Σε αναμονή μέχρι αύριο",
+  "detail": "3 τεστ: TSMOM με διαχείριση μεταβλητότητας (Quantocracy/Alpha Architect) ΟΡΙΑΚΗ (OOS PF 1,31, 782, DD −21%, ασταθές σε γείτονες)· ensemble bear ΑΠΕΤΥΧΕ στα νέα coins HL· Ασία ΑΠΕΤΥΧΕ. Απόσυρση yolo."
  },
- "next": "Αύριο (30/12): Quantocracy + πτωτική αγορά crypto: short σε coins που χάνουν σχετική ισχύ στη συνεδρίαση Ασίας ή ensemble των ΟΡΙΑΚΩΝ bear ιδεών (highfund + failed rebound) ως ένα χαρτοφυλάκιο.",
+ "next": "Αύριο (31/12): Quantocracy + έλεγχος σταθερότητας TSMOM (ensemble lookback 10–30 αντί για 1 ρύθμιση) σε 33 coins· πτωτική αγορά: short σπασίματος σε HL coins με ημερήσια δεδομένα.",
  "criteria": "ΥΠΟΣΧΟΜΕΝΗ: out-of-sample PF ≥ 1,2, ≥ 50 trades, θετική στα περισσότερα έτη, σταθερή σε γειτονικές ρυθμίσεις. ΕΝΕΡΓΟΤΗΤΑ (21/12, αίτημα Δημήτρη): ≥ 1 trade την εβδομάδα στο backtest ΚΑΙ ο agent να έχει κάνει trade μέσα στους πρώτους 14 μέρες — αλλιώς αποσύρεται. Όχι agents που αγοράζουν μόνο σε ανοδική αγορά χωρίς εναλλακτική.",
  "ideas": [
+  {
+   "id": "2026-12-30-vm-tsmom",
+   "date": "2026-12-30",
+   "name": "Time-series momentum long/short με διαχείριση μεταβλητότητας σε 13 coins Binance + 20 νέα coins Hyperliquid (σήμα: απόδοση 20 ημερών, βάρος = 50%/σ30 ανά coin, συνολικό ανοιγμα ≤1×, ανακατανομή εβδομαδιαία, όλες οι φάσεις)",
+   "verdict": "ΟΡΙΑΚΗ",
+   "source": "Quantocracy → Alpha Architect, «Can Volatility Management Tame Momentum Crashes?» (Feng–Huang–Su 2026): https://alphaarchitect.com/volatility-management-momentum-crashes/",
+   "file": "docs/bear6_bt.json",
+   "oos": {
+    "period": "2025-01 – 2026-12 (33 coins)",
+    "pf": 1.31,
+    "trades": 782,
+    "max_dd_pct": -21.3,
+    "cagr_pct": 18.7
+   },
+   "note": "PF σε εβδομαδιαίες αποδόσεις χαρτοφυλακίου· κόστος 0,045% + ολίσθηση 0,05–0,15%/πλευρά + funding. IS 2021–24 PF 1,29 (953 trades) αλλά DD −55%. Κρατά στα νέα coins: μόνο HL-νέα OOS PF 1,19 (DD −24%), μόνο Binance 1,40. 2× κόστη OOS 1,26. Έτη: 2021 +59%, 2022 −12%, 2023 −2%, 2024 +37%, 2025 +9%, 2026 +29%. Φάσεις OOS: πτωτική (BTC<SMA100) PF 1,64, ανοδική 1,02. ΑΣΤΑΘΕΣ σε γειτονικές ρυθμίσεις: lookback 10–30 × ανακατανομή 3/7 ημερών → OOS PF 0,82–1,32 (διάμεσος ~1,15). Χωρίς διαχείριση μεταβλητότητας DD χειρότερο (OOS −34%). Μόνο σε πτωτική φάση (πύλη BTC<SMA100): IS PF 0,5–1,1 → ΑΠΕΤΥΧΕ. Ρίσκο: 2× OOS DD −39%, IS −84%· 3× OOS −57%, IS −96% (σχεδόν απώλεια λογαριασμού) → καμία παραλλαγή δεν περνά το όριο 35%. Δεν μπαίνει agent."
+  },
+  {
+   "id": "2026-12-30-bear-ensemble-wide",
+   "date": "2026-12-30",
+   "name": "Πτωτική αγορά: ensemble των 2 ΟΡΙΑΚΩΝ bear ιδεών (short υψηλού funding κλιμακωτό + short αποτυχημένου rebound), 50/50, BTC<SMA100 — επανέλεγχος σε 20 νέα coins Hyperliquid",
+   "verdict": "ΑΠΕΤΥΧΕ",
+   "source": "Επανέλεγχος των 2026-12-27-bear-highfund-stagger και bear_short_failed_rebound_v2 (Christin et al., Crypto Carry Trade· Quantpedia)",
+   "file": "docs/bear6_bt.json",
+   "oos": {
+    "period": "2025-01 – 2026-12 (13 Binance + 20 HL)",
+    "pf": 0.97,
+    "trades": 1820,
+    "max_dd_pct": -58.6,
+    "cagr_pct": -0.9
+   },
+   "note": "Μόνο 13 Binance: IS PF 1,03 / OOS 1,39 (1.290 trades, DD −17%). ΑΛΛΑ οι κανόνες ΔΕΝ κρατούν στα νέα coins (πραγματικό εκτός δείγματος): rebound σε 20 HL-νέα IS 0,64 / OOS 1,08· short υψηλού funding σε HL-νέα IS 0,67 / OOS 0,87 (το υψηλό funding στα μικρά coins συνεχίζει να ανεβαίνει). Ανοδική φάση: rebound 0,65–0,97, funding 0,65–1,04. Ρίσκο (Binance): 2× OOS DD −32%, IS −87%· 3× απώλεια λογαριασμού στο IS. Σημείωση για τον agent bearfund: το πλεονέκτημά του φαίνεται μόνο στα μεγάλα coins· οι κανόνες του δεν αλλάζουν."
+  },
+  {
+   "id": "2026-12-30-asia-relweak",
+   "date": "2026-12-30",
+   "name": "Πτωτική αγορά: short στα 2–3 coins με τη χειρότερη (ή καλύτερη) σχετική απόδοση έναντι BTC στη συνεδρίαση Ασίας (00–06/08 UTC), κράτηση 4/8/16 ώρες, BTC<SMA100",
+   "verdict": "ΑΠΕΤΥΧΕ",
+   "source": "Πρόταση του ερευνητή (29/12)· εποχικότητα συνεδριών crypto",
+   "file": "",
+   "oos": {
+    "period": "2025-01 – 2026-11 (weak, 08 UTC, 8h, k3)",
+    "pf": 0.74,
+    "trades": 1122,
+    "max_dd_pct": null,
+    "cagr_pct": null
+   },
+   "note": "24 ρυθμίσεις, κόστος 0,045% + ολίσθηση: OOS PF 0,44–0,84 σε ΟΛΕΣ, IS 0,71–1,01. Ανοδική φάση 0,61. Καμία συνέχεια ή αντιστροφή της Ασίας που να πληρώνει τα κόστη. Μόνο στα 13 coins Binance (το ωριαίο ιστορικό του Hyperliquid είναι ~200 μέρες — ανεπαρκές)."
+  },
+  {
+   "id": "2026-12-30-yolo-retired",
+   "date": "2026-12-30",
+   "name": "Ρουλέτα x10 (yolo) — αποσύρθηκε",
+   "verdict": "ΑΠΕΤΥΧΕ",
+   "source": "bot/yolo.py (πείραμα 24/12)",
+   "file": "bot/yolo.py",
+   "oos": {
+    "period": "paper 2026-12-24 – 2026-12-30",
+    "pf": null,
+    "trades": 73,
+    "max_dd_pct": null,
+    "cagr_pct": null
+   },
+   "note": "Αποσύρθηκε 2026-12-30: 76,84$, 73 trades"
+  },
   {
    "id": "2026-12-29-oi-bear",
    "date": "2026-12-29",
@@ -1645,6 +1709,11 @@
  ],
  "queue": [],
  "tools_checked": [
+  {
+   "date": "2026-12-30",
+   "name": "OpenBB (αίτημα 2)",
+   "note": "Δεν χρειάστηκε: crypto από το branch data και το δημόσιο API του Hyperliquid (30 coins, ημερήσια + funding). Χωρίς αλλαγή από 8/12."
+  },
   {
    "date": "2026-12-29",
    "name": "OpenBB (αίτημα 2)",
