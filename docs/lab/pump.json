@@ -29,9 +29,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 34.1,
    "low_pct": -34.1,
-   "value": 2.3799,
+   "value": 1.5439,
    "missing": 0,
-   "last_pct": 34.12
+   "last_pct": 25.06
   }
  ],
  "closed": [
@@ -32792,7 +32792,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 42334,
+  "scans": 42336,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 84,
@@ -32800,14 +32800,6 @@
   "bubbles_err": "rugcheck: χωρίς απάντηση"
  },
  "equity_history": [
-  [
-   "2026-12-26T01:23:34Z",
-   6718966.1582
-  ],
-  [
-   "2026-12-26T01:23:39Z",
-   6718966.1582
-  ],
   [
    "2026-12-26T01:26:06Z",
    6718968.3087
@@ -52799,6 +52791,14 @@
   [
    "2026-12-30T05:25:04Z",
    7142971.163
+  ],
+  [
+   "2026-12-30T05:27:09Z",
+   7142970.327
+  ],
+  [
+   "2026-12-30T05:27:12Z",
+   7142970.327
   ]
  ],
  "log": [
@@ -54003,7 +54003,7 @@
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα SPEEDRUN [GemsmineEth] — φούσκωσε ήδη πριν το call, οι πρώτοι αγοραστές πουλάνε ήδη, ολοκαίνουριο pool"
   }
  ],
- "last_run": "2026-12-30T05:25:04Z",
+ "last_run": "2026-12-30T05:27:12Z",
  "next_id": 4673,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -54036,38 +54036,7 @@
    "peak_pct": 0.0,
    "low_pct": 0.0,
    "value": 0.0,
-   "missing": 10
-  },
-  {
-   "id": 4672,
-   "kind": "call",
-   "mint": "8bt7cHxCqjNuxPLM2surrEtxZZF9WSsVeiHJh56dpump",
-   "name": "SPEEDRUN",
-   "channel": "GemsmineEth",
-   "entry_market": 0.0001505017627,
-   "entry": 0.00015652183320799998,
-   "notional": 10.0,
-   "entry_time": "2026-12-30T05:25:01Z",
-   "entry_ts": 1798608301,
-   "pool": "BVgc94Ssv7WTsmMYJmYvY7vN4A9etXRXUNwrkNxRLGcK",
-   "flags": [
-    "φούσκωσε ήδη πριν το call",
-    "οι πρώτοι αγοραστές πουλάνε ήδη",
-    "ολοκαίνουριο pool"
-   ],
-   "insiders": {
-    "Et2MkbFUhV1ztGdELikuu5NbXoRYdwcjTUtfdWu4uBfo": 299.32,
-    "69z4qTgQ5DBRTJvnQzx2h8jZhNsv5UgADotEwwKUm2JS": 298.03,
-    "2XXMUVpLYj7My4ePxcndGUFkTeYD4477vs6UjzvtoaUE": 294.76,
-    "AToMiCSFihLWA3Z3c9ByRbZZwoVxunCmRSSXPokLFXrx": 268.5,
-    "HdfP3wXLqX38DAWYQ8wnobxS67vjDG1bKZn5AgUCf5c1": 267.5
-   },
-   "cluster_pct": null,
-   "peak_pct": 0.0,
-   "low_pct": -14.0,
-   "value": -2.0635,
-   "missing": 0,
-   "last_pct": -14.02
+   "missing": 12
   }
  ],
  "events": [
@@ -54470,12 +54439,12 @@
   "Dpopdwt7koGTaHMh9dr5w1QuC1g5gk8yjZ7Cu81spump": 1798607919,
   "8bt7cHxCqjNuxPLM2surrEtxZZF9WSsVeiHJh56dpump": 1798608301
  },
- "last_dump_check": 1798608301,
+ "last_dump_check": 1798608429,
  "shield": {
   "taken": 1447,
   "taken_pnl": 7142868.3715,
-  "blocked": 3221,
-  "blocked_pnl": 253643613.0851,
+  "blocked": 3222,
+  "blocked_pnl": 253643606.3996,
   "cluster_n": 18,
   "cluster_pnl": -66.6647
  },
@@ -133352,6 +133321,31 @@
    "pnl_pct": -54.13,
    "reason": "rug (έφυγε η ρευστότητα)",
    "hold_min": 0.0
+  },
+  {
+   "id": 4672,
+   "kind": "call",
+   "mint": "8bt7cHxCqjNuxPLM2surrEtxZZF9WSsVeiHJh56dpump",
+   "name": "SPEEDRUN",
+   "channel": "GemsmineEth",
+   "entry_time": "2026-12-30T05:25:01Z",
+   "entry_market": 0.0001505017627,
+   "flags": [
+    "φούσκωσε ήδη πριν το call",
+    "οι πρώτοι αγοραστές πουλάνε ήδη",
+    "ολοκαίνουριο pool"
+   ],
+   "cluster_pct": null,
+   "peak_pct": 0.0,
+   "low_pct": -64.1,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-30T05:27:09Z",
+   "exit_market": 5.404e-05,
+   "pnl": -6.6855,
+   "pnl_pct": -66.86,
+   "reason": "SL -40%",
+   "hold_min": 2.1
   }
  ],
  "wallets": {
