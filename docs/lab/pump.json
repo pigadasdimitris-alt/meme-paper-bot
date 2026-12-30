@@ -2,38 +2,8 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 7142970.827478885,
- "positions": [
-  {
-   "id": 4658,
-   "kind": "call",
-   "mint": "GpckvAwYQwhaDDiFV2T6LzMdnc8u77Z2bhYo5nopump",
-   "name": "NEBULA",
-   "channel": "SpyDefiLive",
-   "entry_market": 4.237343612e-05,
-   "entry": 4.40683735648e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-30T03:44:34Z",
-   "entry_ts": 1798602274,
-   "pool": "4Ts8TBBwWAGcSkXLDkSThtjgnATTCoQfmuNXAM4WswZw",
-   "flags": [
-    "οι πρώτοι αγοραστές πουλάνε ήδη"
-   ],
-   "insiders": {
-    "8kPJiQycPN3xxPhHhnHFv229JseFtHwrqzTwmZkeXFpZ": 235.38,
-    "4q73KeKntNxfrBHSgi6coTGjUh19rWdGqpXHSAs7kT5U": 228.55,
-    "E38AFTp6zWZH6vNuqW8Tdz9fshpWNK85DRohyxWfEQ6G": 197.99,
-    "EuvqqgjMUnhgWD1x4UcSBEuUXFaGbYjCFSuMoWBAYNKV": 195.71,
-    "7w4sX5gPp2WaARtjtYWXv9tWpiFBWkKDcYHJvaTZq3wf": 147.32
-   },
-   "cluster_pct": 0.0,
-   "peak_pct": 34.2,
-   "low_pct": -17.5,
-   "value": -2.3864,
-   "missing": 0,
-   "last_pct": -17.52
-  }
- ],
+ "balance": 7142968.783116264,
+ "positions": [],
  "closed": [
   {
    "id": 3,
@@ -32760,6 +32730,29 @@
    "pnl_pct": -9.83,
    "reason": "χρόνος",
    "hold_min": 360.0
+  },
+  {
+   "id": 4658,
+   "kind": "call",
+   "mint": "GpckvAwYQwhaDDiFV2T6LzMdnc8u77Z2bhYo5nopump",
+   "name": "NEBULA",
+   "channel": "SpyDefiLive",
+   "entry_time": "2026-12-30T03:44:34Z",
+   "entry_market": 4.237343612e-05,
+   "flags": [
+    "οι πρώτοι αγοραστές πουλάνε ήδη"
+   ],
+   "cluster_pct": 0.0,
+   "peak_pct": 34.2,
+   "low_pct": -17.5,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-30T04:01:09Z",
+   "exit_market": 3.652e-05,
+   "pnl": -2.0444,
+   "pnl_pct": -20.44,
+   "reason": "dump: οι insiders πούλησαν 57%",
+   "hold_min": 16.6
   }
  ],
  "seen": {},
@@ -32769,7 +32762,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 42252,
+  "scans": 42254,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 84,
@@ -32777,14 +32770,6 @@
   "bubbles_err": "rugcheck: χωρίς απάντηση"
  },
  "equity_history": [
-  [
-   "2026-12-25T23:48:03Z",
-   6718982.0787
-  ],
-  [
-   "2026-12-25T23:48:07Z",
-   6718982.0787
-  ],
   [
    "2026-12-25T23:50:14Z",
    6718982.0787
@@ -52776,13 +52761,17 @@
   [
    "2026-12-30T03:59:09Z",
    7142968.4411
+  ],
+  [
+   "2026-12-30T04:00:31Z",
+   7142969.3321
+  ],
+  [
+   "2026-12-30T04:01:09Z",
+   7142968.7831
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-28T16:33:08Z",
-   "msg": "ΑΣΠΙΔΑ: δεν αγόρασα Happyfeet [SpyDefiLive] — λίγα πορτοφόλια μάζεψαν πριν το call, ρηχό pool"
-  },
   {
    "t": "2026-12-28T16:35:35Z",
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα ECASH2 [SpyDefiLive] — φούσκωσε ήδη πριν το call, ολοκαίνουριο pool"
@@ -53978,9 +53967,13 @@
   {
    "t": "2026-12-30T03:50:36Z",
    "msg": "ΚΛΕΙΣΙΜΟ Snape — χρόνος — -0.98$ (κορυφή +8%)"
+  },
+  {
+   "t": "2026-12-30T04:01:09Z",
+   "msg": "ΚΛΕΙΣΙΜΟ NEBULA — dump: οι insiders πούλησαν 57% — -2.04$ (κορυφή +34%)"
   }
  ],
- "last_run": "2026-12-30T03:59:09Z",
+ "last_run": "2026-12-30T04:01:09Z",
  "next_id": 4659,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -54408,10 +54401,10 @@
   "FGE7BMjkGMpTCFCxdgy89SUiy3EDivforSjQ8L4Cpump": 1798601914,
   "GpckvAwYQwhaDDiFV2T6LzMdnc8u77Z2bhYo5nopump": 1798602274
  },
- "last_dump_check": 1798603149,
+ "last_dump_check": 1798603269,
  "shield": {
-  "taken": 1446,
-  "taken_pnl": 7142870.4159,
+  "taken": 1447,
+  "taken_pnl": 7142868.3715,
   "blocked": 3209,
   "blocked_pnl": 253643642.8918,
   "cluster_n": 18,
