@@ -2,38 +2,8 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 7142968.783116264,
- "positions": [
-  {
-   "id": 4669,
-   "kind": "call",
-   "mint": "5QzSz4Cwxe3jfQ2r5hdo9GKVsaXX5m45TUhoXnj5pump",
-   "name": "DRIPNODE",
-   "channel": "SpyDefiLive",
-   "entry_market": 9.827380955e-05,
-   "entry": 0.00010220476193200001,
-   "notional": 10.0,
-   "entry_time": "2026-12-30T05:12:00Z",
-   "entry_ts": 1798607520,
-   "pool": "GffUa77YP1NNPRb5yNaimezfLHUcqrVimmmWMFaZWDZ5",
-   "flags": [
-    "φούσκωσε ήδη πριν το call"
-   ],
-   "insiders": {
-    "9YM7zk67qNb1wFXnt9y4ZAxYLBN4eV5NTQBPHsraVxio": 169.44,
-    "8kXXpyo41xyafLoA7HZxrBqXemyPtZqithHShpHgKeWx": 154.58,
-    "Gb2hr43qr3ZSxECy5VtXLomESdmJ7Yh33Q8LsN4n5KwN": 146.37,
-    "HrY5QGWZ3A6Z39tdJ56AvqMsYytpZ2CTvjDfeoXyRtta": 99.65,
-    "8rAdrgo1fR4zD25XKTpvrSy1gjtTwveF8CfjNguDN9oK": 98.54
-   },
-   "cluster_pct": 0.0,
-   "peak_pct": 42.7,
-   "low_pct": -34.1,
-   "value": 1.2151,
-   "missing": 0,
-   "last_pct": 21.5
-  }
- ],
+ "balance": 7142967.925234325,
+ "positions": [],
  "closed": [
   {
    "id": 3,
@@ -32783,6 +32753,29 @@
    "pnl_pct": -20.44,
    "reason": "dump: οι insiders πούλησαν 57%",
    "hold_min": 16.6
+  },
+  {
+   "id": 4669,
+   "kind": "call",
+   "mint": "5QzSz4Cwxe3jfQ2r5hdo9GKVsaXX5m45TUhoXnj5pump",
+   "name": "DRIPNODE",
+   "channel": "SpyDefiLive",
+   "entry_time": "2026-12-30T05:12:00Z",
+   "entry_market": 9.827380955e-05,
+   "flags": [
+    "φούσκωσε ήδη πριν το call"
+   ],
+   "cluster_pct": 0.0,
+   "peak_pct": 42.7,
+   "low_pct": -34.1,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-30T05:42:45Z",
+   "exit_market": 9.733e-05,
+   "pnl": -0.8579,
+   "pnl_pct": -8.58,
+   "reason": "dump: οι insiders πούλησαν 70%",
+   "hold_min": 30.8
   }
  ],
  "seen": {},
@@ -32792,7 +32785,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 42344,
+  "scans": 42346,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 84,
@@ -32800,14 +32793,6 @@
   "bubbles_err": "rugcheck: χωρίς απάντηση"
  },
  "equity_history": [
-  [
-   "2026-12-26T01:36:45Z",
-   6718968.9052
-  ],
-  [
-   "2026-12-26T01:39:14Z",
-   6718970.1937
-  ],
   [
    "2026-12-26T01:40:32Z",
    6718968.7844
@@ -52799,13 +52784,17 @@
   [
    "2026-12-30T05:39:29Z",
    7142969.9982
+  ],
+  [
+   "2026-12-30T05:42:45Z",
+   7142967.9252
+  ],
+  [
+   "2026-12-30T05:44:14Z",
+   7142967.9252
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-28T18:18:02Z",
-   "msg": "ΑΣΠΙΔΑ: δεν αγόρασα COURT [SpyDefiLive] — οι πρώτοι αγοραστές πουλάνε ήδη, ολοκαίνουριο pool"
-  },
   {
    "t": "2026-12-28T18:20:05Z",
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα Snape [SpyDefiLive] — λίγα πορτοφόλια μάζεψαν πριν το call, οι πρώτοι αγοραστές πουλάνε ήδη"
@@ -54001,9 +53990,13 @@
   {
    "t": "2026-12-30T05:39:29Z",
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα Catholic [SpyDefiLive] — φούσκωσε ήδη πριν το call, οι πρώτοι αγοραστές πουλάνε ήδη, ρηχό pool"
+  },
+  {
+   "t": "2026-12-30T05:42:45Z",
+   "msg": "ΚΛΕΙΣΙΜΟ DRIPNODE — dump: οι insiders πούλησαν 70% — -0.86$ (κορυφή +43%)"
   }
  ],
- "last_run": "2026-12-30T05:39:29Z",
+ "last_run": "2026-12-30T05:44:14Z",
  "next_id": 4674,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -54036,7 +54029,7 @@
    "peak_pct": 0.0,
    "low_pct": 0.0,
    "value": 0.0,
-   "missing": 20
+   "missing": 22
   }
  ],
  "events": [
@@ -54438,10 +54431,10 @@
   "8bt7cHxCqjNuxPLM2surrEtxZZF9WSsVeiHJh56dpump": 1798608301,
   "hDpn6kRdqTn6AgdDc1UAgL6uhjjjfpXPJh7hLqnpump": 1798609169
  },
- "last_dump_check": 1798609169,
+ "last_dump_check": 1798609365,
  "shield": {
-  "taken": 1447,
-  "taken_pnl": 7142868.3715,
+  "taken": 1448,
+  "taken_pnl": 7142867.5136,
   "blocked": 3223,
   "blocked_pnl": 253643600.1417,
   "cluster_n": 18,
