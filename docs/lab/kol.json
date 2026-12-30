@@ -2,28 +2,8 @@
  "version": 1,
  "started_at": "2026-12-05T16:44:51Z",
  "start_balance": 100.0,
- "balance": -1643.1700469901434,
- "positions": [
-  {
-   "id": 966,
-   "mint": "HTZiy5jNomWM122t7Hp4W2P3zeY3JBMHUpRQSfzgpump",
-   "name": "ギブス",
-   "kol": "radiance",
-   "kols": 1,
-   "entry_market": 1.838e-05,
-   "entry": 1.91152e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-30T18:51:18Z",
-   "entry_ts": 1798656678,
-   "peak_pct": 0.0,
-   "low_pct": 0.0,
-   "value": -0.7692,
-   "bad_ticks": 0,
-   "last_px": 1.838e-05,
-   "missing": 0,
-   "last_pct": 0.0
-  }
- ],
+ "balance": -1650.1954090057122,
+ "positions": [],
  "closed": [
   {
    "id": 2,
@@ -16435,6 +16415,23 @@
    "low_pct": 0.0,
    "reason": "12 ώρες",
    "hold_min": 721.0
+  },
+  {
+   "id": 966,
+   "name": "ギブス",
+   "mint": "HTZiy5jNomWM122t7Hp4W2P3zeY3JBMHUpRQSfzgpump",
+   "kol": "radiance",
+   "kols": 1,
+   "entry_time": "2026-12-30T18:51:18Z",
+   "exit_time": "2026-12-30T18:55:12Z",
+   "entry_market": 1.838e-05,
+   "exit_market": 5.923e-06,
+   "pnl": -7.0254,
+   "pnl_pct": -70.25,
+   "peak_pct": 0.0,
+   "low_pct": -67.8,
+   "reason": "SL −40%",
+   "hold_min": 3.9
   }
  ],
  "seen": {},
@@ -16444,21 +16441,13 @@
   "entries": 0
  },
  "stats": {
-  "scans": 32424,
+  "scans": 32426,
   "pools_checked": 0,
   "rejects": {},
   "kol_buys": 19684,
   "skipped_full": 6
  },
  "equity_history": [
-  [
-   "2026-12-26T12:51:22Z",
-   -1419.6931
-  ],
-  [
-   "2026-12-26T12:52:22Z",
-   -1419.6931
-  ],
   [
    "2026-12-26T12:53:22Z",
    -1419.6931
@@ -36450,13 +36439,17 @@
   [
    "2026-12-30T18:51:18Z",
    -1643.9392
+  ],
+  [
+   "2026-12-30T18:53:48Z",
+   -1646.3649
+  ],
+  [
+   "2026-12-30T18:55:12Z",
+   -1650.1954
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-24T04:23:54Z",
-   "msg": "ΑΓΟΡΑ XWORLD — αγόρασε ο ban @ 5.151e-05, ρευστ. 14,075$"
-  },
   {
    "t": "2026-12-24T04:26:34Z",
    "msg": "ΚΛΕΙΣΙΜΟ XWORLD [ban] — πούλησε ο ban — -4.12$"
@@ -37652,34 +37645,38 @@
   {
    "t": "2026-12-30T18:51:18Z",
    "msg": "ΑΓΟΡΑ ギブス — αγόρασε ο radiance @ 1.838e-05, ρευστ. 8,382$"
+  },
+  {
+   "t": "2026-12-30T18:55:12Z",
+   "msg": "ΚΛΕΙΣΙΜΟ ギブス [radiance] — SL −40% — -7.03$"
   }
  ],
- "last_run": "2026-12-30T18:51:18Z",
+ "last_run": "2026-12-30T18:55:12Z",
  "next_id": 967,
  "epoch": "2026-12-05-kol",
  "mode": "kol",
- "last_poll": 1798656678,
+ "last_poll": 1798656828,
  "last_sig": {
-  "5YRgrP3mjGzrzirYYN5HAQH19cTYREYwGxW6XRJQUzij": "5KTFPGriGqKvkZk541CURmiGMzZjhyE6we1E7vgfy975pwNKWJNhRz2Gq7jorbTJvj22rZDz8duxgnBcczoGCAxe",
-  "ApRnQN2HkbCn7W2WWiT2FEKvuKJp9LugRyAE1a9Hdz1": "2feBpdXhYbTH2aUns22793K2NarUSUSTZFSGyLszpGeV7FfWXHbAdZw6WVsFuwEo16MMDYE8E9xgyJw3ySqAeViv",
+  "5YRgrP3mjGzrzirYYN5HAQH19cTYREYwGxW6XRJQUzij": "4t64KiUoCxQ2aKzKnaC2df3eifYXbYNVSLD9Spgm2DefmgQ64Ychsxu64JqB13gY7G4LvCznxqCtBHQTzfAAgA7a",
+  "ApRnQN2HkbCn7W2WWiT2FEKvuKJp9LugRyAE1a9Hdz1": "5wNefPQqSgb72VKVPYuJ1dc92kc29Pv2FeoLXPuK3eXKHuQmuxzH5bGS5BW7qoRnqfkzcuqE6oVE122Uf3AGSk17",
   "88e2kBDJoN7eQCBj2sxT15etUZ3jPNzD4ijCs1TNySWJ": "4DSaJ3jRKguqzjVYnTE96iHoCpB1FJ7YTsAJECnKvnU1jdWCJvXeRBcadM2LDNNriKDMeSPUNZsVdhV1gpqk7MZV",
-  "5hAgYC8TJCcEZV7LTXAzkTrm7YL29YXyQQJPCNrG84zM": "4JcPUsXqhW2zJHMkv9NsssnxDEyirT6ULaEeg84z8ySFm9qGiMGb9ZdDLFgGGtFS7CWRZ2XeqD3hrmXousLsSV8S",
+  "5hAgYC8TJCcEZV7LTXAzkTrm7YL29YXyQQJPCNrG84zM": "42TEGiCSjLbjvJ4qC6G8viX1czMkXQ1s5WyqkSHhFSY7M5dH3x7SWnxh4EwKgJXCyekBDxyVEq7pVagKE6qqX3L8",
   "BAr5csYtpWoNpwhUjixX7ZPHXkUciFZzjBp9uNxZXJPh": "56XQsxafjERicwd2LT59yyHesacqPRex9y2eU2UDWgWFFNcV2o6YoDC7kimHHBpgrZ5RTrjtchSWJKZDMYdCebj7",
-  "6HJetMbdHBuk3mLUainxAPpBpWzDgYbHGTS2TqDAUSX2": "31LGMcDjrDakKUJsSgACP8eg6Tk4WfENR3CbsX1vA1Za38iTpRnNSzcWnEv79H2wFxNrdsqFb4rtuqpR61yUiucx",
-  "AuPp4YTMTyqxYXQnHc5KUc6pUuCSsHQpBJhgnD45yqrf": "5kf8FKPZNUhh7skv3qbbgsVUQ25t9cQF5t7apmeX5SSh4z5Wa1FiJayan2TKaj4EypY7CwM7rBfkMwJJKy24nvc",
-  "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9": "5ZoN8prCvKXA5PGawbxkmzxCyRKA2JrsPcnKKBqA753yJ9RFghWnj1Xcaxxk4nct5JnJgqw91r4npEHXB13aiaHB",
+  "6HJetMbdHBuk3mLUainxAPpBpWzDgYbHGTS2TqDAUSX2": "eCyY482vk4QtJgabHKhBeT3ga8ddSbKU7HdkHqSYw4nJT99WD7pmKqnJBgsa9p6Nd3us2yGKdrsctDqjXhCmMvh",
+  "AuPp4YTMTyqxYXQnHc5KUc6pUuCSsHQpBJhgnD45yqrf": "5vaW6d38gvd3aAPe2N4xqGJwbkjVZFiN5fpLMMHopwKpCXU5TnQdsrBeoBe2TdiQeyy5xvcStbT262GSZ2TYs65n",
+  "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9": "66YESs9SMmNeUMzLLq1VUXcfFAqy2a8WSyywUd1RSwTqTXQ7FoNavaBoQKmPYBzqtZznji2ci4WDDkP6R4MJR8Nv",
   "78N177fzNJpp8pG49xDv1efYcTMSzo9tPTKEA9mAVkh2": "2rPQeh93Dm2qNdE8ETKevzSfqCZMoqm8rBuagoQSt2iisgSCzHu2cFYiKuqWQ1bhr2CQUpnmReK8tDXxfETJCNbS",
   "FqojC24nUn3x6oMQC2ypBHmtH7rFAnKS6DvwsJoCMaiv": "qwy43eB4c344TyQpmXyRWR9Q9v8GiCcpUMcr6e1uDBLub2LP37dGKoVPrTr4B8RUi8xCs9C7DdjygtA2co2UZrn",
-  "7QBQLNXfCHNhuCsvzBWH3kMMh6NAiKyZSfb1NYjfVXNi": "589bynX3UqgmHaqoXJVrR64mTxr6caDWbXPTRgBkGaEkjgA8WdJCoJwRAFdb8k3DbLKktvaGWBt62kgs2oDLkYB3",
+  "7QBQLNXfCHNhuCsvzBWH3kMMh6NAiKyZSfb1NYjfVXNi": "5z1oLPYavJDaJtFGDZXiiAhLUbd1YBdRj4TaAFbQqQcDeTZZhk9eq73B6tnS5HhGrXoSrasuyUbYummibFHbDW7V",
   "BnfiHRDpHQ5yQevvwnzTmxtaB1Ek276fV5oTY9bi71EA": "5AGEkQ7NYqkPRCy2FzX7YuNSDA4mVM5izKCHGJvi51po3oBc5Cz74UDJSNNkug5H6Pd9gn2EisbT9PhzLf7A45xs",
   "387FRwow6MKDhSwuMULhKjqeXuxoBY4BbbaSntdk9LaH": "5QRpzruxX8AMzAfscQ4JvDgJJovTnFakzzZq7eAHKvPk6tgJEcaq4pRk457kmyr1aJ8VAqdq9T3LevH8Mp73Shg7",
-  "FAicXNV5FVqtfbpn4Zccs71XcfGeyxBSGbqLDyDJZjke": "2o8RtMFeYqXuxk2wAak4EoU7BzLofLephNRyns1QHbxaTzJq4xGgUHWbQX3Kcm3DAHQqPxk7z67LPgP4DN8C6Hjn",
+  "FAicXNV5FVqtfbpn4Zccs71XcfGeyxBSGbqLDyDJZjke": "2ZwXEqpqCMfRCSJQ8gQ1NmFfboG4Fbe46j9fhGZAGk4jUwkruqwfCnwZr4ZxFpbHcc8mniA9Poq83uKeAXsqjuNY",
   "71PCu3E4JP5RDBoY6wJteqzxkKNXLyE1byg5BTAL9UtQ": "5iQHWE53zcZZLSLtHHqnwr6vwtPDBKgDNmGL39uBmQtnAJU1QMw1SEen8W9xebNsXcZqhetdhGhthFSFokmeUDRg",
-  "CXnf4Tt7qFz3KZNwn3Yve5MKaRyxGoAy2eDX3QT8e99m": "GC6iEKjEhEAtKbHMXr8FPY2xSM3z8zdNZL3eGJR1vtz6B5gHD8RgqMqRYzM7R2CmtmwovVadcYiWGFgT3J1fe8p",
+  "CXnf4Tt7qFz3KZNwn3Yve5MKaRyxGoAy2eDX3QT8e99m": "5sjkSLvTk1ZPK5no1bQc5V7Yje6ncZ3fQi1vJDBfPv6zCKJ7wmdDSuL2zXnWHQ6i7CdE5UwFavyj9fEdDz6idbWW",
   "2net6etAtTe3Rbq2gKECmQwnzcKVXRaLcHy2Zy1iCiWz": "36xGVpKjkYoRDRbGKa1Q5J1HXcpYtL9MJKbFSJ3SkMFG6wYq6XyfW11zeDRjk9Qn5LvLcqZRJ2KxUouX4CfTMSpT",
-  "CAPn1yH4oSywsxGU456jfgTrSSUidf9jgeAnHceNUJdw": "YRhLTng1fMGHh9rJ5dS87QhRcJATgdma9LdfQanA5q2frNNnmV7foHvbXd3Yg8yXUePxFVqLD8PfjJra7f6nhZC",
-  "EqiFgyNw6kgrmYstWyrP8VjKhka7XEmKTZzHSmwpr1Zb": "Te24eFhvQ7dcDLnPX7rBuxrmadzMQQr53cEPGgzUq7HUpK3m6c5ZsCXuTMCbTfAQWnZKpA4Sbybn7YykcoC4YGQ",
-  "Gs5FHwYLrDBmCmiv5VhBLCvyiBmBYfcPedZDqR88GYeX": "4QX33uaDwqHVEcMQo8KZq2sAB33zb7tAYQiq7EzM7qCUrhnxxD9cPyUC6uPF3atRz3MymiStGD79AZgkfQJVYe9D"
+  "CAPn1yH4oSywsxGU456jfgTrSSUidf9jgeAnHceNUJdw": "254iQWjDdDhCXAS3mCwwqrNXfhcZDsEBzMnU6sY3gzMMa12dMJSU37KDvVKq1Ycsw4eJCac13Cp9NWhQJUSkiufb",
+  "EqiFgyNw6kgrmYstWyrP8VjKhka7XEmKTZzHSmwpr1Zb": "5dheSipW7gFonDfETZkH7cJv1DAAHXFHrcZ1snbb3gHRskkC5tdqFkq12fFWYpNatFbfzt72tKW2jw8GbvYmESvK",
+  "Gs5FHwYLrDBmCmiv5VhBLCvyiBmBYfcPedZDqR88GYeX": "2wk3hvcfvsXgPUZX932JgRTbqp1BWjYKba8R2odthr46TpBzH6XAiJCB8fPvwvgUuhiXR15BQF917Hbn6k6CXX1J"
  },
  "bought": {
   "2is7HzXNGndkc2zRVC4GbUJRqtnUGPiVCSSdv1BJjzgG": 1798444560,
@@ -40246,9 +40243,9 @@
    "pnl": -6.0406
   },
   "radiance": {
-   "trades": 2,
+   "trades": 3,
    "wins": 1,
-   "pnl": 18.116
+   "pnl": 11.0906
   }
  }
 }
