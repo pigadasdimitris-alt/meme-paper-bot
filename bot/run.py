@@ -10,7 +10,7 @@ from pathlib import Path
 import contextlib
 import urllib.request
 
-from . import bearfund, bearibs, bearibs15, ibs16, down4, ibs5, lev3, fast15, yolo, ndxmr, rsi2etf, fxfix, kol, attention, calls, compress, hlp, ibs, newhigh, orb, pump, rsi2, rsi2c, surge, tsmom, config as C
+from . import tsens, bearfund, bearibs, bearibs15, ibs16, down4, ibs5, lev3, fast15, yolo, ndxmr, rsi2etf, fxfix, kol, attention, calls, compress, hlp, ibs, newhigh, orb, pump, rsi2, rsi2c, surge, tsmom, config as C
 from . import copybot, data, engine, live, majors
 from .report import write_readme
 
@@ -252,6 +252,9 @@ MAJORS = {"orb": ("ORB Nasdaq (QQQ)", orb.EPOCH, orb.cycle),
           # 28/12/2026: προστέθηκε από τον ερευνητή (Quantpedia/Quantocracy: IBS<0,1 σε 16 ETF, κράτημα 1 μέρα, όχι Πέμπτη·
           #   εκτός δείγματος 2022–26 PF 1,29, 1.694 trades, DD −5,6%· με 2× κόστη PF 1,08)
           "ibs16": ("IBS 1 ημέρας · 16 ETF", ibs16.EPOCH, ibs16.cycle),
+          # 31/12/2026: προστέθηκε από τον ερευνητή (τάση long/short, μείξη 5 περιόδων 10–30 ημερών, 31 coins HL·
+          #   εκτός δείγματος 2025–26 PF 1,27, 1.077 trades, DD −21%· σε πτωτική αγορά PF 1,29)
+          "tsens": ("Τάση long/short · 5 περίοδοι", tsens.EPOCH, tsens.cycle),
           "hlp": ("HLP vault", hlp.EPOCH, hlp.cycle),
           "calls": ("Telegram calls", calls.EPOCH, calls.cycle),
           "pump": ("Pump & Dump", pump.EPOCH, pump.cycle)}
