@@ -2,29 +2,8 @@
  "version": 1,
  "started_at": "2026-11-27T00:57:08Z",
  "start_balance": 100.0,
- "balance": 98.36298788683172,
- "positions": [
-  {
-   "id": 4,
-   "coin": "LINK",
-   "name": "LINK short",
-   "side": -1,
-   "entry": 7.664,
-   "stop": 7.777757142857142,
-   "best": 7.3598,
-   "notional": 41.63788672547244,
-   "risk_usd": 0.9836298788683172,
-   "equity_at_entry": 98.36298788683172,
-   "entry_time": "2026-12-28T00:05:36Z",
-   "bars": 18,
-   "moved": 2,
-   "funding_paid": -0.03183604921645516,
-   "value": -0.6132,
-   "image": null,
-   "last_price": 7.7605,
-   "last_pct": -1.26
-  }
- ],
+ "balance": 97.60676041726492,
+ "positions": [],
  "closed": [
   {
    "id": 1,
@@ -73,6 +52,22 @@
    "fees": 0.1051,
    "funding": -0.0061,
    "reason": "stop"
+  },
+  {
+   "id": 4,
+   "name": "LINK short",
+   "coin": "LINK",
+   "entry_time": "2026-12-28T00:05:36Z",
+   "exit_time": "2026-12-31T00:43:51Z",
+   "entry_market": 7.664,
+   "exit_market": 7.78665,
+   "hold_min": 4358.3,
+   "pnl": -0.7562,
+   "pnl_pct": -0.77,
+   "r_multiple": -0.77,
+   "fees": 0.1217,
+   "funding": -0.0318,
+   "reason": "trailing stop"
   }
  ],
  "seen": {},
@@ -82,20 +77,12 @@
   "entries": 0
  },
  "stats": {
-  "scans": 43723,
+  "scans": 43725,
   "pools_checked": 0,
   "rejects": {},
   "bars": 205
  },
  "equity_history": [
-  [
-   "2026-12-26T16:47:03Z",
-   98.363
-  ],
-  [
-   "2026-12-26T16:47:05Z",
-   98.363
-  ],
   [
    "2026-12-26T16:49:17Z",
    98.363
@@ -20087,6 +20074,14 @@
   [
    "2026-12-31T00:41:11Z",
    97.7498
+  ],
+  [
+   "2026-12-31T00:43:51Z",
+   97.6068
+  ],
+  [
+   "2026-12-31T00:46:14Z",
+   97.6068
   ]
  ],
  "log": [
@@ -20157,9 +20152,13 @@
   {
    "t": "2026-12-30T07:02:58Z",
    "msg": "Σφάλμα γύρου: δεν ήρθαν τιμές από το Hyperliquid"
+  },
+  {
+   "t": "2026-12-31T00:43:51Z",
+   "msg": "ΚΛΕΙΣΙΜΟ LINK short — trailing stop — -0.76$"
   }
  ],
- "last_run": "2026-12-31T00:41:11Z",
+ "last_run": "2026-12-31T00:46:14Z",
  "next_id": 5,
  "epoch": "2026-11-27-compress_vol2",
  "mode": "compress_vol2",
