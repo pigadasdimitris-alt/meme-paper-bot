@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 7327373.991324405,
+ "balance": 7327383.54758892,
  "positions": [
   {
    "id": 4769,
@@ -84,35 +84,6 @@
    "last_pct": -16.59
   },
   {
-   "id": 4801,
-   "kind": "call",
-   "mint": "JBUtHrawxDZmXPfpxpuimmboCYX5B8XwstNSrhwEpump",
-   "name": "LUDLOW",
-   "channel": "SpyDefiLive",
-   "entry_market": 5.536687387e-05,
-   "entry": 5.75815488248e-05,
-   "notional": 10.0,
-   "entry_time": "2026-12-31T02:18:54Z",
-   "entry_ts": 1798683534,
-   "pool": "FKpDjrVRi9yevg2e9ozoXRYpDmsHYtKsqGv3G68F2gGg",
-   "flags": [
-    "οι πρώτοι αγοραστές πουλάνε ήδη"
-   ],
-   "insiders": {
-    "4MV4G36K1JUuVTKE5Gc2tvotcYWm1MuAw6ginaKqxnfF": 259.76,
-    "AbWCWoAnixiGEGKgiUa5JptwfXjBc6t8Ke2xwPhWr5HK": 228.69,
-    "8KsTaUgcH7zLWQSGswwigQvx5CD7eqrZPfzWoyeZ1cXZ": 188.33,
-    "HtevGyUSdpRbx1dCwCGAEfZDsaQCQRv6by3qfz7FnbCg": 185.17,
-    "7HmUFLgHqnzxTmeNTx6bHCeazV3eUwuMjTPbhK7sN2Lm": 181.08
-   },
-   "cluster_pct": 0.0,
-   "peak_pct": 70.0,
-   "low_pct": -21.1,
-   "value": 5.6934,
-   "missing": 0,
-   "last_pct": 70.01
-  },
-  {
    "id": 4803,
    "kind": "call",
    "mint": "JBWbK21cZgChc11XH22EarBnQCizFSyPoCXZJ3M1pump",
@@ -137,9 +108,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 0.0,
    "low_pct": -37.4,
-   "value": -3.4974,
+   "value": -3.9217,
    "missing": 0,
-   "last_pct": -29.55
+   "last_pct": -34.15
   }
  ],
  "closed": [
@@ -33567,6 +33538,29 @@
    "pnl_pct": -6.88,
    "reason": "κλείδωμα κέρδους (κορυφή +67%)",
    "hold_min": 77.1
+  },
+  {
+   "id": 4801,
+   "kind": "call",
+   "mint": "JBUtHrawxDZmXPfpxpuimmboCYX5B8XwstNSrhwEpump",
+   "name": "LUDLOW",
+   "channel": "SpyDefiLive",
+   "entry_time": "2026-12-31T02:18:54Z",
+   "entry_market": 5.536687387e-05,
+   "flags": [
+    "οι πρώτοι αγοραστές πουλάνε ήδη"
+   ],
+   "cluster_pct": 0.0,
+   "peak_pct": 111.9,
+   "low_pct": -21.1,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2026-12-31T03:15:53Z",
+   "exit_market": 0.0001173,
+   "pnl": 9.5563,
+   "pnl_pct": 95.56,
+   "reason": "TP +100%",
+   "hold_min": 57.0
   }
  ],
  "seen": {},
@@ -33576,7 +33570,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 43310,
+  "scans": 43312,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 85,
@@ -33584,14 +33578,6 @@
   "bubbles_err": "rugcheck: χωρίς απάντηση"
  },
  "equity_history": [
-  [
-   "2026-12-26T18:41:11Z",
-   7143240.055
-  ],
-  [
-   "2026-12-26T18:42:36Z",
-   7143240.7647
-  ],
   [
    "2026-12-26T18:43:12Z",
    7143236.92
@@ -53583,13 +53569,17 @@
   [
    "2026-12-31T03:13:55Z",
    7327369.534
+  ],
+  [
+   "2026-12-31T03:15:53Z",
+   7327373.0026
+  ],
+  [
+   "2026-12-31T03:16:42Z",
+   7327372.9726
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-29T14:41:07Z",
-   "msg": "ΚΛΕΙΣΙΜΟ EYE — κλείδωμα κέρδους (κορυφή +98%) — +0.14$ (κορυφή +98%)"
-  },
   {
    "t": "2026-12-29T14:43:33Z",
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα WOFL [SpyDefiLive] — φούσκωσε ήδη πριν το call, ολοκαίνουριο pool"
@@ -54785,9 +54775,13 @@
   {
    "t": "2026-12-31T03:13:55Z",
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα YUTO [GemsmineEth] — οι πρώτοι αγοραστές πουλάνε ήδη, ολοκαίνουριο pool"
+  },
+  {
+   "t": "2026-12-31T03:15:53Z",
+   "msg": "ΚΛΕΙΣΙΜΟ LUDLOW — TP +100% — +9.56$ (κορυφή +112%)"
   }
  ],
- "last_run": "2026-12-31T03:13:55Z",
+ "last_run": "2026-12-31T03:16:42Z",
  "next_id": 4806,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -54819,9 +54813,9 @@
    "cluster_pct": null,
    "peak_pct": 34.1,
    "low_pct": -26.3,
-   "value": -1.9224,
+   "value": 1.0903,
    "missing": 0,
-   "last_pct": -12.49
+   "last_pct": 20.14
   },
   {
    "id": 4805,
@@ -54849,9 +54843,9 @@
    "cluster_pct": null,
    "peak_pct": 0.0,
    "low_pct": -34.6,
-   "value": -3.9613,
+   "value": -3.7136,
    "missing": 0,
-   "last_pct": -34.58
+   "last_pct": -31.9
   }
  ],
  "events": [
@@ -55300,10 +55294,10 @@
   "AiusrkbyTV3nh4kT49zraLYqpJf4Hhyvmc2vfmwPpump": 1798685688,
   "HSVdrcf4nsUuGKgP1Bds7dwtqQSU2UBwru3yi674pump": 1798686835
  },
- "last_dump_check": 1798686835,
+ "last_dump_check": 1798687002,
  "shield": {
-  "taken": 1477,
-  "taken_pnl": 7327273.5796,
+  "taken": 1478,
+  "taken_pnl": 7327283.1359,
   "blocked": 3320,
   "blocked_pnl": 253643300.0276,
   "cluster_n": 20,
