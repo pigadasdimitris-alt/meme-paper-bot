@@ -34100,7 +34100,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 44160,
+  "scans": 44162,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 86,
@@ -34108,14 +34108,6 @@
   "bubbles_err": "rugcheck: χωρίς απάντηση"
  },
  "equity_history": [
-  [
-   "2026-12-27T13:14:00Z",
-   7143216.1832
-  ],
-  [
-   "2026-12-27T13:14:04Z",
-   7143216.1832
-  ],
   [
    "2026-12-27T13:16:26Z",
    7143216.1514
@@ -54107,13 +54099,17 @@
   [
    "2026-12-31T21:39:52Z",
    7327336.325
+  ],
+  [
+   "2026-12-31T21:39:58Z",
+   7327336.325
+  ],
+  [
+   "2026-12-31T21:42:18Z",
+   7327336.325
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-30T06:51:17Z",
-   "msg": "ΑΣΠΙΔΑ: δεν αγόρασα STF [EtherHunt_DjournaL] — φούσκωσε ήδη πριν το call, ρηχό pool, ολοκαίνουριο pool"
-  },
   {
    "t": "2026-12-30T06:55:28Z",
    "msg": "ΑΓΟΡΑ UncAi [SpyDefiLive] — call @ 1.30291e-05 · σημάδια: ρηχό pool"
@@ -55309,10 +55305,14 @@
   {
    "t": "2026-12-31T21:37:33Z",
    "msg": "ΚΛΕΙΣΙΜΟ BAH — SL -40% — -5.99$ (κορυφή +0%)"
+  },
+  {
+   "t": "2026-12-31T21:42:18Z",
+   "msg": "ΑΣΠΙΔΑ: δεν αγόρασα AMM [SpyDefiLive] — ρηχό pool, ολοκαίνουριο pool"
   }
  ],
- "last_run": "2026-12-31T21:39:52Z",
- "next_id": 4920,
+ "last_run": "2026-12-31T21:42:18Z",
+ "next_id": 4921,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
  "shadow": [
@@ -55342,9 +55342,39 @@
    "cluster_pct": null,
    "peak_pct": 52.6,
    "low_pct": -25.6,
-   "value": 1.8444,
+   "value": 1.8782,
    "missing": 0,
-   "last_pct": 28.31
+   "last_pct": 28.68
+  },
+  {
+   "id": 4920,
+   "kind": "call",
+   "mint": "HKyiH1snMrbEuVJcy4Lxu8rG9Ufjd1xdu82fjbCHpump",
+   "name": "AMM",
+   "channel": "SpyDefiLive",
+   "entry_market": 2.048319575e-05,
+   "entry": 2.130252358e-05,
+   "notional": 10.0,
+   "entry_time": "2026-12-31T21:42:18Z",
+   "entry_ts": 1798753338,
+   "pool": "3YP5at5Yt4whMoYDfXXioTLL9okXhCtaFLB3TZyhh4mf",
+   "flags": [
+    "ρηχό pool",
+    "ολοκαίνουριο pool"
+   ],
+   "insiders": {
+    "D37VSQ4wKZKQFWS13fHr4qs4DN1hAG1N7CfMUT4Mqm8U": 207.11,
+    "4e7bAN1fwWBHvCV3owbDWhWrwV1mFjrDsaqcx8R7HXfd": 196.7,
+    "5UfAKT9dz9LMmBKidykTh98cog7dtRFjc9aAPVGCEAaw": 187.88,
+    "6Sdf6DcKcfZqJH5n27VHwja5dQUNfkxKFiJdvwHW1wQL": 177.5,
+    "2UkEoG27cNskt9uwWPeSZpcPEbFWxfM8vYp7BxgJxCp7": 147.53
+   },
+   "cluster_pct": null,
+   "peak_pct": 0.0,
+   "low_pct": -4.0,
+   "value": -1.1357,
+   "missing": 0,
+   "last_pct": -3.97
   }
  ],
  "events": [
@@ -55811,9 +55841,10 @@
   "E3VtA56AVuYc24SXGbaAMHaGx8WWoScAzf3VWCC8swrm": 1798749235,
   "BSGwzHfZsxFKCihMK8AQszJ7WFe6humSWtRhfY4epump": 1798751669,
   "FzdoA2vUmvU9z38buY2bZLYpYfvjBnZFdF8LhjH6pump": 1798752924,
-  "rr6MxPMh1qrb6JhuB2hXLwwqqxZiRMUfkHgLtaPpump": 1798752924
+  "rr6MxPMh1qrb6JhuB2hXLwwqqxZiRMUfkHgLtaPpump": 1798752924,
+  "HKyiH1snMrbEuVJcy4Lxu8rG9Ufjd1xdu82fjbCHpump": 1798753338
  },
- "last_dump_check": 1798753192,
+ "last_dump_check": 1798753338,
  "shield": {
   "taken": 1504,
   "taken_pnl": 7327238.3492,
@@ -161329,54 +161360,6 @@
    "first": "2026-12-27T22:12:49Z",
    "last": "2026-12-30T19:41:56Z"
   },
-  "22x6BdNDPy11jpHAs3F8WJ9byVi7WTXdLKZNLuASjn3H": {
-   "n": 1,
-   "usd": 2955.55,
-   "mints": [
-    "6nnTZHRHZ1AnYnooza6Y6ZADqspisqhq2wXMWrQMpump"
-   ],
-   "channels": [
-    "SpyDefiLive"
-   ],
-   "first": "2026-12-27T23:27:56Z",
-   "last": "2026-12-27T23:27:56Z"
-  },
-  "Ay5moP7JjQKFLFfR3wS6bT1qH8BGrPSpoquGgNS13HPC": {
-   "n": 1,
-   "usd": 2955.55,
-   "mints": [
-    "6nnTZHRHZ1AnYnooza6Y6ZADqspisqhq2wXMWrQMpump"
-   ],
-   "channels": [
-    "SpyDefiLive"
-   ],
-   "first": "2026-12-27T23:27:56Z",
-   "last": "2026-12-27T23:27:56Z"
-  },
-  "CqJgnRfgxhxkzNUDNbzhGGNwitZ5NcuCwwS1u7K3cZJ4": {
-   "n": 1,
-   "usd": 2955.55,
-   "mints": [
-    "6nnTZHRHZ1AnYnooza6Y6ZADqspisqhq2wXMWrQMpump"
-   ],
-   "channels": [
-    "SpyDefiLive"
-   ],
-   "first": "2026-12-27T23:27:56Z",
-   "last": "2026-12-27T23:27:56Z"
-  },
-  "37Df6NXUuM2QBaFznHLLucu2diCXpbXkpuMzeosKAKUm": {
-   "n": 1,
-   "usd": 2955.55,
-   "mints": [
-    "6nnTZHRHZ1AnYnooza6Y6ZADqspisqhq2wXMWrQMpump"
-   ],
-   "channels": [
-    "SpyDefiLive"
-   ],
-   "first": "2026-12-27T23:27:56Z",
-   "last": "2026-12-27T23:27:56Z"
-  },
   "GYXziTtg7TmcudGy43CThfo9aEhQQRCDoUU8bRuYiMGR": {
    "n": 1,
    "usd": 2967.08,
@@ -162322,17 +162305,18 @@
    "last": "2026-12-28T07:47:34Z"
   },
   "6Sdf6DcKcfZqJH5n27VHwja5dQUNfkxKFiJdvwHW1wQL": {
-   "n": 2,
-   "usd": 696.2,
+   "n": 3,
+   "usd": 873.7,
    "mints": [
     "tRSp66BYKG6haCvBt6wi4y8d5z7YbMUCffEpcsxpump",
-    "De7FNJfwPnWECwDhfBG4GzNVdA6i1p4Zvh2whr3pump"
+    "De7FNJfwPnWECwDhfBG4GzNVdA6i1p4Zvh2whr3pump",
+    "HKyiH1snMrbEuVJcy4Lxu8rG9Ufjd1xdu82fjbCHpump"
    ],
    "channels": [
     "SpyDefiLive"
    ],
    "first": "2026-12-28T07:54:55Z",
-   "last": "2026-12-31T17:39:40Z"
+   "last": "2026-12-31T21:42:18Z"
   },
   "9MXNgJwYCnDog6bRnRLxJ5FK5bgS5HQxne8dnQCbdTYd": {
    "n": 1,
@@ -180227,9 +180211,57 @@
    ],
    "first": "2026-12-31T21:35:24Z",
    "last": "2026-12-31T21:35:24Z"
+  },
+  "D37VSQ4wKZKQFWS13fHr4qs4DN1hAG1N7CfMUT4Mqm8U": {
+   "n": 1,
+   "usd": 207.11,
+   "mints": [
+    "HKyiH1snMrbEuVJcy4Lxu8rG9Ufjd1xdu82fjbCHpump"
+   ],
+   "channels": [
+    "SpyDefiLive"
+   ],
+   "first": "2026-12-31T21:42:18Z",
+   "last": "2026-12-31T21:42:18Z"
+  },
+  "4e7bAN1fwWBHvCV3owbDWhWrwV1mFjrDsaqcx8R7HXfd": {
+   "n": 1,
+   "usd": 196.7,
+   "mints": [
+    "HKyiH1snMrbEuVJcy4Lxu8rG9Ufjd1xdu82fjbCHpump"
+   ],
+   "channels": [
+    "SpyDefiLive"
+   ],
+   "first": "2026-12-31T21:42:18Z",
+   "last": "2026-12-31T21:42:18Z"
+  },
+  "5UfAKT9dz9LMmBKidykTh98cog7dtRFjc9aAPVGCEAaw": {
+   "n": 1,
+   "usd": 187.88,
+   "mints": [
+    "HKyiH1snMrbEuVJcy4Lxu8rG9Ufjd1xdu82fjbCHpump"
+   ],
+   "channels": [
+    "SpyDefiLive"
+   ],
+   "first": "2026-12-31T21:42:18Z",
+   "last": "2026-12-31T21:42:18Z"
+  },
+  "2UkEoG27cNskt9uwWPeSZpcPEbFWxfM8vYp7BxgJxCp7": {
+   "n": 1,
+   "usd": 147.53,
+   "mints": [
+    "HKyiH1snMrbEuVJcy4Lxu8rG9Ufjd1xdu82fjbCHpump"
+   ],
+   "channels": [
+    "SpyDefiLive"
+   ],
+   "first": "2026-12-31T21:42:18Z",
+   "last": "2026-12-31T21:42:18Z"
   }
  },
- "repeat_wallets": 780,
+ "repeat_wallets": 781,
  "bubbles": [
   {
    "name": "BAH",
