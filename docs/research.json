@@ -1,12 +1,60 @@
 {
- "updated": "2027-01-01T19:14:00Z",
+ "updated": "2027-01-01T19:24:35Z",
  "now": {
-  "topic": "Quantocracy + πτωτική αγορά: tsens + short υψηλού funding, 'losers προηγούμενου έτους'",
-  "detail": "Έλεγχος αν ο συνδυασμός μειώνει το DD του tsens και αν η αντιστροφή ετήσιων losers κρατά στα crypto (33 coins)."
+  "topic": "Σε αναμονή μέχρι αύριο",
+  "detail": "3 τεστ: short μετά από death cross ΟΡΙΑΚΗ (OOS PF 1,48, 106 trades, DD −30%, αλλά αδύναμο 2021–24 και στα νέα coins)· tsens+bearfund ΑΠΕΤΥΧΕ (συσχέτιση 0,6, δεν μειώνει DD)· losers Ιανουαρίου ΑΠΕΤΥΧΕ (5 γεγονότα, μηνιαία γενίκευση ασταθής). Κανένας νέος agent."
  },
- "next": "Αύριο (1/1): Quantocracy + πτωτική αγορά: συνδυασμός tsens με short υψηλού funding στα μεγάλα coins (μείωση DD;) και έλεγχος της στρατηγικής 'losers του προηγούμενου έτους' (Photon Research) σε crypto.",
+ "next": "Αύριο (2/1): Quantocracy + ΑΙΤΗΜΑ 1: ουδέτερη στρατηγική για πτωτική αγορά με ΧΑΜΗΛΗ συσχέτιση με το tsens (π.χ. carry/basis χωρίς κατεύθυνση ή intraday αντιστροφή με φίλτρο taker σε 4h).",
  "criteria": "ΥΠΟΣΧΟΜΕΝΗ: out-of-sample PF ≥ 1,2, ≥ 50 trades, θετική στα περισσότερα έτη, σταθερή σε γειτονικές ρυθμίσεις. ΕΝΕΡΓΟΤΗΤΑ (21/12, αίτημα Δημήτρη): ≥ 1 trade την εβδομάδα στο backtest ΚΑΙ ο agent να έχει κάνει trade μέσα στους πρώτους 14 μέρες — αλλιώς αποσύρεται. Όχι agents που αγοράζουν μόνο σε ανοδική αγορά χωρίς εναλλακτική.",
  "ideas": [
+  {
+   "id": "2027-01-01-deathcross-short",
+   "date": "2027-01-01",
+   "name": "Short μετά από «death cross» ανά coin (SMA20 κάτω από SMA100, και 10/50, 50/200), κράτηση 10/20/30/40 ημέρες, 10% ανά θέση, έως 1× συνολικά, 13 coins Binance + 20 HL",
+   "verdict": "ΟΡΙΑΚΗ",
+   "source": "Quantocracy → Quantifiable Edges, «S&P 500 Death Cross History: 37 of 50 Saw Gains Since 1928» https://quantifiableedges.com/99-years-of-death-crosses/",
+   "file": "",
+   "oos": {
+    "period": "2025-01 – 2026-12 (20/100, 20 ημ., 33 coins)",
+    "pf": 1.48,
+    "trades": 106,
+    "max_dd_pct": -29.6,
+    "cagr_pct": 22.2
+   },
+   "note": "Στα crypto το death cross ΔΕΝ είναι σήμα αγοράς (long OOS PF 0,3–0,5)· το short κερδίζει εκτός δείγματος (γείτονες OOS PF 1,34–2,16) αλλά εντός 2021–24 PF 0,88–1,25, με χασούρες 2023 (−11%) και 2024 (−21%). Μόνο 13 Binance: OOS PF 2,70· μόνο 20 νέα HL: OOS PF 1,10 (δεν κρατά). Με φίλτρο BTC<SMA100: OOS PF 1,12. Συσχέτιση με tsens 0,51 (ίδια πληροφορία τάσης). 2×: OOS DD −51%, 3×: −67% → απορρίπτεται. Όχι agent."
+  },
+  {
+   "id": "2027-01-01-tsens-bearfund",
+   "date": "2027-01-01",
+   "name": "Συνδυασμός tsens (τάση long/short 5 περιόδων) με short υψηλού funding (bearfund, BTC<SMA100) σε αναλογίες 1+0,25 / 1+0,5 / 0,75+0,25 / 0,5+0,5 — για μείωση DD· και tsens 2×/3×",
+   "verdict": "ΑΠΕΤΥΧΕ",
+   "source": "Εσωτερική (σχέδιο της 31/12)· Alpha Architect «Can Volatility Management Tame Momentum Crashes?» μέσω Quantocracy",
+   "file": "",
+   "oos": {
+    "period": "2025-01 – 2026-12 (tsens 0,75 + bearfund 0,25)",
+    "pf": 1.23,
+    "trades": null,
+    "max_dd_pct": -21.8,
+    "cagr_pct": 10.9
+   },
+   "note": "Δεν μειώνει το DD: συσχέτιση 0,60 εκτός δείγματος (και τα δύο κάνουν short σε πτώση). tsens μόνο (αναπαραγωγή): OOS PF 1,19, DD −21%· 0,75+0,25: PF 1,23, DD −22%· 1+0,5: PF 1,23, DD −34%. Εντός 2021–24 το bearfund χάνει (PF 0,89, DD −70%) και χαλά τον συνδυασμό. tsens 2×: OOS DD −40%, 3×: −56% → πάνω από το όριο 35%."
+  },
+  {
+   "id": "2027-01-01-jan-losers",
+   "date": "2027-01-01",
+   "name": "«Losers του προηγούμενου έτους» στις πρώτες 5 μέρες του Ιανουαρίου (long τα 3/5 χειρότερα coins 365 ημερών)· και γενίκευση σε κάθε αρχή μήνα (losers 30/90/180/365 ημ., κράτηση 3/5/10), με/χωρίς αντιστάθμιση καλαθιού",
+   "verdict": "ΑΠΕΤΥΧΕ",
+   "source": "Quantocracy → Photon Research, «The first five days of January belong to last year's losers» https://photonresearch.substack.com/p/the-first-five-days-of-january-belong",
+   "file": "",
+   "oos": {
+    "period": "2025-01 – 2026-12 (μηνιαία, 365 ημ., 5 ημ., k3)",
+    "pf": 0.9,
+    "trades": 72,
+    "max_dd_pct": null,
+    "cagr_pct": null
+   },
+   "note": "Μόνο Ιανουάριος: 4 από 5 χρονιές θετικές (+17/−3/+12/+23% μέσο trade, k3 Binance), αλλά μόλις 5 γεγονότα (6 trades OOS) — δεν αξιολογείται. Μηνιαία γενίκευση ασταθής: κράτηση 3 ημ. OOS PF 1,16–1,61, 5 ημ. PF 0,64–0,90 (γειτονικές ρυθμίσεις αντιφάσκουν)· με αντιστάθμιση καλαθιού PF 0,55–0,99· μόνο 13 Binance PF 0,66–0,92."
+  },
   {
    "id": "2026-12-31-tsens",
    "date": "2026-12-31",
@@ -1757,6 +1805,11 @@
  ],
  "queue": [],
  "tools_checked": [
+  {
+   "date": "2027-01-01",
+   "name": "OpenBB (αίτημα 2)",
+   "note": "Δεν χρειάστηκε: crypto από το branch data και το δημόσιο API του Hyperliquid (ημερήσια 31 coins + funding). Χωρίς αλλαγή από 8/12."
+  },
   {
    "date": "2026-12-31",
    "name": "OpenBB (αίτημα 2)",
