@@ -2,37 +2,8 @@
  "version": 1,
  "started_at": "2026-11-27T23:00:15Z",
  "start_balance": 100.0,
- "balance": 7511456.784675765,
+ "balance": 7511456.0545770405,
  "positions": [
-  {
-   "id": 5101,
-   "kind": "call",
-   "mint": "H9qKeikv2EuifXaMCWSFQSUvNHUu2dre9R3Gmz62mvjw",
-   "name": "Ajax",
-   "channel": "SpyDefiLive",
-   "entry_market": 6.234569758e-05,
-   "entry": 6.483952548320001e-05,
-   "notional": 10.0,
-   "entry_time": "2027-01-02T02:02:24Z",
-   "entry_ts": 1798855344,
-   "pool": "EGRWwHLfME2U2rahMu6BMqonMNeG5ND2CdVFPX1CcAE9",
-   "flags": [
-    "λίγα πορτοφόλια μάζεψαν πριν το call"
-   ],
-   "insiders": {
-    "DFZYHaTZiRFWo23q5NQZCBTxXGZi36ZwVNP62iyB2Vmj": 1575.26,
-    "FCwq3bwsutvpenZwwHXx8UtzvGbF43B3qGLEWDeKZYmX": 293.06,
-    "67ckzjFvrPV136YZ4moZgdMMLRfA4XWmw436vbNHMECy": 260.31,
-    "4MDQXj14W3R28bj8woreNxxCSnbMvk3DBTZoSE7CnA6v": 185.06,
-    "8kPJiQycPN3xxPhHhnHFv229JseFtHwrqzTwmZkeXFpZ": 182.97
-   },
-   "cluster_pct": 0.0,
-   "peak_pct": 6.1,
-   "low_pct": -5.2,
-   "value": -0.7301,
-   "missing": 0,
-   "last_pct": 0.42
-  },
   {
    "id": 5103,
    "kind": "call",
@@ -104,9 +75,9 @@
    "cluster_pct": 0.0,
    "peak_pct": 6.6,
    "low_pct": -12.7,
-   "value": -0.9797,
+   "value": -0.9996,
    "missing": 0,
-   "last_pct": -2.28
+   "last_pct": -2.5
   },
   {
    "id": 5143,
@@ -35679,6 +35650,29 @@
    "pnl_pct": -45.94,
    "reason": "SL -40%",
    "hold_min": 226.2
+  },
+  {
+   "id": 5101,
+   "kind": "call",
+   "mint": "H9qKeikv2EuifXaMCWSFQSUvNHUu2dre9R3Gmz62mvjw",
+   "name": "Ajax",
+   "channel": "SpyDefiLive",
+   "entry_time": "2027-01-02T02:02:24Z",
+   "entry_market": 6.234569758e-05,
+   "flags": [
+    "λίγα πορτοφόλια μάζεψαν πριν το call"
+   ],
+   "cluster_pct": 0.0,
+   "peak_pct": 6.1,
+   "low_pct": -5.2,
+   "sec_after": null,
+   "path": null,
+   "exit_time": "2027-01-02T08:04:33Z",
+   "exit_market": 6.261e-05,
+   "pnl": -0.7301,
+   "pnl_pct": -7.3,
+   "reason": "χρόνος",
+   "hold_min": 362.2
   }
  ],
  "seen": {},
@@ -35688,7 +35682,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 45694,
+  "scans": 45696,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 86,
@@ -35696,14 +35690,6 @@
   "bubbles_err": "rugcheck: χωρίς απάντηση"
  },
  "equity_history": [
-  [
-   "2026-12-28T20:30:02Z",
-   7143098.4163
-  ],
-  [
-   "2026-12-28T20:30:44Z",
-   7143099.2222
-  ],
   [
    "2026-12-28T20:32:08Z",
    7143098.8902
@@ -55695,13 +55681,17 @@
   [
    "2027-01-02T08:02:13Z",
    7511447.6766
+  ],
+  [
+   "2027-01-02T08:04:33Z",
+   7511447.6567
+  ],
+  [
+   "2027-01-02T08:04:37Z",
+   7511447.6567
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-31T20:29:45Z",
-   "msg": "ΚΛΕΙΣΙΜΟ 2027 — SL -40% — -5.90$ (κορυφή +6%)"
-  },
   {
    "t": "2026-12-31T20:31:50Z",
    "msg": "ΑΣΠΙΔΑ: δεν αγόρασα CARRY [SpyDefiLive] — οι πρώτοι αγοραστές πουλάνε ήδη, ολοκαίνουριο pool"
@@ -56897,9 +56887,13 @@
   {
    "t": "2027-01-02T07:58:12Z",
    "msg": "ΑΓΟΡΑ NEMOTRON [SpyDefiLive] — call @ 2.59278e-05 · καθαρό"
+  },
+  {
+   "t": "2027-01-02T08:04:33Z",
+   "msg": "ΚΛΕΙΣΙΜΟ Ajax — χρόνος — -0.73$ (κορυφή +6%)"
   }
  ],
- "last_run": "2027-01-02T08:02:13Z",
+ "last_run": "2027-01-02T08:04:37Z",
  "next_id": 5146,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
@@ -56960,9 +56954,9 @@
    "cluster_pct": null,
    "peak_pct": 5.1,
    "low_pct": -40.0,
-   "value": -1.9906,
+   "value": -3.0037,
    "missing": 0,
-   "last_pct": -13.23
+   "last_pct": -24.21
   },
   {
    "id": 5141,
@@ -56990,9 +56984,9 @@
    "cluster_pct": null,
    "peak_pct": 84.9,
    "low_pct": 0.0,
-   "value": 4.9224,
+   "value": 4.0771,
    "missing": 0,
-   "last_pct": 61.66
+   "last_pct": 52.5
   },
   {
    "id": 5144,
@@ -57023,7 +57017,7 @@
    "peak_pct": 0.0,
    "low_pct": 0.0,
    "value": 0.0,
-   "missing": 4
+   "missing": 6
   }
  ],
  "events": [
@@ -57487,10 +57481,10 @@
   "9TE6pME8x8Ua6wG72Y3XZf7GahTYdeAWmSMVLzoHpump": 1798876692,
   "A3SWzAthLj6oXbLF4RbPakYH3rxRrEcPkAURGBwvujxo": 1798876692
  },
- "last_dump_check": 1798876862,
+ "last_dump_check": 1798877073,
  "shield": {
-  "taken": 1570,
-  "taken_pnl": 7511356.3729,
+  "taken": 1571,
+  "taken_pnl": 7511355.6428,
   "blocked": 3564,
   "blocked_pnl": 253642412.7966,
   "cluster_n": 22,
