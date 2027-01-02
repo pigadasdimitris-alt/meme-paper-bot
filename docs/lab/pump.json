@@ -28,10 +28,10 @@
    },
    "cluster_pct": 0.0,
    "peak_pct": 4.2,
-   "low_pct": -2.4,
-   "value": -0.9877,
+   "low_pct": -2.5,
+   "value": -1.001,
    "missing": 0,
-   "last_pct": -2.37
+   "last_pct": -2.51
   },
   {
    "id": 5103,
@@ -35360,7 +35360,7 @@
   "entries": 0
  },
  "stats": {
-  "scans": 45444,
+  "scans": 45446,
   "pools_checked": 0,
   "rejects": {},
   "bubbles_fail": 86,
@@ -35368,14 +35368,6 @@
   "bubbles_err": "rugcheck: χωρίς απάντηση"
  },
  "equity_history": [
-  [
-   "2026-12-28T15:51:08Z",
-   7143130.9182
-  ],
-  [
-   "2026-12-28T15:51:57Z",
-   7143130.9711
-  ],
   [
    "2026-12-28T15:53:19Z",
    7143131.5677
@@ -55367,13 +55359,17 @@
   [
    "2027-01-02T02:21:10Z",
    7418948.7083
+  ],
+  [
+   "2027-01-02T02:24:04Z",
+   7418948.695
+  ],
+  [
+   "2027-01-02T02:25:41Z",
+   7418948.695
   ]
  ],
  "log": [
-  {
-   "t": "2026-12-31T14:27:24Z",
-   "msg": "ΚΛΕΙΣΙΜΟ AINN — χρόνος — -0.77$ (κορυφή +18%)"
-  },
   {
    "t": "2026-12-31T14:36:32Z",
    "msg": "ΚΛΕΙΣΙΜΟ OBLIT — χρόνος — -0.04$ (κορυφή +41%)"
@@ -56569,13 +56565,48 @@
   {
    "t": "2027-01-02T02:17:12Z",
    "msg": "ΑΓΟΡΑ Canem [SpyDefiLive] — call @ 2.76124e-05 · σημάδια: ρηχό pool"
+  },
+  {
+   "t": "2027-01-02T02:24:04Z",
+   "msg": "ΑΣΠΙΔΑ: δεν αγόρασα blub [MaybachGambleCalls] — οι πρώτοι αγοραστές πουλάνε ήδη, ολοκαίνουριο pool"
   }
  ],
- "last_run": "2027-01-02T02:21:10Z",
- "next_id": 5104,
+ "last_run": "2027-01-02T02:25:41Z",
+ "next_id": 5105,
  "epoch": "2026-11-28-pump",
  "mode": "pump",
- "shadow": [],
+ "shadow": [
+  {
+   "id": 5104,
+   "kind": "call",
+   "mint": "ASJKkHVURiRmYRHdtP1fTbMWUjUPdqX2TpVqgy8Epump",
+   "name": "blub",
+   "channel": "MaybachGambleCalls",
+   "entry_market": 3.133574807e-05,
+   "entry": 3.25891779928e-05,
+   "notional": 10.0,
+   "entry_time": "2027-01-02T02:24:04Z",
+   "entry_ts": 1798856644,
+   "pool": "7bA8fz9y7X2gqVBXw4KZdbrsh3ZUUaFAJDpg8Ao5TVJB",
+   "flags": [
+    "οι πρώτοι αγοραστές πουλάνε ήδη",
+    "ολοκαίνουριο pool"
+   ],
+   "insiders": {
+    "AToMiCSFihLWA3Z3c9ByRbZZwoVxunCmRSSXPokLFXrx": 225.87,
+    "2TzT8Pabjbtc9JejYGRVtpigzH9ydVNWwcqk4NYHVUEY": 208.53,
+    "6fMxukAGgSrrNWMgBBMWd6nr5vBPa5keeQ74DBVwsKKj": 186.75,
+    "4M5mWUecEGKzAMH5AYrm8gg9zyK7MNbCdxwB1nMfFHVG": 170.94,
+    "A1FqH6YuFDr1kzdPCw3QLCDHLC9owPLD8yHCYnRuDWui": 142.37
+   },
+   "cluster_pct": null,
+   "peak_pct": 61.6,
+   "low_pct": 0.0,
+   "value": 4.9144,
+   "missing": 0,
+   "last_pct": 61.57
+  }
+ ],
  "events": [
   {
    "channel": "maniacapes",
@@ -57031,9 +57062,10 @@
   "EqGYqn3i7xS1QhaTx5fXWf1cePMW8xu2ZnJgMfEDpump": 1798854338,
   "H9qKeikv2EuifXaMCWSFQSUvNHUu2dre9R3Gmz62mvjw": 1798855344,
   "Avuer89eMypS9juvoG5cNq9WkxsSTcSB9XmqbFWbpump": 1798855697,
-  "AcMfQbEJXYwNvB8n8gGoJc3CBsAommXmLXsottA6pump": 1798856232
+  "AcMfQbEJXYwNvB8n8gGoJc3CBsAommXmLXsottA6pump": 1798856232,
+  "ASJKkHVURiRmYRHdtP1fTbMWUjUPdqX2TpVqgy8Epump": 1798856644
  },
- "last_dump_check": 1798856397,
+ "last_dump_check": 1798856644,
  "shield": {
   "taken": 1560,
   "taken_pnl": 7418852.4244,
@@ -156780,18 +156812,20 @@
    "last": "2026-12-14T01:42:47Z"
   },
   "4M5mWUecEGKzAMH5AYrm8gg9zyK7MNbCdxwB1nMfFHVG": {
-   "n": 3,
-   "usd": 428.46,
+   "n": 4,
+   "usd": 599.4,
    "mints": [
     "AGrVSbU45oWjW88F4qKPzdwr7tvsDsNAiJZkH8Pb84RC",
     "GCarbYn4HvE8cCbeYEPUwNpXoEcGR3QiQXAs9FLhyfEw",
-    "Af2LTQN3R9w439LcakdNJ6Ksx7YuzphgqWtoTpcgpump"
+    "Af2LTQN3R9w439LcakdNJ6Ksx7YuzphgqWtoTpcgpump",
+    "ASJKkHVURiRmYRHdtP1fTbMWUjUPdqX2TpVqgy8Epump"
    ],
    "channels": [
-    "SpyDefiLive"
+    "SpyDefiLive",
+    "MaybachGambleCalls"
    ],
    "first": "2026-12-12T00:47:21Z",
-   "last": "2027-01-01T19:37:51Z"
+   "last": "2027-01-02T02:24:04Z"
   },
   "HfMhVTYqq38tzy1REdM4e7LgnSz5qotnfz282S2NHGFo": {
    "n": 2,
@@ -166456,30 +166490,6 @@
    "first": "2026-12-29T07:13:30Z",
    "last": "2027-01-02T00:18:53Z"
   },
-  "dg7HvX81kF2emYrkEnoLxjWzACi9vNyiSgbUAQhSv9h": {
-   "n": 1,
-   "usd": 103.12,
-   "mints": [
-    "82BMt2L1tSmKZdEGvmZr6cF5xfb7sBQfEqxV9wXppump"
-   ],
-   "channels": [
-    "SpyDefiLive"
-   ],
-   "first": "2026-12-29T08:24:10Z",
-   "last": "2026-12-29T08:24:10Z"
-  },
-  "2XdM7y34G5ar1BU4p7VkPYrqtuogJS4Ho8mAVhB5JJD2": {
-   "n": 1,
-   "usd": 474.21,
-   "mints": [
-    "7arUCAkCJEdfGRQBDHYt43cgxMa6w9Da2yJQHU2mpump"
-   ],
-   "channels": [
-    "SpyDefiLive"
-   ],
-   "first": "2026-12-29T08:28:10Z",
-   "last": "2026-12-29T08:28:10Z"
-  },
   "9ATUmYqW8LQosyDvfcP5qqMec9qZxa8r5oWH82kwWmKC": {
    "n": 1,
    "usd": 293.03,
@@ -171032,10 +171042,9 @@
    "last": "2026-12-30T03:44:34Z"
   },
   "AToMiCSFihLWA3Z3c9ByRbZZwoVxunCmRSSXPokLFXrx": {
-   "n": 32,
-   "usd": 6240.28,
+   "n": 33,
+   "usd": 6466.15,
    "mints": [
-    "GsAMBQpDWuZZuRyC6yGTDWUWKscoCyFjfpazoTtqpump",
     "2pSytQbuUfrsfYMYrEUsw7snFiVVjydMkB6VnBxEpump",
     "4etoZaNKFjM8v2DrByfskDkcrd6NFu6xHSdRDNFJpump",
     "4az1CQzkA3sW9TgE8Pw6Her9SZppzCDG8vMgD61Epump",
@@ -171044,21 +171053,22 @@
     "CDmpN8iSYcq61VKB3M1mCmgc4EvYzQwwNiQcCjgXpump",
     "2t5SVjMHj8B8FVqWeCem5czYRDRceXD4gi44zHDfmdw5",
     "9k6RpUXt4PqJofzQjj8wc8q1PPTvw4udfAyxAA7dpump",
-    "EqGYqn3i7xS1QhaTx5fXWf1cePMW8xu2ZnJgMfEDpump"
+    "EqGYqn3i7xS1QhaTx5fXWf1cePMW8xu2ZnJgMfEDpump",
+    "ASJKkHVURiRmYRHdtP1fTbMWUjUPdqX2TpVqgy8Epump"
    ],
    "channels": [
     "SpyDefiLive",
     "GemsmineEth",
-    "SpyDefiLiveSol"
+    "SpyDefiLiveSol",
+    "MaybachGambleCalls"
    ],
    "first": "2026-12-30T04:11:09Z",
-   "last": "2027-01-02T01:45:38Z"
+   "last": "2027-01-02T02:24:04Z"
   },
   "2TzT8Pabjbtc9JejYGRVtpigzH9ydVNWwcqk4NYHVUEY": {
-   "n": 55,
-   "usd": 12795.92,
+   "n": 56,
+   "usd": 13004.45,
    "mints": [
-    "Af2LTQN3R9w439LcakdNJ6Ksx7YuzphgqWtoTpcgpump",
     "t2HCnBCZTCYXix9AtjTMBNALoi9TuhJRLnhQeWDpump",
     "CExYSP82e9D4NnogT15BK4HTUDi6Ut7ArZYAT7Jipump",
     "BifQAmaWqigJEXmrGdz43a59QXZNVCvXsmPQxJiXpump",
@@ -171067,15 +171077,17 @@
     "FFrhQzoiZMajC6nkvC4dzD8qVAeKHGowHD3TGfxApump",
     "2t5SVjMHj8B8FVqWeCem5czYRDRceXD4gi44zHDfmdw5",
     "9k6RpUXt4PqJofzQjj8wc8q1PPTvw4udfAyxAA7dpump",
-    "EqGYqn3i7xS1QhaTx5fXWf1cePMW8xu2ZnJgMfEDpump"
+    "EqGYqn3i7xS1QhaTx5fXWf1cePMW8xu2ZnJgMfEDpump",
+    "ASJKkHVURiRmYRHdtP1fTbMWUjUPdqX2TpVqgy8Epump"
    ],
    "channels": [
     "SpyDefiLive",
     "SpyDefiLiveSol",
-    "GemsmineEth"
+    "GemsmineEth",
+    "MaybachGambleCalls"
    ],
    "first": "2026-12-30T04:11:09Z",
-   "last": "2027-01-02T01:45:38Z"
+   "last": "2027-01-02T02:24:04Z"
   },
   "AMndF4Jsr6Zg1Vp1zExQLWMK9CKaaHYWVpwrmtf9kjdi": {
    "n": 1,
@@ -184820,6 +184832,30 @@
    ],
    "first": "2027-01-02T02:08:17Z",
    "last": "2027-01-02T02:08:17Z"
+  },
+  "6fMxukAGgSrrNWMgBBMWd6nr5vBPa5keeQ74DBVwsKKj": {
+   "n": 1,
+   "usd": 186.75,
+   "mints": [
+    "ASJKkHVURiRmYRHdtP1fTbMWUjUPdqX2TpVqgy8Epump"
+   ],
+   "channels": [
+    "MaybachGambleCalls"
+   ],
+   "first": "2027-01-02T02:24:04Z",
+   "last": "2027-01-02T02:24:04Z"
+  },
+  "A1FqH6YuFDr1kzdPCw3QLCDHLC9owPLD8yHCYnRuDWui": {
+   "n": 1,
+   "usd": 142.37,
+   "mints": [
+    "ASJKkHVURiRmYRHdtP1fTbMWUjUPdqX2TpVqgy8Epump"
+   ],
+   "channels": [
+    "MaybachGambleCalls"
+   ],
+   "first": "2027-01-02T02:24:04Z",
+   "last": "2027-01-02T02:24:04Z"
   }
  },
  "repeat_wallets": 816,
